@@ -1,0 +1,9 @@
+# 비밀값: API 키
+.env
+# 수집한 원문 (가디언 비영리 조건, 용량)
+data/
+# 파이썬 부산물
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

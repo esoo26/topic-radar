@@ -1,0 +1,11 @@
+requests
+python-dotenv
+anthropic
+pydantic
+pandas
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
+plotly
+streamlit
