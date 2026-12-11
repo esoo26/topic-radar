@@ -2,10 +2,11 @@
 실행: python3 src/check_env.py
 """
 import os
+from pathlib import Path
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 
 def mask(v):
