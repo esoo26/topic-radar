@@ -1,0 +1,110 @@
+{
+  "query": "\"artificial intelligence\" AND (jobs OR workers OR labour OR labor OR employment)",
+  "guardian": {
+    "by_year": {
+      "2022": 108,
+      "2023": 544,
+      "2024": 525,
+      "2025": 750,
+      "2026": 881
+    },
+    "samples": {
+      "2022": [
+        "Friday briefing: Party chair resigns after catastrophic results for Tories",
+        "Senior ministers to retire before Victoria’s election – as it happened",
+        "US ban on cotton from forced Uyghur labour comes into force",
+        "Is ‘fake data’ the real deal when training algorithms?",
+        "Biloela family welcomed home; Albanese announces $830m submarine penalty – as it happened"
+      ],
+      "2023": [
+        "Panic not. ChatGPT will help you write better but won’t take your job – yet | Torsten Bell",
+        "AI apps such as ChatGPT could play a role in Whitehall, says science secretary",
+        "A fake news frenzy: why ChatGPT could be disastrous for truth in journalism | Emily Bell",
+        "First Thing: UN urged to intervene after erasure of US abortion rights",
+        "Afternoon Update: Coalition minister admits making false statements about robodebt; Romanian PM’s AI adviser; and the best dishwashing liquid"
+      ],
+      "2024": [
+        "Nvidia shares open higher after $500bn sell-off; Microsoft hit with EU antitrust charge over Teams – as it happened",
+        "Labor says ‘no mandated sanction’ after senator crosses floor – as it happened",
+        "Afternoon Update: Julian Assange released from prison; the Greg Lynn trial verdict; and AI song generators sued",
+        "DWP algorithm wrongly flags 200,000 people for possible fraud and error",
+        "Olaf Scholz: giving young voters hope is best way to win them back from far right"
+      ],
+      "2025": [
+        "Morning Mail: ‘Jobs for mates’ rife in political system, Victoria’s intersex surgery ban, Trump’s ‘ultimatum’ to Venezuela",
+        "UK politics: OBR chief resigns, saying budget leak was ‘technical but serious’ error – as it happened",
+        "‘It’s going much too fast’: the inside story of the race to create the ultimate AI",
+        "Accenture dubs 800,000 staff ‘reinventors’ amid shift to AI",
+        "​The Guide #219: Don’t panic! Revisiting the millennium’s wildest cultural predictions"
+      ],
+      "2026": [
+        "Andrew Hastie is effective in attacking One Nation, unlike his Liberal colleagues. So why won’t they use him? | Tom McIlroy",
+        "Michael Cohen, ex-fixer for Trump who once testified against him, hosts president on his radio show – as it happened",
+        "Republicans reportedly fear datacenter backlash could cost them Ohio Senate seat – as it happened",
+        "Jaecoo owner Chery takes ‘next step’ in UK push with R&D centre",
+        " US Treasury bond yields tumble after Scott Bessent steps in to calm market – as it happened"
+      ]
+    },
+    "remaining_today": 497
+  },
+  "guardian_ai_baseline": {
+    "2022": 119,
+    "2023": 751,
+    "2024": 709,
+    "2025": 1128,
+    "2026": 1891
+  },
+  "openalex": {
+    "by_year": {
+      "2022": 68975,
+      "2023": 103207,
+      "2024": 160016,
+      "2025": 233183,
+      "2026": 316664
+    },
+    "abstract_rate": {
+      "2022": 0.924,
+      "2023": 0.935,
+      "2024": 0.949,
+      "2025": 0.953,
+      "2026": 0.942
+    },
+    "samples": {
+      "2022": [
+        "From high-integrity embedded systems to resiliant autonomous cyber-physical systems",
+        "2022 Canadian Surgery Forum Sept. 15–17, 2022: Abstracts presented at the 2022 Canadian Surgery Forum in Toronto, Ontario",
+        "GIS-based classroom management system to support COVID-19 social distance planning",
+        "L’Europe et l’entrée dans l’Histoire : le récit",
+        "Digitalisation for a territorial circular economy: Towards an integrated platform"
+      ],
+      "2023": [
+        "Online Monitoring Software for air Pollutants in Areas near Coal Mines",
+        "The Influence of Environmental Health Initiatives on the Reduction of Healthcare Expenditures",
+        "Knowledge Management: Efforts to Create an Excellent Digital Creative Industry",
+        "Restoring Trust: The Need for Precision Medicine in Infectious Diseases, Public Health and Vaccines",
+        "The Roots of Bad Strategy"
+      ],
+      "2024": [
+        "The Patterns of Digital Deception",
+        "Financial Digital Inclusion and Women’s Empowerment in the Fourth Industrial Revolution: Evidence from Nigeria",
+        "Facial fingerprint analysis using artificial intelligence techniques and its ability to respond quickly during karate (kumite)",
+        "A Survey of Knowledge Graph Approaches and Applications in Education",
+        "An automatic 3D tomato plant stemwork phenotyping pipeline at internode level based on tree quantitative structural modelling algorithm"
+      ],
+      "2025": [
+        "Conceptual model for cross-border project management in the security sector",
+        "Empowering the Future: Powerful Technology for Powerful AI Teaching and Learning",
+        "Peran Artificial Intelligence (AI) dalam Seleksi Karyawan: Menjanjikan Objektivitas atau Membawa Tantangan Baru?",
+        "Research on the Reconstruction of Core Competencies for Vocational College Teachers in the Era of Generative Artificial Intelligence",
+        "INCORPORATING TECHNOLOGY IN TEACHING: AN ANALYSIS OF SENIOR HIGH SCHOOL ENGLISH TEACHERS’ PROFICIENCY BASED ON BLOOM’S DIGITAL TAXONOMY FRAMEWORK"
+      ],
+      "2026": [
+        "Econometric Analysis of Resource Efficiency and Economic Performance of Oil Palm Plantations in Johor River Basin, Malaysia",
+        "Will AI Change the Role of Future Business Leaders",
+        "The Fallacy of Democratic Leadership in Representative Political Systems: A Conceptual and Comparative Analysis of Financial Power, Special Interest Groups, Personal Relationships, Political Self-Interest, Socio-Ecological Constraints, and the Authenticity of Democratic Decision-Making",
+        "TRANSFORMATION OF GLOBAL LOGISTICS IN THE POST-CRISIS REALITY: REGIONALIZATION AND NEW SUPPLY CHAIN ARCHITECTURE",
+        "Leveraging sensor technologies for seed phenotyping by genebanks"
+      ]
+    }
+  }
+}

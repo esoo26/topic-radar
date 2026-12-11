@@ -34,18 +34,27 @@ def _guardian_get(params):
     return r.json()["response"], int(r.headers.get("X-RateLimit-Remaining-Day", -1))
 
 
-def guardian_preview(query, years=YEARS, n_titles=5, seed=0):
-    """연도별 기사 수와 무작위 표본 제목.
+def guardian_params(query=None, tag=None):
+    """가디언 검색 조건. 영어 기사만, 라이브 블로그(tone/minutebyminute)는 API 단계에서 제외."""
+    p = {"lang": "en", "tag": ",".join([t for t in [tag, "-tone/minutebyminute"] if t])}
+    if query:
+        p["q"] = query
+    return p
+
+
+def guardian_preview(query=None, tag=None, years=YEARS, n_titles=5, seed=0):
+    """연도별 기사 수와 무작위 표본 제목(+시리즈·톤 태그, 묶음 기사 여부).
 
     연도마다 2회 호출: ① 1건만 요청해 전체 수(total)를 읽고 ② 무작위 쪽에서 제목 n건을 받는다.
     관련도순 맨 앞 제목만 보면 '검색어와 가장 닮은 기사'만 보게 되어 관련성을 과대평가하므로 무작위 쪽을 쓴다.
     """
+    from filters import is_roundup
     rng = random.Random(seed)
     out = {"by_year": {}, "samples": {}}
     calls = 0
     left = -1
     for y in years:
-        base = {"q": query, "from-date": f"{y}-01-01", "to-date": f"{y}-12-31", "order-by": "newest"}
+        base = {**guardian_params(query, tag), "from-date": f"{y}-01-01", "to-date": f"{y}-12-31", "order-by": "newest"}
         resp, left = _guardian_get({**base, "page-size": 1})
         calls += 1
         total = resp["total"]
@@ -54,9 +63,13 @@ def guardian_preview(query, years=YEARS, n_titles=5, seed=0):
             out["samples"][y] = []
             continue
         page = rng.randint(1, max(1, total // n_titles))
-        resp, left = _guardian_get({**base, "page-size": n_titles, "page": page})
+        resp, left = _guardian_get({**base, "page-size": n_titles, "page": page, "show-tags": "series,tone"})
         calls += 1
-        out["samples"][y] = [x["webTitle"] for x in resp["results"]]
+        items = []
+        for x in resp["results"]:
+            tags = [t["id"] for t in x.get("tags", [])]
+            items.append({"title": x["webTitle"], "tags": tags, "roundup": is_roundup(x["webTitle"], tags)})
+        out["samples"][y] = items
     out["remaining_today"] = left
     return out, calls
 
@@ -66,7 +79,7 @@ def guardian_ai_baseline(years=YEARS):
     out = {}
     calls = 0
     for y in years:
-        resp, _ = _guardian_get({"tag": GUARDIAN_AI_TAG, "from-date": f"{y}-01-01", "to-date": f"{y}-12-31", "page-size": 1})
+        resp, _ = _guardian_get({**guardian_params(tag=GUARDIAN_AI_TAG), "from-date": f"{y}-01-01", "to-date": f"{y}-12-31", "page-size": 1})
         calls += 1
         out[y] = resp["total"]
     return out, calls
@@ -79,18 +92,29 @@ def _openalex_get(params):
     return r.json()
 
 
-def openalex_preview(query, years=YEARS, n_titles=5, seed=0):
-    """연도별 논문 수, 초록 보유 수, 연도별 무작위 표본 제목.
+def openalex_filter(query, title_query=None, years=YEARS):
+    """OpenAlex 검색 조건: 영어, 학술 논문·프리프린트, 제목+초록 안에서만 검색.
+    title_query가 있으면 그 검색식은 '제목'에 있어야 한다 (더 엄격).
+    필터 문법상 쉼표는 조건 구분자라 검색식에서 지운다."""
+    q = query.replace(",", " ")
+    f = [f"publication_year:{min(years)}-{max(years)}", "language:en", "type:article|preprint",
+         f"title_and_abstract.search:{q}"]
+    if title_query:
+        f.append(f"title.search:{title_query.replace(',', ' ')}")
+    return ",".join(f)
+
+
+def openalex_preview(query, title_query=None, years=YEARS, n_titles=5, seed=0):
+    """연도별 논문 수, 초록 보유율, 연도별 무작위 표본 제목.
 
     ① group_by로 연도별 수(1회) ② 초록 있는 논문만 다시 연도별 수(1회) ③ 연도마다 무작위 표본 n건(sample 기능).
     """
-    y0, y1 = min(years), max(years)
-    base = {"search": query}
+    flt = openalex_filter(query, title_query, years)
     calls = 0
-    g = _openalex_get({**base, "filter": f"publication_year:{y0}-{y1}", "group_by": "publication_year"})
+    g = _openalex_get({"filter": flt, "group_by": "publication_year"})
     calls += 1
     by_year = {int(x["key"]): x["count"] for x in g["group_by"]}
-    g = _openalex_get({**base, "filter": f"publication_year:{y0}-{y1},has_abstract:true", "group_by": "publication_year"})
+    g = _openalex_get({"filter": flt + ",has_abstract:true", "group_by": "publication_year"})
     calls += 1
     with_abs = {int(x["key"]): x["count"] for x in g["group_by"]}
     out = {"by_year": {y: by_year.get(y, 0) for y in years},
@@ -100,7 +124,8 @@ def openalex_preview(query, years=YEARS, n_titles=5, seed=0):
         if not by_year.get(y):
             out["samples"][y] = []
             continue
-        j = _openalex_get({**base, "filter": f"publication_year:{y}", "sample": n_titles, "seed": seed, "per_page": n_titles})
+        fy = flt.replace(f"publication_year:{min(years)}-{max(years)}", f"publication_year:{y}")
+        j = _openalex_get({"filter": fy, "sample": n_titles, "seed": seed, "per_page": n_titles})
         calls += 1
         out["samples"][y] = [w.get("display_name") or w.get("title") for w in j["results"]]
     return out, calls, calls * OPENALEX_COST_PER_CALL

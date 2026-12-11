@@ -1,0 +1,9 @@
+{
+  "run_id": "20261211-234554-preview",
+  "total_sec": 37.8,
+  "api_calls": {
+    "guardian": 15,
+    "openalex": 7
+  },
+  "cost_usd": 0.007
+}
