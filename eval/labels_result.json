@@ -1,0 +1,160 @@
+{
+  "screen_id": "20261212-201805-screen",
+  "method": "층화 가중 추정, 구간은 제프리스 사후분포 모의 20,000회",
+  "sources": {
+    "news": {
+      "strata": [
+        {
+          "name": "relevant",
+          "llm": 1,
+          "N": 544,
+          "n": 25,
+          "y": 23,
+          "y_unsure_flipped": 23,
+          "unsure": 0,
+          "opened": 2
+        },
+        {
+          "name": "irrelevant_fullonly",
+          "llm": 0,
+          "N": 2846,
+          "n": 10,
+          "y": 0,
+          "y_unsure_flipped": 1,
+          "unsure": 1,
+          "opened": 2
+        },
+        {
+          "name": "irrelevant_tag",
+          "llm": 0,
+          "N": 1203,
+          "n": 15,
+          "y": 5,
+          "y_unsure_flipped": 5,
+          "unsure": 0,
+          "opened": 1
+        }
+      ],
+      "point": {
+        "precision": 0.92,
+        "recall": 0.555,
+        "f1": 0.692,
+        "kappa": 0.639,
+        "accuracy": 0.903,
+        "est_true_relevant": 901.48,
+        "est_missed": 401.0,
+        "est_false_pos": 43.52,
+        "llm_relevant": 544.0
+      },
+      "ci95": {
+        "precision": [
+          0.765,
+          0.983
+        ],
+        "recall": [
+          0.307,
+          0.7
+        ],
+        "f1": [
+          0.453,
+          0.796
+        ],
+        "kappa": [
+          0.338,
+          0.764
+        ],
+        "est_true_relevant": [
+          696.592,
+          1589.375
+        ],
+        "est_missed": [
+          212.687,
+          1098.076
+        ]
+      },
+      "precision_wilson": [
+        0.75,
+        0.978
+      ],
+      "unsure_flipped_point": {
+        "precision": 0.92,
+        "recall": 0.422,
+        "f1": 0.579,
+        "kappa": 0.497
+      },
+      "sample_agreement": "43/50 (가중치 없는 표본 일치, 참고용)"
+    },
+    "paper": {
+      "strata": [
+        {
+          "name": "relevant",
+          "llm": 1,
+          "N": 845,
+          "n": 25,
+          "y": 19,
+          "y_unsure_flipped": 20,
+          "unsure": 1,
+          "opened": 0
+        },
+        {
+          "name": "irrelevant",
+          "llm": 0,
+          "N": 647,
+          "n": 25,
+          "y": 9,
+          "y_unsure_flipped": 9,
+          "unsure": 2,
+          "opened": 0
+        }
+      ],
+      "point": {
+        "precision": 0.76,
+        "recall": 0.734,
+        "f1": 0.747,
+        "kappa": 0.402,
+        "accuracy": 0.708,
+        "est_true_relevant": 875.12,
+        "est_missed": 232.92,
+        "est_false_pos": 202.8,
+        "llm_relevant": 845.0
+      },
+      "ci95": {
+        "precision": [
+          0.569,
+          0.893
+        ],
+        "recall": [
+          0.618,
+          0.836
+        ],
+        "f1": [
+          0.608,
+          0.839
+        ],
+        "kappa": [
+          0.122,
+          0.618
+        ],
+        "est_true_relevant": [
+          683.048,
+          1044.779
+        ],
+        "est_missed": [
+          126.61,
+          358.225
+        ]
+      },
+      "precision_wilson": [
+        0.566,
+        0.885
+      ],
+      "unsure_flipped_point": {
+        "precision": 0.8,
+        "recall": 0.744,
+        "f1": 0.771,
+        "kappa": 0.445
+      },
+      "sample_agreement": "35/50 (가중치 없는 표본 일치, 참고용)"
+    }
+  }
+}
