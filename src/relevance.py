@@ -11,8 +11,17 @@ from pydantic import BaseModel
 from llm import ask_json
 
 AI_LABOUR_DEFINITION = """Topic: AI and labour.
-The document must be explicitly about AI (machine learning, generative AI, large language models, chatbots,
-or AI-driven automation and robotics). General digitalisation or technological change without AI is EXCLUDED.
+The document must be about AI. General digitalisation or technological change without AI is EXCLUDED.
+Count automation or robotics as AI ONLY if the title or text shows AI involvement:
+  (a) it names AI, machine learning, deep learning, neural networks, generative AI, LLMs, chatbots,
+      computer vision or natural language processing; or
+  (b) it says "intelligent" or "cognitive" automation/systems/agents, or "AI agents"; or
+  (c) it describes systems that perceive, learn or decide by themselves (e.g. autonomous vehicles,
+      vision-guided robots, predictive models that make decisions), including algorithmic management of workers
+      (platforms assigning, rating or scheduling workers by algorithm).
+NOT AI: conventional mechanisation, industrial robots on fixed programs, rule-based software (plain RPA),
+general IT systems, IoT sensors alone. "Smart" alone is not enough unless AI or machine learning is also mentioned.
+If the title is ambiguous, decide from the text excerpt; if AI involvement is not shown, EXCLUDE.
 INCLUDE a document if it discusses how AI affects workers or work: jobs, employment or unemployment, tasks,
 wages, skills and skill demand, working conditions, workers' rights and unions, hiring and management of workers,
 labour-market policy, or the livelihoods of creative workers.
