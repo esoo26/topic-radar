@@ -15,3 +15,16 @@ def is_roundup(title, tag_ids=()):
     if ROUNDUP_TITLE.search(title.strip()):
         return True
     return any(w in t for t in tag_ids for w in ROUNDUP_TAG_WORDS)
+
+
+def is_english(text, min_chars=80):
+    """초록·본문이 영어인지 코드로 판별한다 (제목만 영어인 문서 걸러내기).
+    글이 너무 짧으면 판별하지 않고 통과(True)시킨다."""
+    if not text or len(text) < min_chars:
+        return True
+    from langdetect import DetectorFactory, detect
+    DetectorFactory.seed = 0  # 결과 고정 (하네스)
+    try:
+        return detect(text) == "en"
+    except Exception:
+        return True

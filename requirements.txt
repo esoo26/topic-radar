@@ -9,3 +9,4 @@ umap-learn
 hdbscan
 plotly
 streamlit
+langdetect

@@ -1,0 +1,503 @@
+{
+  "source": "20261211-235759-compare",
+  "docs": [
+    {
+      "id": "d0",
+      "title": "‘Frankly it blew my mind’: how Tron changed cinema – and predicted the future of tech"
+    },
+    {
+      "id": "d1",
+      "title": "From Trump Nevermind babies to deep fakes: DALL-E and the ethics of AI art"
+    },
+    {
+      "id": "d2",
+      "title": "Is ‘fake data’ the real deal when training algorithms?"
+    },
+    {
+      "id": "d3",
+      "title": "Will this fruit-picking robot transform agriculture?"
+    },
+    {
+      "id": "d4",
+      "title": "We need a much more intelligent approach to the rise of AI | Letters"
+    },
+    {
+      "id": "d5",
+      "title": "The Guardian view on regulating AI: it won’t wait, so governments can’t | Editorial"
+    },
+    {
+      "id": "d6",
+      "title": "AI will end the west’s weak productivity and low growth. But who exactly will benefit? | Larry Elliott"
+    },
+    {
+      "id": "d7",
+      "title": "From Google Maps to Pokémon Go, John Hanke is programming the future"
+    },
+    {
+      "id": "d8",
+      "title": "Google rolls out AI-generated, summarized search results in US"
+    },
+    {
+      "id": "d9",
+      "title": "BT ramps up AI use to counter hacking threats to business customers"
+    },
+    {
+      "id": "d10",
+      "title": "Human rights lawyer Susie Alegre: ‘If AI is so complex it can’t be explained, there are areas where it shouldn’t be used’"
+    },
+    {
+      "id": "d11",
+      "title": "Experts hope AI tool can cut use of restraints and seclusion on NDIS participants"
+    },
+    {
+      "id": "d12",
+      "title": "US puts £31bn tech ‘prosperity deal’ with Britain on ice"
+    },
+    {
+      "id": "d13",
+      "title": "Children need mental health care provided by humans, not chatbots | Letter"
+    },
+    {
+      "id": "d14",
+      "title": "Why universal basic income still can’t meet the challenges of an AI economy"
+    },
+    {
+      "id": "d15",
+      "title": "Want job security in the age of AI? Get a state license – any state license"
+    },
+    {
+      "id": "d16",
+      "title": "No, Centrica, customers don’t prefer bots to humans | Letter"
+    },
+    {
+      "id": "d17",
+      "title": "What If We Got AI Right? by Eleanor Drage review – avoiding apocalypse"
+    },
+    {
+      "id": "d18",
+      "title": "When the AI bubble bursts, what will Australia do with the tools it built? One man thinks he has the answer"
+    },
+    {
+      "id": "d19",
+      "title": "Corporate America may be using AI to cut jobs, but small businesses are using it to keep them | Gene Marks"
+    },
+    {
+      "id": "d20",
+      "title": "A slice of Silicon Valley – inside the RCA’s colossal new £135m building"
+    },
+    {
+      "id": "d21",
+      "title": "‘How is that a real job?’ Parents struggle to keep up with children’s career options"
+    },
+    {
+      "id": "d22",
+      "title": "Bill Gates: ‘Vaccines are a miracle. It’s mind-blowing somebody could say the opposite’"
+    },
+    {
+      "id": "d23",
+      "title": "Consumer advocates reject media calls to preserve exemptions to Australian privacy law"
+    },
+    {
+      "id": "d24",
+      "title": "ChatGPT suspends Scarlett Johansson-like voice as actor speaks out against OpenAI"
+    },
+    {
+      "id": "d25",
+      "title": "Productivity soars in sectors of global economy most exposed to AI, says report"
+    },
+    {
+      "id": "d26",
+      "title": "Australian doctor trapped in Gaza hospital begs government to evacuate medical team"
+    },
+    {
+      "id": "d27",
+      "title": "‘We start the day with 60 people waiting’: the lawyers helping the ‘never-ending list’ of Australia’s DV victims"
+    },
+    {
+      "id": "d28",
+      "title": "Travel firm Tui says it is using AI to create ‘inspirational’ videos"
+    },
+    {
+      "id": "d29",
+      "title": "Moonpig’s use of AI to design and personalise cards drives up sales"
+    },
+    {
+      "id": "d30",
+      "title": "A robot walks into a bar: can a Melbourne researcher get AI to do comedy?"
+    },
+    {
+      "id": "d31",
+      "title": "There are two big drivers of Australia’s economic growth – but shape matters as much as size | Greg Jericho"
+    },
+    {
+      "id": "d32",
+      "title": "‘Leicester Square, please guv’: Self-driving taxis cleared for London streets ‘later this summer’"
+    },
+    {
+      "id": "d33",
+      "title": "Teachers need help with AI. A union is offering training – with $23m in funding from big tech"
+    },
+    {
+      "id": "d34",
+      "title": "‘They’re selling the safety of the traveling public’: TSA workers decry Trump privatization push"
+    },
+    {
+      "id": "d35",
+      "title": "TRANSFORMATION OF HUMAN CAPITAL MANAGEMENT METHODS IN THE CONTEXT OF DIGITALIZATION"
+    },
+    {
+      "id": "d36",
+      "title": "Transformation of the welfare state under the conditions of technologies and innovations development"
+    },
+    {
+      "id": "d37",
+      "title": "Can AI Help to Raise the Fertility Rate?"
+    },
+    {
+      "id": "d38",
+      "title": "Exploring Real-World Applications of GenAI in Retail"
+    },
+    {
+      "id": "d39",
+      "title": "The Labor Force Participation Rate at World Level"
+    },
+    {
+      "id": "d40",
+      "title": "Business value of Generative AI use cases"
+    },
+    {
+      "id": "d41",
+      "title": "Implementing Smart Automation Solutions in Medium-Scale Industries Using SCADA Systems"
+    },
+    {
+      "id": "d42",
+      "title": "Assessing the Impact of Artificial Intelligence Tools on Employee Productivity: Insights from a Comprehensive Survey Analysis"
+    },
+    {
+      "id": "d43",
+      "title": "Comparative Analysis of Healthcare Outcomes Before and After Artificial Intelligence Integration"
+    },
+    {
+      "id": "d44",
+      "title": "21st Century Food: How AI is Conquering Earth and Space"
+    },
+    {
+      "id": "d45",
+      "title": "The ABOS Written Examination"
+    },
+    {
+      "id": "d46",
+      "title": "The Impact of Artificial Intelligence on SMEs operations: Challenges and Opportunities in an Ageing Workforce"
+    },
+    {
+      "id": "d47",
+      "title": "AI-Enabled Workforce Governance in Public Healthcare: An Applied Legitimacy-Based Model for Polish Hospital HR Systems"
+    },
+    {
+      "id": "d48",
+      "title": "Does AI Retain Physicians? A Seniority Gradient and Expertise Reallocation in Hospitals"
+    },
+    {
+      "id": "d49",
+      "title": "Artificial intelligence, labor markets, and institutional adjustment: A systematic synthesis"
+    },
+    {
+      "id": "d50",
+      "title": "Future of Work and Dystopian Literature: Thoughts and Reflections"
+    },
+    {
+      "id": "d51",
+      "title": "Review of Artificial Intelligence: A Driver of Unemployment or Navigation towards a Prospective Future?"
+    },
+    {
+      "id": "d52",
+      "title": "AI-Driven Crew Scheduling and Workforce Management for Improved Railroad Efficiency"
+    },
+    {
+      "id": "d53",
+      "title": "Unemployment risk perception and knowledge hiding under the disruption of artificial intelligence transformation"
+    },
+    {
+      "id": "d54",
+      "title": "Impact of Emergent Technologies on US Workforce: Exploratory Analysis"
+    },
+    {
+      "id": "d55",
+      "title": "Development of Visual Sensors and Augmented Reality Based Smart Glasses for Enhancement of Business Sustainability and Wellbeing of the Aging Workforce"
+    },
+    {
+      "id": "d56",
+      "title": "Research on College Students’ Career Planning and Employment Guidance Strategies Assisted by Artificial Intelligence"
+    },
+    {
+      "id": "d57",
+      "title": "AI-Powered Workforce Analytics Forecasting Labor Market Trends and Skill Gaps for U.S. Economic Competitiveness"
+    },
+    {
+      "id": "d58",
+      "title": "The Role of ChatGPT and Artificial Intelligence in Physical Therapy and How It Would Impact Employment in This Field: A Conversation with ChatGPT"
+    },
+    {
+      "id": "d59",
+      "title": "AI-Driven solutions for transition and employment support in students with autism: Global case studies from Auticon and Mathisis"
+    },
+    {
+      "id": "d60",
+      "title": "The great challenge for local labour markets. Lovely and lousy jobs in the digital era"
+    },
+    {
+      "id": "d61",
+      "title": "AUTOMATION EXPOSURE AND INDIAS SERVICES-LED GROWTH MODEL: HOW AI ADOPTION COULD RESHAPE WHITE-COLLAR EMPLOYMENT"
+    }
+  ],
+  "judgments": {
+    "d0": {
+      "relevant": false,
+      "reason": "Tron의 영화사적 영향과 기술 예측을 다뤄 노동이나 일자리와 무관하다."
+    },
+    "d1": {
+      "relevant": false,
+      "reason": "DALL-E와 AI 아트의 윤리를 다루지만 창작 노동자의 생계나 일에 대한 언급은 제목만으로 드러나지 않는다."
+    },
+    "d2": {
+      "relevant": false,
+      "reason": "학습용 가짜 데이터의 효용을 다루는 기술 문서로 노동이나 고용과 관련이 없다."
+    },
+    "d3": {
+      "relevant": true,
+      "reason": "과일 수확 로봇이 농업 노동을 대체할 수 있는지를 다뤄 노동력에 영향을 줄 수 있다."
+    },
+    "d4": {
+      "relevant": false,
+      "reason": "AI 규제에 관한 독자 투고로 노동이나 일자리에 대한 논의가 드러나지 않는다."
+    },
+    "d5": {
+      "relevant": false,
+      "reason": "AI 규제에 관한 사설로 노동자에 대한 영향이 명시되지 않는다."
+    },
+    "d6": {
+      "relevant": true,
+      "reason": "AI가 생산성과 성장에 미치는 영향과 그 혜택의 분배를 다루어 노동 시장 효과를 포함할 수 있다."
+    },
+    "d7": {
+      "relevant": false,
+      "reason": "Google Maps와 Pokémon Go 제작자 인터뷰로 노동 문제를 다루지 않는다."
+    },
+    "d8": {
+      "relevant": false,
+      "reason": "AI 요약 검색 결과 출시 뉴스로 노동자에 대한 영향이 언급되지 않는다."
+    },
+    "d9": {
+      "relevant": false,
+      "reason": "AI를 활용한 사이버 보안 뉴스로 노동자에 대한 영향이 다뤄지지 않는다."
+    },
+    "d10": {
+      "relevant": false,
+      "reason": "AI의 설명 가능성과 인권에 관한 논의로 노동이나 일자리와 직접 관련이 없다."
+    },
+    "d11": {
+      "relevant": false,
+      "reason": "NDIS 참가자의 구속 및 격리 감소를 위한 AI 도구로 노동자 영향은 다루지 않는다."
+    },
+    "d12": {
+      "relevant": false,
+      "reason": "미영 기술 협약의 정책 뉴스로 노동이나 노동자 문제를 다루지 않는다."
+    },
+    "d13": {
+      "relevant": false,
+      "reason": "아동 정신건강 치료에서 챗봇 대신 인간 치료자를 주장하는 내용으로 노동자 영향은 다루지 않는다."
+    },
+    "d14": {
+      "relevant": true,
+      "reason": "AI 경제에서 기본소득이 일자리 상실 등 노동 문제에 대응할 수 있는지를 다룬다."
+    },
+    "d15": {
+      "relevant": true,
+      "reason": "AI 시대의 일자리 안정성과 면허 제도를 다뤄 고용과 노동 시장 정책에 관련된다."
+    },
+    "d16": {
+      "relevant": false,
+      "reason": "고객 서비스 봇 선호에 관한 독자 투고로 노동자 영향이 명시되지 않는다."
+    },
+    "d17": {
+      "relevant": false,
+      "reason": "AI 위험과 미래 전망에 관한 도서 서평으로 노동 문제가 중심이 아니다."
+    },
+    "d18": {
+      "relevant": false,
+      "reason": "AI 거품 붕괴 후 도구 활용에 관한 내용으로 노동자나 일자리 영향은 드러나지 않는다."
+    },
+    "d19": {
+      "relevant": true,
+      "reason": "대기업의 AI를 통한 일자리 감축과 중소기업의 고용 유지 사례를 다룬다."
+    },
+    "d20": {
+      "relevant": false,
+      "reason": "대학 건물 신축에 관한 기사로 AI와 노동의 관계를 다루지 않는다."
+    },
+    "d21": {
+      "relevant": false,
+      "reason": "부모가 자녀의 진로 선택을 이해하지 못하는 내용으로 AI와 노동의 관계가 없다."
+    },
+    "d22": {
+      "relevant": false,
+      "reason": "백신에 관한 인터뷰로 AI나 노동과 관련이 없다."
+    },
+    "d23": {
+      "relevant": false,
+      "reason": "호주 개인정보법 면제에 관한 내용으로 노동 문제와 무관하다."
+    },
+    "d24": {
+      "relevant": false,
+      "reason": "성우 목소리 모방 논란으로 창작 노동자의 생계 영향이 일부 있을 수 있으나 주로 음성 복제와 권리 문제에 초점이 있다."
+    },
+    "d25": {
+      "relevant": true,
+      "reason": "AI 노출도가 높은 산업의 생산성 변화를 다뤄 노동 생산성과 고용 영향에 관련된다."
+    },
+    "d26": {
+      "relevant": false,
+      "reason": "가자 병원에 갇힌 의사의 대피 요청으로 AI나 노동 문제와 무관하다."
+    },
+    "d27": {
+      "relevant": false,
+      "reason": "가정폭력 피해자 법률 지원 대기에 관한 내용으로 AI와 무관하다."
+    },
+    "d28": {
+      "relevant": false,
+      "reason": "여행사가 AI로 홍보 영상을 만든다는 내용이지만 노동자 영향은 언급되지 않는다."
+    },
+    "d29": {
+      "relevant": false,
+      "reason": "AI를 이용한 카드 디자인과 매출 증가에 관한 내용으로 노동 영향이 다뤄지지 않는다."
+    },
+    "d30": {
+      "relevant": false,
+      "reason": "AI로 코미디를 구현하는 연구로 창작 노동자의 생계 영향은 다루지 않는다."
+    },
+    "d31": {
+      "relevant": false,
+      "reason": "호주 경제성장 요인에 관한 칼럼으로 AI와 노동의 관계가 없다."
+    },
+    "d32": {
+      "relevant": false,
+      "reason": "자율주행 택시 허가 뉴스로 운전자 등 노동자 영향은 명시되지 않는다."
+    },
+    "d33": {
+      "relevant": true,
+      "reason": "교사 노조가 빅테크 자금으로 AI 교육 훈련을 제공하는 내용으로 노동자의 기술 향상과 노조 활동에 관련된다."
+    },
+    "d34": {
+      "relevant": true,
+      "reason": "TSA 노동자들이 공항 보안 민영화에 반대하는 내용으로 노동자 권리와 고용 문제를 다룬다."
+    },
+    "d35": {
+      "relevant": true,
+      "reason": "디지털화에 따른 인적자본 관리 방식의 변화를 다뤄 노동자 관리와 고용에 관련된다."
+    },
+    "d36": {
+      "relevant": true,
+      "reason": "기술과 혁신 발전에 따른 복지국가 변화를 다뤄 노동시장 정책과 관련될 수 있다."
+    },
+    "d37": {
+      "relevant": false,
+      "reason": "AI와 출산율의 관계를 다루며 노동이나 일자리 영향은 드러나지 않는다."
+    },
+    "d38": {
+      "relevant": false,
+      "reason": "소매업에서 GenAI 응용 사례를 다루지만 노동자에 대한 영향은 제목상 드러나지 않는다."
+    },
+    "d39": {
+      "relevant": false,
+      "reason": "세계 노동 참여율 통계 문서로 AI와의 관계가 드러나지 않는다."
+    },
+    "d40": {
+      "relevant": false,
+      "reason": "제목만 보면 생성형 AI 비즈니스 사용 사례에 관한 것으로 노동자에 대한 논의가 드러나지 않는다."
+    },
+    "d41": {
+      "relevant": true,
+      "reason": "중규모 산업의 스마트 자동화 도입은 기존 작업 인력을 대체하거나 재편할 수 있어 노동과 관련된다."
+    },
+    "d42": {
+      "relevant": true,
+      "reason": "AI 도구가 직원 생산성에 미치는 영향을 조사하여 업무 방식과 직원 성과에 관한 노동 영향을 다룬다."
+    },
+    "d43": {
+      "relevant": false,
+      "reason": "의료 성과에 대한 AI 도입 분석으로 노동자나 업무에 미치는 영향이 제목에 드러나지 않는다."
+    },
+    "d44": {
+      "relevant": false,
+      "reason": "식품과 우주 분야의 AI 활용을 다루며 노동이나 고용과의 연관이 없다."
+    },
+    "d45": {
+      "relevant": false,
+      "reason": "ABOS 시험 안내 문서로 AI나 노동 영향과 무관하다."
+    },
+    "d46": {
+      "relevant": true,
+      "reason": "AI가 중소기업 운영과 고령 인력에 미치는 도전과 기회를 다뤄 인력 관리와 노동 영향을 포함한다."
+    },
+    "d47": {
+      "relevant": true,
+      "reason": "병원 인사 시스템에서의 AI 기반 인력 거버넌스를 다뤄 근로자 관리와 직결된다."
+    },
+    "d48": {
+      "relevant": true,
+      "reason": "병원에서 AI 도입이 의사의 연차별 업무 배분과 유지에 미치는 영향을 다뤄 노동 재편을 포함한다."
+    },
+    "d49": {
+      "relevant": true,
+      "reason": "AI가 노동시장과 제도 조정에 미치는 영향을 체계적으로 종합하여 고용 정책과 직결된다."
+    },
+    "d50": {
+      "relevant": true,
+      "reason": "미래의 일(future of work)과 AI가 노동에 미칠 영향을 문학적 관점에서 성찰한다."
+    },
+    "d51": {
+      "relevant": true,
+      "reason": "AI가 실업을 유발하는지 검토하여 고용과 실업 영향을 직접 다룬다."
+    },
+    "d52": {
+      "relevant": true,
+      "reason": "AI 기반 승무원 일정 및 인력 관리는 근로자 관리와 업무 조직에 직접 관련된다."
+    },
+    "d53": {
+      "relevant": true,
+      "reason": "AI 전환 속에서 실업 위험 인식과 직원의 지식 은닉 행동을 다뤄 노동자 심리와 고용 불안을 포함한다."
+    },
+    "d54": {
+      "relevant": true,
+      "reason": "신기술이 미국 노동력에 미치는 영향을 분석하여 고용과 직무에 관한 내용을 다룬다."
+    },
+    "d55": {
+      "relevant": true,
+      "reason": "AR 스마트 글래스가 고령 노동자의 웰빙과 사업 지속성에 미치는 영향을 다루어 작업 환경과 연관된다."
+    },
+    "d56": {
+      "relevant": false,
+      "reason": "AI 지원 대학생 진로 설계와 취업 지도로, 노동 영향보다는 교육·상담 도구에 초점이 있다."
+    },
+    "d57": {
+      "relevant": true,
+      "reason": "AI로 노동시장 동향과 기술 격차를 예측하여 기술 수요와 고용 정책에 관련된다."
+    },
+    "d58": {
+      "relevant": true,
+      "reason": "ChatGPT와 AI가 물리치료 분야 고용에 미칠 영향을 명시적으로 다룬다."
+    },
+    "d59": {
+      "relevant": true,
+      "reason": "AI 기반 솔루션으로 자폐 학생의 취업 전환과 고용을 지원하는 사례를 다룬다."
+    },
+    "d60": {
+      "relevant": true,
+      "reason": "디지털 시대의 지역 노동시장과 일자리 질 변화를 다뤄 고용 영향을 포함한다."
+    },
+    "d61": {
+      "relevant": true,
+      "reason": "AI 도입과 자동화 노출이 인도의 화이트칼라 고용에 미칠 영향을 직접 다룬다."
+    }
+  }
+}

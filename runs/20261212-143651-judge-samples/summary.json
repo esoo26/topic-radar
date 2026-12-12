@@ -1,0 +1,8 @@
+{
+  "run_id": "20261212-143651-judge-samples",
+  "total_sec": 18.2,
+  "api_calls": {
+    "llm": 2
+  },
+  "cost_usd": 0.002595
+}

@@ -149,3 +149,73 @@ TOOL_SCHEMAS = [
         },
     }
 ]
+
+
+# ---------- ReAct 루프용 도구 (이슈 #3) ----------
+def guardian_tags(keyword, n=8):
+    """가디언 키워드 태그 후보 찾기 (1회 호출). 예: 'artificial intelligence' → technology/artificialintelligenceai"""
+    global _last_guardian_call
+    wait = 1.1 - (time.time() - _last_guardian_call)
+    if wait > 0:
+        time.sleep(wait)
+    _last_guardian_call = time.time()
+    r = requests.get("https://content.guardianapis.com/tags",
+                     params={"q": keyword, "type": "keyword", "page-size": n, "api-key": os.getenv("GUARDIAN_API_KEY")}, timeout=30)
+    r.raise_for_status()
+    return [{"id": t["id"], "name": t["webTitle"]} for t in r.json()["response"]["results"]], 1
+
+
+def guardian_counts_and_sample(query=None, tag=None, years=YEARS, n_pages=2, page_size=10, seed=0):
+    """연도별 기사 수(연도당 1회) + 전체 기간 무작위 쪽 n_pages개에서 표본(제목+요약문). 묶음 기사는 표본에서 제외."""
+    from filters import is_roundup
+    rng = random.Random(seed)
+    by_year, calls = {}, 0
+    for y in years:
+        resp, _ = _guardian_get({**guardian_params(query, tag), "from-date": f"{y}-01-01", "to-date": f"{y}-12-31", "page-size": 1})
+        calls += 1
+        by_year[y] = resp["total"]
+    total = sum(by_year.values())
+    sample = []
+    if total:
+        pages = sorted(rng.sample(range(1, max(2, total // page_size + 1)), min(n_pages, max(1, total // page_size))))
+        for pg in pages:
+            resp, left = _guardian_get({**guardian_params(query, tag), "from-date": f"{min(years)}-01-01",
+                                        "to-date": f"{max(years)}-12-31", "order-by": "newest", "page-size": page_size,
+                                        "page": pg, "show-fields": "trailText", "show-tags": "series,tone"})
+            calls += 1
+            for x in resp["results"]:
+                tags = [t["id"] for t in x.get("tags", [])]
+                if not is_roundup(x["webTitle"], tags):
+                    sample.append({"id": x["id"], "title": x["webTitle"],
+                                   "text": (x.get("fields") or {}).get("trailText", ""), "date": x["webPublicationDate"][:10]})
+    return {"by_year": by_year, "sample": sample}, calls
+
+
+def _abstract(inv):
+    """OpenAlex 초록(단어→위치 색인)을 문장으로 되돌린다."""
+    if not inv:
+        return ""
+    pos = {i: w for w, idx in inv.items() for i in idx}
+    return " ".join(pos[i] for i in sorted(pos))
+
+
+def openalex_counts_and_sample(query, title_query=None, years=YEARS, n=20, seed=0):
+    """연도별 논문 수(1회) + 초록 보유 수(1회) + 전체 기간 무작위 표본 n건(1회, 초록 포함). 영어가 아닌 초록은 표본에서 표시."""
+    from filters import is_english
+    flt = openalex_filter(query, title_query, years)
+    g = _openalex_get({"filter": flt, "group_by": "publication_year"})
+    by_year = {y: 0 for y in years} | {int(x["key"]): x["count"] for x in g["group_by"] if int(x["key"]) in years}
+    g = _openalex_get({"filter": flt + ",has_abstract:true", "group_by": "publication_year"})
+    n_abs = sum(x["count"] for x in g["group_by"])
+    j = _openalex_get({"filter": flt, "sample": n, "seed": seed, "per_page": n})
+    sample, non_en = [], 0
+    for w in j["results"]:
+        text = _abstract(w.get("abstract_inverted_index"))
+        if not is_english(text):
+            non_en += 1
+            continue
+        sample.append({"id": w["id"].split("/")[-1], "title": w.get("display_name") or "", "text": text,
+                       "date": str(w.get("publication_year"))})
+    total = sum(by_year.values())
+    return {"by_year": by_year, "abstract_rate": round(n_abs / total, 3) if total else None,
+            "sample": sample, "non_english_in_sample": non_en, "sample_drawn": len(j["results"])}, 3, 3 * OPENALEX_COST_PER_CALL

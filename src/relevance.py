@@ -11,11 +11,15 @@ from pydantic import BaseModel
 from llm import ask_json
 
 AI_LABOUR_DEFINITION = """Topic: AI and labour.
+The document must be explicitly about AI (machine learning, generative AI, large language models, chatbots,
+or AI-driven automation and robotics). General digitalisation or technological change without AI is EXCLUDED.
 INCLUDE a document if it discusses how AI affects workers or work: jobs, employment or unemployment, tasks,
 wages, skills and skill demand, working conditions, workers' rights and unions, hiring and management of workers,
 labour-market policy, or the livelihoods of creative workers.
 Uses of AI for efficiency or automation ARE included if they could plausibly affect the existing workforce
 (e.g. replacing, reducing, deskilling or reorganising staff).
+Replacing roles previously done by people (e.g. customer-service agents replaced by bots) IS included,
+even when the story is told from the customer's point of view.
 EXCLUDE: AI technology or business news where work or workers are mentioned only in passing; AI in domains
 unrelated to work (e.g. medical diagnosis, teaching tools themselves) unless effects on workers are discussed;
 documents that are not about AI."""

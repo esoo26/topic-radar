@@ -1,0 +1,2 @@
+{"time": "2026-12-12T14:37:02", "step": "관련성 판정 1", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 11132, "api_calls": 1, "cost_usd": 0.001603, "tokens": {"in": 2938, "out": 2619}}
+{"time": "2026-12-12T14:37:09", "step": "관련성 판정 2", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 6962, "api_calls": 1, "cost_usd": 0.000991, "tokens": {"in": 2250, "out": 1533}}
