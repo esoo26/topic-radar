@@ -178,17 +178,19 @@ def cmd_fit(corpus_path):
     # topics.json (이름은 #9에서 채운다)
     reps = representatives(x, topics, cls, ids)
     sizes = pd.Series(topics).value_counts()
+    # parent: 상위 토픽은 None, 세부 토픽은 상위 번호 (D-030). 세부 토픽은 확장 과제라 지금은 상위만.
     topic_list = [{"topic": -1, "name": "미분류", "keywords": [], "size": int(sizes.get(-1, 0)),
-                   "representative_doc_ids": [], "name_verified": False}]
+                   "representative_doc_ids": [], "name_verified": False, "parent": None}]
     for tid in sorted(reps):
         topic_list.append({"topic": tid, "name": "", "keywords": [w for w, _ in model.get_topic(tid)],
-                           "size": int(sizes[tid]), "representative_doc_ids": reps[tid], "name_verified": False})
+                           "size": int(sizes[tid]), "representative_doc_ids": reps[tid], "name_verified": False,
+                           "parent": None})
     tr.save("topics", topic_list)
 
     # doc_topics.csv: 기간 = 연도 (D-B05), prob = 배정된 토픽의 소속 강도 (D-B01)
     prob = np.asarray(model.probabilities_) if model.probabilities_ is not None else np.full(len(df), np.nan)
     pd.DataFrame({"doc_id": ids, "document_class": cls, "year": df["year"], "period": df["year"],
-                  "topic": topics, "prob": np.round(prob, 4)}).to_csv(tr.dir / "doc_topics.csv", index=False)
+                  "topic": topics, "prob": np.round(prob, 4), "subtopic": ""}).to_csv(tr.dir / "doc_topics.csv", index=False)
 
     tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
                        "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,

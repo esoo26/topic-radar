@@ -1,0 +1,36 @@
+{
+  "corpus": "data/dev-mitwal/corpus.jsonl",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "center_by_source": true,
+  "seed": 42,
+  "umap": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "cosine"
+  },
+  "hdbscan": {
+    "min_cluster_size": 29,
+    "share": 0.015,
+    "floor": 15,
+    "min_samples": 5
+  },
+  "genre_stop_words": [
+    "said",
+    "says",
+    "say",
+    "told",
+    "mr",
+    "ms",
+    "study",
+    "paper",
+    "research",
+    "findings",
+    "results",
+    "proposed",
+    "approach",
+    "article",
+    "using",
+    "based"
+  ]
+}

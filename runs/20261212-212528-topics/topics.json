@@ -1,0 +1,467 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 478,
+    "representative_doc_ids": [],
+    "name_verified": false
+  },
+  {
+    "topic": 0,
+    "name": "",
+    "keywords": [
+      "google",
+      "anthropic",
+      "gemini",
+      "claude",
+      "chatgpt",
+      "cloud",
+      "openai",
+      "users",
+      "ai",
+      "new"
+    ],
+    "size": 192,
+    "representative_doc_ids": [
+      "8d2e88a84e8a99aa99649ee4b4e660c32f6c0e3ec25690d6dfeee163bdc5ba73",
+      "a1e8ce9dc7b8ad1fdac91ae0ddec1ba834ef6232ecb99991232ab93689ae9ce3",
+      "8a8d6fb0c7549abd55cb158f378885fc5105b8f1fac5889cf6ccf5b6de8c96c9",
+      "324aaec5192a9d32b514ad8a29afcdfb81e07e02",
+      "e6fcba32c98f5315ff21d782b6a657af39b67263",
+      "04af1c15f65b04467b1063c1d985fff38dbffddc"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 1,
+    "name": "",
+    "keywords": [
+      "labor",
+      "employment",
+      "economy",
+      "economic",
+      "labor market",
+      "digital",
+      "ai",
+      "artificial",
+      "artificial intelligence",
+      "market"
+    ],
+    "size": 186,
+    "representative_doc_ids": [
+      "6be461f4f6062713f741371a844e4c95f6e77c82302507fa390b9f90c8c3d9c9",
+      "af3f62c41de4f2dbe832513595d758dd81de29c3d7e74ae73d3d7881527d1a0f",
+      "7a50c6261e8f8787aed07adabfa3e5bc96f66e42a20a1f4ca104e87163de7282",
+      "acc44ec7672eb4f1bf49cecafe66efbe9e8f0d0c",
+      "346ea93fedd3d43f3b0a0f8afddc463e0000890f",
+      "ec9602a24aa253f365800a7c440e3ad351ef216d"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 2,
+    "name": "",
+    "keywords": [
+      "stock",
+      "stocks",
+      "revenue",
+      "earnings",
+      "growth",
+      "million",
+      "price",
+      "company",
+      "trading",
+      "year"
+    ],
+    "size": 181,
+    "representative_doc_ids": [
+      "08b970a0aca265721dedab6e37e0ec374cfb42da54f820f5e5fdbb7cd6b09659",
+      "df28b22de0a49176fddbb69704c62bcd3263e0effad742a8f5a094bbe4e0d4ff",
+      "c1a82e4501cf8abe11ba8be3d1f0186cab30d6d4cf2482e4a76d7453864aceea",
+      "a4b88ee15e2a115d3f852e03581bb0349d03f504",
+      "13f64608128c9340f8ce6ef6ec3b004fcec1e892",
+      "6db3512d7ad1fdab59881a4784792455c43fa4a5"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 3,
+    "name": "",
+    "keywords": [
+      "llms",
+      "language",
+      "framework",
+      "large language",
+      "large",
+      "agents",
+      "llm",
+      "language models",
+      "models llms",
+      "generation"
+    ],
+    "size": 133,
+    "representative_doc_ids": [
+      "6fc5ce51eb53c36f2e5475f15cedca341d00f17f288a9a7d47b44d28e82e1a15",
+      "0e50e47a1a924d909db458e7d361afc01258345c4fa705df89cb742bdd1556ad",
+      "e61f42e37bcb79005f89d2825d92665dc11a646133cafdf1d4dc642238ff2338",
+      "f07f336e721c5b4e5be94ae481dd528b8bc1696c",
+      "a969f808177077c519687b7a3fb715df15910b83",
+      "b14f79a05fc56ac7723e3b1a05e97838e0d2e371"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 4,
+    "name": "",
+    "keywords": [
+      "clinical",
+      "healthcare",
+      "health",
+      "care",
+      "medical",
+      "patient",
+      "practice",
+      "patients",
+      "llms",
+      "workforce"
+    ],
+    "size": 126,
+    "representative_doc_ids": [
+      "a4f62efeae654a632828e99bb3e3bbdcac6cb646cc8978a681db3fd901373e14",
+      "7782a74306c7f5937074e318769dae9dc528a94ba277043c1d047facae966372",
+      "9ebb8faa9948c1ac29436a607fe246325af10359508f2a2260339ff9bd8bd37b",
+      "8eb6eeb221410897d8cae0a005dbcdaf329a81b6",
+      "85d1d6b8a1fe047cca55f3abd0e9470346855515",
+      "d8f551219a3aa61660865fb7048a631f8dd8e93a"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 5,
+    "name": "",
+    "keywords": [
+      "education",
+      "students",
+      "teaching",
+      "educational",
+      "teachers",
+      "higher education",
+      "academic",
+      "learning",
+      "courses",
+      "curriculum"
+    ],
+    "size": 86,
+    "representative_doc_ids": [
+      "636c551d2c5cd9f3c5e8b8a227a8c98cf08945a32f1bdff45cadeb7e0a910694",
+      "5c2a5e12c78a14fa65d5e333a57da2ce4bb004f5fb62c9daac7bffa135e93045",
+      "b1d0f0e140ddb5cb2ff1aa9a94192687a41b03aed795e25885d07f8e6eb184db",
+      "1851ed547342ed4dcf7140ab729e8426f8348cd6",
+      "5821c044982322e2aebfbadbf319cdf7f6e576bf",
+      "60b226d0597690f2f65179e6cd31afb491ac67bf"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 6,
+    "name": "",
+    "keywords": [
+      "career",
+      "job",
+      "resumes",
+      "resume",
+      "recruitment",
+      "hiring",
+      "matching",
+      "candidate",
+      "recommendation",
+      "interview"
+    ],
+    "size": 79,
+    "representative_doc_ids": [
+      "093aecd7452ac8abbb103394d50ae368077d8718a2493322a8f4c5b82c838038",
+      "86dc258c2078eaf02b2f2f228ad7617e0b9e42f46448b199da8377ac60eacd70",
+      "95bc9d526f15ac8e04211b38bb076532aad659f87f459b6ce25a6e93f38ef37f",
+      "d214ba315c035190afd12132490f71cfa81a22ed",
+      "5b8ba386ee1c98549ab1b4bac134f91397e5f4ad",
+      "0173ffba4a3daee33995064edfc64a4b4cee5b4a"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 7,
+    "name": "",
+    "keywords": [
+      "supply",
+      "tourism",
+      "customer",
+      "supply chain",
+      "chain",
+      "smes",
+      "operational",
+      "data",
+      "adoption",
+      "retail"
+    ],
+    "size": 75,
+    "representative_doc_ids": [
+      "2dbc7037a3ced695dbaed370692266576bd660e0ffdaab1cceecf78ed18db54a",
+      "8cfacd1f107002a47c89b023fd08bc6f7fa43e47207691a1cf464b0cfb20d05a",
+      "0049d4c826376204a1d33d592e12b23f4625eb9e26a3ec7ca44c226a5d8d567b",
+      "7ca1eb6492bfbab6743df0155c16930ff8bd9225",
+      "27862a651b8a294dffa76025762540ae9ea1108a",
+      "f9698b7256d821e986035999bdc42da8bfcab06a"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 8,
+    "name": "",
+    "keywords": [
+      "xfinity",
+      "sea",
+      "series",
+      "king",
+      "ancient",
+      "tv",
+      "scientists",
+      "van",
+      "saturdays",
+      "festival"
+    ],
+    "size": 55,
+    "representative_doc_ids": [
+      "17d12a92358057b005722c4d3b8430dadf4c5ad3d3587eaf1a5752d29ad97cd0",
+      "04c4108ccc8939cc6edd964b4267c605bb193859f99924fcbac1293e2f22becd",
+      "1fab768b793b17375f2ace20e4d3aee3bec7517cd6fc34374681192b0caaccfd"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 9,
+    "name": "",
+    "keywords": [
+      "ethical",
+      "media",
+      "public",
+      "algorithmic",
+      "journalism",
+      "social",
+      "transparency",
+      "bias",
+      "legal",
+      "privacy"
+    ],
+    "size": 50,
+    "representative_doc_ids": [
+      "82a1eda34cbf39ddf552ccdff724e496ead83f9f71fffed05c5c185e924663c7",
+      "842b107d761bd06b9d3ff92e8db23e22f831cd15217446bb618f4ea606e01a9c",
+      "ba19fdd3f8080728856204f7371562550e82bc483757a9de8cf5bf502bc44c62",
+      "621aa122c2be500b797a0d9b0d25cf5d50183dc7",
+      "c374e31c4e824f5a6913bd4c77ffce27235832f4",
+      "fa37f4c155240d70869c35f5dc1e95aca1fe7bd5"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 10,
+    "name": "",
+    "keywords": [
+      "hr",
+      "employee",
+      "human resource",
+      "hrm",
+      "resource management",
+      "analytics",
+      "resource",
+      "management",
+      "workforce",
+      "human"
+    ],
+    "size": 49,
+    "representative_doc_ids": [
+      "68ce57b8b2bf4a80d90ad66af062cbed01da93127921c49eb7258e33566b86e9",
+      "8ea7adb43820e54cd78a58e2bd94b1f1641a212bcfaebc4761bab3c2409143f8",
+      "9519c15feec244466017a410e907e741b80f97726540b20f621caa1d604b988d",
+      "ac98f7c7c2216fe577cf3f4f1cde2a96760a074a",
+      "68b270ec845f82eb0c5fa552cd12f520a8047f2e",
+      "756e7b04611610e4ddb333b414835f9261c9b0fa"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 11,
+    "name": "",
+    "keywords": [
+      "police",
+      "city",
+      "iowa",
+      "state",
+      "vehicles",
+      "bus",
+      "house",
+      "av",
+      "drivers",
+      "safety"
+    ],
+    "size": 47,
+    "representative_doc_ids": [
+      "0186c0a9c9fbe380f7bd650d68a813701e946a552e0ab62c209ad215383134f3",
+      "958aa02477be8dbc5b5d8f989665ad37bc90097679c96caf4af6270211048e06",
+      "c9895650bf907c70a1ded170d39eef2d43718891224e6e850c207c39e3da58e5",
+      "cafaf51436323ee3f95148f0afe4759cb1b4741a",
+      "c8c7158430258fc7a36abb39b8f0fe2565e8976d",
+      "d8d6542b4758cb80175349d76e0a28b7588cd775"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 12,
+    "name": "",
+    "keywords": [
+      "agricultural",
+      "agriculture",
+      "machine",
+      "crop",
+      "machine learning",
+      "rural",
+      "learning",
+      "random forest",
+      "forest",
+      "plant"
+    ],
+    "size": 44,
+    "representative_doc_ids": [
+      "1a15548d19d3c54a524b135482171c8ae9af978bbe422dc801deb3e16f07ac66",
+      "3a4731ec4253c7a49e778943d9f13a52f8d7ccbb16682271eb6cb9a3e22eeda6",
+      "5fa196db0596cacdad53be416167b823184d6599024bb0f2ee509b4e4d277e46",
+      "a8b56432eec6107a9cd058efa40e3c4cbf96495b",
+      "533910a0d245f40031123e885fd506d73da8c22f",
+      "5c99eb7bd8470e94d17653f8df2fb23662aec781"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 13,
+    "name": "",
+    "keywords": [
+      "tariffs",
+      "china",
+      "chips",
+      "nvidia",
+      "ai chips",
+      "chinese",
+      "energy",
+      "centers",
+      "data centers",
+      "tariff"
+    ],
+    "size": 40,
+    "representative_doc_ids": [
+      "38c0841943ebf027721702eac2a86f342865e33a839e20774c612c3042cc1867",
+      "f6f3dbf9cfafe46de76a1b95f7dfcbd0f460726f369d9d7a3c56afc114337403",
+      "cd4c6ce440824056f92ef4a6b5b3dbb32c123d2a7f244623c385a22ba1d96318",
+      "d94b2f03f8d1dd0c0d89696c21121cd4b925d58c"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 14,
+    "name": "",
+    "keywords": [
+      "drones",
+      "aircraft",
+      "air",
+      "drone",
+      "military",
+      "ukraine",
+      "army",
+      "defense",
+      "force",
+      "flying"
+    ],
+    "size": 34,
+    "representative_doc_ids": [
+      "d18cf30b491640b92cdb68fea883bd14a5c8cfcc9219ee5f36eb6abbb8bde0bf",
+      "5a092836cfcf237cbd4a8041b707ae0b16ad38c353cb401c7ecfd5f43b76c306",
+      "1783aa7543b37e885460704a3f0ed2ddecbb6328f0d0999b3effe9ba543c18fe",
+      "170f92715904184292b6ced1bf0a1b9572f4dc47",
+      "33147bf4345c21ea2b8203916898bd459e72be33"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 15,
+    "name": "",
+    "keywords": [
+      "job satisfaction",
+      "selfefficacy",
+      "satisfaction",
+      "organizational",
+      "job",
+      "employees",
+      "relationship",
+      "awareness",
+      "stara",
+      "mediating"
+    ],
+    "size": 33,
+    "representative_doc_ids": [
+      "22de9a024337ad4bce141e239d610f389ae70e59",
+      "4544ede8ab2856571b796ccb30c9746654206514",
+      "53f1a0f580547306e78e56b077fed8400abea5dc"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 16,
+    "name": "",
+    "keywords": [
+      "accounting",
+      "financial",
+      "banking",
+      "finance",
+      "accountants",
+      "reporting",
+      "profession",
+      "financial services",
+      "tensions",
+      "approval"
+    ],
+    "size": 32,
+    "representative_doc_ids": [
+      "e06202d02035cb84838ab5a30201718b9dd14a81c27dd6b1e0a66cb14f81a60c",
+      "da7eeaea3048e26681a5a244fbf1aa0a6c8b548ce9f3e2bacd4eb3fdd705f1a6",
+      "95c0732b1715c798a1d2aa1c0d90f6a3a51047cee273a41a307a226906d1c35f",
+      "edd2f63f20c03760cad32e00fefcee8f30dc650e",
+      "9daa1b50d82f8975e842d82b29947214801567e3",
+      "5195507efc157eb8bc5c2a9a6f76842218046c88"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 17,
+    "name": "",
+    "keywords": [
+      "machine",
+      "machine learning",
+      "predicting",
+      "mental",
+      "burden",
+      "health",
+      "mortality",
+      "learning",
+      "predictors",
+      "xgboost"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "e91a49183b20bd6a166a9a58861bcab3dfc9ae727199822c08d0266d9c4f4254",
+      "9258253e5b16f6c9a6cf9eed0144cae1684cc739",
+      "7580353f5bb2c70418da589f6fd691b39e191bbd",
+      "a903cb55fd9233602cf2567baedd11ee13f6ab5b"
+    ],
+    "name_verified": false
+  }
+]
