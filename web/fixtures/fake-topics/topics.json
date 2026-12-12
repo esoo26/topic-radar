@@ -1,0 +1,146 @@
+[
+  {
+    "topic": 0,
+    "name": "생성형 AI와 사무직 일자리",
+    "keywords": [
+      "chatgpt",
+      "white-collar",
+      "jobs",
+      "generative",
+      "office"
+    ],
+    "size": 289,
+    "representative_doc_ids": [
+      "fake-n2026-0283",
+      "fake-n2026-0048",
+      "fake-n2025-0122"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 1,
+    "name": "채용·인사 관리 알고리즘",
+    "keywords": [
+      "hiring",
+      "recruitment",
+      "hr",
+      "screening",
+      "bias"
+    ],
+    "size": 218,
+    "representative_doc_ids": [
+      "fake-p2026-0076",
+      "fake-p2024-0134",
+      "fake-p2024-0151"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 2,
+    "name": "창작자 생계와 저작권",
+    "keywords": [
+      "artists",
+      "copyright",
+      "writers",
+      "creative",
+      "income"
+    ],
+    "size": 250,
+    "representative_doc_ids": [
+      "fake-n2023-0147",
+      "fake-p2024-0069",
+      "fake-n2025-0147"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 3,
+    "name": "파업·노조와 단체협상",
+    "keywords": [
+      "strike",
+      "union",
+      "actors",
+      "bargaining",
+      "contract"
+    ],
+    "size": 132,
+    "representative_doc_ids": [
+      "fake-p2026-0288",
+      "fake-n2024-0107",
+      "fake-n2026-0097"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 4,
+    "name": "자동화와 고용 총량",
+    "keywords": [
+      "automation",
+      "employment",
+      "labour market",
+      "exposure",
+      "displacement"
+    ],
+    "size": 308,
+    "representative_doc_ids": [
+      "fake-p2026-0226",
+      "fake-p2026-0266",
+      "fake-p2022-0027"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 5,
+    "name": "기술 수요와 재교육",
+    "keywords": [
+      "skills",
+      "reskilling",
+      "training",
+      "demand",
+      "education"
+    ],
+    "size": 250,
+    "representative_doc_ids": [
+      "fake-n2024-0069",
+      "fake-p2023-0071",
+      "fake-p2026-0249"
+    ],
+    "name_verified": false
+  },
+  {
+    "topic": 6,
+    "name": "플랫폼 노동과 알고리즘 관리",
+    "keywords": [
+      "gig",
+      "platform",
+      "drivers",
+      "algorithmic management",
+      "surveillance"
+    ],
+    "size": 149,
+    "representative_doc_ids": [
+      "fake-n2024-0066",
+      "fake-p2025-0316",
+      "fake-p2025-0147"
+    ],
+    "name_verified": true
+  },
+  {
+    "topic": 7,
+    "name": "AI 규제와 노동정책",
+    "keywords": [
+      "regulation",
+      "policy",
+      "act",
+      "government",
+      "rights"
+    ],
+    "size": 205,
+    "representative_doc_ids": [
+      "fake-n2025-0072",
+      "fake-n2026-0279",
+      "fake-p2023-0059"
+    ],
+    "name_verified": true
+  }
+]

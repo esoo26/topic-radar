@@ -1,0 +1,13 @@
+{
+  "run_id": "fake-run",
+  "total_sec": 461.2,
+  "api_calls": {
+    "guard": 0,
+    "llm": 158,
+    "guardian": 41,
+    "openalex": 10,
+    "human": 0,
+    "bertopic": 0
+  },
+  "cost_usd": 0.31626
+}

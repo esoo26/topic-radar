@@ -10,3 +10,4 @@ hdbscan
 plotly
 streamlit
 langdetect
+flask

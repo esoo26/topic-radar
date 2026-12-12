@@ -1,0 +1,194 @@
+{
+  "fake-n2023-0147": {
+    "document_class": "news",
+    "date": "2023-01-20",
+    "year": 2023,
+    "title": "Workers push back as artists spreads",
+    "url": "https://example.org/fake-n2023-0147",
+    "doi": null
+  },
+  "fake-n2024-0066": {
+    "document_class": "news",
+    "date": "2024-07-15",
+    "year": 2024,
+    "title": "Workers push back as surveillance spreads",
+    "url": "https://example.org/fake-n2024-0066",
+    "doi": null
+  },
+  "fake-n2024-0069": {
+    "document_class": "news",
+    "date": "2024-09-21",
+    "year": 2024,
+    "title": "Inside the fight over demand",
+    "url": "https://example.org/fake-n2024-0069",
+    "doi": null
+  },
+  "fake-n2024-0107": {
+    "document_class": "news",
+    "date": "2024-02-07",
+    "year": 2024,
+    "title": "Will AI take your job? strike",
+    "url": "https://example.org/fake-n2024-0107",
+    "doi": null
+  },
+  "fake-n2025-0072": {
+    "document_class": "news",
+    "date": "2025-10-27",
+    "year": 2025,
+    "title": "Inside the fight over government",
+    "url": "https://example.org/fake-n2025-0072",
+    "doi": null
+  },
+  "fake-n2025-0122": {
+    "document_class": "news",
+    "date": "2025-04-19",
+    "year": 2025,
+    "title": "Firms bet on chatgpt as hiring slows",
+    "url": "https://example.org/fake-n2025-0122",
+    "doi": null
+  },
+  "fake-n2025-0147": {
+    "document_class": "news",
+    "date": "2025-03-05",
+    "year": 2025,
+    "title": "Workers push back as copyright spreads",
+    "url": "https://example.org/fake-n2025-0147",
+    "doi": null
+  },
+  "fake-n2026-0048": {
+    "document_class": "news",
+    "date": "2026-03-23",
+    "year": 2026,
+    "title": "Will AI take your job? jobs",
+    "url": "https://example.org/fake-n2026-0048",
+    "doi": null
+  },
+  "fake-n2026-0097": {
+    "document_class": "news",
+    "date": "2026-09-19",
+    "year": 2026,
+    "title": "actors: what it means for staff",
+    "url": "https://example.org/fake-n2026-0097",
+    "doi": null
+  },
+  "fake-n2026-0279": {
+    "document_class": "news",
+    "date": "2026-09-03",
+    "year": 2026,
+    "title": "Firms bet on rights as hiring slows",
+    "url": "https://example.org/fake-n2026-0279",
+    "doi": null
+  },
+  "fake-n2026-0283": {
+    "document_class": "news",
+    "date": "2026-03-17",
+    "year": 2026,
+    "title": "Inside the fight over white-collar",
+    "url": "https://example.org/fake-n2026-0283",
+    "doi": null
+  },
+  "fake-p2022-0027": {
+    "document_class": "paper",
+    "date": "2022",
+    "year": 2022,
+    "title": "The effect of exposure on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2022-0027"
+  },
+  "fake-p2023-0059": {
+    "document_class": "paper",
+    "date": "2023",
+    "year": 2023,
+    "title": "The effect of regulation on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2023-0059"
+  },
+  "fake-p2023-0071": {
+    "document_class": "paper",
+    "date": "2023",
+    "year": 2023,
+    "title": "A review of skills research",
+    "url": null,
+    "doi": "10.0000/fake-p2023-0071"
+  },
+  "fake-p2024-0069": {
+    "document_class": "paper",
+    "date": "2024",
+    "year": 2024,
+    "title": "artists and the future of work: evidence from panel data",
+    "url": null,
+    "doi": "10.0000/fake-p2024-0069"
+  },
+  "fake-p2024-0134": {
+    "document_class": "paper",
+    "date": "2024",
+    "year": 2024,
+    "title": "The effect of screening on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2024-0134"
+  },
+  "fake-p2024-0151": {
+    "document_class": "paper",
+    "date": "2024",
+    "year": 2024,
+    "title": "The effect of hiring on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2024-0151"
+  },
+  "fake-p2025-0147": {
+    "document_class": "paper",
+    "date": "2025",
+    "year": 2025,
+    "title": "The effect of algorithmic management on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2025-0147"
+  },
+  "fake-p2025-0316": {
+    "document_class": "paper",
+    "date": "2025",
+    "year": 2025,
+    "title": "drivers in organisations: a field study",
+    "url": null,
+    "doi": "10.0000/fake-p2025-0316"
+  },
+  "fake-p2026-0076": {
+    "document_class": "paper",
+    "date": "2026",
+    "year": 2026,
+    "title": "Measuring exposure to recruitment",
+    "url": null,
+    "doi": "10.0000/fake-p2026-0076"
+  },
+  "fake-p2026-0226": {
+    "document_class": "paper",
+    "date": "2026",
+    "year": 2026,
+    "title": "The effect of labour market on labour outcomes",
+    "url": null,
+    "doi": "10.0000/fake-p2026-0226"
+  },
+  "fake-p2026-0249": {
+    "document_class": "paper",
+    "date": "2026",
+    "year": 2026,
+    "title": "A review of reskilling research",
+    "url": null,
+    "doi": "10.0000/fake-p2026-0249"
+  },
+  "fake-p2026-0266": {
+    "document_class": "paper",
+    "date": "2026",
+    "year": 2026,
+    "title": "A review of displacement research",
+    "url": null,
+    "doi": "10.0000/fake-p2026-0266"
+  },
+  "fake-p2026-0288": {
+    "document_class": "paper",
+    "date": "2026",
+    "year": 2026,
+    "title": "actors in organisations: a field study",
+    "url": null,
+    "doi": "10.0000/fake-p2026-0288"
+  }
+}

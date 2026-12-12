@@ -1,0 +1,14 @@
+{"time": "2026-12-14T15:00:41", "step": "주제 입력", "tool": "guard", "input": "AI와 노동, 2022~2026", "output": {"입력 검사": "통과"}, "ms": 5, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:00:44", "step": "0회차 생각", "tool": "llm", "input": "propose_queries", "output": {"형식 검사": "통과"}, "ms": 3300, "api_calls": 1, "cost_usd": 0.00056, "tokens": null}
+{"time": "2026-12-14T15:00:54", "step": "1회차 행동", "tool": "guardian", "input": "news_full 미리보기", "output": {"2022": 203, "2023": 727, "2024": 720, "2025": 1197, "2026": 1813}, "ms": 10100, "api_calls": 8, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:00:56", "step": "1회차 행동", "tool": "openalex", "input": "paper 미리보기", "output": {"합계": 12010}, "ms": 2100, "api_calls": 2, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:01:02", "step": "1회차 관찰", "tool": "llm", "input": "표본 30건 판정", "output": {"뉴스 정밀도": "9/30", "논문 정밀도": "19/30"}, "ms": 6200, "api_calls": 2, "cost_usd": 0.0021, "tokens": null}
+{"time": "2026-12-14T15:01:05", "step": "1회차 생각", "tool": "llm", "input": "수용 또는 수정", "output": {"결정": "수용"}, "ms": 2900, "api_calls": 1, "cost_usd": 0.0006, "tokens": null}
+{"time": "2026-12-14T15:01:46", "step": "승인", "tool": "human", "input": "출처별 회차 선택", "output": {"뉴스": "1회차", "논문": "1회차"}, "ms": 41000, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:03:46", "step": "본수집", "tool": "guardian", "input": "뉴스 전체 쪽 수집", "output": {"받은 문서": 6319, "제외 후": 4593}, "ms": 120000, "api_calls": 33, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:04:16", "step": "본수집", "tool": "openalex", "input": "논문 1,500건 추출", "output": {"받은 문서": 1500, "제외 후": 1492}, "ms": 30000, "api_calls": 8, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:07:21", "step": "관련성 판정", "tool": "llm", "input": "40건 묶음 152개, 병렬 8", "output": {"관련": 1950, "무관": 4135}, "ms": 185000, "api_calls": 152, "cost_usd": 0.31, "tokens": null}
+{"time": "2026-12-14T15:08:09", "step": "토픽모델", "tool": "bertopic", "input": "임베딩 + 군집", "output": {"토픽 수": 8, "미분류 비율": 0.11}, "ms": 48000, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T15:08:17", "step": "토픽 이름", "tool": "llm", "input": "8개 토픽 이름 짓기", "output": {"이름 검사": "7/8 통과"}, "ms": 7400, "api_calls": 1, "cost_usd": 0.0018, "tokens": null}
+{"time": "2026-12-14T15:08:22", "step": "인사이트", "tool": "llm", "input": "인사이트 문장 3개", "output": {"형식 검사": "통과"}, "ms": 5200, "api_calls": 1, "cost_usd": 0.0012, "tokens": null}
+{"time": "2026-12-14T15:08:22", "step": "숫자 대조", "tool": "guard", "input": "문장 속 숫자 vs shares.csv", "output": {"검증됨": 2, "미검증": 1}, "ms": 20, "api_calls": 0, "cost_usd": 0.0, "tokens": null}

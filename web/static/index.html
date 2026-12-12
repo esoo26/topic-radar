@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>토픽 레이더</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="frame nav-inner">
+      <div>
+        <h1>토픽 레이더</h1>
+        <div class="meta">AI와 노동 · 2022–2026 · 뉴스는 가디언, 논문은 OpenAlex 기준</div>
+      </div>
+      <div class="meta" id="source"></div>
+    </div>
+  </header>
+
+  <main class="frame">
+    <section class="section" aria-labelledby="h1">
+      <div class="section-head"><span class="step">01</span><h2 id="h1">결론</h2><span class="tag tag-code">코드 계산</span></div>
+      <div class="grid g-2" style="margin-top:16px">
+        <div class="cell conclusion" id="conclusion"><p class="empty">결과를 불러오는 중…</p></div>
+        <div class="cell" style="padding:0"><div class="stats" id="stats"></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h2">
+      <div class="section-head"><span class="step">02</span><h2 id="h2">근거</h2><span class="tag tag-code">코드 계산</span></div>
+      <p class="source-line">비중 = 그 해 그 출처의 관련 문서 중 이 하위 주제를 주로 다룬 문서의 비율 (한 문서 한 하위 주제, D-B01). 색 띠는 95% 구간.</p>
+      <div class="grid g-2" style="margin-top:8px">
+        <div class="cell">
+          <p class="chart-title" id="trend-title">하위 주제 추이</p>
+          <div class="legend"><span><i style="background:var(--series-news)"></i>뉴스</span><span><i style="background:var(--series-paper)"></i>논문</span><span class="subtle" id="small-note"></span></div>
+          <div class="chart-wrap" id="trend"></div>
+        </div>
+        <div class="cell">
+          <p class="chart-title">하위 주제 지도</p>
+          <div class="legend"><span>가까울수록 내용이 비슷 · 점 크기 = 문서 수 · 보라 = 지금 보는 주제</span></div>
+          <div class="chart-wrap" id="map"></div>
+        </div>
+      </div>
+      <div class="ruled-top" style="padding:8px 20px 24px">
+        <table class="data" id="topic-table"></table>
+        <p class="caption subtle" style="margin:8px 12px 0" id="table-note"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h3">
+      <div class="section-head"><span class="step">03</span><h2 id="h3">해석</h2><span class="tag tag-ai">AI 해석</span></div>
+      <p class="source-line">LLM이 쓴 문장입니다. 문장 속 숫자는 코드가 근거 표(shares.csv)와 자동 대조했습니다. 대조는 숫자만 확인하고, 해석이 맞는지는 확인하지 못합니다.</p>
+      <div style="padding:16px 32px 24px" id="insights"></div>
+    </section>
+
+    <section class="section chapter-indigo" aria-labelledby="hrun">
+      <div class="section-head"><span class="step">에이전트가 한 일</span><h2 id="hrun">실행 기록</h2></div>
+      <p class="source-line" style="color:var(--lavender)" id="run-source"></p>
+      <div class="run-stats" id="run-stats"></div>
+      <div class="run-steps" id="run-steps"></div>
+    </section>
+
+    <section class="section" aria-labelledby="h4">
+      <div class="section-head"><span class="step">04</span><h2 id="h4">선택지</h2><span class="tag tag-code">규칙으로 고름</span></div>
+      <p class="source-line">먼저 들여다볼 하위 주제를 방향이 다른 세 가지로 추렸습니다. 고르는 것은 사람입니다.</p>
+      <div class="grid g-3 ruled-top" style="margin-top:16px" id="options"></div>
+    </section>
+
+    <section class="section" aria-labelledby="h5">
+      <div class="section-head"><span class="step">05</span><h2 id="h5">결정</h2></div>
+      <div style="padding:16px 32px 32px">
+        <label class="small muted" for="reason">고른 이유 (나중에 다시 볼 때 남는 기록)</label>
+        <textarea id="reason" maxlength="300" placeholder="발표 프레이밍을 정하려고 언론 관심이 몰린 주제부터 본다"></textarea>
+        <div class="row"><button class="btn btn-primary" id="decide">이 선택 기록</button><span class="err" id="decide-err" role="alert"></span></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h6">
+      <div class="section-head"><span class="step">06</span><h2 id="h6">실행 확인</h2></div>
+      <div style="padding:8px 32px 32px" id="follow"><p class="empty">아직 기록한 선택이 없습니다. 위에서 하위 주제를 하나 고르고 이유를 남기면, 그 주제의 대표 문서 읽기 목록이 여기에 생깁니다.</p></div>
+    </section>
+
+    <footer>디자인: docs/DESIGN.md (getdesign.md 제3자 분석 기반 시각 언어, 로고·브랜드 미사용). 숫자는 모두 코드가 계산합니다.</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
