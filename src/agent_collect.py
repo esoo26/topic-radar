@@ -28,16 +28,19 @@ SYSTEM = """You design search queries for building a research corpus on a topic,
      (news_tag_query should cover only the part of the topic the tag does not cover). Leave news_tag empty if none fits.
 2) OpenAlex (scholarly papers, English, articles/preprints). Same boolean syntax, but NEVER use commas.
    - paper_query must appear in title or abstract; paper_title_query (optional) must ALSO appear in the title.
-Targets: papers precision >= 0.6. News precision >= 0.3 is acceptable because an LLM screen removes irrelevant
-documents later, but aim for as many relevant news articles per year as possible (ideally 50+ per year).
-Recall matters more than precision here: a later LLM screen removes irrelevant documents, but documents missed by the
-queries are lost for good. Rules:
+How each source is used next (this decides what "good" means):
+- NEWS: every matched article is screened later by an LLM. So maximise the estimated number of relevant articles
+  (recall). Low precision only costs screening time; up to about 4,000 matched articles is fine.
+- PAPERS: matched papers are randomly sampled down to about 1,500 before screening, so the relevant papers we end
+  up with = 1,500 x precision. Papers precision MUST be >= 0.6 while keeping at least about 2,000 matches.
+  Requiring labour terms in the title (paper_title_query) is the main tool for this; do not drop it if precision falls.
+Rules:
 - Use NOT only to remove homonyms (e.g. 'Labor' = Australian party, 'labor' = childbirth). NEVER use NOT on words that
   can appear in relevant documents (e.g. healthcare, scheduling, deepfake, data centre), and never on words that
   appeared only by chance in a small sample.
 - Sample precision has wide confidence intervals. If the 95% intervals of two rounds overlap, treat them as NOT
-  different; do not chase small differences. Prefer accepting when changes are within noise.
-- Fix ambiguity with phrases, title restriction or a tag rather than long NOT lists.
+  different; do not chase small differences.
+- If you choose "revise", you MUST actually change at least one query. If nothing should change, choose "accept".
 Write the reason in Korean."""
 
 QUERY_PROPS = {
@@ -142,6 +145,9 @@ def observation_text(obs, tags):
         p = r["precision"]
         lines.append(f"- {name}: counts by year {r['by_year']}; sample precision {p['k']}/{p['n']} "
                      f"(95% CI {p['ci95']}); estimated relevant total {r['est_relevant_total']}")
+        if name == "papers" and p["n"]:
+            lines.append(f"  expected relevant papers after sampling 1,500: {round(1500 * p['k'] / p['n'])} "
+                         f"(CI {round(1500 * p['ci95'][0])}-{round(1500 * p['ci95'][1])})")
         if name == "papers":
             lines.append(f"  abstract rate {r['abstract_rate']}; non-English in sample {r['non_english_in_sample']}/{r['sample_drawn']}")
         for e in r["irrelevant_examples"]:
@@ -182,29 +188,42 @@ def run(topic):
         print(f"  생각 {rnd}회차: {rv.decision} — {rv.reason}")
         if rv.decision == "accept":
             break
-        q = Plan(**rv.model_dump(exclude={"decision"}))
+        new_q = Plan(**rv.model_dump(exclude={"decision"}))
+        keys = ["news_query", "news_tag", "news_tag_query", "paper_query", "paper_title_query"]
+        if all(clean(getattr(new_q, k)) == clean(getattr(q, k)) for k in keys):   # 출력 가드레일: '수정'인데 바뀐 게 없음
+            print("  검사: '수정'이라 했지만 검색식 변경 없음 → 수용으로 처리")
+            tr.log(f"{rnd}회차 검사", "guard", "변경 없음", {"처리": "수용"}, 0)
+            break
+        q = new_q
 
     loop_sec = round(time.time() - tr.t0, 1)   # 사람의 승인 시간은 빼고 잰다
     tr.save("agent_collect", {"topic": topic, "definition": AI_LABOUR_DEFINITION, "tag_candidates": tags,
                               "history": history, "loop_sec": loop_sec})
     print(f"\n=== 회차별 비교 (루프 {loop_sec}초) ===")
+    print("판단 기준 — 뉴스: 전부 모아 판정하므로 '추정 관련 문서 수'가 클수록 좋음 / "
+          "논문: 1,500건 무작위 추출 후 판정하므로 '정밀도'가 높을수록 좋음(1,500 × 정밀도만 남음)")
     for o in history:
-        cells = []
+        print(f"[{o['round']}회차]")
         for name, r in o["sources"].items():
             p = r["precision"]
-            cells.append(f"{name} {sum(r['by_year'].values()):,}건 관련 {p['k']}/{p['n']} {p['ci95']} 추정 {r['est_relevant_total']}")
-        print(f"[{o['round']}회차] " + " | ".join(cells))
+            extra = (f", 1,500건 추출 시 관련 약 {round(1500 * p['k'] / p['n'])}건" if name == "papers" and p["n"] else "")
+            print(f"   {name:9s} {sum(r['by_year'].values()):>7,}건  관련 {p['k']}/{p['n']} {p['ci95']}  추정 관련 {r['est_relevant_total']}{extra}")
         nots = [f"{k}: NOT {m}" for k, v in o["queries"].items() for m in re.findall(r"NOT\s*(\([^)]*\)|\S+)", v or "")]
         for n_ in nots:
             print(f"      ⚠ 제외 조건 {n_}")
-    choice = input("\n수집에 쓸 회차 번호를 입력하세요 (취소는 n): ").strip()   # Human-in-the-loop
-    chosen = next((o for o in history if str(o["round"]) == choice), None)
-    if chosen:
-        print(json.dumps(chosen["queries"], ensure_ascii=False, indent=2))
-    tr.save("approval", {"approved": bool(chosen), "round": chosen["round"] if chosen else None,
-                         "queries": chosen["queries"] if chosen else None})
+    choice = input("\n뉴스 회차와 논문 회차를 띄어 쓰세요 (예: 1 2, 취소는 n): ").split()   # Human-in-the-loop
+    by_round = {str(o["round"]): o for o in history}
+    if len(choice) == 2 and all(c in by_round for c in choice):
+        nq, pq = by_round[choice[0]]["queries"], by_round[choice[1]]["queries"]
+        chosen = {k: nq[k] for k in ("news_query", "news_tag", "news_tag_query")} | \
+                 {k: pq[k] for k in ("paper_query", "paper_title_query")}
+        print(json.dumps(chosen, ensure_ascii=False, indent=2))
+    else:
+        chosen = None
+    tr.save("approval", {"approved": bool(chosen), "news_round": choice[0] if chosen else None,
+                         "paper_round": choice[1] if chosen else None, "queries": chosen})
     s = tr.summary()
-    print(f"\n승인: {bool(chosen)} (회차 {choice}). 루프 {loop_sec}초, 호출 {s['api_calls']}, 비용 ${s['cost_usd']}, 기록: runs/{tr.run_id}/")
+    print(f"\n승인: {bool(chosen)}. 루프 {loop_sec}초, 호출 {s['api_calls']}, 비용 ${s['cost_usd']}, 기록: runs/{tr.run_id}/")
 
 
 if __name__ == "__main__":
