@@ -1,0 +1,163 @@
+{
+  "approval_run": "20261212-185647-agent-collect",
+  "query": "(ChatGPT OR OpenAI OR \"GPT-4\" OR \"GPT-5\" OR Copilot OR Bard OR \"Google Gemini\" OR Anthropic OR Midjourney OR \"Stable Diffusion\" OR DeepSeek OR Grok) AND (jobs OR workers OR employment OR unemployment OR layoffs OR \"job losses\" OR wages OR skills OR union OR unions OR workforce OR \"algorithmic management\" OR \"gig workers\") AND NOT (\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\")",
+  "by_year": {
+    "2022": 22,
+    "2023": 34,
+    "2024": 30,
+    "2025": 37,
+    "2026": 35
+  },
+  "examples": [
+    {
+      "date": "2026-10-01",
+      "title": "Whaur’s Yer Wullie Shakespeare Noo? review – when John Home outdid Stratford’s Bard",
+      "url": "https://www.theguardian.com/stage/2026/oct/01/whaurs-yer-wullie-shakespeare-noo-review-oran-mor-glasgow"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Approval of biggest coal project in NSW planning commission’s history described as ‘infamous betrayal’",
+      "url": "https://www.theguardian.com/australia-news/2026/sep/30/hunter-valley-coal-project-singleton-ipc-planning-decision"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Leon Botstein resigns from Bard roles as key Democrat demands investigation into Epstein links",
+      "url": "https://www.theguardian.com/us-news/2026/oct/07/leon-botstein-bard-college-jeffrey-epstein"
+    },
+    {
+      "date": "2026-04-22",
+      "title": "Liam Rosenior chewed up by BlueCo’s bizarre ChatGPT version of Chelsea | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/apr/22/liam-rosenior-leaves-chelsea-blueco-ownership-todd-boehly"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Clashing Through the Snow review – Amazon’s Christmas romcom is a bust",
+      "url": "https://www.theguardian.com/film/2026/nov/23/clashing-through-the-snow-review-amazon"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Forget the inflation blame game – politicians should let the RBA get on with its job | Saul Eslake",
+      "url": "https://www.theguardian.com/commentisfree/2026/sep/30/rba-inflation-blame-game-politicians-reserve-bank-australia"
+    },
+    {
+      "date": "2026-08-14",
+      "title": "First Thing: Court files show how federal agents spied on anti-ICE protesters | Martin Belam",
+      "url": "https://www.theguardian.com/us-news/2026/aug/14/first-thing-court-files-federal-agents-spying-anti-ice-protesters"
+    },
+    {
+      "date": "2026-01-28",
+      "title": "Coinbase adverts banned in UK for suggesting crypto could ease cost of living crisis",
+      "url": "https://www.theguardian.com/technology/2026/jan/28/coinbase-adverts-banned-uk-crypto"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "US tech workers call on CEOs to demand Trump remove ICE from cities",
+      "url": "https://www.theguardian.com/us-news/2026/jan/27/us-tech-workers-ice-petition-cancel-contracts-ceo"
+    },
+    {
+      "date": "2026-04-10",
+      "title": "Bard College president tells staff he will soon be cleared in inquiry over Epstein ties",
+      "url": "https://www.theguardian.com/us-news/2026/apr/10/bard-college-president-leon-botstein-jeffrey-epstein-ties"
+    },
+    {
+      "date": "2026-06-15",
+      "title": "Reform UK’s Honest Bob makes a stand for the little people like him | John Crace",
+      "url": "https://www.theguardian.com/politics/2026/jun/15/reform-uk-robert-jenrick-little-people-like-him"
+    },
+    {
+      "date": "2026-06-15",
+      "title": "Forget makeup and tweakments: this is how we should be ageing gracefully | Zoe Williams",
+      "url": "https://www.theguardian.com/commentisfree/2026/jun/15/forget-makeup-and-tweakments-how-ageing-gracefully"
+    },
+    {
+      "date": "2026-05-15",
+      "title": "Bard’s board voted to end Botstein’s tenure as president after independent review of Epstein ties",
+      "url": "https://www.theguardian.com/us-news/2026/may/15/bard-college-board-leon-botstein-retirement-jeffrey-epstein"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "How Microsoft outage has affected key public services in the UK",
+      "url": "https://www.theguardian.com/technology/2026/nov/13/how-microsoft-outage-has-affected-key-public-services-in-the-uk"
+    },
+    {
+      "date": "2024-09-12",
+      "title": "Grangemouth oil refinery to close by end of June, putting 500 jobs at risk",
+      "url": "https://www.theguardian.com/business/2024/sep/12/grangemouth-oil-refinery-close-by-end-of-june-500-jobs-at-risk-petroineos-scotland"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "Palestinian careers adviser who was allegedly told to stop wearing keffiyeh at NSW school sues state for racial discrimination",
+      "url": "https://www.theguardian.com/australia-news/2026/sep/27/palestinian-careers-adviser-who-was-allegedly-told-to-stop-wearing-keffiyeh-at-sydney-school-sues-for-racial-discrimination-ntwnfb"
+    },
+    {
+      "date": "2026-02-23",
+      "title": "Epstein files cast pall among US faculty and students: ‘I just feel a deep disappointment’",
+      "url": "https://www.theguardian.com/us-news/2026/feb/23/students-faculty-universities-epstein"
+    },
+    {
+      "date": "2025-08-06",
+      "title": "UK construction activity in July falls at steepest rate since Covid",
+      "url": "https://www.theguardian.com/business/2025/aug/06/uk-construction-housing-labour-target-fears"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "In an age of grievance politics, Australia’s politicians should heed the lessons from US and New Zealand and rise above mediocrity | Zoe Daniel",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/15/australian-politics-should-heed-lessons-from-us-and-nz-elections"
+    },
+    {
+      "date": "2026-08-28",
+      "title": "The Witcher 3: Songs of the Past – Geralt of Rivia returns after a decade in the sun",
+      "url": "https://www.theguardian.com/games/2026/aug/28/the-witcher-3-songs-of-the-past-geralt-of-rivia-returns-after-a-decade-in-the-sun"
+    },
+    {
+      "date": "2025-09-27",
+      "title": "‘The man who came to read the metre’: Yorkshire poet Tony Harrison was the National Theatre bard",
+      "url": "https://www.theguardian.com/stage/2025/sep/27/poet-tony-harrison-dies-mark-lawson-tribute"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Shane was already ‘stretched to the limits’. Now he’s worried about affording his son’s birthday dinner",
+      "url": "https://www.theguardian.com/australia-news/2026/sep/30/shane-was-already-stretched-to-the-limits-now-hes-worried-about-affording-his-sons-birthday-dinner"
+    },
+    {
+      "date": "2026-08-13",
+      "title": "I’d rather drink eel-infested lake water than put my hand up for Alone Australia – which is what makes it such great TV | Emily Mulligan",
+      "url": "https://www.theguardian.com/commentisfree/2026/aug/14/alone-australia-volunteer-contestants-cast-great-tv"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "David Shoebridge says ‘we’re here to replace Labor’ in first remarks after being elected new Greens leader",
+      "url": "https://www.theguardian.com/australia-news/2026/sep/30/david-shoebridge-greens-leadership-steph-hodgins-may-retreat-larissa-waters"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "First Thing: Leading Democrats threaten more action over Nvidia after contentious Huang hearing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/first-thing-leading-democrats-threaten-more-action-over-nvidia-after-contentious-huang-hearing"
+    },
+    {
+      "date": "2026-08-13",
+      "title": "The Lakers have become a poker chip for some of the most powerful men in America",
+      "url": "https://www.theguardian.com/sport/2026/aug/13/the-lakers-have-become-a-poker-chip-for-some-of-the-most-powerful-men-in-america"
+    },
+    {
+      "date": "2026-05-30",
+      "title": "TV tonight: the weird, wild story of kidnapped racehorse Shergar",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/may/30/tv-tonight-the-weird-wild-story-of-kidnapped-racehorse-shergar"
+    },
+    {
+      "date": "2026-03-18",
+      "title": "In a dangerous world, Britain needs its diplomats more than ever – this is no time to axe them | John Kampfner",
+      "url": "https://www.theguardian.com/commentisfree/2026/mar/18/britain-needs-diplomats-more-than-ever-world"
+    },
+    {
+      "date": "2026-01-10",
+      "title": "From Hamnet to Bridget Christie: your complete entertainment guide to the week ahead",
+      "url": "https://www.theguardian.com/culture/2026/jan/10/going-out-staying-in-entertainment-guide-hamnet-bridget-christie"
+    },
+    {
+      "date": "2026-06-10",
+      "title": "Elon Musk’s X not facing action from UK government over posts inciting violence in Belfast",
+      "url": "https://www.theguardian.com/uk-news/2026/jun/10/elon-musk-x-not-face-action-uk-government-posts-inciting-violence-belfast"
+    }
+  ]
+}

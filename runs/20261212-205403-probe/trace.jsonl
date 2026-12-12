@@ -1,0 +1,6 @@
+{"time": "2026-12-12T20:54:04", "step": "점검", "tool": "guardian", "input": "2022년 서비스명만 언급", "output": {"기사": 22}, "ms": 1345, "api_calls": 1, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-12T20:54:05", "step": "점검", "tool": "guardian", "input": "2023년 서비스명만 언급", "output": {"기사": 34}, "ms": 1191, "api_calls": 1, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-12T20:54:07", "step": "점검", "tool": "guardian", "input": "2024년 서비스명만 언급", "output": {"기사": 30}, "ms": 1189, "api_calls": 1, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-12T20:54:08", "step": "점검", "tool": "guardian", "input": "2025년 서비스명만 언급", "output": {"기사": 37}, "ms": 1203, "api_calls": 1, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-12T20:54:09", "step": "점검", "tool": "guardian", "input": "2026년 서비스명만 언급", "output": {"기사": 35}, "ms": 1287, "api_calls": 1, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-12T20:54:10", "step": "점검", "tool": "guardian", "input": "예시 제목 30건", "output": {"받음": 30, "남은 호출": 451}, "ms": 1210, "api_calls": 1, "cost_usd": 0.0, "tokens": null}

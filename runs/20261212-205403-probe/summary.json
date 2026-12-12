@@ -1,0 +1,8 @@
+{
+  "run_id": "20261212-205403-probe",
+  "total_sec": 7.4,
+  "api_calls": {
+    "guardian": 6
+  },
+  "cost_usd": 0.0
+}
