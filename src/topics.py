@@ -2,12 +2,14 @@
 
 맥에서 실행:
   python src/topics.py embed data/dev-mitwal/corpus.jsonl     # 1단계: 문서 임베딩 계산·저장
+  python src/topics.py fit data/dev-mitwal/corpus.jsonl       # 2단계: 토픽 찾기 → runs/<실행ID>-topics/
 
 - 말뭉치 형식: PROJECT_PLAN 4절 (2). relevant == true인 문서만 쓴다.
 - 임베딩 모델: all-MiniLM-L6-v2 (D-B04). 한 번 계산해 말뭉치 옆에 저장하고 다시 쓴다.
   임베딩 = 문장의 뜻을 384개 숫자로 나타낸 좌표. 뜻이 비슷한 문서는 좌표도 가깝다(코사인 유사도).
 """
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -19,6 +21,14 @@ from tracing import ROOT, Tracer
 
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 SEED = 42
+# 군집 설정 (개발 데이터로 정한 임시값, 실제 말뭉치에서 다시 확인)
+UMAP_PARAMS = dict(n_neighbors=15, n_components=5, min_dist=0.0, metric="cosine")
+MIN_CLUSTER_SIZE, MIN_SAMPLES = 15, 5
+N_REP_PER_SOURCE = 3   # 토픽 이름 짓기(#9)에 넘길 대표 문서: 출처마다 최대 3건
+N_KEYWORDS = 10
+# 키워드에서만 빼는 장르 단어 (군집에는 영향 없음: 군집은 임베딩으로 한다)
+GENRE_STOP = ["said", "says", "say", "told", "mr", "ms", "study", "paper", "research", "findings", "results",
+              "proposed", "approach", "article", "using", "based"]
 
 
 def load_corpus(path):
@@ -71,7 +81,107 @@ def cmd_embed(corpus_path):
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
+def center_by_source(emb, doc_class):
+    """출처별 평균 빼기 (D-B06): 뉴스는 뉴스 평균을, 논문은 논문 평균을 빼고 다시 길이 1로 만든다.
+    문체 차이로 같은 내용이 출처별로 갈라지는 것을 막는다(출처 고정효과 제거)."""
+    out = emb.copy()
+    for k in np.unique(doc_class):
+        out[doc_class == k] -= emb[doc_class == k].mean(axis=0)
+    return out / np.linalg.norm(out, axis=1, keepdims=True)
+
+
+def build_model():
+    import hdbscan
+    import umap
+    from bertopic import BERTopic
+    from bertopic.vectorizers import ClassTfidfTransformer
+    from sklearn.feature_extraction.text import CountVectorizer, ENGLISH_STOP_WORDS
+
+    return BERTopic(
+        embedding_model=None,  # 임베딩은 미리 계산한 것을 넣는다
+        umap_model=umap.UMAP(**UMAP_PARAMS, random_state=SEED),          # 384차원 → 5차원으로 줄이기
+        hdbscan_model=hdbscan.HDBSCAN(min_cluster_size=MIN_CLUSTER_SIZE, min_samples=MIN_SAMPLES,
+                                      prediction_data=True),           # 빽빽한 곳 찾기, 나머지는 -1(미분류)
+        vectorizer_model=CountVectorizer(stop_words=list(ENGLISH_STOP_WORDS) + GENRE_STOP,
+                                         ngram_range=(1, 2), min_df=2),  # 단어·두 단어 묶음 세기
+        ctfidf_model=ClassTfidfTransformer(reduce_frequent_words=True),  # 토픽마다 두드러진 단어
+        top_n_words=N_KEYWORDS, calculate_probabilities=False)
+
+
+def representatives(emb, topics, doc_class, doc_ids):
+    """토픽 중심(평균 임베딩)에 가장 가까운 문서를 출처마다 최대 N_REP_PER_SOURCE건 고른다."""
+    reps = {}
+    for t in sorted(set(topics) - {-1}):
+        idx = np.where(topics == t)[0]
+        centre = emb[idx].mean(axis=0)
+        sim = emb[idx] @ centre
+        chosen = []
+        for k in ["news", "paper"]:
+            k_idx = idx[doc_class[idx] == k]
+            k_sim = sim[doc_class[idx] == k]
+            chosen += [doc_ids[i] for i in k_idx[np.argsort(-k_sim)[:N_REP_PER_SOURCE]]]
+        reps[int(t)] = chosen
+    return reps
+
+
+def diagnostics(topics, doc_class):
+    """이상치 비율(전체·출처별, D-B03)과 한 출처로 쏠린 토픽 비율(장르 분리 점검, D-B06)."""
+    d = pd.DataFrame({"topic": topics, "cls": doc_class})
+    out = {"n_topics": int(d.loc[d.topic >= 0, "topic"].nunique()),
+           "outlier_share": round(float((d.topic == -1).mean()), 3),
+           "outlier_share_by_source": d.assign(o=d.topic == -1).groupby("cls")["o"].mean().round(3).to_dict()}
+    comp = d[d.topic >= 0].groupby("topic")["cls"].apply(lambda x: (x == "news").mean())
+    out["single_source_topic_share"] = round(float(((comp >= 0.9) | (comp <= 0.1)).mean()), 3)
+    out["news_share_by_topic"] = comp.round(3).to_dict()
+    return out
+
+
+def cmd_fit(corpus_path):
+    tr = Tracer("topics")
+    df = load_corpus(corpus_path)
+    emb = load_embeddings(corpus_path, df)
+    cls, ids = df["document_class"].to_numpy(), df["doc_id"].tolist()
+    x = center_by_source(emb, cls)
+
+    t = time.time()
+    model = build_model()
+    topics, _ = model.fit_transform(df["text"].tolist(), embeddings=x)
+    topics = np.asarray(topics)
+    diag = diagnostics(topics, cls)
+    tr.log("토픽모델", "bertopic", {"corpus": corpus_path, "docs": len(df)},
+           {k: diag[k] for k in ["n_topics", "outlier_share", "outlier_share_by_source", "single_source_topic_share"]},
+           (time.time() - t) * 1000)
+
+    # topics.json (이름은 #9에서 채운다)
+    reps = representatives(x, topics, cls, ids)
+    sizes = pd.Series(topics).value_counts()
+    topic_list = [{"topic": -1, "name": "미분류", "keywords": [], "size": int(sizes.get(-1, 0)),
+                   "representative_doc_ids": [], "name_verified": False}]
+    for tid in sorted(reps):
+        topic_list.append({"topic": tid, "name": "", "keywords": [w for w, _ in model.get_topic(tid)],
+                           "size": int(sizes[tid]), "representative_doc_ids": reps[tid], "name_verified": False})
+    tr.save("topics", topic_list)
+
+    # doc_topics.csv: 기간 = 연도 (D-B05), prob = 배정된 토픽의 소속 강도 (D-B01)
+    prob = np.asarray(model.probabilities_) if model.probabilities_ is not None else np.full(len(df), np.nan)
+    pd.DataFrame({"doc_id": ids, "document_class": cls, "year": df["year"], "period": df["year"],
+                  "topic": topics, "prob": np.round(prob, 4)}).to_csv(tr.dir / "doc_topics.csv", index=False)
+
+    tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
+                       "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": MIN_CLUSTER_SIZE, "min_samples": MIN_SAMPLES},
+                       "genre_stop_words": GENRE_STOP})
+    tr.save("diagnostics", diag)
+    tr.summary()
+    print(f"  토픽 {diag['n_topics']}개, 미분류 {diag['outlier_share']:.1%} (출처별 {diag['outlier_share_by_source']}), "
+          f"한 출처 쏠림 토픽 {diag['single_source_topic_share']:.0%}")
+    print(f"  기록: runs/{tr.run_id}/")
+    for tp in topic_list[1:]:
+        print(f"  {tp['topic']:>3} ({tp['size']:>3}건, 뉴스 {diag['news_share_by_topic'][tp['topic']]:.0%}) {', '.join(tp['keywords'][:6])}")
+
+
+COMMANDS = {"embed": cmd_embed, "fit": cmd_fit}
+
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] not in {"embed"}:
+    if len(sys.argv) < 3 or sys.argv[1] not in COMMANDS:
         sys.exit(__doc__)
-    {"embed": cmd_embed}[sys.argv[1]](sys.argv[2])
+    COMMANDS[sys.argv[1]](sys.argv[2])

@@ -1,0 +1,10 @@
+{
+  "docs": 1950,
+  "dim": 384,
+  "max_tokens": 256,
+  "truncated_share": {
+    "news": 0.026,
+    "paper": 0.635
+  },
+  "file": "data/dev-mitwal/embeddings-all-MiniLM-L6-v2.npy"
+}
