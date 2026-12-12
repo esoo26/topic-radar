@@ -142,6 +142,23 @@ def diagnostics(topics, doc_class):
     return out
 
 
+def sensitivity(model, doc_class, n_docs):
+    """최소 군집 크기를 고른 값의 0.8~1.2배로 바꿔 결과가 얼마나 흔들리는지 기록한다 (D-B08 보충).
+    UMAP 좌표를 다시 쓰므로 몇 초면 된다. 토픽 수가 크게 바뀌면 고른 값이 경계에 있다는 뜻."""
+    import hdbscan
+
+    base = min_cluster_size(n_docs)
+    z = model.umap_model.embedding_
+    rows = []
+    for size in sorted({max(MIN_CLUSTER_FLOOR, round(base * f)) for f in [0.8, 0.9, 1.0, 1.1, 1.2]}):
+        lab = hdbscan.HDBSCAN(min_cluster_size=size, min_samples=MIN_SAMPLES).fit_predict(z)
+        d = diagnostics(lab, doc_class)
+        rows.append({"min_cluster_size": size, "n_topics": d["n_topics"], "outlier_share": d["outlier_share"],
+                     "outlier_share_by_source": d["outlier_share_by_source"],
+                     "largest": int(pd.Series(lab[lab >= 0]).value_counts().max())})
+    return rows
+
+
 def cmd_fit(corpus_path):
     tr = Tracer("topics")
     df = load_corpus(corpus_path)
@@ -177,10 +194,13 @@ def cmd_fit(corpus_path):
                        "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,
                                    "floor": MIN_CLUSTER_FLOOR, "min_samples": MIN_SAMPLES},
                        "genre_stop_words": GENRE_STOP})
+    diag["sensitivity"] = sensitivity(model, cls, len(df))
     tr.save("diagnostics", diag)
     tr.summary()
     print(f"  토픽 {diag['n_topics']}개, 미분류 {diag['outlier_share']:.1%} (출처별 {diag['outlier_share_by_source']}), "
           f"한 출처 쏠림 토픽 {diag['single_source_topic_share']:.0%}")
+    print("  민감도(최소 군집 크기 → 토픽 수, 미분류): " + " / ".join(
+        f"{r['min_cluster_size']}→{r['n_topics']}개 {r['outlier_share']:.0%}" for r in diag["sensitivity"]))
     print(f"  기록: runs/{tr.run_id}/")
     for tp in topic_list[1:]:
         print(f"  {tp['topic']:>3} ({tp['size']:>3}건, 뉴스 {diag['news_share_by_topic'][tp['topic']]:.0%}) {', '.join(tp['keywords'][:6])}")
