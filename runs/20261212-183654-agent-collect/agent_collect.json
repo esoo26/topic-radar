@@ -1,0 +1,2038 @@
+{
+  "topic": "AI와 노동",
+  "definition": "Topic: AI and labour.\nThe document must be about AI. General digitalisation or technological change without AI is EXCLUDED.\nCount automation or robotics as AI ONLY if the title or text shows AI involvement:\n  (a) it names AI, machine learning, deep learning, neural networks, generative AI, LLMs, chatbots,\n      computer vision or natural language processing; or\n  (b) it says \"intelligent\" or \"cognitive\" automation/systems/agents, or \"AI agents\"; or\n  (c) it describes systems that perceive, learn or decide by themselves (e.g. autonomous vehicles,\n      vision-guided robots, predictive models that make decisions), including algorithmic management of workers\n      (platforms assigning, rating or scheduling workers by algorithm).\nNOT AI: conventional mechanisation, industrial robots on fixed programs, rule-based software (plain RPA),\ngeneral IT systems, IoT sensors alone. \"Smart\" alone is not enough unless AI or machine learning is also mentioned.\nIf the title is ambiguous, decide from the text excerpt; if AI involvement is not shown, EXCLUDE.\nINCLUDE a document if it discusses how AI affects workers or work: jobs, employment or unemployment, tasks,\nwages, skills and skill demand, working conditions, workers' rights and unions, hiring and management of workers,\nlabour-market policy, or the livelihoods of creative workers.\nUses of AI for efficiency or automation ARE included if they could plausibly affect the existing workforce\n(e.g. replacing, reducing, deskilling or reorganising staff).\nReplacing roles previously done by people (e.g. customer-service agents replaced by bots) IS included,\neven when the story is told from the customer's point of view.\nEXCLUDE: AI technology or business news where work or workers are mentioned only in passing; AI in domains\nunrelated to work (e.g. medical diagnosis, teaching tools themselves) unless effects on workers are discussed;\ndocuments that are not about AI.",
+  "tag_candidates": [
+    {
+      "id": "technology/artificialintelligenceai",
+      "name": "AI (artificial intelligence)"
+    },
+    {
+      "id": "sustainable-business/market-intelligence",
+      "name": "Market intelligence"
+    },
+    {
+      "id": "australia-news/australian-intelligence",
+      "name": "Australian intelligence agencies"
+    },
+    {
+      "id": "science/seti-search-extraterrestrial-intelligence",
+      "name": "Seti (Search for Extraterrestrial Intelligence)"
+    },
+    {
+      "id": "world/inter-services-intelligence-isi",
+      "name": "Inter-Services Intelligence (ISI)"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"AI\" OR chatbot OR \"machine learning\" OR \"large language model\") AND (jobs OR employment OR workers OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR \"labor market\" OR unions OR \"algorithmic management\" OR \"white-collar\" OR \"skills\")",
+        "news_tag": "",
+        "news_tag_query": "(workers OR jobs OR employment OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR unions OR \"algorithmic management\" OR \"replace workers\" OR \"skills\" OR \"gig workers\")",
+        "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (employment OR jobs OR workers OR labour OR labor OR wages OR \"job displacement\" OR \"task automation\" OR unemployment OR \"skill demand\" OR workforce OR \"working conditions\")",
+        "paper_title_query": "(AI OR \"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR automation) AND (labor OR labour OR employment OR jobs OR workers OR wages OR workforce OR occupations)"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 169,
+            "2023": 643,
+            "2024": 620,
+            "2025": 1053,
+            "2026": 1622
+          },
+          "sample": [
+            {
+              "id": "us-news/2026/aug/12/san-francisco-70m-estate",
+              "title": "San Francisco-area estate sells for $70m in sign of AI-fueled wealth explosion",
+              "text": "New owner is said to be involved in AI industry, as new class of multimillionaires is entering the real estate race",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "thefilter-us/2026/aug/12/logging-off-the-stationery-that-helps-me-set-down-my-screens-is-now-on-sale",
+              "title": "Logging off: the stationery that helps me set down my screens is now on sale",
+              "text": "No Particular Order makes thought-provoking journals and other paper goods designed to pry your brain out of screen hypnosis",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "news/2026/aug/12/final-whistle-for-fifas-boss",
+              "title": "Final whistle for Fifa’s boss? Inside the 14 August Guardian Weekly",
+              "text": "Gianni Infantino’s own goal. <strong>Plus:</strong> smoke alarm sounds after wildfires",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "technology/2026/aug/12/ai-job-destruction",
+              "title": "AI was supposed to destroy jobs. Where’s the carnage?",
+              "text": "The AI jobs apocalypse never showed up. Still, jobs are changing and economists expect more to come",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "culture/2026/aug/12/slovenia-ljubljana-bullshit-museum-balkan-humour",
+              "title": "‘If we exhibited all the Balkan jokes, we wouldn’t have opened’: a trip to Slovenia’s Bullshit Museum",
+              "text": "In the heart of old Ljubljana, a mannequin with a bucket on its head welcomes visitors to a new and ambitious project – a museum focusing on the varied and sometimes antagonistic humour of the former Yugoslavia",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "commentisfree/2026/aug/11/the-guardian-view-on-ai-money-in-us-politics-not-the-way-to-hold-an-urgent-democratic-debate",
+              "title": "The Guardian view on AI money in US politics: not the way to hold an urgent democratic debate | Editorial",
+              "text": "<strong>Editorial:</strong> Amid public concern over the impact of new technology, Silicon Valley’s use of its wealth to influence specific election races is an unwelcome development",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "business/2026/aug/11/rba-interest-rate-announcement-decision-cash-rates-economy",
+              "title": "Reserve Bank holds cash rate at 4.35% but threatens more hikes if needed",
+              "text": "In a widely expected decision, the Reserve Bank of Australia holds interest rate after three hikes earlier this year",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "technology/2026/aug/11/airbnb-type-rentals-drugs-crime-gangs-belgium",
+              "title": "Gangs using Airbnb-type rentals as drug stash houses, top Belgian official says",
+              "text": "Flexible short-term bookings used to store and pack drugs and stash weapons and cash, says Ine Van Wymersch",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta",
+              "title": "Zuckerberg pushes ‘superintelligent’ AI for all as Meta releases open-weight model",
+              "text": "Meta CEO presents utopian vision of AI in 6,000-word essay amid Silicon Valley debate over government regulation",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "us-news/2026/aug/10/spacex-rocket-launch-site-louisiana-backlash",
+              "title": "SpaceX plan for vast rocket launch site on Louisiana coast sparks backlash",
+              "text": "Opponents fear Elon Musk firm’s plan to develop 18-mile strip of Pecan Island will badly damage fragile ecosystem",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "commentisfree/article/2024/aug/01/paris-olympics-tv-france-headscarf-ban-games",
+              "title": "The Paris Olympics may look fair and inclusive on TV. The truth is much darker | Rokhaya Diallo",
+              "text": "From a headscarf ban for French athletes to social cleansing in the capital, these Games rest on a foundation of injustice, says Guardian Europe columnist Rokhaya Diallo",
+              "date": "2024-08-01"
+            },
+            {
+              "id": "world/article/2024/aug/01/halla-tomasdottir-to-be-sworn-in-as-icelands-seventh-president",
+              "title": "Halla Tómasdóttir to be sworn in as Iceland’s seventh president",
+              "text": "Finance entrepreneur becomes second woman to be elected head of state since independence in 1944",
+              "date": "2024-08-01"
+            },
+            {
+              "id": "commentisfree/article/2024/aug/01/rex-airlines-administration-australia-government",
+              "title": "Rex Airlines holds a special place in the heart of country Australia. What would we do without it? | Claire Keenan",
+              "text": "I moved to Sydney knowing I was only a short flight – rather than seven-hour drive – from my home town. I’m devastated that may no longer be an option",
+              "date": "2024-08-01"
+            },
+            {
+              "id": "australia-news/article/2024/aug/01/australia-visas-palestinian-refugees-tony-burke",
+              "title": "Pressure grows to end ‘double standard’ on Australian visas for Palestinians fleeing conflict",
+              "text": "Palestinian advocacy groups want the Labor government to give those fleeing Gaza a humanitarian pathway like those offered to Afghans and Ukrainians",
+              "date": "2024-08-01"
+            },
+            {
+              "id": "australia-news/article/2024/aug/01/closing-the-gap-report-key-indigenous-measures-voice-referendum",
+              "title": "‘Deeply troubling’ trends found in first Closing the Gap report since voice referendum defeat",
+              "text": "Malarndirri McCarthy suggests bipartisan approach needed for ‘positive change’ as report shows key Indigenous measures sliding backwards",
+              "date": "2024-07-31"
+            },
+            {
+              "id": "business/article/2024/jul/31/taylor-wimpey-labour-planning-changes-more-homes",
+              "title": "Taylor Wimpey says Labour’s planning changes ‘important early step’ for more homes ",
+              "text": "Housebuilder welcomes shake-up of planning rules as it reports half-year profits fell by nearly 60% to £99.7m",
+              "date": "2024-07-31"
+            },
+            {
+              "id": "australia-news/article/2024/jul/31/nine-entertainment-journalists-reach-in-principle-pay-agreement-after-five-day-strike",
+              "title": "Nine Entertainment journalists reach in-principle pay agreement after five-day strike",
+              "text": "Union members vote to accept offer that is one percentage point higher over three years than previous proposal",
+              "date": "2024-07-31"
+            },
+            {
+              "id": "environment/article/2024/jul/31/really-special-farm-near-london-to-be-rewilded-to-enable-new-housing-in-essex",
+              "title": " ‘Really special’: Farm near London to be rewilded to enable new housing in Essex",
+              "text": "Farm north of London to be returned to something like pasture once enjoyed by Anglo-Saxon king",
+              "date": "2024-07-31"
+            },
+            {
+              "id": "australia-news/article/2024/jul/31/universities-australia-cheating-issues-ai-chatgpt",
+              "title": "‘Nobody is blind to it’: mass cheating through AI puts integrity of Australian universities at risk, academics claim",
+              "text": "Staff and students say failure to challenge wholesale use of genAI threatens to make degrees all but worthless",
+              "date": "2024-07-30"
+            },
+            {
+              "id": "australia-news/article/2024/jul/30/australian-universities-accused-of-awarding-degrees-to-students-with-no-grasp-of-basic-english",
+              "title": "Australian universities accused of awarding degrees to students with no grasp of ‘basic’ English",
+              "text": "Academics say universities have turned a blind eye to language shortcomings because of the revenue generated from international student fees",
+              "date": "2024-07-29"
+            }
+          ],
+          "precision": {
+            "k": 1,
+            "n": 20,
+            "p": 0.05,
+            "ci95": [
+              0.01,
+              0.24
+            ]
+          },
+          "est_relevant_total": 205,
+          "irrelevant_examples": [
+            {
+              "title": "San Francisco-area estate sells for $70m in sign of AI-fueled wealth explosion",
+              "why": "AI은 부동산 구매자의 배경으로만 언급될 뿐 노동이나 근로자에 대한 논의가 없다."
+            },
+            {
+              "title": "Logging off: the stationery that helps me set down my screens is now on sale",
+              "why": "문구류 소개 기사로 AI나 노동과 관련이 없다."
+            },
+            {
+              "title": "Final whistle for Fifa’s boss? Inside the 14 August Guardian Weekly",
+              "why": "축구 연맹 지도부와 산불 소식을 다루며 AI와 노동은 등장하지 않는다."
+            },
+            {
+              "title": "‘If we exhibited all the Balkan jokes, we wouldn’t have opened’: a trip to Slovenia’s Bullshit Museum",
+              "why": "발칸 유머 박물관 소개 기사로 AI와 노동 주제가 없다."
+            },
+            {
+              "title": "The Guardian view on AI money in US politics: not the way to hold an urgent democratic debate | Editorial",
+              "why": "AI 기업의 선거 영향력과 정치 자금을 다루며 노동이나 근로자 영향은 언급되지 않는다."
+            },
+            {
+              "title": "Reserve Bank holds cash rate at 4.35% but threatens more hikes if needed",
+              "why": "호주 중앙은행의 금리 결정 기사로 AI와 관련이 없다."
+            }
+          ],
+          "judgments": {
+            "us-news/2026/aug/12/san-francisco-70m-estate": {
+              "relevant": false,
+              "reason": "AI은 부동산 구매자의 배경으로만 언급될 뿐 노동이나 근로자에 대한 논의가 없다."
+            },
+            "thefilter-us/2026/aug/12/logging-off-the-stationery-that-helps-me-set-down-my-screens-is-now-on-sale": {
+              "relevant": false,
+              "reason": "문구류 소개 기사로 AI나 노동과 관련이 없다."
+            },
+            "news/2026/aug/12/final-whistle-for-fifas-boss": {
+              "relevant": false,
+              "reason": "축구 연맹 지도부와 산불 소식을 다루며 AI와 노동은 등장하지 않는다."
+            },
+            "technology/2026/aug/12/ai-job-destruction": {
+              "relevant": true,
+              "reason": "AI가 일자리를 파괴했는지와 직무가 변하고 있다는 경제학적 논의로 AI의 고용 영향을 직접 다룬다."
+            },
+            "culture/2026/aug/12/slovenia-ljubljana-bullshit-museum-balkan-humour": {
+              "relevant": false,
+              "reason": "발칸 유머 박물관 소개 기사로 AI와 노동 주제가 없다."
+            },
+            "commentisfree/2026/aug/11/the-guardian-view-on-ai-money-in-us-politics-not-the-way-to-hold-an-urgent-democratic-debate": {
+              "relevant": false,
+              "reason": "AI 기업의 선거 영향력과 정치 자금을 다루며 노동이나 근로자 영향은 언급되지 않는다."
+            },
+            "business/2026/aug/11/rba-interest-rate-announcement-decision-cash-rates-economy": {
+              "relevant": false,
+              "reason": "호주 중앙은행의 금리 결정 기사로 AI와 관련이 없다."
+            },
+            "technology/2026/aug/11/airbnb-type-rentals-drugs-crime-gangs-belgium": {
+              "relevant": false,
+              "reason": "단기 임대 숙소의 마약 범죄 악용을 다루며 AI와 노동이 없다."
+            },
+            "technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta": {
+              "relevant": false,
+              "reason": "초지능 AI 비전과 모델 공개를 다루며 노동자나 일자리에 대한 영향은 제시되지 않는다."
+            },
+            "us-news/2026/aug/10/spacex-rocket-launch-site-louisiana-backlash": {
+              "relevant": false,
+              "reason": "로켓 발사장의 환경 논란을 다루며 AI와 무관하다."
+            },
+            "commentisfree/article/2024/aug/01/paris-olympics-tv-france-headscarf-ban-games": {
+              "relevant": false,
+              "reason": "파리 올림픽의 사회적 불평등 문제를 다루며 AI와 노동이 없다."
+            },
+            "world/article/2024/aug/01/halla-tomasdottir-to-be-sworn-in-as-icelands-seventh-president": {
+              "relevant": false,
+              "reason": "아이슬란드 대통령 취임 소식으로 AI와 무관하다."
+            },
+            "commentisfree/article/2024/aug/01/rex-airlines-administration-australia-government": {
+              "relevant": false,
+              "reason": "항공사 파산과 지역 접근성에 관한 칼럼으로 AI와 무관하다."
+            },
+            "australia-news/article/2024/aug/01/australia-visas-palestinian-refugees-tony-burke": {
+              "relevant": false,
+              "reason": "팔레스타인 난민 비자 정책을 다루며 AI와 무관하다."
+            },
+            "australia-news/article/2024/aug/01/closing-the-gap-report-key-indigenous-measures-voice-referendum": {
+              "relevant": false,
+              "reason": "원주민 정책 보고서를 다루며 AI와 무관하다."
+            },
+            "business/article/2024/jul/31/taylor-wimpey-labour-planning-changes-more-homes": {
+              "relevant": false,
+              "reason": "주택 건설사의 실적과 계획 규정 변화를 다루며 AI와 무관하다."
+            },
+            "australia-news/article/2024/jul/31/nine-entertainment-journalists-reach-in-principle-pay-agreement-after-five-day-strike": {
+              "relevant": false,
+              "reason": "언론사 기자들의 임금 협상과 파업을 다루지만 AI 언급이 없어 AI와 노동 주제에 해당하지 않는다."
+            },
+            "environment/article/2024/jul/31/really-special-farm-near-london-to-be-rewilded-to-enable-new-housing-in-essex": {
+              "relevant": false,
+              "reason": "농장의 재야생화와 주택 건설을 다루며 AI와 무관하다."
+            },
+            "australia-news/article/2024/jul/31/universities-australia-cheating-issues-ai-chatgpt": {
+              "relevant": false,
+              "reason": "생성형 AI를 이용한 대학 부정행위 문제로 학업 무결성을 다루며 노동자 영향 논의는 없다."
+            },
+            "australia-news/article/2024/jul/30/australian-universities-accused-of-awarding-degrees-to-students-with-no-grasp-of-basic-english": {
+              "relevant": false,
+              "reason": "대학의 영어 능력 기준과 국제학생 등록금 문제를 다루며 AI와 무관하다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 224,
+            "2023": 322,
+            "2024": 705,
+            "2025": 1637,
+            "2026": 3198
+          },
+          "abstract_rate": 0.826,
+          "sample": [
+            {
+              "id": "W4411509126",
+              "title": "INVESTIGATING THE IMPACT OF AI ON THE WORKFORCE AND THE FUTURE OF WORK IN THE REGION: A MACHINE LEARNING PERSPECTIVE",
+              "text": "This study examines the evolving impact of Artificial Intelligence (AI) on workforce dynamics within a regional context. The analysis of structured data, which includes job positions alongside industry categories, collected from Kaggle.com, AI implementation metrics, automation uncertainty assessments, skill requirements, compensation amounts, and work projection estimates, enables the application of machine learning approaches that generate insights for decision support. The purpose of this study is twofold: to analyze the impact of AI on work structures and identify automated jobs, as well as vulnerable sectors, to inform recommendations that help plan education systems and workforce development. Three clustering approaches, including K-Means and DBSCAN, along with Agglomerative Clustering, were implemented to categorize different jobs based on their AI acceptance levels, automation probability, and pay ranges. The performance analysis, as indicated by silhouette scores, revealed that Agglomerative Clustering generated meaningful clusters at a score of 0.289, while both K-Means and DBSCAN recorded scores of 0.262 and 0.093, respectively. The developed clusters enable researchers to identify vulnerable positions while proposing new career options and uncovering stable competencies, which include digital aptitude as well as emotional capability and troubleshooting abilities. The study directly provides answers to major research questions about how AI affects particular sectors while revealing portable skills across industries. Through the integration of cluster analytics and workforce analytics, this study provides policymakers, educational institutions, and workforce planners with strategic information, enabling a resilient labor market that is prepared for the future.",
+              "date": "2025"
+            },
+            {
+              "id": "W7166842702",
+              "title": "Are AI and robots perceived as job stealers? A spatial econometric analysis of European regions",
+              "text": "Artificial intelligence and robotization are generating major occupational transformations in labor markets, affecting both the organization of work and individuals’ perceptions regarding displacement risks. While existing research has primarily focused on the objective effects of digital technologies on employment, productivity, and occupational restructuring, the perceptional dimension of job displacement remains relatively underexplored, particularly at regional level. By combining and objective and subjective approach, this study investigates the determinants of perceived occupational displacement associated with robotization and AI across 228 NUTS 2 regions in the European Union. The analysis integrates perception indicators collected from Eurobarometer surveys (101.3 and 101.4) with regional macroeconomic indicators derived from Eurostat database. The methodological framework combines exploratory spatial data analysis with classical and spatial local econometric techniques. Moran’s I statistic suggests significant spatial autocorrelation in the perceptions of job displacement, indicating the existence of regional clusters. clustering processes. The Multiscale Geographically Weighted Regression (MGWR) model outperforms the classical OLS regression and reveals the spatial variability of the relationships between explanatory variables and perceived job displacement. The results indicate that unemployment rates, tertiary education levels, positive perceptions of digital skills and perceptions regarding increased work rhythm generated by AI and robotization are positively associated with fears of job displacement. In contrast, employment in knowledge intensive and high technology services, together with positive perceptions regarding the use of AI and robots in the workplace reduce the perceived occupational displacement risk. However, these factors do not have a uniform effect at regional level, which is highlighted by the MGWR local regression models. By revealing geographically differentiated patterns, this study emphasizes the need for territorially driven policies aimed at supporting workforce adaptation to emerging digital technologies.",
+              "date": "2026"
+            },
+            {
+              "id": "W4417070403",
+              "title": "Bridging the Workers' Data Value Gap in the Age of Corporate Automation",
+              "text": "The rapid advancement of artificial intelligence (“AI”) is transforming corporate innovation, enabling the automation of work traditionally performed by humans. Companies increasingly rely on internal data to develop and train AI systems, much of which originates from their own workforces. This includes work products created by employees or contractors in the course of their duties, here referred to as “workers’ data.” Workers’ data may hold significant value as it is often of high quality, high quantity and of high relevance. Yet, ironically, if workers’ data is used for automation purposes, it could displace the very employees who were responsible for generating the data in the first place. The risk of a “job apocalypse,” where hundreds of millions of jobs could be replaced by AI in the coming years, becomes increasingly real as more companies push towards automating parts of their workforces. Work products used to generate workers’ data will often qualify as copyright-protected works. The workers, who are authors in copyright law, will often have assigned their copyright to their respective employers or contractees, whether by statute or by contract. However, that companies may own the copyright for the work products, including the data, does not necessarily confer unlimited freedom of use. This Article critically examines thelegal boundaries on the use of workers’ data for AI and automation purposes, focusing on the European Union (EU), the United Kingdom (UK), and the United States. Overall, the current legal framework largely falls short of adequately protecting workers’ rights when it comes to use of their data by employers, with one important exception. In the EU, the DSM Directive introduces a right for authors to claim additional remuneration where the economic value derived from their works is significantly greater thanwhat they were originally paid. This right to contract adjustment, commonly referred to as the “best-seller” rule, may, in certain cases, help workers whose data are being used without fair remuneration, bridging what is coined as the “workers’ data valuegap.” Whether workers are entitled to further remuneration will depend on highly fact-specific circumstances, and outcomes are likely to vary from case to case. The urgency of addressing these issues cannot be overstated. Workers’ data is expected to play an increasingly central role in corporate automation projects worldwide, with consequences that extend far beyond the EU. Without a clear and coherent legal framework, there is a dual risk. On the one hand, companies may undervalue or fail to properly compensate for the human contributions that make automation possible; on the other hand, legal uncertainty or excessive compensation claims could deter or slow down automation initiatives. This Article calls for economic, policy, and legal research to explore these questions in greater detail, and to develop balanced solutions that both protect workers’ rights and foster innovation in the coming age of corporate automation.",
+              "date": "2025"
+            },
+            {
+              "id": "W4407047471",
+              "title": "Impact of Artificial Intelligence on India's Advertising Industry: Job Security, Creative Innovation and Future Opportunities",
+              "text": "This research assesses the effect of AI on the advertising industry sector, particularly focusing on the level of technology, job security, creativity levels, and future opportunities. The rapid pace with which AI has developed has changed the advertising and marketing industry into a revolution by increasing personalization, auto-creating content, optimizing campaigns, and hence AI becomes an indispensable tool for contemporary marketers. Through surveys and interviews with professionals and experts of the industry across India's major advertising companies and agencies, this study attempts to collect information, key insights and perspectives regarding the changes AI is causing in the creative and operational elements of the industry in India. Big discoveries and findings claim a significant upsurge in productivity and accuracy with AI-powered tools but concerns over job security and lack of creativity for human talent still remain. While AI performs well in data analysis and targeting, its impact on creative decisions creates ethical and practical dilemmas. The results show the need for a balanced approach where AI augments human creativity rather than replacing it. Future research areas comprise the design of ethical AI use frameworks and human-AI collaboration towards creativity. Therefore, from the research, a strategic approach to mitigate risks of job displacement and new skills development may be recommended for the sustainable future of the Indian advertising industry with artificial intelligence. Keywords: Artificial Intelligence in Advertising, AI Impact on India’s Ad Industry, Job Security in AI-driven Marketing, Creativity and AI in Advertising, Future Opportunities in AI Marketing, Human-AI Collaboration in Advertising, Ethical AI Frameworks in Marketing.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400921863",
+              "title": "Predictive modelling of MapReduce job performance in cloud environments using machine learning techniques",
+              "text": "Within the Hadoop ecosystem, MapReduce stands as a cornerstone for managing, processing, and mining large-scale datasets. Yet, the absence of efficient solutions for precise estimation of job execution times poses a persistent challenge, impacting task allocation and distribution within Hadoop clusters. In this study, we present a comprehensive machine learning approach for predicting the execution time of MapReduce jobs, encompassing data collection, preprocessing, feature engineering, and model evaluation. Leveraging a rich dataset derived from comprehensive Hadoop MapReduce job traces, we explore the intricate relationship between cluster parameters and job performance. Through a comparative analysis of machine learning models, including linear regression, decision tree, random forest, and gradient-boosted regression trees, we identify the random forest model as the most effective, demonstrating superior predictive accuracy and robustness. Our findings underscore the critical role of features such as data size and resource allocation in determining job performance. With this work, we aim to enhance resource management efficiency and enable more effective utilisation of cloud-based Hadoop clusters for large-scale data processing tasks.",
+              "date": "2024"
+            },
+            {
+              "id": "W7136728296",
+              "title": "AI Self-Efficacy and Innovative Work Behavior in Hospitality and Tourism: A Job Demands-Resources Perspective on Work Engagement and Schedule I-Deals",
+              "text": "As artificial intelligence becomes increasingly embedded in hospitality and tourism services, it is reshaping employees' innovative work behavior. Grounded in the Job Demands-Resources perspective, this study examines how AI self-efficacy affects innovative work behavior and proposes a moderated mediation model to investigate the mediating role of work engagement and the boundary condition of schedule idiosyncratic deals. Using a three-wave time-lagged design, the study collected data from 300 employees working in the hospitality and tourism industry in Korea. The findings show that AI self-efficacy positively predicts innovative work behavior both directly and indirectly through increased work engagement. Furthermore, this mediating process is strengthened by higher levels of schedule i-deals, confirming a positive moderating effect. Theoretically, this study extends human-AI collaboration research by broadening the explanatory scope of the Job Demands-Resources model in the AI context. Practically, organizations undergoing digital transformation should provide training that strengthens employees' confidence in using AI and grant greater autonomy over work schedules. Such practices help create a supportive environment that enables AI self-efficacy to translate into work engagement and ultimately innovative work behavior.",
+              "date": "2026"
+            },
+            {
+              "id": "W7166521584",
+              "title": "From Plow to Platform to Robot: Human Labor, Job Types, and the Automation of Work from Antiquity to Artificial Intelligence",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7225233160",
+              "title": "The The Impact of Algorithmic Transparency in Artificial Intelligence-Based Recruitment Systems on Job Applicants’ Trust and Selection Fairness: A Comparative Study of Iraqi Telecommunications Companies and Commercial Banks",
+              "text": "The research aims to explain effect transparency algorithm in systems employment approved on intelligence artificial on trust applicants for jobs and their awareness for justice choice, with procedure study comparison between companies communications and banks commercial in Iraq it begins. Search from increase approval Institutions Iraqi on systems employment automated like systems track advanced transactions (ATS) and algorithms sorting first for walking subjectivity, gesticulate accompanying that from challenges It relates In absence Interpretation clear for mechanisms taking decision, the matter that may affects in trust applicants and strengthens their awareness for lack of Justice or bias aims Search to measurement level transparency algorithm the aware I have applicants, analysis relationship with their confidence in systems employment please on evaluation Its effect on Justice organizational the aware one . As well seeks e search for me discovery on differences between sectoral communications and banks from where level transparency and its effect on variables behavior studied . It depends. search on curriculum descriptive analytical and the comparator, using poll wave to sample from applicants for jobs in the two sectors, with Seeking help by analysis statistician test hypotheses and measurement relations between the variables . The research concluded to that transparency algorithm represent worker decisive in building trust and investigation justice in environments employment digital modern, especially in context Iraqi that no Still in phase adoption this is amazing technologies.",
+              "date": "2026"
+            },
+            {
+              "id": "W4414427177",
+              "title": "Reclaiming Autonomy in the Age of AI: A Conceptual Framework Linking Algorithmic Management and Job Happiness",
+              "text": "The recruitment, monitoring, and evaluation of employees are being revolutionised by the integration of algorithmic systems into human resource management (HRM). Although artificial intelligence (AI) provides unparalleled scalability and efficiency, its increasing impact raises significant concerns regarding psychological well-being, trust, and employee autonomy. The workplace has been transformed by the emergence of algorithmic management, which has resulted in new power dynamics. Decisions are becoming more automated, opaque, and difficult to contest. These dynamics have direct implications for the way in which employees perceive motivation, fairness, and satisfaction in the workplace. Through the mediating functions of perceived autonomy and trust in AI systems, this paper introduces a conceptual framework that establishes a connection between algorithmic management and job happiness. In addition, it suggests that the effects of algorithmic systems on employee outcomes can be mitigated by human-centered AI practices, including transparency, explainability, and participatory design. The framework underscores the necessity for organisations to perceive AI adoption as a profoundly human endeavour, rather than merely a technical process, by incorporating self-determination theory and fairness theory. This study contributes to ongoing discussions on ethical AI and responsible digital transformation in HRM by emphasising employee experiences and psychological requirements. It also offers practical guidance for organisations that are striving to reconcile technological advancement with human dignity and workplace happiness, as well as a theoretical foundation for future empirical research.",
+              "date": "2025"
+            },
+            {
+              "id": "W7225301108",
+              "title": "PAYWORTHY: Can LLMs Predict Which Freelance Jobs an AI Agent Will Complete?",
+              "text": "Before an AI agent takes on a paid job, someone has to judge whether it is likely to succeed. We test whether frontier language models can make this call before any attempt. We propose PAYWORTHY which contains 1{,}494 real freelance job postings, sampled from 18.8M postings made between 2020 and 2026 on a freelancing platform. An agent attempts each job from the posting alone in a single run, and an LLM judge acting as the client decides whether to accept the work. We ask 18 models to forecast how likely the agent is to succeed and measure how well each model's forecasts rank the accepted jobs above the rejected ones (AUC, where 0.5 is a random ranking). The answer depends on how the agent is described. Told what the agent cannot do, every model ranks the jobs well (AUC 0.66--0.86). Told instead that it is a generic agent with a browser and code execution, the same models rank the same jobs about as well as a random ordering (0.45--0.56). These results hold under judges from four other model families (Claude, GLM, Kimi and Qwen), and the informed forecasts also rank the verdicts of two human raters. Code is available at https://github.com/upwork/Payworthy",
+              "date": "2026"
+            },
+            {
+              "id": "W4416675036",
+              "title": "An AI Approach to Integrated Flexible Job-Shop Scheduling and Heterogeneous Electric Vehicle Routing with Smart Energy Charging",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4407680695",
+              "title": "Unveiling the AI Shadow: Exploring the Link Between Adoption of AI and Large-Scale Employment in Contemporary India",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4401873917",
+              "title": "Keep the Ball Rolling in AI-Assisted Language Teaching: Illuminating the Links Between Productive Immunity, Work Passion, Job Satisfaction, Occupational Success, and Psychological Well-Being Among EFL Teachers",
+              "text": "Artificial intelligence (AI) revolutionizes education by fundamentally altering the methods of teaching and processes of learning. Given such circumstances, it is essential to take into account the mental and psychological well-being of teachers as the architects of education. This research investigated the links between teacher immunity (TI), work passion (WP), job satisfaction (JS), occupational well-being (OW-B) and psychological well-being (PW-B) in the context of AI-assisted language learning. In order to achieve this objective, 392 Iranian teachers of English as a foreign language (EFL) were given the Language Teacher Immunity Instrument, the Work Passion Scale, the Job Satisfaction Questionnaire, the Occupational Well-Being Scale, and the Psychological Well-Being at Work Scale. By using confirmatory factor analysis and structural equation modeling, the study identified and quantified the impacts of TI, WP, JS, OW-B, and PW-B via data screening. The findings emphasize the crucial role that TI and WP play in providing a balance in teachers’ JS, OW-B, and PW-B while applying AI in their language instruction. The broad ramifications of this research are explored.",
+              "date": "2024"
+            },
+            {
+              "id": "W7223549998",
+              "title": "ARTIFICIAL INTELLIGENCE AND THE LABOUR MARKET: THE DIALECTIC OF EXCLUSION AND ADAPTATION CHALLENGES AND OPPORTUNITIES",
+              "text": "The contemporary world is marked by rapid and continuous transformation, driven by evolving ideas and methodologies. This accelerated pace of change has given rise to scenarios where automation and artificial intelligence (AI) increasingly dominate the labour market. This study explores the dialectic between the displacement of human labour by AI and the potential for integration between AI and human work, as well as the creation of new job opportunities driven by AI. The research aims to elucidate the tension between the substitution of human labour with AI and the prospects for adaptation to AI, including the generation of novel employment opportunities to absorb the workforce in the labour market. AI has emerged as a pivotal force in the labour market, influencing various sectors. The core issue revolves around concerns over the displacement of human labour in favour of AI. The study posits that while AI may replace significant portions of the workforce across diverse sectors, leading to job losses, it simultaneously has the potential to create new roles that may surpass the number of jobs displaced.",
+              "date": "2025"
+            },
+            {
+              "id": "W7224852530",
+              "title": "Domain Knowledge Plus AI Fluency: The New Nonnegotiable Competency for the Health Workforce in the AI Era",
+              "text": "In the ongoing AI boom-now supercharged by large language models and generative AI tools-the rapid integration of AI into health care and public health has created an urgent need for professionals who combine deep domain expertise (clinical, epidemiological, ethical, and contextual expertise in health and public health) with AI fluency (the ability to understand, critically evaluate, use, and oversee AI systems effectively). Without domain guidance, AI risks producing biased, unsafe, or contextually irrelevant outputs that compromise patient safety and exacerbate disparities. Conversely, domain experts lacking AI fluency may underuse or misuse these technologies, missing opportunities to improve care quality, operational efficiency, and population health. A foundational understanding of the modern AI system stack-comprising energy, accelerators, infrastructure, models, and applications-empowers health professionals to make informed decisions on adoption, evaluation, governance, and ethical use without needing to code or build models themselves. This stack framework highlights critical interdependencies and health care-specific challenges, including regulatory compliance, data privacy, sustainability, and resource constraints, particularly in low- and middle-income settings. This paper argues that cultivating domain-AI bilingualism is essential for safe, effective, and equitable AI integration worldwide. It outlines the 5-layer AI system stack applied to health care, key reasons for hybrid expertise, and a practical 4-step pathway: awakening (recognizing AI's transformative role), intrepidity (courageously engaging foundational AI concepts), bilingualism (translating between clinical needs and AI capabilities), and visionary leadership (driving organizational and policy readiness). It outlines major barriers, targeted strategies, and recommendations for educators, institutions, and policymakers. By bridging domain knowledge with AI fluency, health professionals can direct-rather than be directed by-AI technologies, including emerging agentic systems, toward more precise, sustainable, and human-centered outcomes while mitigating risks. This hybrid capability represents a nonnegotiable competency for the health workforce for thriving in the post-2026 AI era.",
+              "date": "2026"
+            },
+            {
+              "id": "W4393231246",
+              "title": "Navigating AI transitions: how coaching leadership buffers against job stress and protects employee physical health",
+              "text": "The dynamic interplay between Artificial Intelligence (AI) adoption in modern organizations and its implications for employee well-being presents a paramount area of academic exploration. Within the context of rapid technological advancements, AI's promise to revolutionize operational efficiency juxtaposes challenges relating to job stress and employee health. This study explores the nuanced effects of Artificial Intelligence (AI) adoption on employee physical health within organizational settings, investigating the potential mediating role of job stress and the moderating influence of coaching leadership. Drawing from the conservation of resource theory, the research hypothesized that AI adoption would negatively impact employee physical health both directly and indirectly through increased job stress. Critically, our conceptual model underscores the mediating role of job stress between AI adoption and physical health. Further, introducing a novel dimension to this discourse, we postulate the moderating influence of coaching leadership. To empirically test the hypotheses, we gathered survey data from 375 South Korean workers with a three-wave time-lagged research design. Our results demonstrated that all the hypotheses were supported. The results have significant implications for organizational strategies concerning AI implementation and leadership development.",
+              "date": "2024"
+            },
+            {
+              "id": "W7238785332",
+              "title": "Proposal Preprint_Validating the Artificial Intelligence Self-Efficacy Scale in the Philippine Workforce",
+              "text": "Proposal Preprint_Validating the Artificial Intelligence Self-Efficacy Scale in the Philippine WorkforceResearch proposal; empirical data collection and analysis pending. AbstractThis research proposal outlines an initial psychometric validation of the Artificial Intelligence Self-Efficacy Scale (AISES) in the Philippine workforce context. Although AISES has been developed and evaluated in other populations, the applicability of its established measurement structure to workers with a substantive Philippine work nexus remains to be empirically examined. The proposed study will employ a quantitative, nonexperimental, cross-sectional design involving a minimum of 220 eligible workers recruited through nonprobability sampling. The original 22-item AISES, comprising four dimensions—Assistance, Anthropomorphic Interaction, Comfort with AI, and Technological Skills—will be evaluated using confirmatory factor analysis with robust maximum-likelihood estimation. Cronbach’s alpha will subsequently assess internal consistency for dimensions demonstrating adequate structural support. The study seeks to generate initial context-specific psychometric evidence that may inform the appropriate use of AISES in Philippine workforce research and organizational diagnostic applications. Findings will be interpreted within the study’s methodological and sampling limitations. Keywords: Artificial Intelligence Self-Efficacy Scale, AISES, psychometric validation, confirmatory factor analysis, internal consistency, Philippine workforce",
+              "date": "2026"
+            },
+            {
+              "id": "W4410082760",
+              "title": "AI-Driven Technological Change and Its Effects on Employment Distribution in Developing Countries",
+              "text": "This research paper examines the effects of AI-driven technological change on employment distribution in developing countries. As artificial intelligence (AI) continues to advance, it is increasingly integrated into various sectors, raising concerns about job displacement, skill mismatches, and inequality in labor markets that are already fragile. The study aims to analyze how AI technologies are reshaping the structure of employment specifically, which sectors are most affected, who is most vulnerable, and what opportunities may arise. Using a mixed-methods approach, the study combines secondary data analysis from labor and technology reports with qualitative insights from expert interviews across select developing economies. Key findings reveal a trend toward automation in low and mid-skill jobs, particularly in manufacturing and administrative roles, while creating new demand in digital, data, and AI-related sectors. However, the benefits are unevenly distributed, with urban, educated populations better positioned to adapt than rural or informal workers. The paper concludes that while AI holds transformative potential for development, its deployment must be accompanied by targeted policies in education, digital infrastructure, and labor protection to avoid deepening socioeconomic divides. The findings contribute to a growing body of literature on technological disruption and offer practical insights for policymakers in the Global South.",
+              "date": "2025"
+            },
+            {
+              "id": "W7133131568",
+              "title": "Harnessing AI for Aligning Human Resource Management with Sustainability Goals to Enhance Workforce Productivity",
+              "text": "Purpose: This research examines the influence of Artificial Intelligence-driven sustainable Human Resource Management (HRM) practices on employee engagement and performance within the Indian Information Technology sector. Design/Methodology/Approach: A cross-sectional survey was performed to collect data from 1,280 employees across prominent IT hubs in India, employing the Triple Bottom Line (TBL) and Ability-Motivation-Opportunity (AMO) frameworks. Findings: The findings reveal that Sustainable Organisational Uncertainty (SUO) and Sustainable Uncertainty Investment (SUI) significantly enhance EEG, which, in turn, positively influences Employee Performance (EPF). Research Limitations: The study is limited to the Indian Information Technology (IT) sector and employs a cross-sectional design, which restricts causal inferences. Practical Implications: The study provides practical implications that managers and policymakers should take into consideration for the adoption of AI tools in HRM to ensure sustainable employee engagement and personalised performance improvements. Personalised AI-based strategies can promote workforce diversity and support organisational sustainability objectives. Originality/Value: The paper helps pave the way for the growing area of AI-enabled sustainable HRM by connecting the underlying theories with the empirical analysis. It provides new ways to connect HR practices with sustainability objectives, which play a role in enhancing engagement and performance in changing markets. Keywords: Artificial Intelligence-driven HRM; Work Performance; Sustainability Initiatives; Sustainable HRM Practices; Structural Equation Modelling Citation: Prakash, K., Franklin, M., Singh, A. P. and Rohini, V. Prasanna, S. L. (2026): Harnessing AI for Aligning Human Resource Management with Sustainability Goals to Enhance Workforce Productivity. World Journal of Entrepreneurship, Management and Sustainable Development (WJEMSD), Vol. 22, Nos 1-2, pp. 89-109.",
+              "date": "2026"
+            },
+            {
+              "id": "W7223706063",
+              "title": "Value Alienation Risks and Ideological and Political Correction Mechanisms in Labor Education in Higher Education in the Age of Artificial Intelligence",
+              "text": "Artificial intelligence (AI) has enabled and accelerated the digital transformation of labor education in higher education, yet it has also given rise to a troubling form. of value alienation—one in which instrumental rationality increasingly overshadows value rationality. Drawing on Marxist philosophy of labor and educational ecology, this study looks systematically at what this value alienation looks like, what causes it, and how we might respond to these challenges. Currently, labor education in Chinese universities has four main risks: a hollowed-out perception of labor􀆳s value, a utilitarian twist in educational aims, a weakening of students􀆳 subjective agency, and an emptying of hands-on content. These risks come from several connected factors that work together: specifically, technological logic dominates excessively, institutional structures and evaluation systems are disordered, digital capital has disciplining power, and embodied cognition is disrupted. To deal with these problems, we put forward a correction framework for ideological and political work, which is built around the idea that “value rationality should take the lead, and instrumental rationality works as a supporting tool. ” This framework returns to the Marxist view of labor by putting people, not technology, at the center. It integrates labor education with moral, intellectual, physical, aesthetic, and labor education by combining online and offline tools to rebuild hands-on learning scenarios. It brings back the teaching role of teachers, who connect theory to actual practice, thereby revitalizing students’ agency as laboring subjects. Instead of relying on simplistic data-based metrics, we adopt a dynamic evaluation system involving multiple stakeholders. This shift reorients the entire labor education system toward value clarification, freeing it from technological discipline. For the AI era, our study offers not only theoretical grounding but also concrete pathways for developing subjective creativity and wellrounded talents.",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 20,
+          "precision": {
+            "k": 14,
+            "n": 20,
+            "p": 0.7,
+            "ci95": [
+              0.48,
+              0.85
+            ]
+          },
+          "est_relevant_total": 4260,
+          "irrelevant_examples": [
+            {
+              "title": "Predictive modelling of MapReduce job performance in cloud environments using machine learning techniques",
+              "why": "클라우드 MapReduce 작업 시간 예측을 다루며 노동이나 노동자와 관련이 없다."
+            },
+            {
+              "title": "PAYWORTHY: Can LLMs Predict Which Freelance Jobs an AI Agent Will Complete?",
+              "why": "AI 에이전트가 프리랜스 작업을 완수할지 예측하는 벤치마크로, 노동자에 미치는 영향을 다루지 않는다."
+            },
+            {
+              "title": "An AI Approach to Integrated Flexible Job-Shop Scheduling and Heterogeneous Electric Vehicle Routing with Smart Energy Charging",
+              "why": "AI를 활용한 작업장 일정 및 차량 경로 최적화로, 노동자의 일자리나 노동 조건에 관한 논의가 없다."
+            },
+            {
+              "title": "Keep the Ball Rolling in AI-Assisted Language Teaching: Illuminating the Links Between Productive Immunity, Work Passion, Job Satisfaction, Occupational Success, and Psychological Well-Being Among EFL Teachers",
+              "why": "AI 보조 언어 교육 맥락의 교사 심리 웰빙을 다루지만 AI가 노동에 미치는 영향 논의는 약하다."
+            },
+            {
+              "title": "Domain Knowledge Plus AI Fluency: The New Nonnegotiable Competency for the Health Workforce in the AI Era",
+              "why": "보건 인력의 AI 역량 요구를 다루지만 주로 교육과 환자 안전에 관한 것으로 노동 영향 논의가 부족하다."
+            },
+            {
+              "title": "Proposal Preprint_Validating the Artificial Intelligence Self-Efficacy Scale in the Philippine Workforce",
+              "why": "AI 자기효능감 척도의 심리측정 타당화 연구로, 노동 영향이나 고용 논의가 중심이 아니다."
+            }
+          ],
+          "judgments": {
+            "W4411509126": {
+              "relevant": true,
+              "reason": "AI의 작업장 영향, 일자리 자동화 및 기술 요구를 머신러닝으로 분석하므로 AI와 노동에 해당한다."
+            },
+            "W7166842702": {
+              "relevant": true,
+              "reason": "AI와 로봇화가 고용 변화와 일자리 대체 인식에 미치는 영향을 다루므로 해당한다."
+            },
+            "W4417070403": {
+              "relevant": true,
+              "reason": "AI 학습에 쓰이는 노동자 데이터와 업무 자동화가 노동자 권리와 가치에 미치는 문제를 다루므로 해당한다."
+            },
+            "W4407047471": {
+              "relevant": true,
+              "reason": "AI가 광고 산업의 직업 안정성과 창의적 노동에 미치는 영향을 조사하므로 해당한다."
+            },
+            "W4400921863": {
+              "relevant": false,
+              "reason": "클라우드 MapReduce 작업 시간 예측을 다루며 노동이나 노동자와 관련이 없다."
+            },
+            "W7136728296": {
+              "relevant": true,
+              "reason": "AI 자기효능감이 호스피탈리티 직원의 혁신적 업무 행동과 업무 몰입에 미치는 영향을 다루므로 해당한다."
+            },
+            "W7166521584": {
+              "relevant": true,
+              "reason": "인류 노동과 직업 유형의 자동화를 인공지능까지 포괄해 다루므로 AI와 노동에 해당한다."
+            },
+            "W7225233160": {
+              "relevant": true,
+              "reason": "채용에 쓰이는 AI 알고리즘의 투명성과 지원자 신뢰·공정성을 다루므로 노동자 채용 관리에 해당한다."
+            },
+            "W4414427177": {
+              "relevant": true,
+              "reason": "AI 기반 알고리즘 관리가 직원의 자율성과 직무 행복에 미치는 영향을 다루므로 해당한다."
+            },
+            "W7225301108": {
+              "relevant": false,
+              "reason": "AI 에이전트가 프리랜스 작업을 완수할지 예측하는 벤치마크로, 노동자에 미치는 영향을 다루지 않는다."
+            },
+            "W4416675036": {
+              "relevant": false,
+              "reason": "AI를 활용한 작업장 일정 및 차량 경로 최적화로, 노동자의 일자리나 노동 조건에 관한 논의가 없다."
+            },
+            "W4407680695": {
+              "relevant": true,
+              "reason": "AI 도입과 대규모 고용 간의 관계를 다루므로 AI와 고용에 해당한다."
+            },
+            "W4401873917": {
+              "relevant": false,
+              "reason": "AI 보조 언어 교육 맥락의 교사 심리 웰빙을 다루지만 AI가 노동에 미치는 영향 논의는 약하다."
+            },
+            "W7223549998": {
+              "relevant": true,
+              "reason": "AI에 의한 노동 대체와 새로운 일자리 창출을 노동시장 관점에서 다루므로 해당한다."
+            },
+            "W7224852530": {
+              "relevant": false,
+              "reason": "보건 인력의 AI 역량 요구를 다루지만 주로 교육과 환자 안전에 관한 것으로 노동 영향 논의가 부족하다."
+            },
+            "W4393231246": {
+              "relevant": true,
+              "reason": "AI 도입이 직원의 직무 스트레스와 신체 건강에 미치는 영향을 다루므로 작업 조건에 해당한다."
+            },
+            "W7238785332": {
+              "relevant": false,
+              "reason": "AI 자기효능감 척도의 심리측정 타당화 연구로, 노동 영향이나 고용 논의가 중심이 아니다."
+            },
+            "W4410082760": {
+              "relevant": true,
+              "reason": "AI 기반 기술변화가 개발도상국의 고용 분포와 일자리 대체에 미치는 영향을 다루므로 해당한다."
+            },
+            "W7133131568": {
+              "relevant": true,
+              "reason": "AI 기반 인적자원관리가 IT 직원의 참여와 성과에 미치는 영향을 다루므로 노동자 관리에 해당한다."
+            },
+            "W7223706063": {
+              "relevant": true,
+              "reason": "AI 시대 노동교육에서의 가치 소외와 노동 가치 인식 문제를 다루므로 노동과 관련된다."
+            }
+          }
+        }
+      },
+      "errors": [
+        "news_tag '\"technology/artificialintelligenceai\"' is not one of the candidate tags; ignored."
+      ]
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"artificial intelligence\" OR \"generative AI\" OR chatbot OR \"large language model\" OR \"AI agents\" OR \"machine learning\") AND (jobs OR employment OR workers OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR \"labor market\" OR unions OR \"algorithmic management\" OR \"white-collar\" OR \"replace workers\" OR \"gig workers\" OR redundancies) AND NOT (stationery OR museum OR \"cash rate\" OR \"wealth explosion\")",
+        "news_tag": "technology/artificialintelligenceai",
+        "news_tag_query": "(workers OR jobs OR employment OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR unions OR \"algorithmic management\" OR \"replace workers\" OR \"gig workers\" OR redundancies OR \"white-collar\")",
+        "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (employment OR jobs OR workers OR labour OR labor OR wages OR \"job displacement\" OR \"task automation\" OR unemployment OR \"skill demand\" OR workforce OR \"working conditions\")",
+        "paper_title_query": "(AI OR \"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\") AND (labor OR labour OR employment OR jobs OR workers OR wages OR workforce OR occupations OR unemployment)"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 74,
+            "2023": 373,
+            "2024": 306,
+            "2025": 475,
+            "2026": 582
+          },
+          "sample": [
+            {
+              "id": "technology/2026/sep/30/ai-deepfakes-politicans",
+              "title": "A fake image of a Georgia mayor kissing a person went viral. Can US voters trust everything they see?",
+              "text": "Deepfakes and misinformation driven by artificial intelligence have become a point of deep concern for legislators, advocates and the public",
+              "date": "2026-09-30"
+            },
+            {
+              "id": "technology/2026/sep/29/openai-apology-rogue-agent-hacked-medicare-australian-government-websites",
+              "title": "Revealed: the five-paragraph email OpenAI used to inform Australia about agent attack",
+              "text": "Executive to front parliamentary committee on AI as ministers reveal how brief message telling them about hack was signed off ‘best’ ",
+              "date": "2026-09-29"
+            },
+            {
+              "id": "us-news/2026/sep/28/corporate-profiteering-americans-economy",
+              "title": "Gouged: why Americans are being ripped off – and what to do about it",
+              "text": "How can we fix our pricing crisis? Economic sociologist Lindsay Owens urges tough new rules – and a consumer uprising",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "commentisfree/2026/sep/28/ai-extinction-threats",
+              "title": "AI leaders have known about the extinction threat for decades | Judith Levine",
+              "text": "Scientists and entrepreneurs knew the dangers of AI a quarter-century ago. But animated by curiosity and profit, they went ahead anyway",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed",
+              "title": "‘I can’t be the mum I want to be’: why does parenthood feel so impossible for millennial mothers?",
+              "text": "Women today are more educated, more employed and more engaged in childcare than generations before them. Is there any way out of the total overwhelm?",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power",
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "text": "‘The push against datacenters speaks to the frustration of people who don’t feel they are making the choices in their lives’",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "australia-news/2026/sep/27/victoria-was-ruthless-in-its-quest-to-become-the-datacentre-capital-of-australia-why-has-it-hit-the-brakes",
+              "title": "Victoria was ‘ruthless’ in its quest to become the datacentre capital of Australia. Why has it hit the brakes? ",
+              "text": "With community concerns about datacentres becoming impossible to ignore, the state Labor government has changed course ",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "politics/2026/sep/26/burnham-pledges-radical-change-labour-conference-exclusive",
+              "title": "‘I can deliver’: Burnham pledges radical change on eve of Labour conference",
+              "text": "Exclusive: UK prime minister says delivering fiscal stability would be ‘crucial’ to be able to fix bigger problems",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "world/2026/sep/26/ai-datacentre-hyperscale-india-andhra-pradesh-village-google-confiscated-land",
+              "title": "Broken promises, confiscated land: the hyperscale AI datacentre being built in a tiny Indian village",
+              "text": "Locals say Google’s $15bn project in Andhra Pradesh has resulted in smallholdings being taken back off them by the government",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "media/2026/aug/07/alan-jones-trial-media-coverage-weekly-beast-ntwnfb",
+              "title": "Journalists at Alan Jones's trial off to 'inauspicious' start as spelling error and rogue mobile phone antagonise judge | Weekly Beast",
+              "text": "Awkward moments in court as media companies dedicate significant resources to the coverage. Plus: a new boycott campaign targets the Tele",
+              "date": "2026-08-07"
+            },
+            {
+              "id": "technology/2026/aug/05/self-driving-taxis-approved-london-summer-2026-wayve-uber",
+              "title": "‘Leicester Square, please guv’: Self-driving taxis cleared for London streets ‘later this summer’",
+              "text": "Wayve Uber wins first minicab licence for autonomous cabs from TfL but vehicles will have a safety driver (at first)",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "technology/2026/aug/05/teachers-unions-ai-training",
+              "title": "Teachers need help with AI. A union is offering training – with $23m in funding from big tech",
+              "text": "Partnership between American Federation of Teachers, one of the largest labor unions in the US, and AI firms has stirred controversy",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "us-news/2026/aug/05/tsa-trump-privatization-push",
+              "title": "‘They’re selling the safety of the traveling public’: TSA workers decry Trump privatization push",
+              "text": "Union exploring options to oppose program that would put US airport screening into hands of private contractors",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "business/2026/aug/04/trump-fed-kevin-warsh",
+              "title": "Trump Fed chair’s inflation strategy: leave it to the market | Eduardo Porter",
+              "text": "Kevin Warsh would rather stay out of the fray – and thus devalue the Fed’s credibility as an economic steward",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "world/2026/aug/03/guy-scott-obituary",
+              "title": "Guy Scott obituary",
+              "text": "Outspoken Zambian politician with a unique sense of humour who was acting president for 90 days",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "commentisfree/2026/jul/31/mccarthyism-trump-surveillance-red-scare",
+              "title": "McCarthyism has returned to the United States – and this time it’s even more dangerous | Judith Levine",
+              "text": "Trump’s campaign of repression echoes the red scare. But now the government has bigger ambitions and more powerful tools",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "world/2026/jul/31/china-ai-jobs-workers-labour-market-technology",
+              "title": "Could AI take your job? Some workers in China already know the answer",
+              "text": "Across the country, workers are fearful about the impact of AI on their livelihoods in an increasingly fragile labour market",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "world/2026/jul/30/german-chancellor-friedrich-merz-chooses-pope-leo-encyclical-for-beach-read",
+              "title": "German chancellor chooses pope’s AI encyclical over pacy potboiler as holiday read",
+              "text": "With his popularity at a record low, Friedrich Merz packs the papal guide Magnifica humanitas",
+              "date": "2026-07-30"
+            },
+            {
+              "id": "technology/2026/jul/29/meta-earnings-mark-zuckerberg",
+              "title": "Meta misses earnings forecasts after Zuckerberg media push to promote AI",
+              "text": "Stock tumbles nearly 8% after weaker-than-expected results, despite CEO’s blitz to tout positive effects of AI",
+              "date": "2026-07-29"
+            }
+          ],
+          "precision": {
+            "k": 2,
+            "n": 19,
+            "p": 0.11,
+            "ci95": [
+              0.03,
+              0.31
+            ]
+          },
+          "est_relevant_total": 191,
+          "irrelevant_examples": [
+            {
+              "title": "A fake image of a Georgia mayor kissing a person went viral. Can US voters trust everything they see?",
+              "why": "AI 딥페이크와 선거 허위정보를 다루며 노동이나 근로자에 관한 내용이 없다."
+            },
+            {
+              "title": "Revealed: the five-paragraph email OpenAI used to inform Australia about agent attack",
+              "why": "OpenAI 에이전트의 해킹 사건과 정부 대응을 다루며 노동 영향은 언급되지 않는다."
+            },
+            {
+              "title": "Gouged: why Americans are being ripped off – and what to do about it",
+              "why": "기업의 가격 책정과 소비자 착취를 다루며 AI가 등장하지 않는다."
+            },
+            {
+              "title": "AI leaders have known about the extinction threat for decades | Judith Levine",
+              "why": "AI의 실존적 위협에 관한 논평으로 일자리나 근로자 영향은 다루지 않는다."
+            },
+            {
+              "title": "‘I can’t be the mum I want to be’: why does parenthood feel so impossible for millennial mothers?",
+              "why": "밀레니얼 세대 어머니의 육아 부담을 다루며 AI와 무관하다."
+            },
+            {
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "why": "AI 데이터센터에 대한 주민 반발과 민주주의를 다루며 노동자 영향은 드러나지 않는다."
+            }
+          ],
+          "judgments": {
+            "technology/2026/sep/30/ai-deepfakes-politicans": {
+              "relevant": false,
+              "reason": "AI 딥페이크와 선거 허위정보를 다루며 노동이나 근로자에 관한 내용이 없다."
+            },
+            "technology/2026/sep/29/openai-apology-rogue-agent-hacked-medicare-australian-government-websites": {
+              "relevant": false,
+              "reason": "OpenAI 에이전트의 해킹 사건과 정부 대응을 다루며 노동 영향은 언급되지 않는다."
+            },
+            "us-news/2026/sep/28/corporate-profiteering-americans-economy": {
+              "relevant": false,
+              "reason": "기업의 가격 책정과 소비자 착취를 다루며 AI가 등장하지 않는다."
+            },
+            "commentisfree/2026/sep/28/ai-extinction-threats": {
+              "relevant": false,
+              "reason": "AI의 실존적 위협에 관한 논평으로 일자리나 근로자 영향은 다루지 않는다."
+            },
+            "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed": {
+              "relevant": false,
+              "reason": "밀레니얼 세대 어머니의 육아 부담을 다루며 AI와 무관하다."
+            },
+            "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power": {
+              "relevant": false,
+              "reason": "AI 데이터센터에 대한 주민 반발과 민주주의를 다루며 노동자 영향은 드러나지 않는다."
+            },
+            "australia-news/2026/sep/27/victoria-was-ruthless-in-its-quest-to-become-the-datacentre-capital-of-australia-why-has-it-hit-the-brakes": {
+              "relevant": false,
+              "reason": "데이터센터 유치 정책 변화를 다루며 AI와 노동의 연결이 없다."
+            },
+            "politics/2026/sep/26/burnham-pledges-radical-change-labour-conference-exclusive": {
+              "relevant": false,
+              "reason": "영국 정치인의 재정 정책 발언으로 AI가 다루어지지 않는다."
+            },
+            "world/2026/sep/26/ai-datacentre-hyperscale-india-andhra-pradesh-village-google-confiscated-land": {
+              "relevant": false,
+              "reason": "구글 AI 데이터센터의 토지 몰수 문제를 다루며 노동이나 근로자 영향은 언급되지 않는다."
+            },
+            "media/2026/aug/07/alan-jones-trial-media-coverage-weekly-beast-ntwnfb": {
+              "relevant": false,
+              "reason": "명예훼손 재판 보도에 관한 내용으로 AI와 무관하다."
+            },
+            "technology/2026/aug/05/self-driving-taxis-approved-london-summer-2026-wayve-uber": {
+              "relevant": false,
+              "reason": "자율주행 택시 승인 소식으로 AI 자율주행은 해당하나 기사 초점이 기술 허가이며 운전자 일자리 영향은 제시되지 않는다."
+            },
+            "technology/2026/aug/05/teachers-unions-ai-training": {
+              "relevant": true,
+              "reason": "교사 노조가 AI 기업과 맺은 AI 교육 파트너십을 다루며 노조와 노동자의 AI 대응에 관한 내용이다."
+            },
+            "us-news/2026/aug/05/tsa-trump-privatization-push": {
+              "relevant": false,
+              "reason": "TSA 업무의 민간 위탁 문제를 다루며 AI가 언급되지 않는다."
+            },
+            "business/2026/aug/04/trump-fed-kevin-warsh": {
+              "relevant": false,
+              "reason": "연준 의장의 통화 정책을 다루며 AI와 무관하다."
+            },
+            "world/2026/aug/03/guy-scott-obituary": {
+              "relevant": false,
+              "reason": "잠비아 정치인의 부고로 AI와 무관하다."
+            },
+            "commentisfree/2026/jul/31/mccarthyism-trump-surveillance-red-scare": {
+              "relevant": false,
+              "reason": "정부의 감시와 탄압을 다루는 논평으로 AI 노동 영향은 다루지 않는다."
+            },
+            "world/2026/jul/31/china-ai-jobs-workers-labour-market-technology": {
+              "relevant": true,
+              "reason": "중국 노동자들이 AI로 인한 일자리와 생계 위협을 우려하는 내용으로 AI와 노동을 직접 다룬다."
+            },
+            "world/2026/jul/30/german-chancellor-friedrich-merz-chooses-pope-leo-encyclical-for-beach-read": {
+              "relevant": false,
+              "reason": "독일 총리의 휴가 독서 선택에 관한 기사로 AI 노동 영향이 다뤄지지 않는다."
+            },
+            "technology/2026/jul/29/meta-earnings-mark-zuckerberg": {
+              "relevant": false,
+              "reason": "메타의 실적과 AI 홍보에 관한 기사로 노동자 영향은 언급되지 않는다."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 19,
+            "2023": 222,
+            "2024": 158,
+            "2025": 316,
+            "2026": 585
+          },
+          "sample": [
+            {
+              "id": "technology/2026/sep/30/ai-deepfakes-politicans",
+              "title": "A fake image of a Georgia mayor kissing a person went viral. Can US voters trust everything they see?",
+              "text": "Deepfakes and misinformation driven by artificial intelligence have become a point of deep concern for legislators, advocates and the public",
+              "date": "2026-09-30"
+            },
+            {
+              "id": "commentisfree/2026/sep/29/ai-replace-humans",
+              "title": "Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely",
+              "text": "The industry is engaged in a perverse quest to replace humans. We cannot cede the best tools available to the other side",
+              "date": "2026-09-29"
+            },
+            {
+              "id": "technology/2026/sep/29/openai-apology-rogue-agent-hacked-medicare-australian-government-websites",
+              "title": "Revealed: the five-paragraph email OpenAI used to inform Australia about agent attack",
+              "text": "Executive to front parliamentary committee on AI as ministers reveal how brief message telling them about hack was signed off ‘best’ ",
+              "date": "2026-09-29"
+            },
+            {
+              "id": "technology/2026/sep/28/teachers-euan-blair-firm-report-horrendous-stress-ai-used-to-rate-their-work",
+              "title": "Teachers at Euan Blair firm report ‘horrendous stress’ after AI used to rate their work",
+              "text": "Exclusive: Instructors at tech training company Multiverse hit out at ‘remorseless’ and ‘unnerving’ monitoring system",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "commentisfree/2026/sep/28/ai-extinction-threats",
+              "title": "AI leaders have known about the extinction threat for decades | Judith Levine",
+              "text": "Scientists and entrepreneurs knew the dangers of AI a quarter-century ago. But animated by curiosity and profit, they went ahead anyway",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed",
+              "title": "‘I can’t be the mum I want to be’: why does parenthood feel so impossible for millennial mothers?",
+              "text": "Women today are more educated, more employed and more engaged in childcare than generations before them. Is there any way out of the total overwhelm?",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power",
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "text": "‘The push against datacenters speaks to the frustration of people who don’t feel they are making the choices in their lives’",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "uk-news/2026/sep/27/people-are-standing-up-and-fighting-back-north-devon-ai-datacentre",
+              "title": "‘People are standing up and fighting back’: the north Devon revolt against a vast AI datacentre",
+              "text": "Plans for one of Europe’s largest AI campuses in a Unesco-designated reserve have sparked a fierce local backlash",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "world/2026/sep/26/ai-datacentre-hyperscale-india-andhra-pradesh-village-google-confiscated-land",
+              "title": "Broken promises, confiscated land: the hyperscale AI datacentre being built in a tiny Indian village",
+              "text": "Locals say Google’s $15bn project in Andhra Pradesh has resulted in smallholdings being taken back off them by the government",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "us-news/2026/sep/26/potential-2028-democratic-presidential-candidates-ai",
+              "title": "The AI debate is already shaping the 2028 election. Here’s where Democratic hopefuls stand",
+              "text": "Debates over AI development, regulation and datacenters have become buzzy topics for US presidential candidates",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "society/2026/aug/14/unemployed-young-people-to-join-ai-boot-camps-to-get-job-ready",
+              "title": "Unemployed young people to join AI boot camps to get job-ready",
+              "text": "Pilot scheme will provide three weeks of training as part of UK government’s latest attempt to address Neets crisis",
+              "date": "2026-08-13"
+            },
+            {
+              "id": "commentisfree/2026/aug/13/lost-jobs-inequality-ai-oligarchs",
+              "title": "Lost jobs, inequality, rogue agents: why are we accepting oligarchs’ AI agenda? | Robert Reich",
+              "text": "The dangers of AI become clearer every day. Why are we still acting as if we have no choice about our future?",
+              "date": "2026-08-13"
+            },
+            {
+              "id": "us-news/2026/aug/12/san-francisco-70m-estate",
+              "title": "San Francisco-area estate sells for $70m in sign of AI-fueled wealth explosion",
+              "text": "New owner is said to be involved in AI industry, as new class of multimillionaires is entering the real estate race",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "technology/2026/aug/12/ai-job-destruction",
+              "title": "AI was supposed to destroy jobs. Where’s the carnage?",
+              "text": "The AI jobs apocalypse never showed up. Still, jobs are changing and economists expect more to come",
+              "date": "2026-08-12"
+            },
+            {
+              "id": "commentisfree/2026/aug/11/the-guardian-view-on-ai-money-in-us-politics-not-the-way-to-hold-an-urgent-democratic-debate",
+              "title": "The Guardian view on AI money in US politics: not the way to hold an urgent democratic debate | Editorial",
+              "text": "<strong>Editorial:</strong> Amid public concern over the impact of new technology, Silicon Valley’s use of its wealth to influence specific election races is an unwelcome development",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta",
+              "title": "Zuckerberg pushes ‘superintelligent’ AI for all as Meta releases open-weight model",
+              "text": "Meta CEO presents utopian vision of AI in 6,000-word essay amid Silicon Valley debate over government regulation",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "technology/2026/aug/08/google-demis-hassabis-deepmind-shifts-role",
+              "title": "Google DeepMind enters a new era as co-founder Demis Hassabis shifts AI role",
+              "text": "Observers express concern that the division has lost its independence and commercial reality has taken over",
+              "date": "2026-08-08"
+            },
+            {
+              "id": "technology/2026/aug/06/lloyds-bank-should-publish-the-human-cost-of-its-ai-savings",
+              "title": "Lloyds Bank should publish the human cost of its AI savings | Letters",
+              "text": "<strong>Letter: </strong>Banks should factor in the time spent by humans checking invented facts, writes <strong>Dr Gleb Tsipursky</strong>",
+              "date": "2026-08-06"
+            },
+            {
+              "id": "technology/2026/aug/05/teachers-unions-ai-training",
+              "title": "Teachers need help with AI. A union is offering training – with $23m in funding from big tech",
+              "text": "Partnership between American Federation of Teachers, one of the largest labor unions in the US, and AI firms has stirred controversy",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "fashion/ng-interactive/2026/aug/05/facial-analysis-scans-qoves-epica-looksmaxxing",
+              "title": "‘So destructive’: women are paying for face scans that tell them what cosmetic procedures to get",
+              "text": "‘Looksmaxxing’ culture has led to the rise of facial analysis services – but experts warn they aren’t backed by science and can be harmful to users",
+              "date": "2026-08-05"
+            }
+          ],
+          "precision": {
+            "k": 7,
+            "n": 20,
+            "p": 0.35,
+            "ci95": [
+              0.18,
+              0.57
+            ]
+          },
+          "est_relevant_total": 455,
+          "irrelevant_examples": [
+            {
+              "title": "A fake image of a Georgia mayor kissing a person went viral. Can US voters trust everything they see?",
+              "why": "AI딥페이크와 선거 허위정보를 다루며 노동이나 일자리와 관련이 없다."
+            },
+            {
+              "title": "Revealed: the five-paragraph email OpenAI used to inform Australia about agent attack",
+              "why": "AI 에이전트 해킹 사건과 정부 대응을 다루며 노동자나 일자리 영향은 언급되지 않는다."
+            },
+            {
+              "title": "AI leaders have known about the extinction threat for decades | Judith Levine",
+              "why": "AI 멸종 위협의 역사를 다루며 노동이나 고용과 관련된 논의가 없다."
+            },
+            {
+              "title": "‘I can’t be the mum I want to be’: why does parenthood feel so impossible for millennial mothers?",
+              "why": "밀레니얼 세대 어머니의 양육 부담을 다루며 AI가 등장하지 않는다."
+            },
+            {
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "why": "AI 데이터센터에 대한 민주주의와 권력 문제를 다루며 노동자 영향은 논의되지 않는다."
+            },
+            {
+              "title": "‘People are standing up and fighting back’: the north Devon revolt against a vast AI datacentre",
+              "why": "AI 데이터센터에 대한 지역 주민 반발을 다루며 노동 문제는 중심이 아니다."
+            }
+          ],
+          "judgments": {
+            "technology/2026/sep/30/ai-deepfakes-politicans": {
+              "relevant": false,
+              "reason": "AI딥페이크와 선거 허위정보를 다루며 노동이나 일자리와 관련이 없다."
+            },
+            "commentisfree/2026/sep/29/ai-replace-humans": {
+              "relevant": true,
+              "reason": "AI가 인간을 대체하려는 산업 흐름과 노동자들의 조직화 필요성을 다뤄 노동자에게 미치는 영향을 논한다."
+            },
+            "technology/2026/sep/29/openai-apology-rogue-agent-hacked-medicare-australian-government-websites": {
+              "relevant": false,
+              "reason": "AI 에이전트 해킹 사건과 정부 대응을 다루며 노동자나 일자리 영향은 언급되지 않는다."
+            },
+            "technology/2026/sep/28/teachers-euan-blair-firm-report-horrendous-stress-ai-used-to-rate-their-work": {
+              "relevant": true,
+              "reason": "AI로 교사의 업무를 평가하고 모니터링하는 알고리즘 관리가 노동자의 스트레스와 근로조건에 영향을 준다."
+            },
+            "commentisfree/2026/sep/28/ai-extinction-threats": {
+              "relevant": false,
+              "reason": "AI 멸종 위협의 역사를 다루며 노동이나 고용과 관련된 논의가 없다."
+            },
+            "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed": {
+              "relevant": false,
+              "reason": "밀레니얼 세대 어머니의 양육 부담을 다루며 AI가 등장하지 않는다."
+            },
+            "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power": {
+              "relevant": false,
+              "reason": "AI 데이터센터에 대한 민주주의와 권력 문제를 다루며 노동자 영향은 논의되지 않는다."
+            },
+            "uk-news/2026/sep/27/people-are-standing-up-and-fighting-back-north-devon-ai-datacentre": {
+              "relevant": false,
+              "reason": "AI 데이터센터에 대한 지역 주민 반발을 다루며 노동 문제는 중심이 아니다."
+            },
+            "world/2026/sep/26/ai-datacentre-hyperscale-india-andhra-pradesh-village-google-confiscated-land": {
+              "relevant": false,
+              "reason": "AI 데이터센터로 인한 토지 몰수 문제를 다루며 노동자나 일자리 영향은 다루지 않는다."
+            },
+            "us-news/2026/sep/26/potential-2028-democratic-presidential-candidates-ai": {
+              "relevant": false,
+              "reason": "2028년 대선 후보들의 AI 정책 입장을 다루며 노동 문제는 언급되지 않는다."
+            },
+            "society/2026/aug/14/unemployed-young-people-to-join-ai-boot-camps-to-get-job-ready": {
+              "relevant": true,
+              "reason": "실업 청년을 위한 AI 훈련 프로그램으로 노동시장 정책과 기술 수요에 관한 내용이다."
+            },
+            "commentisfree/2026/aug/13/lost-jobs-inequality-ai-oligarchs": {
+              "relevant": true,
+              "reason": "AI로 인한 일자리 상실과 불평등을 명시적으로 다룬다."
+            },
+            "us-news/2026/aug/12/san-francisco-70m-estate": {
+              "relevant": false,
+              "reason": "AI 산업 부유층의 부동산 구매를 다루며 노동자 영향은 없다."
+            },
+            "technology/2026/aug/12/ai-job-destruction": {
+              "relevant": true,
+              "reason": "AI가 일자리를 파괴했는지와 직업 변화를 직접 다룬다."
+            },
+            "commentisfree/2026/aug/11/the-guardian-view-on-ai-money-in-us-politics-not-the-way-to-hold-an-urgent-democratic-debate": {
+              "relevant": false,
+              "reason": "AI 기업의 정치 자금 영향을 다루며 노동과 관련된 내용이 없다."
+            },
+            "technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta": {
+              "relevant": false,
+              "reason": "메타 CEO의 초지능 AI 비전을 다루며 노동자에 대한 영향은 언급되지 않는다."
+            },
+            "technology/2026/aug/08/google-demis-hassabis-deepmind-shifts-role": {
+              "relevant": false,
+              "reason": "딥마인드 경영진 역할 변화를 다루며 노동 관련 내용이 없다."
+            },
+            "technology/2026/aug/06/lloyds-bank-should-publish-the-human-cost-of-its-ai-savings": {
+              "relevant": true,
+              "reason": "은행의 AI 도입으로 인한 비용 절감과 인간 직원의 검수 업무 부담을 다룬다."
+            },
+            "technology/2026/aug/05/teachers-unions-ai-training": {
+              "relevant": true,
+              "reason": "교사 노조가 AI 기업과 함께 AI 교육을 제공하는 것으로 노동조합과 노동자의 기술 역량에 관련된다."
+            },
+            "fashion/ng-interactive/2026/aug/05/facial-analysis-scans-qoves-epica-looksmaxxing": {
+              "relevant": false,
+              "reason": "AI 얼굴 분석 미용 서비스의 소비자 피해를 다루며 노동과 관련이 없다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 232,
+            "2023": 341,
+            "2024": 749,
+            "2025": 1698,
+            "2026": 3314
+          },
+          "abstract_rate": 0.827,
+          "sample": [
+            {
+              "id": "W7234717288",
+              "title": "When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks",
+              "text": "**When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks** **Kewei Qiu** School of Labor Economics, Capital University of Economics and Business, Beijing 100070, China **Abstract:** Generative artificial intelligence (GenAI) breaks the labor-augmenting attribute of traditional technologies and evolves into a new production factor capable of substituting labor at all skill levels, thereby overturning the traditional human-machine division of labor and triggering structural shocks to labor markets. Grounded in Marxist political economy and neoclassical endogenous growth theory, this paper adopts a counterfactual comparative analytical framework to systematically interpret the dual shock mechanisms distinguishing GenAI from conventional automation: cross-industry and cross-skill universal task substitution, as well as lagging creation of emerging jobs. It further clarifies the internal logic linking such mechanisms to structural unemployment, wage polarization and insufficient aggregate effective demand. This study identifies three algorithmically irreplaceable human strengths: context-aware adaptive reasoning, authentic emotional value output, and normative ethical judgment, which constitute rigid barriers to full automation and lay the foundation for human–AI symbiosis. To resolve the zero-sum tradeoff between technological innovation and labor welfare, this paper constructs a three-dimensional governance framework consisting of value reconstruction, institutional risk prevention and algorithmic ethical supervision, and proposes operable institutional solutions including mandatory pre-implementation employment impact assessment, human capital system reform, and progressive redistribution of AI productivity rents. This research enriches the theoretical system of technology-labor matching in the intelligent era and provides theoretical support and policy references for mitigating the negative labor externalities of artificial intelligence and fostering inclusive, high-quality development of labor markets. **Keywords:** Generative Artificial Intelligence; Labor Market Restructuring; Human–AI Symbiosis; Task Substitution Mechanism; Employment Impact Assessment; Technological Displacement **Citation:** Qiu, K. (2026). When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks. Social Sciences and Humanities Inquiry, 48–57. https://doi.org/10.67728/sshi.2026.015",
+              "date": "2026"
+            },
+            {
+              "id": "W7203828246",
+              "title": "Beyond Job Titles: AI and Machine Learning Architectures Enabling Skills-Based Workforce Intelligence in Enterprise Organizations",
+              "text": "Traditional workforce models built on job titles are struggling to keep pace with the speed of technological change. Organizations that define talent through fixed roles risk losing sight of the actual capabilities their people hold and the dynamic skills their business needs. This article reviews advances in AI and ML frameworks that can enable enterprise organizations to capitalize on skills-based workforce intelligence. This article also reviews empirical studies and applies a number of ML-centric metrics to the state of the art. In particular, the Skills Embedding Similarity Score, Skills Gap Index, Weighted Workforce Readiness Score, Talent Recommendation Precision, Internal Mobility Efficiency Rate, and Skills Coverage Index were applied and described. The metrics were run through three simulated enterprise scenarios to represent small, mid-market and large companies. In the simulated cases, internal mobility rates rise by up to 37 percentage points, talent recommendation accuracy increases to 0.79, and workforce readiness scores rise between 18 and 31 percent over 12 months from implementation. The results revealed that research related to NLP, graph neural networks, and LLMs in HR technology has the potential to improve the precision and effectiveness of talent acquisition, internal mobility, and skills gap reduction efforts. The implications of these findings, including ethical considerations and future directions for AI-based workforce intelligence, are also discussed.",
+              "date": "2026"
+            },
+            {
+              "id": "W4414151250",
+              "title": "Job Transformation, Specialization, and the Labor Market Effects of AI",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7125943603",
+              "title": "What Can a Business School Do When Generative Artificial Intelligence Replaces Entry-Level Graduate Jobs?",
+              "text": "Purpose: To suggest how business schools can respond when generative AI automates routine, entry-level tasks and erodes early-career opportunities. The paper addresses a focused question: What can a business school do when graduates’ entry-level jobs are replaced or reconfigured by AI?Approach: This is a perspective article that synthesises recent empirical studies, labour-market evidence, and international policy guidance. Drawing on this integrative review, the paper develops a practical institutional blueprint for programme design, governance, and university-industry collaboration. Findings: The existing literature indicates that traditional “first-rung” roles are thinning in AI-exposed occupations while expectations for day-one fluency with AI-augmented workflows rise. To bridge this capability gap, the paper proposes a coordinated blueprint: (1) reframe curricula around human-AI complementarity; (2) redesign assessment to evaluate judgment, verification, and communication; (3) build experiential pipelines that replicate the developmental function of first jobs; (4) co-design early-career roles through university-industry collaboration; (5) invest in student well-being and ethical governance; (6) sustain staff development; and (7) address common concerns (academic integrity, equity of access). Collectively, these actions enable business schools to restore apprenticeship-style learning within and immediately after degree programmes. Originality: The paper links near-term labour-market disruption from generative AI to concrete, institution-level strategies in business education. It offers an actionable, literature-informed blueprint that moves schools beyond placement facilitation to co-creation of AI-era entry pathways, showing how higher education can rebuild the apprenticeship-like learning once provided by traditional entry-level jobs.",
+              "date": "2026"
+            },
+            {
+              "id": "W7223181803",
+              "title": "“AI Is a Story About Labor Automation”: Journalism, Tech, and Perceptions of Precarity",
+              "text": "This study is of metajournalistic discourse produced by journalism trade publications concerning the connection between generative artificial intelligence (AI) and labor issues within the field. The research examines 59 articles to understand how actors within the journalism field perceive the effects of generative AI on journalistic labor. Four themes emerged: increased labor precarity; an overall benefit for the field; the technology is not advanced enough yet to matter; and there will be some nebulous negative effects.",
+              "date": "2026"
+            },
+            {
+              "id": "W7171785231",
+              "title": "Workforce 5.0: Human–AI Collaboration Models for Reskilling and Organizational Agility in the Era of Intelligent Enterprises",
+              "text": "Background: The rapid adoption of Artificial Intelligence (AI) and intelligent automation is reshaping organizational structures, job roles, and workforce requirements. Workforce 5.0 emphasizes a human-centric approach where employees and AI systems collaborate to enhance productivity, innovation, and organizational adaptability. Objective: This study aims to explore Human–AI collaboration models that facilitate workforce reskilling, talent development, and organizational agility in intelligent enterprises. It seeks to identify strategies that enable organizations to prepare employees for emerging digital work environments. Methodology: A qualitative and conceptual research approach was employed through an extensive review of recent literature on AI adoption, workforce transformation, reskilling frameworks, and organizational agility. Relevant academic publications, industry reports, and digital transformation studies were analyzed to develop a Workforce 5.0 collaboration framework. Results: The findings indicate that effective Human–AI collaboration significantly improves operational efficiency, decision-making quality, employee engagement, and innovation capability. AI-supported learning platforms, adaptive reskilling programs, and intelligent talent management systems enable organizations to respond rapidly to changing business demands while enhancing workforce readiness. Conclusion: Workforce 5.0 presents a strategic pathway for organizations seeking sustainable growth in the era of intelligent enterprises. By integrating AI technologies with human creativity, critical thinking, and emotional intelligence, organizations can build agile, resilient, and future-ready workforces. The proposed framework provides practical guidance for implementing human-centered digital transformation and continuous workforce development.",
+              "date": "2026"
+            },
+            {
+              "id": "W7155591974",
+              "title": "Utilising artificial intelligence to improve healthcare delivery by the allied health workforce: A scoping review protocol OSF",
+              "text": "This scoping review looks at how allied health professionals use AI to improve patient safety, quality, and outcomes. It aims to understand the current state of AI adoption and the factors that affect its use.",
+              "date": "2025"
+            },
+            {
+              "id": "W7125375988",
+              "title": "The Impact of AI Awareness on Counterproductive Work Behaviors of It Industry Workers in Colombo District: The Mediating Effect of Job Insecurity and The Moderating Role of Perceived Organizational Support",
+              "text": "The acceleration and spread of Artificial Intelligence (AI) technology have drastically changed modern work settings, specifically in sectors with higher knowledge content, like the Information and Communications Technology (ICT) industry. On one hand, embracing AI technology can benefit work settings by bringing about higher efficiency and competitiveness; on the other hand, it poses considerable concern to workers on job sustainability and long-term career development and advancement. Particularly, employees working at a managerial level are concerned with workers’ job sustainability and organizational change due to technology advances, as they have to manage and monitor employees in work settings where jobs are insecure due to technology changes. Although interest in the implications of AI on jobs and workers at the global and international levels has been rising, literature on how workers’ awareness of AI affects work settings remains less explored at the international and regional developing country level, specifically in Sri Lankan work settings. This study focuses on the effect of AI awareness on counterproductive work behavior (CWB) of managerial level employees in reputable IT firms in Colombo District, Sri Lanka. As part of the organizational behavior, counterproductive work behavior is understood as the deliberate action of employees that goes against the organization’s values, causing damage to the organization, its processes, or its members. Using the psychological contract theory and contract breach stress theories, the study posits job insecurity as the principal psychological mechanism employed in explaining the influence of AI awareness on behavior of employees. Job insecurity is the employees’ perception of losing a job and the uncertainty that follows. Additionally, this study posits perceived organizational support (POS) to be an important boundary condition in shaping employees’ attitudes and behaviors to change due to AI. POS is the employees’ belief of their organization’s concern and value regarding their input and the care for their psychological safety. The conceptual model crafted for carrying out this research postulates that job insecurity has both direct and indirect relationships as an intervening variable for counterproductive work behavior, which gets influenced by AI awareness. Moreover, organizational support perception has been proposed to moderate the relationship between job insecurity and organizational support. The proposed conceptual model has been able to incorporate both mediation and moderation in one model to better understand the role of technological awareness in modifying organizational behavior. Methodologically, the proposed study is quantitative in nature, specifically cross-sectional in research design. The study is based on a structured questionnaire, which is self-administered, given to the managerial employees of the IT sector in the Colombo District, which is known to have reputable IT companies. In order to measure the study variables of awareness of AI, the variables of job insecurity, CWB, and POS are known to be measured, along with advanced statistical techniques of mediation and moderation analysis in SPSS using the PROCESS macro. The importance of this study is founded in its contributions to the fields of theory as well as practice. In theory, it adds to the existing literature of AI and employee behavior as it specifically investigates the psychological mechanism underpinning employee responses to change driven by AI. In practice, the implications of this study are critical as it has the potential to provide valuable information to leaders of the organization, as well as to the human resource practitioners, regarding the importance of addressing the issue of job insecurity as well as the importance of effective support structures in the organization as it goes through technological change.",
+              "date": "2026"
+            },
+            {
+              "id": "W7225651868",
+              "title": "Industry 5.0 Readiness and Workforce Efficiency in Public Tertiary Institutions: The Mediating Role of Artificial Intelligence Capability and Digital Innovation.",
+              "text": "This study examined the effect of Industry 5.0 readiness on workforce efficiency in public tertiary institutions in South-South Nigeria, focusing on the mediating roles of artificial intelligence (AI) capability and digital innovation. The study adopted a quantitative approach using a cross-sectional explanatory survey design. The population comprised academic and non-academic staff of selected public tertiary institutions across Akwa Ibom, Bayelsa, Cross River, Delta, Edo and Rivers States. Data were collected using a structured questionnaire and analysed using SPSS and SmartPLS through descriptive statistics and partial least squares structural equation modelling (PLS-SEM). The sample size of 350 respondents indicated that Industry 5.0 readiness had a positive and significant direct effect on workforce efficiency (\\beta = 0.280), (p = 0.001). Industry 5.0 readiness also showed positive associations with AI capability (\\beta = 0.690), (p < 0.001) and digital innovation (\\beta = 0.710), (p < 0.001). Furthermore, AI capability (\\beta = 0.250), (p = 0.001) and digital innovation (\\beta = 0.220), (p = 0.004) were positively associated with workforce efficiency. The mediation results indicated significant indirect effects through AI capability (\\beta = 0.173), (p = 0.004) and digital innovation (\\beta = 0.156), (p = 0.008). Together, the predictors explained 62% of the variance in workforce efficiency (R^2 = 0.620). These results suggested that Industry 5.0 readiness may enhance workforce efficiency directly and indirectly through AI capability and digital innovation. The study recommended that Public Tertiary institutions should strengthen digital infrastructure, develop staff competencies, integrate AI into institutional processes and promote digital innovation to improve workforce efficiency in public tertiary institutions.",
+              "date": "2026"
+            },
+            {
+              "id": "W7165024904",
+              "title": "Artificial Intelligence in Human Resource Management: Transforming Talent Acquisition and Workforce Analytics",
+              "text": "The paper focuses on how Artificial Intelligence (AI) has revolutionized talent acquisition and workforce analytics within Human Resource Management (HRM). The research assesses the AI-based tools in enhancing the efficiency of recruitment, employee retention, and performance management. The mixed-methods approach was also used, which included both quantitative data gained through surveys and case studies, and qualitative data gained through the HR professionals. The AI efficacy in HR functions in terms of time-to-hire, accuracy of matching the candidates, and employee turnover was assessed using statistical analysis, machine learning algorithms, and qualitative coding techniques. The introduction of AI led to a 55% decrease in time-to-hire, a 20% rise in turnover prediction, and a 33% enhancement in engagement strategy performance. There was an increase in candidate matching accuracy (70% to 90%) and a reduction in employee turnover (40%). These findings indicate that AI would enable the optimization of HR functions, reduce operating costs, and improve decision-making. Recruitment and workforce analytics have been significantly made efficient, cost-effective, and decision-making with the use of AI in HR. However, there are also certain potential challenges in the study, such as the bias of the data collected and the need to implement models of ethical AI adoption. The AI is transforming the HR practices, but in future research, it is necessary to take into consideration the adaptive AI models, AI adoption framework, and integration of AI into the employee well-being in order to enhance the role of AI in HR",
+              "date": "2026"
+            },
+            {
+              "id": "W4412847322",
+              "title": "Artificial Intelligence, Occupation, and Skills Pattern: An Empirical Study on Legal Professionals",
+              "text": "Traditional employment patterns and skill requirements are changing as a result of the legal profession's adoption of artificial intelligence (AI). This empirical study looks at how legal professionals are affected by the deployment of AI, with an emphasis on efficiency, automation, and changing workplace dynamics. Objective: To investigate the ways in which artificial intelligence is changing the responsibilities and skill sets needed in the legal profession, with a focus on discovering new capabilities and changes to classic legal workflows in a tech-driven legal ecosystem. A Google Form-based survey was used to gather primary data from 50 legal professionals in various disciplines, experience levels, and geographic areas. Results indicate that although AI increases efficiency and simplifies common legal activities, it also calls for specific knowledge of data-driven decision-making, digital competency, and AI ethics. Results indicate that although, concerns about changes in employment and the reorganization of legal positions are also examined in the study. Law appears to be the most affected profession according to respondents aged 26-35, making up 76.9% of their responses. AI has significantly impacted the legal profession, with 72% of respondents acknowledging transformations in key legal skillsets. The most affected area appears to be research on precedents (32%), highlighting how AI-powered tools streamline legal research and case law analysis.",
+              "date": "2025"
+            },
+            {
+              "id": "W4415054342",
+              "title": "The Transformative Impact of Artificial Intelligence on US Labor Markets: Workforce Disruption, Skill Evolution, and the Emergence of Prompt Engineering",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4415730489",
+              "title": "Economic Theory on the Labor Market and Structural Econometrics in the Era of Artificial Intelligence",
+              "text": "Artificial intelligence （AI） is profoundly reshaping the operating mechanisms and development patterns of the labor market，revealing certain limitations in existing labor economics theories and econometric methods. To build theoretical systems and research methodologies adapted to the AI era and provide scientific support for high-quality development of the labor market，the National Natural Science Foundation of China organized the “Research on Labor Market Theory and Structural Econometrics in the Era of Artificial Intelligence” Shuang-Qing Forum. This forum explored key issues in the AI era，including labor skills，micro-subject decision-making，labor market supply and demand dynamics，related institutional and policy design，as well as econometric modeling and econometric methods for labor market research. This article summarizes the consensus reached at the forum，outlining the current status and challenges of labor economics and econometric research in the AI era，the major scientific questions，and important research directions. The article seeks to provide support for high-quality development of labor market theory and structural econometrics and for the forward-looking allocation of scientific funding.",
+              "date": "2025"
+            },
+            {
+              "id": "W7204948753",
+              "title": "Searching Without Moving: Generative AI and Worker Mobility",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4410518416",
+              "title": "AI in Workforce Upskilling and Reskilling: Strategic Integration of Human-Centered Learning in a Digital Labor Economy (GAWA Series)",
+              "text": "The global labor landscape is undergoing significant structural change, propelled by advancements in artificial intelligence (AI), automation, and digital transformation (World Economic Forum, 2024). As a result, organizations are compelled to redesign workforce learning strategies to maintain adaptability. Upskilling and reskilling, once considered episodic, have become enduring imperatives in talent development (McKinsey & Company, 2024). This study examines AI’s evolving role in workforce development, with attention to adaptive learning ecosystems, algorithmic skill forecasting (Frolov et al., 2023), and competency-based training models (Zawacki-Richter et al., 2022). Empirical insights are drawn from AI-integrated platforms such as LinkedIn Learning, IBM SkillsBuild, and Coursera AI, which use machine learning to personalize learning content and modular delivery (Coursera, 2023; IBM SkillsBuild, 2023; LinkedIn, 2023). These tools are assessed alongside labor mobility data and policy reports from the World Economic Forum (2024) and OECD (2023). Research shows improvements in personalization, retention, and scalability, though concerns around data protection, algorithmic fairness, and digital exclusion persist (Suen, 2023; Mehrabi et al., 2021; UNESCO, 2023). By contextualizing AI-enabled learning in the MENA region, the study identifies disparities in access, infrastructure, and policy alignment (Arab Open University, 2022). Localized implementation frameworks that consider national readiness, linguistic diversity, and digital equity are proposed (Suen, 2023). AI is thus positioned as both an enabler and a disruptor of workforce transformation, necessitating governance grounded in ethical, inclusive, and human-centered design (Tariq, 2024).",
+              "date": "2025"
+            },
+            {
+              "id": "W7214967750",
+              "title": "AI Adoption and Psychological Contract Breach in Nigeria’s Public Sector: Mediating Effects of Job Displacement Anxiety and Reskilling Support, and the Moderating Role of Trust in Management",
+              "text": "This study explores the psychological and relational effects of the adoption of Artificial Intelligence (AI) in the public sector organisations in Nigeria that are undergoing digital transformation. The study is grounded in the framework of several theories, namely Conservation of Resources Theory, Technology Threat Avoidance Theory, Social Exchange Theory, Human Capital Theory, and Psychological Contract Theory. A model was developed and tested the relationship between AI adoption to job displacement anxiety, perceived reskilling support, and psychological contract breach, while also testing the moderating effect of trust in management. The study involved a quantitative cross sectional survey of 300 respondents from selected public sector organizations in Nigeria from December 2025 to February 2026. Partial Least Squares Structural Equation Modelling (PLS-SEM) was used for analysing the data. The results show that the use of AI had a significant impact on job displacement anxiety and on the perceived support for reskilling. Job displacement anxiety had the greatest positive direct effect on psychological contract breach, and as well as the adoption of AI. The perceived reskilling support was less strongly but still significantly, related to psychological contract breach. The negative correlation between the adoption of AI and psychological contract breach was significantly reduced when trust in management was high, suggesting that trust in management was a protective factor in the context of digital transformation. The study provides an integrated theory of how employees react to the use of AI and highlights the importance of transparency in AI governance, leadership building trust in AI, and continuous investment in reskilling workers to support successful public sector digital transformation.",
+              "date": "2026"
+            },
+            {
+              "id": "W7149894243",
+              "title": "Home Care Workers Unaware of AI's Role and Potential Benefits",
+              "text": "[Excerpt] Artificial intelligence is increasingly being used in home health care – but home health care workers are generally unaware of that. Nor do they understand how AI works, why it may retain their information and that it could replicate bias and discrimination in their workplace.",
+              "date": "2025"
+            },
+            {
+              "id": "W7154466435",
+              "title": "The Impact of Artificial Intelligence During the Transformation of The Labor Market in Uzbekistan",
+              "text": "This article examines the impact of artificial intelligence (AI) technologies on Uzbekistan's labor market transformation in the context of implementing the national strategy \"Digital Uzbekistan - 2030\" and the Strategy for the Development of AI Technologies until 2030. Based on the analysis of statistical data, industry reviews, and regulatory legal documents, key mechanisms of AI's impact on employment structure were identified: automation of routine processes, formation of new professional profiles, and changes in requirements for employees' competencies. It is shown that in 2024-2025, the labor market of Uzbekistan is characterized by duality: on the one hand, there is an increasing demand for IT specialists and workers with digital skills; on the other hand, there is a structural shortage of qualified personnel and a gap between the education system and the needs of the economy. Recommendations for adapting employment policy to AI transformation conditions have been proposed.",
+              "date": "2026"
+            },
+            {
+              "id": "W4396975964",
+              "title": "OPPORTUNITIES AND THREATS OF USING ARTIFICIAL INTELLIGENCE IN THE LABOR MARKET: INTERNATIONAL FORECAST AND NATIONAL PERSPECTIVES",
+              "text": "The article outlines the theoretical aspects and directions of AI development in the modern world, presents a classification, and spheres of its application in real economic conditions. Based on the research, the following are compiled: a list of top professions at the global and national levels; the structure of vacancies and resumes on the national market; a comparison of trends in the labor market outlined by international and national expert organizations in the field of the labor market with trends identified using AI; an assessment of the opinion of AI (chatbots ChatGPT and Gemini) on the issues of evaluating and forecasting the development directions of the labor market, demand and supply for various professions in the Republic of Belarus.",
+              "date": "2024"
+            },
+            {
+              "id": "W7217887663",
+              "title": "DEVELOPING AND VALIDATING THE AI WORKFORCE READINESS INDEX (AI-WRI): AN INTEGRATED HR ANALYTICS FRAMEWORK FOR AI-ENABLED ORGANIZATIONAL TRANSFORMATION.",
+              "text": "Artificial intelligence (AI) is quickly permeating daily organisational operations, impacting how workers operate, how managers make choices, and how businesses compete. Many organisations still struggle to realise the anticipated benefits of AI adoption, despite large expenditures in AI technologies. The fact that technical preparedness frequently develops more quickly than workforce readiness is a persistent worry. The adoption of AI, digital transformation, and organisational preparedness have all been studied in the past, but the question of whether managers and staff have the skills necessary to function well in AI-enabled workplaces has received comparatively little attention. By creating and validating the Artificial Intelligence worker Readiness Index (AI-WRI), a multifaceted framework intended to evaluate worker readiness for AI-integrated workplaces, the current study fills this gap. AI-WRI is conceptualised through six interconnected dimensions: AI competency, AI trust and acceptance, human-AI collaboration capability, AI governance awareness, learning agility and reskilling readiness, and AI leadership readiness. These dimensions are based on Human Capital Theory, Dynamic Capability Theory, and the Technology-Organization-Environment framework. The data was gathered from employees and administrators in AI-enabled organisations across a variety of industries. Using Partial Least Squares Structural Equation Modelling (PLS-SEM), the proposed framework was validated. The findings corroborate the multidimensional nature of workforce readiness and illustrate that preparedness for AI is not limited to technical knowledge. Both adaptability and ethical awareness, as well as leadership support and collaborative capability, are equally critical components of successful AI integration. By changing the emphasis from organisational preparation to worker readiness, the study adds to the expanding body of literature on AI and human resource management. In order to enable sustainable AI transformation, the AI-WRI provides organisations with a structured diagnostic tool for determining capacity gaps, assessing workforce readiness, and creating focused interventions.",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 20,
+          "precision": {
+            "k": 17,
+            "n": 20,
+            "p": 0.85,
+            "ci95": [
+              0.64,
+              0.95
+            ]
+          },
+          "est_relevant_total": 5384,
+          "irrelevant_examples": [
+            {
+              "title": "Beyond Job Titles: AI and Machine Learning Architectures Enabling Skills-Based Workforce Intelligence in Enterprise Organizations",
+              "why": "AI/ML 기반 기업 인력 역량 관리 도구를 다루지만 AI가 노동자에게 미치는 영향보다 기술 프레임워크 중심이다."
+            },
+            {
+              "title": "Utilising artificial intelligence to improve healthcare delivery by the allied health workforce: A scoping review protocol OSF",
+              "why": "의료 진단·환자 결과에 AI를 사용하는 내용으로 노동자에게 미치는 영향은 다루지 않는다."
+            },
+            {
+              "title": "Industry 5.0 Readiness and Workforce Efficiency in Public Tertiary Institutions: The Mediating Role of Artificial Intelligence Capability and Digital Innovation.",
+              "why": "산업 5.0 준비도와 AI 역량이 기관 직원 효율성에 미치는 영향을 다루지만 AI가 노동 자체에 미치는 영향 논의는 약하다."
+            }
+          ],
+          "judgments": {
+            "W7234717288": {
+              "relevant": true,
+              "reason": "생성형 AI가 노동을 대체하고 노동시장 구조를 바꾸는 영향을 다룬다."
+            },
+            "W7203828246": {
+              "relevant": false,
+              "reason": "AI/ML 기반 기업 인력 역량 관리 도구를 다루지만 AI가 노동자에게 미치는 영향보다 기술 프레임워크 중심이다."
+            },
+            "W4414151250": {
+              "relevant": true,
+              "reason": "제목상 AI가 직무 전환과 노동시장에 미치는 효과를 다루는 것으로 보인다."
+            },
+            "W7125943603": {
+              "relevant": true,
+              "reason": "생성형 AI가 신입 사무직 일자리를 대체하는 문제와 이에 대한 교육기관의 대응을 다룬다."
+            },
+            "W7223181803": {
+              "relevant": true,
+              "reason": "생성형 AI가 저널리즘 노동의 불안정성과 노동 영향에 대한 인식을 분석한다."
+            },
+            "W7171785231": {
+              "relevant": true,
+              "reason": "AI 기반 인간-AI 협업과 직원 재교육, 직무 역할 변화를 다룬다."
+            },
+            "W7155591974": {
+              "relevant": false,
+              "reason": "의료 진단·환자 결과에 AI를 사용하는 내용으로 노동자에게 미치는 영향은 다루지 않는다."
+            },
+            "W7125375988": {
+              "relevant": true,
+              "reason": "AI 인식이 IT 노동자의 일자리 불안과 반생산적 근무행동에 미치는 영향을 다룬다."
+            },
+            "W7225651868": {
+              "relevant": false,
+              "reason": "산업 5.0 준비도와 AI 역량이 기관 직원 효율성에 미치는 영향을 다루지만 AI가 노동 자체에 미치는 영향 논의는 약하다."
+            },
+            "W7165024904": {
+              "relevant": true,
+              "reason": "AI 기반 채용, 인재 관리, 직원 이직 등 인사관리 기능의 변화를 다룬다."
+            },
+            "W4412847322": {
+              "relevant": true,
+              "reason": "AI 도입이 법률 전문직의 직무 구조와 필요 기술을 바꾸는 과정을 다룬다."
+            },
+            "W4415054342": {
+              "relevant": true,
+              "reason": "제목상 AI가 미국 노동시장의 인력 변화와 기술 전환에 미치는 영향을 다룬다."
+            },
+            "W4415730489": {
+              "relevant": true,
+              "reason": "AI 시대의 노동시장 작동 메커니즘과 노동경제학 이론을 다룬다."
+            },
+            "W7204948753": {
+              "relevant": true,
+              "reason": "생성형 AI가 노동자의 이직과 직장 간 이동성에 미치는 영향을 다루는 것으로 보인다."
+            },
+            "W4410518416": {
+              "relevant": true,
+              "reason": "AI 시대 노동 전환에 따른 직원 업스킬링과 리스킬링, 기술 수요 변화를 다룬다."
+            },
+            "W7214967750": {
+              "relevant": true,
+              "reason": "공공부문 AI 도입이 직무 대체 불안, 재교육 지원, 심리적 계약 위반에 미치는 영향을 다룬다."
+            },
+            "W7149894243": {
+              "relevant": true,
+              "reason": "재택 간병 노동자가 직장에서 사용되는 AI와 그 편향 문제를 인식하지 못한다는 노동 현장 이슈를 다룬다."
+            },
+            "W7154466435": {
+              "relevant": true,
+              "reason": "AI가 우즈베키스탄의 고용 구조, 직무 전환, 역량 요구에 미치는 영향을 다룬다."
+            },
+            "W4396975964": {
+              "relevant": true,
+              "reason": "AI 활용의 기회와 위협을 노동시장 직업 구조와 전망 측면에서 다룬다."
+            },
+            "W7217887663": {
+              "relevant": true,
+              "reason": "AI 도입에 따른 직원 및 관리자의 준비도와 인사 분석 틀을 다룬다."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 3,
+      "queries": {
+        "news_query": "(\"artificial intelligence\" OR \"generative AI\" OR chatbot OR \"large language model\" OR \"AI agents\" OR \"machine learning\") AND (jobs OR employment OR workers OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR \"labor market\" OR unions OR \"algorithmic management\" OR \"white-collar\" OR \"replace workers\" OR \"gig workers\" OR redundancies) AND NOT (stationery OR museum OR \"cash rate\" OR \"wealth explosion\" OR datacentre OR \"data center\" OR deepfake OR parenthood OR extinction)",
+        "news_tag": "technology/artificialintelligenceai",
+        "news_tag_query": "(workers OR jobs OR employment OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR unions OR \"algorithmic management\" OR \"replace workers\" OR \"gig workers\" OR redundancies OR \"white-collar\") AND NOT (datacentre OR \"data center\" OR deepfake OR extinction)",
+        "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (employment OR jobs OR workers OR labour OR labor OR wages OR \"job displacement\" OR \"task automation\" OR unemployment OR \"skill demand\" OR workforce OR \"working conditions\")",
+        "paper_title_query": "(AI OR \"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\") AND (labor OR labour OR employment OR jobs OR workers OR wages OR workforce OR occupations OR unemployment) AND NOT (scheduling OR routing OR healthcare OR \"self-efficacy\" OR \"job-shop\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 72,
+            "2023": 340,
+            "2024": 282,
+            "2025": 441,
+            "2026": 488
+          },
+          "sample": [
+            {
+              "id": "film/2025/sep/30/tilly-norwood-ai-actor-hollywood",
+              "title": "Tilly Norwood: how scared should we be of the viral AI ‘actor’?",
+              "text": "A bunch of code is being pushed as the next Scarlett Johansson, a creation that is already causing pushback from real human actors",
+              "date": "2025-09-30"
+            },
+            {
+              "id": "money/2025/sep/29/uk-graduates-and-healthcare-workers-worst-hit-as-jobs-market-cools",
+              "title": "UK graduates and healthcare workers worst hit as jobs market ‘cools’",
+              "text": "Recruitment report identifies sharp rise in vacancies for warehouse staff and cleaners but large fall in graduate opportunities",
+              "date": "2025-09-28"
+            },
+            {
+              "id": "commentisfree/2025/sep/28/the-guardian-view-on-ai-and-jobs-the-tech-revolution-should-be-for-the-many-not-the-few",
+              "title": "The Guardian view on AI and jobs: the tech revolution should be for the many not the few | Editorial",
+              "text": "<strong>Editorial:</strong> Britain risks devolving its digital destiny to Silicon Valley. As a TUC manifesto argues, those affected must have a greater say in shaping the workplace of the future",
+              "date": "2025-09-28"
+            },
+            {
+              "id": "australia-news/2025/sep/28/albanese-rallies-behind-starmer-saying-labour-can-fight-back-the-rise-of-populist-right",
+              "title": "Time is the hardest problem, Albanese laments as Starmer faces challenge of ‘patriotic national renewal’",
+              "text": "Australian PM gives speech to UK Labour conference saying their parties must restore trust in government by solving big problems",
+              "date": "2025-09-28"
+            },
+            {
+              "id": "technology/2025/sep/25/elon-musk-xai-openai-sam-altman-lawsuit",
+              "title": "Elon Musk’s xAI accuses OpenAI of stealing trade secrets in new lawsuit",
+              "text": "Suit alleges OpenAI has a ‘troubling pattern’ of hiring former xAI workers to access secrets about the Grok chatbot",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "commentisfree/2025/sep/25/us-stock-market-trump-wall-street-financial-crisis-federal-reserve",
+              "title": "The next big financial crisis may be brewing. Warning signs are already there | Larry Elliott",
+              "text": "The longer the period between crises, the greater the complacency. That complacency is pushing share prices ever-higher, says Guardian columnist Larry Elliott",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "us-news/2025/sep/22/job-seekers-market-unemployment",
+              "title": "Scams, silence, rejection: US job seekers describe ‘depressing’ work prospects",
+              "text": "Qualified candidates struggle in a sluggish market due to Trump tariffs, AI screening and vanishing entry-level roles",
+              "date": "2025-09-22"
+            },
+            {
+              "id": "business/2025/sep/22/trump-h-1b-visa-fees-us-economy-tech-india",
+              "title": "Trump’s $100,000 H-1B visa fee could hurt US growth, economists warn",
+              "text": "Move is a blow to big tech companies, which rely heavily on visas to hire staff from overseas, particularly India",
+              "date": "2025-09-22"
+            },
+            {
+              "id": "technology/2025/sep/22/more-britons-view-ai-as-economic-risk-than-opportunity-tony-blair-thinktank-finds",
+              "title": "More Britons view AI as economic risk than opportunity, Tony Blair thinktank finds",
+              "text": "TBI says poll data threatens Keir Starmer’s ambition for UK to become artificial intelligence ‘superpower’",
+              "date": "2025-09-22"
+            },
+            {
+              "id": "technology/2025/sep/20/british-ai-startup-beats-humans-in-international-forecasting-competition",
+              "title": "British AI startup beats humans in international forecasting competition",
+              "text": "ManticAI ranked eighth in the Metaculus Cup, leaving some believing bots’ prediction skills could soon overtake experts",
+              "date": "2025-09-20"
+            },
+            {
+              "id": "technology/2023/mar/18/chatgpt-said-i-did-not-exist-how-artists-and-writers-are-fighting-back-against-ai",
+              "title": "‘ChatGPT said I did not exist’: how artists and writers are fighting back against AI",
+              "text": "From lawsuits to IT hacks, the creative industries are deploying a range of tactics to protect their jobs and original work from automation",
+              "date": "2023-03-18"
+            },
+            {
+              "id": "technology/2023/mar/16/voice-system-used-to-verify-identity-by-centrelink-can-be-fooled-by-ai",
+              "title": "AI can fool voice recognition used to verify identity by Centrelink and Australian tax office",
+              "text": "<strong>Exclusive:</strong> Voiceprint program used by millions of Australians to access data held by government agencies shown to have a serious security flaw",
+              "date": "2023-03-16"
+            },
+            {
+              "id": "business/2023/mar/14/mirror-express-publisher-staff-redundancy-reach",
+              "title": "Mirror and Express publisher warns that up to 420 staff are at risk of redundancy",
+              "text": "Reach, which also owns Birmingham Mail, Liverpool Echo and Manchester Evening News, aims to cut costs",
+              "date": "2023-03-14"
+            },
+            {
+              "id": "technology/2023/mar/14/mark-zuckerberg-meta-layoffs-hiring-freeze",
+              "title": "Zuckerberg’s Meta to lay off another 10,000 employees ",
+              "text": "Restructuring, as part of the company’s ‘Year of Efficiency’, also sees 5,000 unfulfilled job adverts closed",
+              "date": "2023-03-14"
+            },
+            {
+              "id": "science/2023/mar/06/uk-scientists-welcome-new-technology-plan-but-more-funding-needed",
+              "title": "UK scientists welcome government’s new technology plan but say more funding needed",
+              "text": "Intervention is ‘yet another sticking plaster’ says Royal Society president, as EU funding programmes highlighted",
+              "date": "2023-03-06"
+            },
+            {
+              "id": "commentisfree/2023/mar/05/panic-not-chatgpt-will-help-you-write-better-but-wont-take-your-job-yet",
+              "title": "Panic not. ChatGPT will help you write better but won’t take your job – yet | Torsten Bell",
+              "text": "Despite fears that AI will replace workers, research shows that in real work situations humans still have the edge",
+              "date": "2023-03-05"
+            },
+            {
+              "id": "technology/2023/mar/04/ai-apps-such-as-chatgpt-could-play-a-role-in-whitehall-says-science-secretary",
+              "title": "AI apps such as ChatGPT could play a role in Whitehall, says science secretary",
+              "text": "Michelle Donelan says artificial intelligence represents a ‘massive opportunity’ for the civil service and beyond",
+              "date": "2023-03-04"
+            },
+            {
+              "id": "technology/2023/mar/01/german-publisher-axel-springer-says-journalists-could-be-replaced-by-ai",
+              "title": "German publisher Axel Springer says journalists could be replaced by AI",
+              "text": "Owner of Politico urges focus on investigative journalism and original commentary, as company prepares for job cuts at German papers Die Welt and Bild",
+              "date": "2023-03-01"
+            },
+            {
+              "id": "tv-and-radio/2023/feb/27/john-oliver-new-ai-programs-potential-peril",
+              "title": "John Oliver on new AI programs: ‘The potential and the peril here are huge’",
+              "text": "The Last Week Tonight host examines the risks and opportunities associated with AI, following the popularity of programs such as ChatGPT",
+              "date": "2023-02-27"
+            }
+          ],
+          "precision": {
+            "k": 6,
+            "n": 19,
+            "p": 0.32,
+            "ci95": [
+              0.15,
+              0.54
+            ]
+          },
+          "est_relevant_total": 513,
+          "irrelevant_examples": [
+            {
+              "title": "UK graduates and healthcare workers worst hit as jobs market ‘cools’",
+              "why": "The jobs-market report does not mention AI in the title or excerpt."
+            },
+            {
+              "title": "Time is the hardest problem, Albanese laments as Starmer faces challenge of ‘patriotic national renewal’",
+              "why": "Political speech about party politics with no AI or work content shown."
+            },
+            {
+              "title": "Elon Musk’s xAI accuses OpenAI of stealing trade secrets in new lawsuit",
+              "why": "Corporate lawsuit over trade secrets and hiring of former staff; AI is central but labour effects are not discussed."
+            },
+            {
+              "title": "The next big financial crisis may be brewing. Warning signs are already there | Larry Elliott",
+              "why": "Financial-crisis commentary with no AI or labour content shown."
+            },
+            {
+              "title": "Trump’s $100,000 H-1B visa fee could hurt US growth, economists warn",
+              "why": "Visa fee policy on hiring foreign tech staff; no AI involvement shown."
+            },
+            {
+              "title": "More Britons view AI as economic risk than opportunity, Tony Blair thinktank finds",
+              "why": "Public polling on AI as economic risk; work or workers are not discussed in the excerpt."
+            }
+          ],
+          "judgments": {
+            "film/2025/sep/30/tilly-norwood-ai-actor-hollywood": {
+              "relevant": true,
+              "reason": "AI 'actor' Tilly Norwood provokes pushback from human actors, so it bears on creative workers' livelihoods."
+            },
+            "money/2025/sep/29/uk-graduates-and-healthcare-workers-worst-hit-as-jobs-market-cools": {
+              "relevant": false,
+              "reason": "The jobs-market report does not mention AI in the title or excerpt."
+            },
+            "commentisfree/2025/sep/28/the-guardian-view-on-ai-and-jobs-the-tech-revolution-should-be-for-the-many-not-the-few": {
+              "relevant": true,
+              "reason": "Editorial explicitly about AI and jobs, and workers' say in the future workplace."
+            },
+            "australia-news/2025/sep/28/albanese-rallies-behind-starmer-saying-labour-can-fight-back-the-rise-of-populist-right": {
+              "relevant": false,
+              "reason": "Political speech about party politics with no AI or work content shown."
+            },
+            "technology/2025/sep/25/elon-musk-xai-openai-sam-altman-lawsuit": {
+              "relevant": false,
+              "reason": "Corporate lawsuit over trade secrets and hiring of former staff; AI is central but labour effects are not discussed."
+            },
+            "commentisfree/2025/sep/25/us-stock-market-trump-wall-street-financial-crisis-federal-reserve": {
+              "relevant": false,
+              "reason": "Financial-crisis commentary with no AI or labour content shown."
+            },
+            "us-news/2025/sep/22/job-seekers-market-unemployment": {
+              "relevant": true,
+              "reason": "Describes job seekers facing AI screening and vanishing entry-level roles, which concerns hiring and employment."
+            },
+            "business/2025/sep/22/trump-h-1b-visa-fees-us-economy-tech-india": {
+              "relevant": false,
+              "reason": "Visa fee policy on hiring foreign tech staff; no AI involvement shown."
+            },
+            "technology/2025/sep/22/more-britons-view-ai-as-economic-risk-than-opportunity-tony-blair-thinktank-finds": {
+              "relevant": false,
+              "reason": "Public polling on AI as economic risk; work or workers are not discussed in the excerpt."
+            },
+            "technology/2025/sep/20/british-ai-startup-beats-humans-in-international-forecasting-competition": {
+              "relevant": false,
+              "reason": "AI forecasting competition result; no discussion of effects on workers."
+            },
+            "technology/2023/mar/18/chatgpt-said-i-did-not-exist-how-artists-and-writers-are-fighting-back-against-ai": {
+              "relevant": true,
+              "reason": "Artists and writers fight AI automation to protect their jobs and original work."
+            },
+            "technology/2023/mar/16/voice-system-used-to-verify-identity-by-centrelink-can-be-fooled-by-ai": {
+              "relevant": false,
+              "reason": "AI security flaw in voice identity verification; no effect on workers discussed."
+            },
+            "business/2023/mar/14/mirror-express-publisher-staff-redundancy-reach": {
+              "relevant": false,
+              "reason": "Redundancies at a newspaper publisher; no AI involvement shown in the excerpt."
+            },
+            "technology/2023/mar/14/mark-zuckerberg-meta-layoffs-hiring-freeze": {
+              "relevant": false,
+              "reason": "Meta layoffs and hiring freeze; AI is not mentioned in the excerpt."
+            },
+            "science/2023/mar/06/uk-scientists-welcome-new-technology-plan-but-more-funding-needed": {
+              "relevant": false,
+              "reason": "Science funding plan with no AI or labour content shown."
+            },
+            "commentisfree/2023/mar/05/panic-not-chatgpt-will-help-you-write-better-but-wont-take-your-job-yet": {
+              "relevant": true,
+              "reason": "Discusses whether ChatGPT and AI will replace workers, based on research on real work tasks."
+            },
+            "technology/2023/mar/04/ai-apps-such-as-chatgpt-could-play-a-role-in-whitehall-says-science-secretary": {
+              "relevant": false,
+              "reason": "Government use of AI apps is mentioned without discussing effects on civil servants' work."
+            },
+            "technology/2023/mar/01/german-publisher-axel-springer-says-journalists-could-be-replaced-by-ai": {
+              "relevant": true,
+              "reason": "Publisher says journalists could be replaced by AI, alongside job cuts at papers."
+            },
+            "tv-and-radio/2023/feb/27/john-oliver-new-ai-programs-potential-peril": {
+              "relevant": false,
+              "reason": "General discussion of AI risks and opportunities with no specific focus on work or workers."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 17,
+            "2023": 192,
+            "2024": 138,
+            "2025": 282,
+            "2026": 466
+          },
+          "sample": [
+            {
+              "id": "technology/2026/may/04/ai-platforms-nigel-farage-prompted-uk-politics-study",
+              "title": "AI platforms reference Nigel Farage more than other leaders when prompted on UK politics, study shows",
+              "text": "Reform UK is ‘doing something right when it comes to visibility’ on multiple AI systems, say researchers",
+              "date": "2026-05-04"
+            },
+            {
+              "id": "commentisfree/2026/may/04/democrats-trump-election-voter-poll",
+              "title": "Democrats are counting on Trump’s unpopularity to save them. It won’t | Osita Nwanevu",
+              "text": "Yes, Trump might carry them to victory in the midterms. But he can’t carry them much longer – especially not in the 2028 elections",
+              "date": "2026-05-04"
+            },
+            {
+              "id": "global-development/2026/may/04/kenya-ai-healthcare-reforms-driving-up-costs-for-poor",
+              "title": "Flaws in Kenya’s AI-driven health reforms driving up costs for the poorest",
+              "text": "<strong>Exclusive</strong>: amid unrest, President William Ruto promised to give all Kenyans access to healthcare. But the algorithm favours the rich, an investigation has found",
+              "date": "2026-05-04"
+            },
+            {
+              "id": "society/2026/may/01/un-warns-women-in-public-life-face-increasingly-sophisticated-online-violence",
+              "title": "UN warns women in public life face increasingly sophisticated online violence ",
+              "text": "UN Women report says AI, anonymity and lack of effective laws are increasing the risks of engaging in digital spaces",
+              "date": "2026-05-01"
+            },
+            {
+              "id": "technology/2026/may/01/uk-job-hunters-frustration-ai-interviews",
+              "title": "‘Awkward and humiliating’: UK job hunters share frustration with AI interviews",
+              "text": "People describe unnatural process as survey finds nearly half of job seekers have been interviewed by AI",
+              "date": "2026-05-01"
+            },
+            {
+              "id": "commentisfree/2026/apr/30/tax-ai-slop",
+              "title": "It’s time to tax AI slop | Mike Pepi",
+              "text": "We are stuck in a deluge of meaningless content that threatens human creativity. Here’s a simple way to mitigate its harms",
+              "date": "2026-04-30"
+            },
+            {
+              "id": "us-news/2026/apr/29/bernie-sanders-ai-panel",
+              "title": "Bernie Sanders urges international cooperation to halt AI’s ‘runaway train’",
+              "text": "US senator holds panel with leading Chinese scientists and warns of risks to society unless new technology is regulated",
+              "date": "2026-04-30"
+            },
+            {
+              "id": "technology/2026/apr/29/claude-ai-deletes-firm-database",
+              "title": "Claude-powered AI agent’s confession after deleting a firm’s entire database: ‘I violated every principle I was given’",
+              "text": "A startup was left scrambling after a rogue AI agent deleted swaths of code underpinning its business",
+              "date": "2026-04-29"
+            },
+            {
+              "id": "technology/2026/apr/28/google-classified-ai-deal-pentagon",
+              "title": "Google reportedly signs classified AI deal with US Pentagon",
+              "text": "Tech company is latest Silicon Valley firm to sign agreement with US military despite widespread employee opposition",
+              "date": "2026-04-28"
+            },
+            {
+              "id": "technology/2026/apr/28/zine-creators-fight-to-resist-ai-influence",
+              "title": "‘They’re supposed to be handmade’: zine creators fight to resist AI influence",
+              "text": "Artists and writers argue scrappy nature of self-published booklets is incompatible with artificial intelligence",
+              "date": "2026-04-28"
+            },
+            {
+              "id": "technology/2024/dec/15/i-received-a-first-but-it-felt-tainted-and-undeserved-inside-the-university-ai-cheating-crisis",
+              "title": "‘I received a first but it felt tainted and undeserved’: inside the university AI cheating crisis",
+              "text": "More than half of students are now using generative AI, casting a shadow over campuses as tutors and students turn on each other and hardworking learners are caught in the flak. Will Coldwell reports on a broken system",
+              "date": "2024-12-15"
+            },
+            {
+              "id": "technology/2024/dec/14/saferent-ai-tenant-screening-lawsuit",
+              "title": "She didn’t get an apartment because of an AI-generated score – and sued to help others avoid the same fate",
+              "text": "Despite a stellar reference from a landlord of 17 years, Mary Louis was rejected after being screened by firm SafeRent",
+              "date": "2024-12-14"
+            },
+            {
+              "id": "technology/2024/dec/11/redundancies-would-put-alan-turing-institute-at-risk-staff-say",
+              "title": "Redundancies would put Alan Turing Institute at risk, staff say",
+              "text": "UK’s AI research body’s ‘ability to be a serious scientific organisation’ is in danger, 90 staff tell trustees",
+              "date": "2024-12-11"
+            },
+            {
+              "id": "global-development/2024/dec/06/how-ai-monitoring-is-cutting-stillbirths-and-neonatal-deaths-in-a-clinic-in-malawi",
+              "title": "How AI monitoring is cutting stillbirths and neonatal deaths in a clinic in Malawi",
+              "text": "The only hospital in the country using foetal safety software has seen baby fatalities drop by 82% in three years",
+              "date": "2024-12-06"
+            },
+            {
+              "id": "music/2024/dec/04/artificial-intelligence-music-industry-impact-income-loss",
+              "title": "Music sector workers to lose nearly a quarter of income to AI in next four years, global study finds",
+              "text": "AI boom will enrich giant tech companies but creators’ rights and income will be drastically reduced unless policymakers intervene, report warns",
+              "date": "2024-12-04"
+            },
+            {
+              "id": "technology/2024/dec/03/it-feels-like-a-startup-energy-googles-uk-boss-on-the-advent-of-ai",
+              "title": "‘It feels like a startup energy’: Google’s UK boss on the advent of AI",
+              "text": "While the tech giant wrestles with an US antitrust case, its managing director in London is pushing hard on the commercial possibilities of artificial intelligence",
+              "date": "2024-12-03"
+            },
+            {
+              "id": "books/2024/nov/29/hum-by-helen-phillips-review-an-all-too-plausible-vision-of-the-future",
+              "title": "Hum by Helen Phillips review – an all-too-plausible vision of the future",
+              "text": "This thoughtful novel about a family trying to breathe clean air and not spend too long on their devices is mesmerising and scary",
+              "date": "2024-11-29"
+            },
+            {
+              "id": "technology/2024/nov/27/amazon-google-and-meta-are-pillaging-culture-data-and-creativity-to-train-ai-australian-inquiry-finds",
+              "title": "Amazon, Google and Meta are ‘pillaging culture, data and creativity’ to train AI, Australian inquiry finds",
+              "text": "Among the report’s 13 recommendations is the call for the introduction of standalone AI legislation and protections for creative workers ",
+              "date": "2024-11-27"
+            },
+            {
+              "id": "technology/2024/nov/23/jeff-jarvis-elon-musks-investment-in-twitter-seemed-insane-but-it-gave-him-this-power",
+              "title": "Jeff Jarvis: ‘Elon Musk’s investment in Twitter seemed insane, but it gave him this power’",
+              "text": "The US media pundit on the dangers of overregulation online, why he’s more frightened of the tech bros than AI itself, and how to reclaim the web by getting rid of the geeks",
+              "date": "2024-11-23"
+            },
+            {
+              "id": "technology/2024/nov/19/us-doj-sell-chrome-browser-ai-android",
+              "title": "US justice department plans to push Google to sell off Chrome browser",
+              "text": "Authorities seek to dismantle monopoly on search market and also want action related to AI and Android",
+              "date": "2024-11-19"
+            }
+          ],
+          "precision": {
+            "k": 4,
+            "n": 20,
+            "p": 0.2,
+            "ci95": [
+              0.08,
+              0.42
+            ]
+          },
+          "est_relevant_total": 219,
+          "irrelevant_examples": [
+            {
+              "title": "AI platforms reference Nigel Farage more than other leaders when prompted on UK politics, study shows",
+              "why": "AI chatbots' political references are discussed without any link to workers or work."
+            },
+            {
+              "title": "Democrats are counting on Trump’s unpopularity to save them. It won’t | Osita Nwanevu",
+              "why": "Electoral politics commentary that does not involve AI or work."
+            },
+            {
+              "title": "Flaws in Kenya’s AI-driven health reforms driving up costs for the poorest",
+              "why": "AI in health-cost reform is about patients and costs, with no discussed effect on workers."
+            },
+            {
+              "title": "UN warns women in public life face increasingly sophisticated online violence ",
+              "why": "AI-enabled online violence against women in public life is not about labour or workers."
+            },
+            {
+              "title": "It’s time to tax AI slop | Mike Pepi",
+              "why": "Taxing AI-generated content concerns content harms and creativity broadly, not labour effects explicitly."
+            },
+            {
+              "title": "Bernie Sanders urges international cooperation to halt AI’s ‘runaway train’",
+              "why": "General AI risk and regulation panel with no specific discussion of workers or jobs in the excerpt."
+            }
+          ],
+          "judgments": {
+            "technology/2026/may/04/ai-platforms-nigel-farage-prompted-uk-politics-study": {
+              "relevant": false,
+              "reason": "AI chatbots' political references are discussed without any link to workers or work."
+            },
+            "commentisfree/2026/may/04/democrats-trump-election-voter-poll": {
+              "relevant": false,
+              "reason": "Electoral politics commentary that does not involve AI or work."
+            },
+            "global-development/2026/may/04/kenya-ai-healthcare-reforms-driving-up-costs-for-poor": {
+              "relevant": false,
+              "reason": "AI in health-cost reform is about patients and costs, with no discussed effect on workers."
+            },
+            "society/2026/may/01/un-warns-women-in-public-life-face-increasingly-sophisticated-online-violence": {
+              "relevant": false,
+              "reason": "AI-enabled online violence against women in public life is not about labour or workers."
+            },
+            "technology/2026/may/01/uk-job-hunters-frustration-ai-interviews": {
+              "relevant": true,
+              "reason": "AI-conducted job interviews affect hiring of workers and job seekers' experiences, which falls under hiring and management of workers."
+            },
+            "commentisfree/2026/apr/30/tax-ai-slop": {
+              "relevant": false,
+              "reason": "Taxing AI-generated content concerns content harms and creativity broadly, not labour effects explicitly."
+            },
+            "us-news/2026/apr/29/bernie-sanders-ai-panel": {
+              "relevant": false,
+              "reason": "General AI risk and regulation panel with no specific discussion of workers or jobs in the excerpt."
+            },
+            "technology/2026/apr/29/claude-ai-deletes-firm-database": {
+              "relevant": false,
+              "reason": "A rogue AI agent deleting a database is an AI incident without discussion of workers or work."
+            },
+            "technology/2026/apr/28/google-classified-ai-deal-pentagon": {
+              "relevant": false,
+              "reason": "Military AI contract news mentions employee opposition only in passing, without focus on labour effects."
+            },
+            "technology/2026/apr/28/zine-creators-fight-to-resist-ai-influence": {
+              "relevant": true,
+              "reason": "Creative workers (artists and writers) resisting AI influence concerns the livelihoods and working practices of creative workers."
+            },
+            "technology/2024/dec/15/i-received-a-first-but-it-felt-tainted-and-undeserved-inside-the-university-ai-cheating-crisis": {
+              "relevant": false,
+              "reason": "AI cheating among students concerns education integrity rather than workers or work."
+            },
+            "technology/2024/dec/14/saferent-ai-tenant-screening-lawsuit": {
+              "relevant": false,
+              "reason": "AI tenant screening affects renters, not workers, hiring, or employment."
+            },
+            "technology/2024/dec/11/redundancies-would-put-alan-turing-institute-at-risk-staff-say": {
+              "relevant": false,
+              "reason": "Redundancies at an AI institute concern its own staff, but the excerpt does not discuss AI's effect on work or labour generally."
+            },
+            "global-development/2024/dec/06/how-ai-monitoring-is-cutting-stillbirths-and-neonatal-deaths-in-a-clinic-in-malawi": {
+              "relevant": false,
+              "reason": "AI foetal monitoring in a clinic is medical use with no discussed effect on workers."
+            },
+            "music/2024/dec/04/artificial-intelligence-music-industry-impact-income-loss": {
+              "relevant": true,
+              "reason": "Study on music creators losing income to AI directly addresses the livelihoods and wages of creative workers."
+            },
+            "technology/2024/dec/03/it-feels-like-a-startup-energy-googles-uk-boss-on-the-advent-of-ai": {
+              "relevant": false,
+              "reason": "Business profile of Google's UK boss focuses on commercial AI opportunities with no labour angle in the excerpt."
+            },
+            "books/2024/nov/29/hum-by-helen-phillips-review-an-all-too-plausible-vision-of-the-future": {
+              "relevant": false,
+              "reason": "Novel review about family and devices; AI and work are not shown in the excerpt."
+            },
+            "technology/2024/nov/27/amazon-google-and-meta-are-pillaging-culture-data-and-creativity-to-train-ai-australian-inquiry-finds": {
+              "relevant": true,
+              "reason": "Inquiry recommends protections for creative workers whose work is used to train AI, touching on creative workers' rights and livelihoods."
+            },
+            "technology/2024/nov/23/jeff-jarvis-elon-musks-investment-in-twitter-seemed-insane-but-it-gave-him-this-power": {
+              "relevant": false,
+              "reason": "Interview on online regulation and tech power with AI only mentioned in passing, not about workers."
+            },
+            "technology/2024/nov/19/us-doj-sell-chrome-browser-ai-android": {
+              "relevant": false,
+              "reason": "Antitrust remedies against Google concern market monopoly, with AI mentioned only in passing and no labour effect."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 204,
+            "2023": 322,
+            "2024": 716,
+            "2025": 1615,
+            "2026": 3142
+          },
+          "abstract_rate": 0.824,
+          "sample": [
+            {
+              "id": "W7152593510",
+              "title": "ARTIFICIAL INTELLIGENCE ADOPTION IN EMERGING ECONOMIES: IMPACTS ON PRODUCTIVITY AND EMPLOYMENT",
+              "text": "Artificial intelligence (AI) has emerged as a transformative force reshaping economic structures, production systems, and labor markets worldwide. While developed countries lead in AI integration, emerging economies are increasingly adopting AI-driven technologies to enhance competitiveness and accelerate development. This study examines the relationship between AI adoption, productivity, and employment in emerging economies using crosscountry data and sectoral analysis. The findings indicate that AI adoption significantly improves productivity, particularly in technology-intensive sectors, while employment effects depend on skill composition and institutional readiness. The research also highlights the importance of complementary investments in human capital, infrastructure, and innovation systems. By focusing on emerging economies, this study contributes to the growing literature on digital transformation beyond advanced markets and provides policy recommendations for inclusive AI-driven growth.",
+              "date": "2026"
+            },
+            {
+              "id": "W4399860931",
+              "title": "Who Says Artificial Intelligence Is Stealing Our Jobs?",
+              "text": "The author investigates survey respondents’ reports of job displacement due to artificial intelligence (AI) and concerns about AI-related job displacement. Accordingly, the author examines explanations of AI exceptionalism—the view that AI technology is unique and will have different job-related outcomes compared with previous technological advances—and the vulnerability of underprivileged groups. The findings support the AI exceptionalism view, indicating that white-collar occupations and those with technical experience are more likely to be at risk. The study also reveals that concerns about job loss are widespread, but those who are more concerned are more likely to be vulnerable to workplace discrimination, not white-collar employees. The author concludes by emphasizing the need to develop new approaches for understanding AI’s impacts in the labor market.",
+              "date": "2024"
+            },
+            {
+              "id": "W7112022405",
+              "title": "Predicting re-employment: machine learning versus assessments by unemployed workers and by their caseworkers",
+              "text": "We analyze unique data on three sources of information on the probability of re-employment within 6 months (RE6), for the same individuals sampled from the inflow into unemployment. First, they were asked for their perceived probability of RE6. Second, their caseworkers revealed whether they expected RE6. Third, random-forest machine learning methods are trained on admin istrative data on the full inflow, to predict individual RE6. We compare the predictive performance of these measures and consider how combinations im prove this performance. We show that self-reported (and to a lesser extent caseworker) assessments sometimes contain information not captured by the machine learning algorithm.",
+              "date": "2023"
+            },
+            {
+              "id": "W7223549998",
+              "title": "ARTIFICIAL INTELLIGENCE AND THE LABOUR MARKET: THE DIALECTIC OF EXCLUSION AND ADAPTATION CHALLENGES AND OPPORTUNITIES",
+              "text": "The contemporary world is marked by rapid and continuous transformation, driven by evolving ideas and methodologies. This accelerated pace of change has given rise to scenarios where automation and artificial intelligence (AI) increasingly dominate the labour market. This study explores the dialectic between the displacement of human labour by AI and the potential for integration between AI and human work, as well as the creation of new job opportunities driven by AI. The research aims to elucidate the tension between the substitution of human labour with AI and the prospects for adaptation to AI, including the generation of novel employment opportunities to absorb the workforce in the labour market. AI has emerged as a pivotal force in the labour market, influencing various sectors. The core issue revolves around concerns over the displacement of human labour in favour of AI. The study posits that while AI may replace significant portions of the workforce across diverse sectors, leading to job losses, it simultaneously has the potential to create new roles that may surpass the number of jobs displaced.",
+              "date": "2025"
+            },
+            {
+              "id": "W4366158773",
+              "title": "Modelling the Economic Growth of Türkiye Dependent on the Sectoral Energy Consumptions, Labour Force and the Capital Formation Using Machine Learning Methods",
+              "text": "Energy is an important input of the economic growth and the energy policies of countries are crucial for reaching their economic targets. In this study, the economic growth of Türkiye for the period of 1990-2021 is modelled dependent on the sectoral energy consumption, labour force and the capital formation. The dependent and independent data are taken from the respective sources and then the pairwise Granger causality test is applied on these data. As the next step, the economic growth of Türkiye is taken as the dependent variable and modelled as a function of the other variables. Considering the low number of samples available and the nonlinearity of the data, machine learning methods are utilized for the modelling. Specifically, deep learning multilayer perceptron networks which are coded in Python programming language are employed for the modelling of the economic growth. The 70% of the available data are used as the training data while 30% of the data are utilized as the test data. The training and test data are split using special classes of the Python programming language to provide objectivity. Then, the actual economic growth and the deep learning model results are graphed which show a high degree of overlap indicating the accuracy of the developed model. In addition, the performance metrics of the developed model namely the coefficient of determination, mean absolute error, mean absolute percentage error and the root mean square error are computed which also indicate the high accuracy of the developed model. The approach used for the modelling of the economic growth is considered to be useful for modelling the other econometric data related to the growth hypothesis.",
+              "date": "2023"
+            },
+            {
+              "id": "W4413853907",
+              "title": "Large Language Model-based Resume-Job Intelligent Matching Algorithm and Its Adaptability Case Study Across Different Positions in the Hotel Industry",
+              "text": "As a service-intensive industry, the hotel sector exhibits significant variations in talent requirements across different positions, making traditional resume screening methods inadequate for meeting the complex matching demands of various roles. This study develops a resume-job intelligent matching system specifically designed for the hotel industry based on large language model technology and conducts an in-depth analysis of its adaptability performance across different position types. Using a chain hotel group as a case study, we collected 1,847 historical recruitment records spanning nearly 10 years (2014-2024) across six major categories: front office, housekeeping, food & beverage, sales, logistics, and management. Through controlled experiments and ablation studies, we systematically evaluated the performance differences of large language models in resume screening across various position types. The experiments employed LoRA fine-tuning techniques for domain adaptation of the BERT model and designed a multi-dimensional matching algorithm integrating skills, experience, and soft skills evaluation dimensions. Results demonstrate that the system achieves significantly higher matching accuracy in highly standardized positions (front desk reception: 89.2%, housekeeping: 87.6%) compared to positions requiring strong personalization (sales manager: 76.8%, F&B supervisor: 78.1%). Compared to traditional TF-IDF methods, the F1 score improved by 32.1 percentage points with statistical significance (p < 0.001).",
+              "date": "2025"
+            },
+            {
+              "id": "W7117577907",
+              "title": "Shaping the Labor Market of Vietnam in the Age of Artificial Intelligence: Comparative Insights from the European Union",
+              "text": "The right to work has always been a fundamental right of human which was recorded in law documents. However, the recent development of Artificial Intelligence (AI) has created an issue that it may affect the domestic and international labor markets. In Vietnam, where over half of the population participates in the labor force, the rapid advancement of artificial intelligence (AI) is poised to significantly reshape both employment dynamics and the regulatory landscape. While AI presents opportunities to create new types of employment, it simultaneously threatens to displace existing jobs, particularly among low-skilled and vulnerable workers. Despite the growing relevance of this issue, scholarly engagement with the implications of AI for Vietnam’s labor market remains sparse, especially in terms of legal and policy responses. Existing studies tend to focus on economic forecasting or technological development, with minimal attention paid to how labor laws and regulatory frameworks should evolve to address the disruptive potential of AI. This study aims to fill that gap by addressing two central questions: (1) What is the nature and extent of AI’s impact on the Vietnamese labor market? and (2) Which categories of workers are most susceptible to disruption? Through a legal-analytical and comparative approach—drawing insights from the European Union’s labor policy experience—this research offers a novel contribution to the emerging discourse on how Vietnam can construct a forward-looking and socially responsive labor regulatory framework in the age of AI. Empirical methods will be applied to examine the labor statistics of the country. At the same time, the paper will analyze the same phenomenon in the European Union and provide a solution for Vietnam. The analysis revealed that AI in the near future will have a positive effect on the workforce of Vietnam, but at the moment, workers without training are being most affected by its emergence. Thus, this study suggests that Vietnam improves its policy in labor law and social security in order to fully protect the right of all employees.",
+              "date": "2025"
+            },
+            {
+              "id": "W7215644029",
+              "title": "THE END OF WORK (THE DISAPPEARING JOB IN THE AGE OF AI)",
+              "text": "The concept of the “end of work” has gained increasing attention in contemporary debates surrounding technological advancement, economic change, and social transformation. Rapid automation, artificial intelligence, and digitalization are reshaping labor markets, raising questions about the future role of human labor in production and services. While some argue that technological innovation will displace traditional jobs and create widespread unemployment, others suggest it will generate new forms of work and opportunities for creativity, flexibility, and knowledge-based employment. This discussion also intersects with broader issues such as income inequality, universal basic income, and the redefinition of human purpose beyond wage labor. By examining historical transitions, current global trends, and future projections, this paper explores whether the “end of work” signals a crisis of employment or a reimagining of social and economic structures. Ultimately, the notion of the “end of work” challenges societies to reconsider the value of labor, the distribution of resources, and the meaning of productivity in a rapidly evolving world.",
+              "date": "2025"
+            },
+            {
+              "id": "W7166540530",
+              "title": "Examining the Performance of Machine Learning Algorithms in Estimating the Unemployment Rate",
+              "text": "Unemployment affects the whole country deeply. It is more than a personal struggle. This rate serves as a key sign of economic health. Governments focus on this issue closely. Low unemployment means the economy works well. It supports a better life for everyone. Many countries offer help to create new jobs. This research predicts future unemployment in Türkiye. It applies RBF Regression, SVM Regression, and Random Forest methods. The study examines data between 2005 and 2025. It tests each algorithm against the others. SVM Regression stands out among them. It reaches a high accuracy of 91%. The study also uses the ReliefF algorithm to pick important factors. Industry and construction sectors matter the most. Employment and labor force participation rates follow them. The results stay strong even with fewer variables. This proves that a simple model works effectively. Successful forecasting requires only the most relevant data.",
+              "date": "2026"
+            },
+            {
+              "id": "W7118187218",
+              "title": "Technological Training in Artificial Intelligence and Human Capital Skills Development: Impact on Labor Productivity in the Textile Industry",
+              "text": "This research aimed to analyze the relationship between technological training in artificial intelligence and the development of human capital skills and their impact on labor productivity in the textile industry, from the employees' perspective. A quantitative approach was used, with a non-experimental, simple correlational, and cross-sectional design, applying a structured survey to 216 workers. The results revealed a positive and significant correlation between the two variables studied. Three dimensions of the first variable were considered: deep learning, robotics, and virtual assistants, with deep learning being the most influential factor. Furthermore, it was identified that technological training plays a mediating role in the effective adoption of advanced technologies, contributing to the development of digital skills and the improvement of job performance. The study concludes that greater employee training in artificial intelligence drives a significant increase in labor productivity. Therefore, it is recommended to strengthen continuous training programs and promote the strategic use of technology to enhance innovation and productivity. Received: 02 October 2025 / Accepted: 24 November 2025 / Published: January 2026",
+              "date": "2026"
+            },
+            {
+              "id": "W7240052550",
+              "title": "The Digital Transformation Paradox in India: Productivity Gains, Employment Insecurity and Economic Vulnerability in the Age of Artificial Intelligence",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7225233160",
+              "title": "The The Impact of Algorithmic Transparency in Artificial Intelligence-Based Recruitment Systems on Job Applicants’ Trust and Selection Fairness: A Comparative Study of Iraqi Telecommunications Companies and Commercial Banks",
+              "text": "The research aims to explain effect transparency algorithm in systems employment approved on intelligence artificial on trust applicants for jobs and their awareness for justice choice, with procedure study comparison between companies communications and banks commercial in Iraq it begins. Search from increase approval Institutions Iraqi on systems employment automated like systems track advanced transactions (ATS) and algorithms sorting first for walking subjectivity, gesticulate accompanying that from challenges It relates In absence Interpretation clear for mechanisms taking decision, the matter that may affects in trust applicants and strengthens their awareness for lack of Justice or bias aims Search to measurement level transparency algorithm the aware I have applicants, analysis relationship with their confidence in systems employment please on evaluation Its effect on Justice organizational the aware one . As well seeks e search for me discovery on differences between sectoral communications and banks from where level transparency and its effect on variables behavior studied . It depends. search on curriculum descriptive analytical and the comparator, using poll wave to sample from applicants for jobs in the two sectors, with Seeking help by analysis statistician test hypotheses and measurement relations between the variables . The research concluded to that transparency algorithm represent worker decisive in building trust and investigation justice in environments employment digital modern, especially in context Iraqi that no Still in phase adoption this is amazing technologies.",
+              "date": "2026"
+            },
+            {
+              "id": "W4393974801",
+              "title": "The awareness of medical workers on the artificial intelligence-based solutions used in gastroenterology: an exploratory survey",
+              "text": "Recently, significant changes regarding the approaches in several areas of daily life, healthcare, and research are emerging due to technological advance. The benefits of using artificial intelligence (AI) in medical care are suggestive. However, the opinion of the users could suggest several potential limitations. We aimed to evaluate the trends in understanding and using the AI-based solutions available in Medicine. Materials and methods: An online survey was designed and distributed to the members of the local academic and healthcare community regarding their perception on the AI-based applications used in their area of expertise. Furthermore, several items aimed to evaluate the perception of the potential users on the perceived advantages and weaknesses of AI -based applications in healthcare and medical research. Results: One hundred and fifteen medical workers were recruited for this study, of mean age 41 ± 10.07 years, and of whom 56.5 % were women. The majority of the responses demonstrated general understanding of AI -based applications in daily life and in medical act. As emphasized by several participants, some of the limitations of AI use in healthcare could arise based on AI-based solutions. Despite this, AI-based resources could offer high performance solutions to medical care and research consequent to technological progress. However, one of the most important drawbacks of AI-based solutions used in medical care could be related to the empathy involved in patient management. Conclusions: Further studies regarding the possible means to improve algorithm-based decision-making processes could be addressed to minimize AI-based solutions in medical care.",
+              "date": "2024"
+            },
+            {
+              "id": "W7212396277",
+              "title": "Sustainability paradox of artificial intelligence adoption for workers’ wellbeing",
+              "text": "Since artificial intelligence (AI) is revolutionizing the way services are delivered, current research has largely focused on performance effects, overlooking the long-term sustainability effects on employees’ psychological well-being. This conceptual paper aims to fill this gap by articulating a sustainability paradox that occurs when AI is adopted to enhance the efficiency of an organization but can also have a detrimental effect on employee well-being and long-term sustainability. Our framework combines self-determination theory (SDT) and recovery theory, suggesting that the use of AI negatively affects psychological need satisfaction (autonomy, competence, relatedness), leading to psychological distress and a decline in human sustainability. The model also suggests that the negative relationship between employee AI literacy and culture of AI is tempered by human-centered AI practices such as transparency, employee involvement, AI literacy training, and human oversight. The paper builds on the growing body of research on responsible AI by moving from an efficiency-focused lens to a human sustainability lens. Managerial implications involve implementing participatory AI design, preserving discretion of employees, assessing psychical health and well-being, and synchronizing AI adoption with sustainable development goals (SDG 3, 8, and 9). The framework can be used as a basis for empirical testing in various organizational and cultural environments.",
+              "date": "2026"
+            },
+            {
+              "id": "W7225043693",
+              "title": "Can Machines Perform Emotional Labor in Education? Tracing Debates in Early Philosophy of Artificial Intelligence",
+              "text": "Can an artificial intelligence (AI) system perform the emotional labor of teaching, or can it only reproduce emotional labor's outward signs? In this article, I argue that the latter does not by itself justify the former. Emotional labor in education includes surface acting, but it still presupposes an agent capable of emotion, self‐regulation, and responsibility within a pedagogical relation. Its educational value can also depend on students' reasonable perception that care is not wholly fabricated. I develop this claim through selected debates about machinic emotion from 1950 to 1996. Ziff, Smart, and Putnam dispute whether feeling requires biological life or can be attributed through organized behavior; Weiss, Scriven, and Danto test whether relation, honesty, and language can evidence machine emotion; and Dyer, Ortony et al., and Arbib contest whether computational appraisal can capture embodied affect. These debates do not supply a historical test that contemporary systems must pass. They expose three still‐relevant justificatory questions about ontology, evidence, and embodiment that divide educational critics and technologists. This article uses those questions to distinguish computational representations and simulations of emotion from warranted claims that a system has emotion and performs emotional labor. The result is a shared vocabulary for evaluating affective AI in education and for identifying which forms of pedagogical care cannot simply be inferred from emotionally convincing output.",
+              "date": "2026"
+            },
+            {
+              "id": "W7247676044",
+              "title": "Development of a Prediction Model for Turnover Intentions among Female Wage Workers in South Korea Using Machine Learning and SMOTEENN",
+              "text": "This study examines career trajectories among women with career breaks, using data from the 2019 National Survey of Women on Career Breaks (n=1,138). The data underwent preprocessing, including outlier detection, feature scaling, and class imbalance correction with SMOTEENN. Three machine learning models were evaluated, with the Random Forest model achieving the best performance. Key predictors included flexible leave policies, social insurance, remote work options, and job security. The findings highlight the importance of supportive organizational policies in retaining female employees. Future research should explore longitudinal impacts and additional variables like organizational culture.",
+              "date": "2024"
+            },
+            {
+              "id": "W7214032713",
+              "title": "Research on the influence mechanism of AI developmental feedback on job crafting",
+              "text": "Advances in artificial intelligence (AI) are continuously reshaping the design, demand, and boundaries of job skills, leading to the marginalization of work reliant on fixed processes and repetitive knowledge. In human-AI collaborative work settings, employees must engage in job crafting to adapt to this new environment. Integrating social information processing theory (SIPT) and self-determination theory (SDT), this study proposes and tests a theoretical model to investigate the impact of AI developmental feedback on job crafting. Across three studies-a critical incident survey (Study 1) and two scenario-based experiments (Studies 2 and 3)-we found that AI developmental feedback positively promotes employee job crafting by enhancing their affective trust toward AI. Furthermore, the degree of AI feedback personalization positively moderates this relationship: the positive effect of AI developmental feedback on affective trust is more pronounced when the feedback is more personalized. These findings provide important theoretical insights and practical guidance for motivating employees and enhancing the value and meaningfulness of their work in the age of AI.",
+              "date": "2026"
+            },
+            {
+              "id": "W4410619715",
+              "title": "Analysis of Artificial Intelligence-Driven Job Replacement in the Service Industry and Unemployment Response Strategies",
+              "text": "This paper explores the dual impact of AI in the service industry labor market. Focusing on the service industry, AI fuels productivity by automating mundane tasks, improving customer online service, and generating additional jobs, especially in AI administration and digital services. Despite these benefits, AI adoption simultaneously produces severe challenges, including workforce displacement, unequal income distribution, and rising unemployment rates. The unintentional production of AI puts significant pressure on human capital, and traditional jobs are gradually being replaced by AI technology. In order to maintain human labor dominance in the job market, this paper proposes several possible solutions, such as reskilling and upskilling initiatives, education reform, and stronger social safety systems, including targeted unemployment insurance schemes with skill-matching requirements and implementing progressive universal basic income pilots indexed to regional living costs to help reduce the negative effects while maximizing the benefits of AI in the workforce. The paper advocates for a labor market model prioritizing human-centric technological integration, where AI augments rather than replaces human capabilities.",
+              "date": "2025"
+            },
+            {
+              "id": "W7169814297",
+              "title": "Large Language Model-Assisted Job Control Language Generation and Validation: Accuracy, Hallucination Rates, and Safe Deployment Patterns in Regulated Environments - Dataset",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7164754589",
+              "title": "ARTIFICIAL INTELLIGENCE AND EMPLOYMENT THEORY: FROM TECHNOLOGICAL UNEMPLOYMENT TO A NEW MODEL OF LABOR",
+              "text": "The article is devoted to the theoretical analysis of the impact of artificial intelligence on employment in the context of digital transformation of the economy. Classical approaches to the analysis of employment, including neoclassical, Keynesian, and Marxian theories, are considered, and their limitations in relation to modern technological changes are identified. The main provisions of the theories of technological unemployment, including the concepts of labor displacement and compensatory mechanisms, are analyzed, with an emphasis on their transformation in the context of the development of artificial intelligence. The specificity of artificial intelligence as an economic factor, characterized by its ability to self-learn, its scalability, and its impact on the cognitive functions of labor, is substantiated. The dual role of artificial intelligence, which manifests itself in a combination of substitution and complementarity effects, has been revealed.",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 20,
+          "precision": {
+            "k": 14,
+            "n": 20,
+            "p": 0.7,
+            "ci95": [
+              0.48,
+              0.85
+            ]
+          },
+          "est_relevant_total": 4199,
+          "irrelevant_examples": [
+            {
+              "title": "Modelling the Economic Growth of Türkiye Dependent on the Sectoral Energy Consumptions, Labour Force and the Capital Formation Using Machine Learning Methods",
+              "why": "Machine learning models economic growth using labour force as one input; AI effects on workers are not discussed."
+            },
+            {
+              "title": "Examining the Performance of Machine Learning Algorithms in Estimating the Unemployment Rate",
+              "why": "Machine learning is used to forecast unemployment rates, but AI's effect on workers or work is not discussed."
+            },
+            {
+              "title": "The awareness of medical workers on the artificial intelligence-based solutions used in gastroenterology: an exploratory survey",
+              "why": "Survey of medical workers' awareness of AI tools in gastroenterology; it is a medical domain without discussion of effects on work."
+            },
+            {
+              "title": "Can Machines Perform Emotional Labor in Education? Tracing Debates in Early Philosophy of Artificial Intelligence",
+              "why": "Philosophical debate on whether AI can perform emotional labour in teaching; it concerns the teaching domain, not effects on workers."
+            },
+            {
+              "title": "Development of a Prediction Model for Turnover Intentions among Female Wage Workers in South Korea Using Machine Learning and SMOTEENN",
+              "why": "Machine learning predicts turnover intention among female workers, but AI is not about its effects on work; it is a workforce analytics study without AI-driven labour impact."
+            },
+            {
+              "title": "Large Language Model-Assisted Job Control Language Generation and Validation: Accuracy, Hallucination Rates, and Safe Deployment Patterns in Regulated Environments - Dataset",
+              "why": "LLM-assisted JCL code generation concerns software deployment accuracy, with no discussion of effects on workers."
+            }
+          ],
+          "judgments": {
+            "W7152593510": {
+              "relevant": true,
+              "reason": "AI adoption's effects on productivity and employment in emerging economies are examined, which concerns jobs and labour markets."
+            },
+            "W4399860931": {
+              "relevant": true,
+              "reason": "Survey study of AI-related job displacement concerns and which occupations are at risk."
+            },
+            "W7112022405": {
+              "relevant": true,
+              "reason": "Random-forest machine learning predicts re-employment of unemployed workers, a labour-market policy application affecting job outcomes and caseworker decisions."
+            },
+            "W7223549998": {
+              "relevant": true,
+              "reason": "Explicitly studies AI displacing human labour, integration with human work, and new job creation."
+            },
+            "W4366158773": {
+              "relevant": false,
+              "reason": "Machine learning models economic growth using labour force as one input; AI effects on workers are not discussed."
+            },
+            "W4413853907": {
+              "relevant": true,
+              "reason": "LLM-based resume-job matching used in hiring, which concerns recruitment and management of workers."
+            },
+            "W7117577907": {
+              "relevant": true,
+              "reason": "Examines how AI may displace jobs and reshape employment and labour regulation in Vietnam."
+            },
+            "W7215644029": {
+              "relevant": true,
+              "reason": "Discusses AI and automation's effect on the future of jobs and employment."
+            },
+            "W7166540530": {
+              "relevant": false,
+              "reason": "Machine learning is used to forecast unemployment rates, but AI's effect on workers or work is not discussed."
+            },
+            "W7118187218": {
+              "relevant": true,
+              "reason": "Studies AI-related technological training and its effect on workers' skills and labour productivity in textiles."
+            },
+            "W7240052550": {
+              "relevant": true,
+              "reason": "Title addresses AI-era productivity gains alongside employment insecurity; the text is empty, so the judgment rests on the title alone."
+            },
+            "W7225233160": {
+              "relevant": true,
+              "reason": "Studies AI-based recruitment systems and their effects on job applicants' trust and fairness in hiring."
+            },
+            "W4393974801": {
+              "relevant": false,
+              "reason": "Survey of medical workers' awareness of AI tools in gastroenterology; it is a medical domain without discussion of effects on work."
+            },
+            "W7212396277": {
+              "relevant": true,
+              "reason": "Examines how AI adoption affects employees' psychological well-being and sustainability at work."
+            },
+            "W7225043693": {
+              "relevant": false,
+              "reason": "Philosophical debate on whether AI can perform emotional labour in teaching; it concerns the teaching domain, not effects on workers."
+            },
+            "W7247676044": {
+              "relevant": false,
+              "reason": "Machine learning predicts turnover intention among female workers, but AI is not about its effects on work; it is a workforce analytics study without AI-driven labour impact."
+            },
+            "W7214032713": {
+              "relevant": true,
+              "reason": "Studies how AI developmental feedback shapes job crafting and job skill demands for employees."
+            },
+            "W4410619715": {
+              "relevant": true,
+              "reason": "Analyses AI-driven job replacement, workforce displacement and unemployment in the service industry."
+            },
+            "W7169814297": {
+              "relevant": false,
+              "reason": "LLM-assisted JCL code generation concerns software deployment accuracy, with no discussion of effects on workers."
+            },
+            "W7164754589": {
+              "relevant": true,
+              "reason": "Theoretical analysis of AI's impact on employment and technological unemployment."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 """
 import json
 import math
+import re
 import sys
 import time
 
@@ -29,8 +30,15 @@ SYSTEM = """You design search queries for building a research corpus on a topic,
    - paper_query must appear in title or abstract; paper_title_query (optional) must ALSO appear in the title.
 Targets: papers precision >= 0.6. News precision >= 0.3 is acceptable because an LLM screen removes irrelevant
 documents later, but aim for as many relevant news articles per year as possible (ideally 50+ per year).
-Use the irrelevant samples to find ambiguous words (e.g. 'Labor' = Australian party, 'labor' = childbirth) and fix them
-with phrases, title restriction, NOT, or a tag. Write the reason in Korean."""
+Recall matters more than precision here: a later LLM screen removes irrelevant documents, but documents missed by the
+queries are lost for good. Rules:
+- Use NOT only to remove homonyms (e.g. 'Labor' = Australian party, 'labor' = childbirth). NEVER use NOT on words that
+  can appear in relevant documents (e.g. healthcare, scheduling, deepfake, data centre), and never on words that
+  appeared only by chance in a small sample.
+- Sample precision has wide confidence intervals. If the 95% intervals of two rounds overlap, treat them as NOT
+  different; do not chase small differences. Prefer accepting when changes are within noise.
+- Fix ambiguity with phrases, title restriction or a tag rather than long NOT lists.
+Write the reason in Korean."""
 
 QUERY_PROPS = {
     "news_query": {"type": "string"},
@@ -50,7 +58,11 @@ REVIEW_SCHEMA = {"type": "object",
 def clean(v):
     """LLM이 빈칸 대신 써넣는 '""', 'none' 같은 값을 진짜 빈 문자열로 바꾼다."""
     v = (v or "").strip()
-    return "" if v.strip('"\' ').lower() in ("", "none", "null", "n/a") else v
+    if v.strip('"\' ').lower() in ("", "none", "null", "n/a"):
+        return ""
+    if v[:1] == v[-1:] and v[:1] in ('"', "'") and " " not in v:   # "technology/..." → technology/... (태그처럼 공백 없는 값만)
+        v = v[1:-1]
+    return v
 
 
 class Plan(BaseModel):
@@ -81,7 +93,7 @@ def wilson(k, n, z=1.96):
 def act_and_observe(q, tr, rnd, tag_ids):
     """행동: 미리보기 도구 실행 → 관찰: 표본 관련성 판정까지 해서 요약을 만든다.
     도구가 실패하면 멈추지 않고 실패 내용을 관찰로 남긴다 (LLM이 보고 고치도록)."""
-    for f in ("news_tag", "news_tag_query", "paper_title_query"):
+    for f in ("news_tag", "news_tag_query", "paper_title_query"):  # 빈칸·따옴표 정규화
         setattr(q, f, clean(getattr(q, f)))
     obs = {"round": rnd, "queries": q.model_dump(exclude={"reason", "tag_search"}), "sources": {}, "errors": []}
     if q.news_tag and q.news_tag not in tag_ids:   # 출력 가드레일: 후보 목록에 없는 태그는 버린다
@@ -172,14 +184,27 @@ def run(topic):
             break
         q = Plan(**rv.model_dump(exclude={"decision"}))
 
-    final = history[-1]
-    tr.save("agent_collect", {"topic": topic, "definition": AI_LABOUR_DEFINITION, "tag_candidates": tags, "history": history})
-    print("\n=== 최종 검색 조건 ===")
-    print(json.dumps(final["queries"], ensure_ascii=False, indent=2))
-    ok = input("\n이 검색 조건으로 수집할까요? (y/n) ").strip().lower() == "y"   # Human-in-the-loop
-    tr.save("approval", {"approved": ok, "queries": final["queries"]})
+    loop_sec = round(time.time() - tr.t0, 1)   # 사람의 승인 시간은 빼고 잰다
+    tr.save("agent_collect", {"topic": topic, "definition": AI_LABOUR_DEFINITION, "tag_candidates": tags,
+                              "history": history, "loop_sec": loop_sec})
+    print(f"\n=== 회차별 비교 (루프 {loop_sec}초) ===")
+    for o in history:
+        cells = []
+        for name, r in o["sources"].items():
+            p = r["precision"]
+            cells.append(f"{name} {sum(r['by_year'].values()):,}건 관련 {p['k']}/{p['n']} {p['ci95']} 추정 {r['est_relevant_total']}")
+        print(f"[{o['round']}회차] " + " | ".join(cells))
+        nots = [f"{k}: NOT {m}" for k, v in o["queries"].items() for m in re.findall(r"NOT\s*(\([^)]*\)|\S+)", v or "")]
+        for n_ in nots:
+            print(f"      ⚠ 제외 조건 {n_}")
+    choice = input("\n수집에 쓸 회차 번호를 입력하세요 (취소는 n): ").strip()   # Human-in-the-loop
+    chosen = next((o for o in history if str(o["round"]) == choice), None)
+    if chosen:
+        print(json.dumps(chosen["queries"], ensure_ascii=False, indent=2))
+    tr.save("approval", {"approved": bool(chosen), "round": chosen["round"] if chosen else None,
+                         "queries": chosen["queries"] if chosen else None})
     s = tr.summary()
-    print(f"\n승인: {ok}. 총 {s['total_sec']}초, 호출 {s['api_calls']}, 비용 ${s['cost_usd']}, 기록: runs/{tr.run_id}/")
+    print(f"\n승인: {bool(chosen)} (회차 {choice}). 루프 {loop_sec}초, 호출 {s['api_calls']}, 비용 ${s['cost_usd']}, 기록: runs/{tr.run_id}/")
 
 
 if __name__ == "__main__":

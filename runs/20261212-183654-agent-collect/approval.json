@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "queries": {
+    "news_query": "(\"artificial intelligence\" OR \"generative AI\" OR chatbot OR \"large language model\" OR \"AI agents\" OR \"machine learning\") AND (jobs OR employment OR workers OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR \"labor market\" OR unions OR \"algorithmic management\" OR \"white-collar\" OR \"replace workers\" OR \"gig workers\" OR redundancies) AND NOT (stationery OR museum OR \"cash rate\" OR \"wealth explosion\" OR datacentre OR \"data center\" OR deepfake OR parenthood OR extinction)",
+    "news_tag": "technology/artificialintelligenceai",
+    "news_tag_query": "(workers OR jobs OR employment OR unemployment OR wages OR layoffs OR \"job losses\" OR \"labour market\" OR unions OR \"algorithmic management\" OR \"replace workers\" OR \"gig workers\" OR redundancies OR \"white-collar\") AND NOT (datacentre OR \"data center\" OR deepfake OR extinction)",
+    "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (employment OR jobs OR workers OR labour OR labor OR wages OR \"job displacement\" OR \"task automation\" OR unemployment OR \"skill demand\" OR workforce OR \"working conditions\")",
+    "paper_title_query": "(AI OR \"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\") AND (labor OR labour OR employment OR jobs OR workers OR wages OR workforce OR occupations OR unemployment) AND NOT (scheduling OR routing OR healthcare OR \"self-efficacy\" OR \"job-shop\")"
+  }
+}

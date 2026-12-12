@@ -27,7 +27,7 @@ def redact(text):
 class Tracer:
     def __init__(self, label):
         self.run_id = datetime.now().strftime("%Y%m%d-%H%M%S") + "-" + label
-        self.dir = ROOT / "runs" / self.run_id
+        self.dir = Path(os.getenv("TRACE_DIR") or ROOT / "runs") / self.run_id  # 시험 때는 TRACE_DIR로 runs/ 밖에
         self.dir.mkdir(parents=True, exist_ok=True)
         self.path = self.dir / "trace.jsonl"
         self.calls = {}      # 도구별 API 호출 수

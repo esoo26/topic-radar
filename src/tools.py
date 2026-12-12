@@ -179,7 +179,7 @@ def guardian_tags(keyword, n=8):
     return [{"id": t["id"], "name": t["webTitle"]} for t in r.json()["response"]["results"]], 1
 
 
-def guardian_counts_and_sample(query=None, tag=None, years=YEARS, n_pages=2, page_size=10, seed=0):
+def guardian_counts_and_sample(query=None, tag=None, years=YEARS, n_pages=3, page_size=10, seed=0):
     """연도별 기사 수(연도당 1회) + 전체 기간 무작위 쪽 n_pages개에서 표본(제목+요약문). 묶음 기사는 표본에서 제외."""
     from filters import is_roundup
     rng = random.Random(seed)
@@ -213,7 +213,7 @@ def _abstract(inv):
     return " ".join(pos[i] for i in sorted(pos))
 
 
-def openalex_counts_and_sample(query, title_query=None, years=YEARS, n=20, seed=0):
+def openalex_counts_and_sample(query, title_query=None, years=YEARS, n=30, seed=0):
     """연도별 논문 수(1회) + 초록 보유 수(1회) + 전체 기간 무작위 표본 n건(1회, 초록 포함). 영어가 아닌 초록은 표본에서 표시."""
     from filters import is_english
     flt = openalex_filter(query, title_query, years)
