@@ -1,0 +1,12 @@
+{
+  "approved": true,
+  "news_round": "1",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR \"job losses\" OR wages OR skills OR union OR unions OR workforce OR \"algorithmic management\" OR \"gig workers\")",
+    "news_tag": "technology/artificialintelligenceai",
+    "news_tag_query": "(jobs OR workers OR employment OR unemployment OR layoffs OR wages OR skills OR union OR unions OR workforce OR \"job losses\" OR \"algorithmic management\" OR \"gig workers\" OR redundancies OR hiring)",
+    "paper_query": "(\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (labour OR labor OR employment OR jobs OR workers OR workforce OR occupations OR wages OR unemployment OR \"job displacement\" OR \"task automation\")",
+    "paper_title_query": "(labour OR labor OR employment OR jobs OR workers OR workforce OR occupations OR wages OR unemployment OR \"work\" OR skills OR \"job\")"
+  }
+}
