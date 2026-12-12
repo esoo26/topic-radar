@@ -1,6 +1,6 @@
 """토픽 이름 (이슈 #9): LLM이 토픽마다 이름을 짓고, 코드가 근거를 검사한다.
 
-맥에서 실행:  python src/topics_name.py runs/<토픽 실행ID> "AI와 노동"
+맥에서 실행:  python src/topics_name.py latest "AI와 노동"   (latest = 가장 최근 토픽 실행, 또는 runs/<실행ID>)
 - 사람이 미리 정한 이름은 없다. 사용자가 넣은 주제가 무엇이든 실행 중에 이름을 짓는다.
 - LLM에 주는 것: 사용자 주제, 토픽마다 키워드 10개, 대표 문서 6건(출처 구성 비례)의 제목·앞부분,
   무작위 표본 제목 12건(시드 고정). 대표 문서만 보면 토픽의 한 귀퉁이에 맞춘 좁은 이름이 나온다 (D-B09).
@@ -18,7 +18,7 @@ import pandas as pd
 from pydantic import BaseModel
 
 from llm import ask_json
-from topics import load_corpus
+from topics import load_corpus, resolve_run
 from tracing import ROOT, Tracer
 
 SNIPPET_WORDS = 60
@@ -142,7 +142,7 @@ def name_topics(subject, topic_list, doc_topics, df, tracer=None):
 
 
 def main(run_dir, subject):
-    run_dir = (ROOT / run_dir).resolve() if not Path(run_dir).is_absolute() else Path(run_dir)
+    run_dir = resolve_run(run_dir)
     params = json.loads((run_dir / "params.json").read_text())
     topic_list = json.loads((run_dir / "topics.json").read_text())
     df = load_corpus(params["corpus"])

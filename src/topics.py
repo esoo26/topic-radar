@@ -46,6 +46,20 @@ def load_corpus(path):
     return df
 
 
+def resolve_run(arg):
+    """토픽 실행 폴더를 찾는다. 'latest'면 가장 최근의 runs/*-topics 폴더."""
+    if arg == "latest":
+        runs = sorted(p for p in (ROOT / "runs").glob("*-topics") if (p / "topics.json").exists())
+        if not runs:
+            sys.exit("runs/ 안에 토픽 실행이 없어요. 먼저 fit을 실행하세요.")
+        return runs[-1]
+    p = Path(arg)
+    p = p if p.is_absolute() else (ROOT / p).resolve()
+    if not (p / "topics.json").exists():
+        sys.exit(f"{p} 에 topics.json이 없어요. 실행 ID를 확인하거나 latest를 쓰세요.")
+    return p
+
+
 def embed_paths(corpus_path):
     d = Path(corpus_path).resolve().parent  # 상대 경로로 받아도 저장소 기준 경로를 만들 수 있게
     name = EMBED_MODEL.split("/")[-1]

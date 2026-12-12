@@ -1,6 +1,6 @@
 """기간 비교 (이슈 #10): 토픽 비중을 출처별·기간별로 계산한다. 숫자는 모두 코드가 계산한다 (D-005).
 
-맥에서 실행:  python src/topics_shares.py runs/<토픽 실행ID>
+맥에서 실행:  python src/topics_shares.py latest   (latest = 가장 최근 토픽 실행, 또는 runs/<실행ID>)
 입력: 같은 폴더의 doc_topics.csv. 결과를 같은 폴더에 쓴다.
 
 - shares.csv      출처 × 연도 × 토픽 비중 (데이터 약속 4절 + ci_low, ci_high, small)
@@ -22,6 +22,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from topics import resolve_run
 from tracing import ROOT, Tracer
 
 Z95 = 1.959964
@@ -131,7 +132,7 @@ def compute(dt):
 
 
 def main(run_dir):
-    run_dir = (ROOT / run_dir).resolve() if not Path(run_dir).is_absolute() else Path(run_dir)
+    run_dir = resolve_run(run_dir)
     tr = Tracer("topics-shares")
     tr.dir.rmdir()
     tr.dir, tr.path, tr.run_id = run_dir, run_dir / "trace.jsonl", run_dir.name
