@@ -1,0 +1,40 @@
+{
+  "approval_run": "20261212-185647-agent-collect",
+  "queries": {
+    "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR \"job losses\" OR wages OR skills OR union OR unions OR workforce OR \"algorithmic management\" OR \"gig workers\")",
+    "news_tag": "technology/artificialintelligenceai",
+    "news_tag_query": "(jobs OR workers OR employment OR unemployment OR layoffs OR wages OR skills OR union OR unions OR workforce OR \"job losses\" OR \"algorithmic management\" OR \"gig workers\" OR redundancies OR hiring)",
+    "paper_query": "(\"artificial intelligence\" OR \"machine learning\" OR \"generative AI\" OR \"large language model\" OR \"algorithmic management\" OR chatbot OR \"AI agents\") AND (labour OR labor OR employment OR jobs OR workers OR workforce OR occupations OR wages OR unemployment OR \"job displacement\" OR \"task automation\")",
+    "paper_title_query": "(labour OR labor OR employment OR jobs OR workers OR workforce OR occupations OR wages OR unemployment OR \"work\" OR skills OR \"job\")"
+  },
+  "news": {
+    "raw": 6319,
+    "roundup": 131,
+    "dedup": 4593,
+    "by_year": {
+      "2022": 202,
+      "2023": 713,
+      "2024": 719,
+      "2025": 1174,
+      "2026": 1785
+    },
+    "matched_by": {
+      "news_full": 2936,
+      "news_tag": 62,
+      "both": 1595
+    }
+  },
+  "papers": {
+    "sampled": 1500,
+    "non_english": 8,
+    "kept": 1492,
+    "seed": 42,
+    "by_year": {
+      "2022": 64,
+      "2023": 107,
+      "2024": 189,
+      "2025": 372,
+      "2026": 760
+    }
+  }
+}
