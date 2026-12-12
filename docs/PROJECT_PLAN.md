@@ -2,7 +2,7 @@
 
 여러 작업 채팅이 함께 보는 기준 문서다. **PM 채팅만 이 문서를 고친다.** 작업 채팅은 시작할 때 이 문서를 읽고, 바꿀 것이 생기면 PM 채팅에 요청한다.
 - 정본: 저장소 `~/topic-radar/docs/PROJECT_PLAN.md` (Git 기록). 프로젝트 문서 「기말 프로젝트 토픽 레이더 PM 기준」은 같은 내용의 사본이다.
-- 최종 갱신: 2026-12-12 20:10 (PM 채팅) — 화면 기술 Flask로 변경(D-027), 디자인 후보(D-028), 13주차 자료 활용
+- 최종 갱신: 2026-12-12 20:15 (PM 채팅) — 기간 단위 1년 확정(D-B05) 반영
 
 ## 1. 무엇을 만드나
 
@@ -57,7 +57,7 @@ title, text(분석용 텍스트), relevant(bool), reason(str), url 또는 doi
 **(3) 토픽 결과** — B가 만들고 C·D가 씀: `runs/<토픽ID>/` 안에
 ```
 topics.json      [{topic, name, keywords[], size, representative_doc_ids[], name_verified(bool)}]
-doc_topics.csv   doc_id, document_class, year, period, topic, prob
+doc_topics.csv   doc_id, document_class, year, period, topic, prob     ← period = 연도(2022~2026), D-B05
 shares.csv       document_class, period, topic, n, total, share, se      ← 비중은 출처별·기간별, 코드 계산
 coords.csv       topic, x, y                                             ← 하위 주제 지도용 2차원 좌표
 insights.json    [{text, numbers[], verified(bool)}]                     ← 숫자 대조 결과 포함
@@ -102,6 +102,7 @@ insights.json    [{text, numbers[], verified(bool)}]                     ← 숫
 - 주제 정의 단계: 경계 질문 먼저, 애매한 문서 표집, 1회 수정 후 고정, 남은 오차 측정 (D-025).
 - 정답 라벨: 뉴스 50 + 논문 50, 수작업 기준 판정으로 층화해 반반 추출, 가중치로 추정 (D-026).
 - MIT-WAL 데이터셋은 검증 기준·개발용 데이터로 사용, 수집원은 아님 (D-012).
+- 기간 단위: 1년, period = 연도(2022~2026) (D-B05, 사용자 결정).
 - 화면: Flask + HTML·JS·CSS, 13주차 ad-decision 뼈대와 의사결정지원 화면 기준 재사용 (D-027). 디자인은 Stripe·Mixpanel·WIRED 중 사용자 선택, 시각 언어만 사용 (D-028).
 
 ## 8. 열린 문제 (PM이 추적)
@@ -111,7 +112,6 @@ insights.json    [{text, numbers[], verified(bool)}]                     ← 숫
 - **임의 주제 확장 (D-023, #20)**: 판정 기준이 코드에 AI·노동으로 고정돼 있어 다른 주제를 넣으면 잘못 판정한다. 기준 초안 → 표본 보정 → 승인 단계를 만든다. 한 번에 끝나도록 경계 질문을 먼저 묻고 애매한 문서를 골라 보여 준다(D-025). 승인 UI는 C(#18)와 연결. 리허설에서 두 번째 주제(기후변화)로 검증. 평가: 자동 기준 vs 수작업 기준을 정답 라벨로 비교(#21, D-026).
 
 - 실시간 시연 시간: 루프 약 2분 + 수집 1~3분 + 판정(7천 건이면 병렬로도 수 분) + 토픽모델. **실시간 모드의 문서 상한**을 #18에서 정한다.
-- 기간 단위: 반기 vs 1년 (2022년 뉴스가 적음). B가 데이터 보고 제안 → 사용자 결정.
 - 논문은 초록 있는 것만 → 초록 미제공 출판사 편향 (보고서 한계에 기록).
 - 보고서 형식과 분량: 교수님 지침 미공개. 확인되면 D에 전달.
 
