@@ -31,7 +31,7 @@ def load_corpus(path):
 
 
 def embed_paths(corpus_path):
-    d = Path(corpus_path).parent
+    d = Path(corpus_path).resolve().parent  # 상대 경로로 받아도 저장소 기준 경로를 만들 수 있게
     name = EMBED_MODEL.split("/")[-1]
     return d / f"embeddings-{name}.npy", d / f"embeddings-{name}-ids.json"
 
