@@ -1,0 +1,473 @@
+{
+  "subject": "AI와 노동",
+  "topics": {
+    "0": {
+      "name": "AI 고용 영향과 노동시장 변화",
+      "verified": true,
+      "problems": [],
+      "description": "AI와 자동화가 고용 구조, 일자리 대체와 창출, 생산성에 미치는 거시적 영향을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7215500078",
+        "W7134951171",
+        "W7220234639"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7204435464",
+        "W7154511785",
+        "W7213601921",
+        "W7171518046",
+        "W4403432925",
+        "W7171442910",
+        "W7169799718",
+        "W7204497557",
+        "W7162303386",
+        "W7238598554",
+        "W7240923231",
+        "W4392513936"
+      ]
+    },
+    "1": {
+      "name": "AI 불안과 직무 불안정성",
+      "verified": true,
+      "problems": [],
+      "description": "AI 도입이 직원의 고용 불안, AI 불안, 직무 성과와 웰빙에 미치는 심리적 영향을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7165375904",
+        "W7165691312",
+        "W7249595772"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7240925593",
+        "W7213409292",
+        "W4401215132",
+        "W7128302952",
+        "W4407366260",
+        "W4417177528",
+        "W7168690772",
+        "W7146967599",
+        "W4405954519",
+        "W7134981567",
+        "W7171821571",
+        "W7223290652"
+      ]
+    },
+    "2": {
+      "name": "AI 일자리 위협과 청년 취업",
+      "verified": true,
+      "problems": [],
+      "description": "영국을 중심으로 AI가 저숙련 일자리와 신입·청년 졸업생의 취업 기회를 위협한다는 보도와 보고서들.",
+      "evidence_doc_ids": [
+        "3e6e3b56ba723e185cf386956a3c207758b15fe935f1634182be2310f1fc25f3",
+        "b3f0a489c8e7c21c3a2de7235f946fc8bb8b6f8578af3219dd1af5684cfc28f2",
+        "4ff2ab5bbb018535b3535b72dcdb6cc448503079e9c97eb1d7cd77fbc2a05cc3"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "0236caf596b09cf050300466d7a2ff313ca7d5f4721f652d8128e4daf09f868d",
+        "0d85dd06bec7b7ffb2a90eb3b6d4b75fe3615a0ea0977cbbec805804789d1637",
+        "9c37de0b008ecef026acaadb1b87a62d66286a1266ebc1a23b3762d4c3a84749",
+        "203f476037bf9399a748c69583d24d07bdbc8e8ff891dda41270e661c5b3e65c",
+        "4d0087f27eedbc886730570af69016b27ce5318a3f42f88bb24f8410838031d2",
+        "a128d575f30f61e3cd88e301f9854fb109ce0a27af2cc08ca05dd3ac65ef1ada",
+        "f3f70aa8ecc16d4baf9c56cda81246dd08c8abe26dc3e13de812884945e5bb9e",
+        "d81d2421525d5586a02166510c680ff491aca2a6ae4e7e5fc101dd16ea1373c7",
+        "918fdcada0e039f4be08c0796b24be47b55eeed279cd4cdb56adddfb4dbd352c",
+        "b3f0a489c8e7c21c3a2de7235f946fc8bb8b6f8578af3219dd1af5684cfc28f2",
+        "7dd8c2087e64f20d6a09b505bfffa5ceb25fa38e8227d8c2b03e1492ecc61539",
+        "W7143389909"
+      ]
+    },
+    "3": {
+      "name": "AI 노동법과 알고리즘 규제",
+      "verified": true,
+      "problems": [],
+      "description": "AI 기반 고용 결정과 알고리즘 관리에 대해 노동법, 개인정보보호법, 차별금지법 등 법적 보호 장치를 논의한 문서들.",
+      "evidence_doc_ids": [
+        "W7213270943",
+        "W4362583688",
+        "W4392912607"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4391767168",
+        "W7163632487",
+        "W7148478065",
+        "136914accd03297ecf6a560d40ba75e18b1d02723ba9f8dd18ce875f0d701332",
+        "W4409637323",
+        "W7128531355",
+        "W7125731359",
+        "W4410378849",
+        "W4416765317",
+        "W4361187339",
+        "W7172502814",
+        "W4393323422"
+      ]
+    },
+    "4": {
+      "name": "AI 인사관리와 인력계획",
+      "verified": true,
+      "problems": [],
+      "description": "AI를 활용한 인사(HR) 업무 자동화, 인재 채용·평가, 인력 계획과 분석을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7215908947",
+        "W7128910145",
+        "W4406103423"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "07e7e87de58226fac8eb0803a9389b23666ec8558ee2e628567d3e539a33e759",
+        "W4396556854",
+        "W7170487896",
+        "W7250212889",
+        "W7140042293",
+        "W4409374473",
+        "W7216629939",
+        "W7212045727",
+        "W4410403215",
+        "W7155194618",
+        "W4312634395",
+        "26198e1f3b823d9d86662e01ff4c2fb7489b0ed0d23f8dbb33cf518c1ee13c3b"
+      ]
+    },
+    "5": {
+      "name": "할리우드 파업과 AI 보호 협상",
+      "verified": true,
+      "problems": [],
+      "description": "작가·배우 노조의 파업과 영화·방송 산업에서 AI 사용을 둘러싼 노사 협상과 논쟁을 다룬 보도들.",
+      "evidence_doc_ids": [
+        "b80840dace8d56e295f2867cbaded2f19294a80e68d07949e26789909a0e09a7",
+        "412379ff69cc6d6b1dfc1d57b416088331c2dd7597085a1f6963e9a13d8e5783",
+        "fcd282c67093033e905d7050ed6e598fe5a4eb29bb3e0f6f435b796fdc421f3f"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "22408fa57874701687efb93d698dd7ef69ddda4c17aceecefd12fd56cabb6591",
+        "db4d823aa7e5fe7034a1deb106d15a2e75c87b7a6af71714629c2b06fcc2c7a8",
+        "fec53ecf1c02a8da13867db58cf7b31d9f501246329cfb679aef243cbfe71195",
+        "20ac7d2a3461e4a985a960b4766d216dce178d43492882ca4494d7b8c5ccdff6",
+        "4ac0a8e267b763fafa1ecc7d5ab2190612841282374d8eddf32c1e7b9bc96273",
+        "W4401557795",
+        "ad9122548325b1abee6d24359a0f18c08fe865e9980fa19dce943f442d36a124",
+        "d496dd0117cdf142e56966832f7d4d538f61206d7f1b60413f4fa9be3dea36d5",
+        "4135c012cc82e4c720b6f62f0b4584ad19bb327f4da2dbc61a6388395bfa7b79",
+        "4b5a0e44d5cc70342a9b8b035f31ac927aa29e1f4c0caeb58007fc61a6599c93",
+        "edfba514e7fef0568b83604eebd7d5ddec03826799f76daa04fc91eaade7349c",
+        "35bcc50442d4c92094ad6d0ccdbc8c2779352aac20a575b92872231e424bfd59"
+      ]
+    },
+    "6": {
+      "name": "AI 교육 현장과 교사·지식노동자",
+      "verified": true,
+      "problems": [],
+      "description": "교사, 교육기관, 고등교육과 지식노동자의 역할 변화 및 생성형 AI 역량 교육을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "c672e44e3b74ced914a03552605ba3b8f75a7ce7f13b97a312b0799d63123f25",
+        "W4390643167",
+        "W7224112727"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7221380582",
+        "W7234706461",
+        "W7225852244",
+        "W7212746678",
+        "W7167019979",
+        "55ccdcdc02b62e24b4f574491f6d865b1c4b73a306eb244bbd97741b7737904a",
+        "W7128568638",
+        "W7239762742",
+        "df84ce6fcca5850d3ad4d5abe5de3847b179d7aee8a4e393229639d0d9d93764",
+        "W7242584291",
+        "W7224112727",
+        "3f33b91b2e6b60c175ae7ce1730e59f541037f50e2d91379030183fc80bba540"
+      ]
+    },
+    "7": {
+      "name": "AI 시대의 노동가치와 기본소득",
+      "verified": true,
+      "problems": [],
+      "description": "AI로 노동이 줄어드는 사회에서 일의 의미, 분배, 기본소득·일자리 보장 등 사회경제적 대안을 논한 문서들.",
+      "evidence_doc_ids": [
+        "54e57a7acfa8122404ff8ff25a996172465714ba65ffb4ecd72c00199deb8664",
+        "58ee2272a0384ec5e8d85961a9ca2b0b5063c5aff83db9365a16464b0f6d6604",
+        "W4412411421"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "0db3741b92f58d5c0c1208ec2dd1bae8a8a2315c61584c098df9bd27244670d3",
+        "W7165045359",
+        "5698e809e332002405fc076ee586e4a75d31cff7fb9af3579d71e221e271a714",
+        "W7131269932",
+        "b163a8b31c4dbc75028a28692624bcc91298f3aca1afdc0cc9dd0937eb41d850",
+        "W4394771224",
+        "694407567c8467b1115095225eaf4023cc775bb7055eed4d8c22072134ed2081",
+        "4ff866d165093bc6dd685daf8e4989311eafe45d406e8724e699f08706c45973",
+        "e85d6aab6432607100287215e50b5acad90ff6f10cf5ea755647e6e43190f15d",
+        "768d7d15860652379863c60ab00a95c9ef1dc776434bd699197fd24629ce6635",
+        "fd65bb77a16adcf3e340ec00ed42d36ec71da8915f00c5e13a8457bfcc68b735",
+        "bd6a574963554fc3748d739ba2d1e8ca6201d4960d9aa7588d0787c37e0aefb0"
+      ]
+    },
+    "8": {
+      "name": "AI 도입에 따른 기업 감원",
+      "verified": true,
+      "problems": [],
+      "description": "은행, 기술기업 등이 AI 도입과 비용 절감을 명분으로 인력을 감축하는 사례를 보도한 기사들.",
+      "evidence_doc_ids": [
+        "1db13b1120ad891aa484573ec8f7d3c314df39caca55390610d388bae0e89405",
+        "907f507df39b514d3790693bdf8f1741c66d6a374afed2f0a1acd45044ab0b45",
+        "0de7c34ff297169e406ef0ff7dc2f609d6c1026849e93b7261f7f7ec9dc58b26"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "e6e3601429f26f096fb3b50e38d9e357b997262a47ff1f0cb4cb15d34934cea4",
+        "d633f53f3b2344e9414d21471d6b0d39910c582f74381ea0493140857ed5da88",
+        "ec21d341894565c52d8b2e33e46c692ee6331a75fb6d1e0bae4ad30bcb5fc3bd",
+        "205e57d24e23ea852e19005122c7c341a4a8a36f6e58002fc5db06f4dc79cf74",
+        "a5482ea92635d0c48e8639db1832022495f7b256a61c1254f52c96ad45706330",
+        "f805951fdf8d14c66cb7570c7a8b389ff1b0021def0c8480f33f25807d18270b",
+        "cd489198eb2f860367d0762fa8053e1ccd46b12a951c8b8e36e1d3577e47e7fb",
+        "3f3bbf3837a9494b6d01a993f3e79761cde5df09250eced6e6060887bf24ac10",
+        "6c8040fd4500b8887b33f66e73beee99440ebeb65e238a9ec19e0852170c5458",
+        "90f9b7ea60b12622287a3b14021cfcfea582bca663b71cd673aa6cfd6bbdd6e6",
+        "881f4e4dcd3005c2416fc11f5a96eac1f50ccc56cc0827572e8471cbc24bfee8",
+        "c844b69cf8fab08879248ace1d5e35f4fb7eef23a4821615651f74576a985e82"
+      ]
+    },
+    "9": {
+      "name": "AI 저작권과 창작자 보호",
+      "verified": true,
+      "problems": [],
+      "description": "AI 학습에 사용되는 창작물의 저작권 문제와 음악·출판·문화 분야 창작자들의 권리 보호 요구를 다룬 문서들.",
+      "evidence_doc_ids": [
+        "95c13e0d79bfa93749c9b6e9a8be8c9346076b168e4f2e955fb837977a7978f0",
+        "2655e9894ab829cdc8e0d9ab643feacdc18f8ea3a2abc26b3f7fdad9426bbf27",
+        "W4417314361"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "4cf4cc5896a1cd838692375b88e9789ddd7b18d6b2c8d36fa824b1043da9452d",
+        "ee3ededcf52de2bdabca35dd5ed66e675d2d27fdecbf46810a3791a09c3cd8f9",
+        "62023d043d60057c674a0c356011e14f6539d686d115004d5be0f3303ba163d6",
+        "724e16673981b31912c5cd8285ffefe4a36093fd8a338d6e4ec1de626a2acc5a",
+        "W7165614087",
+        "82089179e14daa4139cef03348f111241a47cefecdc007438d3029beb7072e22",
+        "d691645a15480d57fec663060e8a798905507db0382eb2aa8d397d084895766e",
+        "a90c7ac51cb4c35b0701c2072432b66f937df8592ce4e26df3abc69b41af86b1",
+        "1eb4821ea3f12d5355b59e534d4d02d9961562b867816b55d30769f023a8d0a7",
+        "45ffb4f6d466d4d57968142c88b765659fa3f5ffbd2e84150b040eb5663d336b",
+        "a23557e48ae0a1683e0794b112d30122c743bc07ebc23bbf99b61540ed613f66",
+        "d6e280dcdaebc7856cf54bfecd29fe16989fb62febfea57b7919191476cffb30"
+      ]
+    },
+    "10": {
+      "name": "플랫폼 노동과 알고리즘 통제",
+      "verified": true,
+      "problems": [],
+      "description": "배달·라이드헤일링 등 긱 노동자에 대한 알고리즘 관리, 통제, 유연성과 불안정성을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W4388933521",
+        "W7240943715",
+        "W7116752536"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4410500461",
+        "W7133527281",
+        "W4415308136",
+        "W7204196447",
+        "W7170075768",
+        "W7225416782",
+        "W4408333860",
+        "W7222795737",
+        "W4392293913",
+        "W7203702523",
+        "W7203781944",
+        "W7160941224"
+      ]
+    },
+    "11": {
+      "name": "의료·돌봄·사회복지 인력과 AI",
+      "verified": true,
+      "problems": [],
+      "description": "병원, 간병, 사회복지, 공중보건 등 보건·돌봄 분야 인력의 AI 도입 인식, 역량, 일자리 영향을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "97db6ed3cdc87764c05140c9305f11167e77fb81eabcb261b1c615295d782a0e",
+        "W7214003099",
+        "W4226051336"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7154453733",
+        "W7201978120",
+        "W7118355865",
+        "W7117481984",
+        "W7240253879",
+        "W7166586709",
+        "W7171660906",
+        "W7204173992",
+        "W7117307932",
+        "c32ddd51c0d905cc2b5f842f6609fcd9a2ad69a2547b19f34843af36a8ff4da9",
+        "349ccc99a4c902f1306d8d770049ce42506e33754afc42a76b90b3b585d0d35c",
+        "W7204837436"
+      ]
+    },
+    "12": {
+      "name": "AI 채용 면접과 구직 과정",
+      "verified": true,
+      "problems": [],
+      "description": "AI 면접, 로봇 채용 담당자, 챗봇 등 AI가 구직자 선발과 취업 과정에 개입하는 현상을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "22c0e165e32bcdb932ea9d03cdd81595d38b80a8f14e7cda5d15ad79a1cdbcc8",
+        "4069581fcde5eea63e25d77b523f7d4514fe039fdf14698d71a3f0ea2cc8572f",
+        "W4394766009"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7168030341",
+        "d04eb8bbe85e0b4102d9920ba9fb22267d481b9ed3315014bb8b2d8f2222c8df",
+        "ff1d3723e2cb4a517a4c00633f711db03dc2df3ffd016046f74b15b12ece3d94",
+        "b0f4c73438477be2cff06b33eaf8af4d2b8aabcefb10f6acde67cf502d661bf8",
+        "7f905d481846fa6a0acf02c962b3595b56e93ef12c9c83ad6180d0b000a178bf",
+        "0ce5c02b4efd653597817aa08f55bba250ca4e359d66bf9519580e763102a733",
+        "0f743a48654d5a86797af4730ab858ad7f1179cb6e349dc5f8d7f9bf0d94574c",
+        "4542e7e6e06e45f8ff05aa1aab858505e94aa7fa48cfb7632e6e8ce88e4a790c",
+        "W7237154969",
+        "1f14731a0294f582420bfe83832e16a30716d44f5bfad6ff77f747a7562b6b7f",
+        "9c08beb06c36fb873b21f8ba4cf2b1de172416b391579da9f17ed6d9c14af395",
+        "8e5125e46bc29d3d1a79f733157e3c6235dbcd1830d30186008471aded6ad056"
+      ]
+    },
+    "13": {
+      "name": "이력서 스크리닝과 채용 매칭",
+      "verified": true,
+      "problems": [],
+      "description": "NLP 기반 이력서 분석, 채용공고 분석, 직무 매칭 시스템과 그 편향 문제를 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7164414906",
+        "W7154997809",
+        "W7169761667"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7116125114",
+        "W7169761667",
+        "W7164017000",
+        "W7131239914",
+        "W7214052638",
+        "W7234280354",
+        "W4402174908",
+        "W4390758481",
+        "W7111861599",
+        "W4307910505",
+        "W7234628464",
+        "W7106326550"
+      ]
+    },
+    "14": {
+      "name": "창작 노동과 디자이너의 AI 대체 우려",
+      "verified": true,
+      "problems": [],
+      "description": "일러스트레이터, 디자이너, 예술가 등 창작 직업이 생성형 AI로 대체되거나 기술이 예술적 기술을 약화시킬지에 대한 문서들.",
+      "evidence_doc_ids": [
+        "85c9a485dcfd7d2bf991b160aa680cb7871310e6326f6683736b91165b679959",
+        "W4387058523",
+        "W7124315008"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "53ccdb8f65096d5d854682c447b963700c38d622773115af279f649d21c59c9c",
+        "W4403812262",
+        "99309495a3af78f6f0f066cfa09fd5987f770bdd3524e2c775b6abee6b176157",
+        "W4387671986",
+        "37548a6eef1966a467dccffe284c958a44d71ccfd61df348fa4c67a61d5cf8a1",
+        "d6ccc11fcbb5ddfd631edaad222ab90ea788cc3f36240ef50eb5689649394b50",
+        "eccf9a09bfd38206bf1ad82603f35c5031ae99d61e815bb57db5413ba7e53647",
+        "1f9d6271233898100890a7d36ae41d7b52c014d321c650fc673160bcf12e2440",
+        "W4406957353",
+        "955296ca0af1ed16e7ef4f3862e6651cb339cfb4df7fb9cc14b8eb55ac9bf51d",
+        "ce54d07ff0faa9bb0ebb64482320590b4e09b6b52ccb45be750c9f8ad5a62bd8",
+        "2e955c3ee4337fde06e43de68375154370818bc66145051ca0e1967e5c8f2751"
+      ]
+    },
+    "15": {
+      "name": "AI 감시와 노동자 권리 투쟁",
+      "verified": true,
+      "problems": [],
+      "description": "직장 내 AI 감시, 노동자 모니터링, 노조 결성과 관련 규제 요구를 다룬 문서들.",
+      "evidence_doc_ids": [
+        "9ed5b932ceb940eba2515d770d80672c262366b8769a19cea52dc30c7a31534b",
+        "73ec51c43bf30f9cab148ad0fd866c83745e0956a8cd981f01c551b1cdc74a2a",
+        "24c088047d02e5e42e32c593f7b3f0971237d65c171a3df7f6b95aa7871218f1"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "902932e23fd2b4d4aa92ab258104bb93dfb607af25354c807ad8039b2d5a7e92",
+        "e4311e7ad8fe808c010df2cecd94aa960ca24b345e3c18f42d8ceb9147d8257b",
+        "a98052bff7d3d40e9df331d17418f02c6386cb0b63572b9f1729f736846e619e",
+        "b88e9492c7911cb657ee2622076516020c7946a07b41c643994b9f8099e54b8a",
+        "24c088047d02e5e42e32c593f7b3f0971237d65c171a3df7f6b95aa7871218f1",
+        "6268a8dd6d498c9a6ec79cfa7b0cac25e73bc46f9bdb25d42baa8683a549ee82",
+        "cce5c589b6a488816bf944809240fc90a80cc61d7443dad51bd1a554a9223b27",
+        "91121a70a7eb7f952bb4a5eabf38c64a74922b7ebc759ebc2db5a07cf5d7469b",
+        "2e82e64cd7bbce13712f7ae6283929f7599faed62eec8bbc1cb8b470dc5c6bfd",
+        "c1f58a86cffb6d2854af84a94131b848bb4a3ed34eb534562ea4a85d435da299",
+        "c887cf7cd3c51ea0bce5d09e89349b6bf1a6722fe0b5e1a2b4dfd512eaf45b51",
+        "ff670df6668ea2a0d6ff2249088197d2b3d36f116066e33da83942ef17cf15d8"
+      ]
+    },
+    "16": {
+      "name": "AI 시대 직무 재교육과 인력 전환",
+      "verified": true,
+      "problems": [],
+      "description": "AI 확산에 따른 직무 변화에 대응하기 위한 업스킬링, 리스킬링과 미래 인력 개발을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7215200268",
+        "W7153030787",
+        "W4410963161"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7203596282",
+        "W4416539851",
+        "W4412083921",
+        "W7217917194",
+        "W4408533845",
+        "W7133879668",
+        "W4409291889",
+        "W4412014600",
+        "W7216830257",
+        "W7204067479",
+        "W7226026760",
+        "W7223188687"
+      ]
+    },
+    "17": {
+      "name": "AI 인사분석과 조직 민첩성",
+      "verified": true,
+      "problems": [],
+      "description": "AI 기반 HR 분석이 조직의 민첩성, 인력 회복탄력성, 직무 적합성에 미치는 영향을 다룬 문서들.",
+      "evidence_doc_ids": [
+        "W7161575357",
+        "W7250358057",
+        "W7169847918"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7237364084",
+        "W7171790786",
+        "W7203819820",
+        "W7131778822",
+        "W7160261733",
+        "W4395082137",
+        "W7204047804",
+        "W7160695085",
+        "W4410050327",
+        "W4415611680",
+        "W7169847918",
+        "W7225448180"
+      ]
+    }
+  }
+}
