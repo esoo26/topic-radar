@@ -14,7 +14,7 @@ from pydantic import BaseModel
 
 from llm import ask_json
 from relevance import AI_LABOUR_DEFINITION, judge
-from tools import YEARS, guardian_counts_and_sample, guardian_tags, openalex_counts_and_sample
+from tools import YEARS, ToolError, guardian_counts_and_sample, guardian_tags, openalex_counts_and_sample
 from tracing import Tracer
 
 MAX_ROUNDS = 3  # 종료 조건
@@ -47,6 +47,12 @@ REVIEW_SCHEMA = {"type": "object",
                  "required": ["decision", *QUERY_PROPS]}
 
 
+def clean(v):
+    """LLM이 빈칸 대신 써넣는 '""', 'none' 같은 값을 진짜 빈 문자열로 바꾼다."""
+    v = (v or "").strip()
+    return "" if v.strip('"\' ').lower() in ("", "none", "null", "n/a") else v
+
+
 class Plan(BaseModel):
     news_query: str
     news_tag: str
@@ -72,19 +78,37 @@ def wilson(k, n, z=1.96):
     return (max(0, c - h), min(1, c + h))
 
 
-def act_and_observe(q, tr, rnd):
-    """행동: 미리보기 도구 실행 → 관찰: 표본 관련성 판정까지 해서 요약을 만든다."""
-    obs = {"round": rnd, "queries": q.model_dump(exclude={"reason", "tag_search"}), "sources": {}}
+def act_and_observe(q, tr, rnd, tag_ids):
+    """행동: 미리보기 도구 실행 → 관찰: 표본 관련성 판정까지 해서 요약을 만든다.
+    도구가 실패하면 멈추지 않고 실패 내용을 관찰로 남긴다 (LLM이 보고 고치도록)."""
+    for f in ("news_tag", "news_tag_query", "paper_title_query"):
+        setattr(q, f, clean(getattr(q, f)))
+    obs = {"round": rnd, "queries": q.model_dump(exclude={"reason", "tag_search"}), "sources": {}, "errors": []}
+    if q.news_tag and q.news_tag not in tag_ids:   # 출력 가드레일: 후보 목록에 없는 태그는 버린다
+        obs["errors"].append(f"news_tag '{q.news_tag}' is not one of the candidate tags; ignored.")
+        tr.log(f"{rnd}회차 검사", "guard", "태그 검증", {"버린 태그": q.news_tag}, 0)
+        q.news_tag = ""
+        obs["queries"]["news_tag"] = ""
     jobs = [("news_full", dict(query=q.news_query))]
     if q.news_tag:
         jobs.append(("news_tag", dict(query=q.news_tag_query or None, tag=q.news_tag)))
     for name, kw in jobs:
-        t = time.time(); r, n = guardian_counts_and_sample(**kw, seed=rnd)
-        tr.log(f"{rnd}회차 행동", "guardian", f"{name}: {kw}", r["by_year"], (time.time() - t) * 1000, calls=n)
-        obs["sources"][name] = r
-    t = time.time(); r, n, cost = openalex_counts_and_sample(q.paper_query, q.paper_title_query or None, seed=rnd)
-    tr.log(f"{rnd}회차 행동", "openalex", q.paper_query, r["by_year"], (time.time() - t) * 1000, calls=n, cost_usd=cost)
-    obs["sources"]["papers"] = r
+        t = time.time()
+        try:
+            r, n = guardian_counts_and_sample(**kw, seed=rnd)
+            tr.log(f"{rnd}회차 행동", "guardian", f"{name}: {kw}", r["by_year"], (time.time() - t) * 1000, calls=n)
+            obs["sources"][name] = r
+        except ToolError as e:
+            obs["errors"].append(f"{name} failed: {e}")
+            tr.log(f"{rnd}회차 행동", "guardian", f"{name}: {kw}", {"실패": str(e)[:200]}, (time.time() - t) * 1000)
+    t = time.time()
+    try:
+        r, n, cost = openalex_counts_and_sample(q.paper_query, q.paper_title_query or None, seed=rnd)
+        tr.log(f"{rnd}회차 행동", "openalex", q.paper_query, r["by_year"], (time.time() - t) * 1000, calls=n, cost_usd=cost)
+        obs["sources"]["papers"] = r
+    except ToolError as e:
+        obs["errors"].append(f"papers failed: {e}")
+        tr.log(f"{rnd}회차 행동", "openalex", q.paper_query, {"실패": str(e)[:200]}, (time.time() - t) * 1000)
 
     for name, r in obs["sources"].items():
         res = judge(r["sample"], AI_LABOUR_DEFINITION, tracer=tr) if r["sample"] else {}
@@ -110,6 +134,8 @@ def observation_text(obs, tags):
             lines.append(f"  abstract rate {r['abstract_rate']}; non-English in sample {r['non_english_in_sample']}/{r['sample_drawn']}")
         for e in r["irrelevant_examples"]:
             lines.append(f"  irrelevant: {e['title'][:100]} — {e['why']}")
+    for e in obs.get("errors", []):
+        lines.append(f"- ERROR: {e}")
     if tags:
         lines.append(f"Guardian tag candidates: {json.dumps(tags, ensure_ascii=False)}")
     return "\n".join(lines)
@@ -126,13 +152,15 @@ def run(topic):
 
     history = []
     for rnd in range(1, MAX_ROUNDS + 1):
-        obs = act_and_observe(q, tr, rnd)
+        obs = act_and_observe(q, tr, rnd, {t["id"] for t in tags})
         history.append(obs)
         text = "\n\n".join(observation_text(o, tags) for o in history)
         for name, r in obs["sources"].items():
             p = r["precision"]
             print(f"  관찰 {rnd}회차 {name}: 연도별 {list(r['by_year'].values())}, 표본 관련 {p['k']}/{p['n']} "
                   f"(95% CI {p['ci95']}), 추정 관련 문서 {r['est_relevant_total']}")
+        for e in obs["errors"]:
+            print(f"  관찰 {rnd}회차 오류: {e[:200]}")
         if rnd == MAX_ROUNDS:
             print("  종료 조건: 최대 회차 도달")
             break

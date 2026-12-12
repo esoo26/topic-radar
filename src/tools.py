@@ -21,6 +21,20 @@ YEARS = [2022, 2023, 2024, 2025, 2026]
 _last_guardian_call = 0.0
 
 
+class ToolError(RuntimeError):
+    """도구 호출 실패. 메시지에는 키가 들어가지 않는다."""
+
+
+def _check(r, name):
+    """HTTP 오류면 키를 지운 메시지로 ToolError를 낸다 (입력 가드레일: 오류 출력에 키 노출 방지)."""
+    if r.ok:
+        return
+    from tracing import redact
+    url = redact(r.url)
+    body = redact(r.text[:300])
+    raise ToolError(f"{name} {r.status_code}: {body} (요청: {url})")
+
+
 # ---------- 가디언 ----------
 def _guardian_get(params):
     """가디언 호출 1회. 분당 60회 한도를 지키려고 호출 간격을 1.1초 이상 둔다 (실행 가드레일)."""
@@ -30,7 +44,7 @@ def _guardian_get(params):
         time.sleep(wait)
     _last_guardian_call = time.time()
     r = requests.get(GUARDIAN, params={**params, "api-key": os.getenv("GUARDIAN_API_KEY")}, timeout=30)
-    r.raise_for_status()
+    _check(r, "가디언")
     return r.json()["response"], int(r.headers.get("X-RateLimit-Remaining-Day", -1))
 
 
@@ -88,7 +102,7 @@ def guardian_ai_baseline(years=YEARS):
 # ---------- OpenAlex ----------
 def _openalex_get(params):
     r = requests.get(OPENALEX, params={**params, "api_key": os.getenv("OPENALEX_API_KEY")}, timeout=30)
-    r.raise_for_status()
+    _check(r, "OpenAlex")
     return r.json()
 
 
@@ -161,7 +175,7 @@ def guardian_tags(keyword, n=8):
     _last_guardian_call = time.time()
     r = requests.get("https://content.guardianapis.com/tags",
                      params={"q": keyword, "type": "keyword", "page-size": n, "api-key": os.getenv("GUARDIAN_API_KEY")}, timeout=30)
-    r.raise_for_status()
+    _check(r, "가디언 태그")
     return [{"id": t["id"], "name": t["webTitle"]} for t in r.json()["response"]["results"]], 1
 
 
