@@ -145,6 +145,18 @@ def representatives(emb, topics, doc_class, doc_ids):
     return reps
 
 
+def topic_coords(emb, topics):
+    """하위 주제 지도용 2차원 좌표: 토픽 중심(평균 임베딩)들을 주성분 분석(PCA)으로 2차원에 펼친다.
+    토픽이 수십 개라 UMAP보다 PCA가 안정적이고 매번 같은 결과가 나온다. 가까운 점 = 뜻이 비슷한 토픽."""
+    ids = sorted(set(topics) - {-1})
+    c = np.array([emb[topics == t].mean(axis=0) for t in ids])
+    c = c - c.mean(axis=0)
+    u, s, _ = np.linalg.svd(c, full_matrices=False)
+    xy = u[:, :2] * s[:2]
+    xy = xy * np.sign(xy[np.abs(xy).argmax(axis=0), [0, 1]])   # 축 방향 고정(부호가 실행마다 뒤집히지 않게)
+    return pd.DataFrame({"topic": ids, "x": xy[:, 0].round(4), "y": xy[:, 1].round(4)})
+
+
 def diagnostics(topics, doc_class):
     """이상치 비율(전체·출처별, D-B03)과 한 출처로 쏠린 토픽 비율(장르 분리 점검, D-B06)."""
     d = pd.DataFrame({"topic": topics, "cls": doc_class})
@@ -206,6 +218,8 @@ def cmd_fit(corpus_path):
     prob = np.asarray(model.probabilities_) if model.probabilities_ is not None else np.full(len(df), np.nan)
     pd.DataFrame({"doc_id": ids, "document_class": cls, "year": df["year"], "period": df["year"],
                   "topic": topics, "prob": np.round(prob, 4), "subtopic": ""}).to_csv(tr.dir / "doc_topics.csv", index=False)
+
+    topic_coords(x, topics).to_csv(tr.dir / "coords.csv", index=False)
 
     tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
                        "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,
