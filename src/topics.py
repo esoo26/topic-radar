@@ -23,7 +23,13 @@ EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 SEED = 42
 # 군집 설정 (개발 데이터로 정한 임시값, 실제 말뭉치에서 다시 확인)
 UMAP_PARAMS = dict(n_neighbors=15, n_components=5, min_dist=0.0, metric="cosine")
-MIN_CLUSTER_SIZE, MIN_SAMPLES = 15, 5
+# 최소 군집 크기는 문서 수에 비례 (D-B08): 전체의 1.5%, 최소 15. 2,000건이면 약 30 → 토픽 약 14개.
+# 어떤 주제를 넣든 '토픽 하나가 차지하는 몫의 하한'이 같아지게 한다.
+MIN_CLUSTER_SHARE, MIN_CLUSTER_FLOOR, MIN_SAMPLES = 0.015, 15, 5
+
+
+def min_cluster_size(n_docs):
+    return max(MIN_CLUSTER_FLOOR, round(n_docs * MIN_CLUSTER_SHARE))
 N_REP_PER_SOURCE = 3   # 토픽 이름 짓기(#9)에 넘길 대표 문서: 출처마다 최대 3건
 N_KEYWORDS = 10
 # 키워드에서만 빼는 장르 단어 (군집에는 영향 없음: 군집은 임베딩으로 한다)
@@ -90,7 +96,7 @@ def center_by_source(emb, doc_class):
     return out / np.linalg.norm(out, axis=1, keepdims=True)
 
 
-def build_model():
+def build_model(n_docs):
     import hdbscan
     import umap
     from bertopic import BERTopic
@@ -100,7 +106,7 @@ def build_model():
     return BERTopic(
         embedding_model=None,  # 임베딩은 미리 계산한 것을 넣는다
         umap_model=umap.UMAP(**UMAP_PARAMS, random_state=SEED),          # 384차원 → 5차원으로 줄이기
-        hdbscan_model=hdbscan.HDBSCAN(min_cluster_size=MIN_CLUSTER_SIZE, min_samples=MIN_SAMPLES,
+        hdbscan_model=hdbscan.HDBSCAN(min_cluster_size=min_cluster_size(n_docs), min_samples=MIN_SAMPLES,
                                       prediction_data=True),           # 빽빽한 곳 찾기, 나머지는 -1(미분류)
         vectorizer_model=CountVectorizer(stop_words=list(ENGLISH_STOP_WORDS) + GENRE_STOP,
                                          ngram_range=(1, 2), min_df=2),  # 단어·두 단어 묶음 세기
@@ -144,7 +150,7 @@ def cmd_fit(corpus_path):
     x = center_by_source(emb, cls)
 
     t = time.time()
-    model = build_model()
+    model = build_model(len(df))
     topics, _ = model.fit_transform(df["text"].tolist(), embeddings=x)
     topics = np.asarray(topics)
     diag = diagnostics(topics, cls)
@@ -168,7 +174,8 @@ def cmd_fit(corpus_path):
                   "topic": topics, "prob": np.round(prob, 4)}).to_csv(tr.dir / "doc_topics.csv", index=False)
 
     tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
-                       "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": MIN_CLUSTER_SIZE, "min_samples": MIN_SAMPLES},
+                       "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,
+                                   "floor": MIN_CLUSTER_FLOOR, "min_samples": MIN_SAMPLES},
                        "genre_stop_words": GENRE_STOP})
     tr.save("diagnostics", diag)
     tr.summary()
