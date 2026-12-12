@@ -671,9 +671,9 @@ Portraits are square violet duotones. Customer logos sit in ruled cells or one g
 
 ### 쓰는 것
 - 바탕과 격자: 페이지 `canvas #fafafa`, 칸 나눔은 1px `hairline #eaeaea`. 카드에 그림자 대신 칸 안에 내용을 넣는다.
-- 버튼: 주 버튼 graphite `#1f2023` 알약(40px, 오른쪽 ›), 보조 버튼 soft grey `#ededed` 알약. 한 화면에 주 버튼은 하나(결정 단계의 '이 선택 기록').
+- 버튼: 주 버튼 graphite `#1f2023` 알약(40px, 오른쪽 ›), 보조 버튼 soft grey `#ededed` 알약. 탭·구간 전환은 회색 바탕의 알약 묶음.
 - AI가 쓴 부분 표시: orchid→coral 1px 테두리(`#c856ff`→`#ff824d`)와 'AI 해석' 꼬리표(`feature-tag-ai`). 13주차 기준 "코드 숫자와 AI 글을 눈으로 구분"을 이것으로 지킨다. 이 테두리는 AI 표면에만 쓴다.
-- 어두운 띠(chapter): indigo `#150040` = 에이전트 실행 기록(진행·트레이스·비용) 구역, pine `#00332a` + mint `#c4f1ed` = 결론의 핵심 숫자 띠(`stat-cell`). 한 띠에 두 색을 섞지 않는다. wine은 쓰지 않는다.
+- 어두운 띠(chapter): indigo `#150040` = 실행 기록 탭(진행·트레이스·비용). pine·wine은 쓰지 않는다.
 - 글자: 제목 48→28px Medium(500), 음수 자간 / 본문 16px, 작은 글자는 양수 자간. 숫자 칸은 `font-variant-numeric: tabular-nums`.
 - 모서리: 격자 칸 0, 입력칸 8px, 패널 16~24px, 버튼은 알약.
 
@@ -685,6 +685,7 @@ Portraits are square violet duotones. Customer logos sit in ruled cells or one g
 - 글꼴: 원래 글꼴(Garnett)은 유료 → `Instrument Sans` + 한글 `Pretendard`, 없으면 `Apple SD Gothic Neo`.
 - 차트 색 (원 파일은 "제품 쇼케이스의 차트 색을 가져오지 말 것"이라 따로 정함, dataviz 검증기 통과: 색약 ΔE 22.9, 일반 ΔE 29.9, 대비 3:1 이상):
   - 뉴스 `#7856ff` (violet), 논문 `#13a38c` (teal). 두 계열에는 범례와 끝 라벨을 함께 붙여 색만으로 구분하지 않는다.
+  - 하위 주제 비교(추이 탭, 최대 4개): `#257de0`, `#e86a1f`, `#c2187a`, `#008a17`을 추가한 순서대로 고정 배정(한번 받은 색은 유지). 출처 색과 겹치지 않게 골랐고 검증기 통과(색약 ΔE 10.5 이상, 대비 3:1 이상). 끝 라벨을 함께 단다.
   - 하위 주제 지도는 하위 주제가 많아 주제마다 색을 주지 않는다. 점은 회색, 크기 = 문서 수, 선택·추천된 하위 주제만 violet으로 강조하고 이름 라벨을 단다.
 - 상태 표시 (아이콘 + 글자와 함께, 색만으로 쓰지 않음): 검증됨 = check-wash `#dbf7f4` 바탕 + pine 글자, 미검증 = `#fbf0d4` 바탕 + `#7a5200` 글자, 실패 = `#fbe6e3` 바탕 + `#a3271b` 글자.
 - 모드: 밝은 화면 하나만 (무대 프로젝터 기준). 어두운 모드는 만들지 않는다.
