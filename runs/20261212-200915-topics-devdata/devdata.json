@@ -1,0 +1,56 @@
+{
+  "source": "MIT-WAL/ai-jobs-news-articles-abstracts",
+  "seed": 42,
+  "n": {
+    "news": 1000,
+    "paper": 950
+  },
+  "paper_min_year": 2022,
+  "by_year": {
+    "news-2025": 583,
+    "news-2026": 417,
+    "paper-2022": 44,
+    "paper-2023": 97,
+    "paper-2024": 200,
+    "paper-2025": 351,
+    "paper-2026": 258
+  },
+  "by_halfyear": {
+    "news-2025H1": 245,
+    "news-2025H2": 338,
+    "news-2026H1": 397,
+    "news-2026H2": 20,
+    "paper-2022": 3,
+    "paper-2022H1": 16,
+    "paper-2022H2": 25,
+    "paper-2023": 3,
+    "paper-2023H1": 30,
+    "paper-2023H2": 64,
+    "paper-2024": 18,
+    "paper-2024H1": 87,
+    "paper-2024H2": 95,
+    "paper-2025": 35,
+    "paper-2025H1": 138,
+    "paper-2025H2": 178,
+    "paper-2026": 23,
+    "paper-2026H1": 219,
+    "paper-2026H2": 16
+  },
+  "paper_year_only": 82,
+  "top_outlets": {
+    "yahoo.com": 388,
+    "forbes.com": 76,
+    "techradar.com": 55,
+    "businessinsider.com": 50,
+    "siliconangle.com": 46,
+    "fortune.com": 37,
+    "techcrunch.com": 32,
+    "theregister.com": 31,
+    "theglobeandmail.com": 23,
+    "govtech.com": 23
+  },
+  "words_median": {
+    "news": 161.0,
+    "paper": 215.5
+  }
+}
