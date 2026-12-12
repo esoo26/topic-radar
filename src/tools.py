@@ -36,7 +36,7 @@ def _guardian_get(params):
 
 def guardian_params(query=None, tag=None):
     """가디언 검색 조건. 영어 기사만, 라이브 블로그(tone/minutebyminute)는 API 단계에서 제외."""
-    p = {"lang": "en", "tag": ",".join([t for t in [tag, "-tone/minutebyminute"] if t])}
+    p = {"lang": "en", "tag": ",".join([t for t in [tag, "-tone/minutebyminute", "-tone/newsletter-tone"] if t])}
     if query:
         p["q"] = query
     return p
