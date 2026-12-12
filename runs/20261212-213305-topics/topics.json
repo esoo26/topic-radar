@@ -1,0 +1,479 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 371,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null
+  },
+  {
+    "topic": 0,
+    "name": "AI 고용 영향과 소득 불평등",
+    "keywords": [
+      "employment",
+      "labor",
+      "market",
+      "economic",
+      "labor market",
+      "unemployment",
+      "growth",
+      "exposure",
+      "productivity",
+      "impact"
+    ],
+    "size": 171,
+    "representative_doc_ids": [
+      "c5300015b48337336ab39f54efda4871a24ccdea6fda4d1f81d98bbf4e770163",
+      "43ed2dfecc7778ffa5b44e4a2320619d140c40824a82ae49997f23b334ade43a",
+      "abf8017b61a34769ed527e9f0d1ae59d3cca53d05424368d4fb1c898aecb4b13",
+      "W7215500078",
+      "W7134951171",
+      "W7220234639"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 1,
+    "name": "AI 불안과 직무 불안정성",
+    "keywords": [
+      "insecurity",
+      "anxiety",
+      "employees",
+      "job insecurity",
+      "job",
+      "perceived",
+      "employee",
+      "performance",
+      "job performance",
+      "awareness"
+    ],
+    "size": 97,
+    "representative_doc_ids": [
+      "W7165375904",
+      "W7165691312",
+      "W7213548893"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 2,
+    "name": "AI 일자리 대체와 청년 취업",
+    "keywords": [
+      "jobs",
+      "uk",
+      "young",
+      "graduates",
+      "people",
+      "young people",
+      "report",
+      "according",
+      "graduate",
+      "entrylevel"
+    ],
+    "size": 83,
+    "representative_doc_ids": [
+      "3e6e3b56ba723e185cf386956a3c207758b15fe935f1634182be2310f1fc25f3",
+      "5e9da69f3ef7b9c642ac7d68dc2df4d51c05ecdbe596ffc63f940476b4a77b2c",
+      "2131a49f420c8850d6a5556c97df26191692115fb267fca620f377ab96f55b19",
+      "W7143389909",
+      "W7225152277",
+      "W7214672087"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 3,
+    "name": "알고리즘 고용 규제와 노동권",
+    "keywords": [
+      "law",
+      "legal",
+      "rights",
+      "automated",
+      "algorithmic",
+      "protection",
+      "automated decision",
+      "systems",
+      "employment",
+      "federal"
+    ],
+    "size": 79,
+    "representative_doc_ids": [
+      "136914accd03297ecf6a560d40ba75e18b1d02723ba9f8dd18ce875f0d701332",
+      "6d6e04f3f6b077a77630423d9f9d559c772c7df200812196f889a7c975dad5de",
+      "32a3555034b75eb24900fb28cda6f17729bff46dc17283e3c1e66a04500f610f",
+      "W7213270943",
+      "W4360621106",
+      "W4362583688"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 4,
+    "name": "AI 직원과 인사관리 자동화",
+    "keywords": [
+      "hr",
+      "hrm",
+      "management",
+      "workforce",
+      "analytics",
+      "human resource",
+      "resource",
+      "resource management",
+      "planning",
+      "predictive"
+    ],
+    "size": 63,
+    "representative_doc_ids": [
+      "7bf75580a65380b5d69f83c562ddc3a768946037590f3829082858083b79d380",
+      "587a033a15e69513fec3610681c0c5f81a32cdfdd26009ded044ff0cd0d8f891",
+      "26198e1f3b823d9d86662e01ff4c2fb7489b0ed0d23f8dbb33cf518c1ee13c3b",
+      "W7215908947",
+      "W7128910145",
+      "W7219930203"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 5,
+    "name": "할리우드 파업과 AI 일자리 위기",
+    "keywords": [
+      "hollywood",
+      "actors",
+      "film",
+      "writers",
+      "strike",
+      "studios",
+      "television",
+      "union",
+      "guild",
+      "actor"
+    ],
+    "size": 63,
+    "representative_doc_ids": [
+      "b80840dace8d56e295f2867cbaded2f19294a80e68d07949e26789909a0e09a7",
+      "1fc822a3fbc9b8a67975844ce768f89e2fb8f232a3827c4980e21b0ab0e2b34d",
+      "7ceee58a4080094b4bf6306d4c718eaf50097acb58c40db7949d7b28289234fb",
+      "W4401557795",
+      "W4415168930"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 6,
+    "name": "교육 현장 AI와 교사 역할",
+    "keywords": [
+      "teachers",
+      "education",
+      "knowledge",
+      "educators",
+      "generative",
+      "engineering",
+      "curriculum",
+      "students",
+      "knowledge workers",
+      "generative ai"
+    ],
+    "size": 58,
+    "representative_doc_ids": [
+      "c672e44e3b74ced914a03552605ba3b8f75a7ce7f13b97a312b0799d63123f25",
+      "00d7310a087177657fbfe95b69a6a611389c984679a75bda4635dfbfa6180bde",
+      "fa3d65bfd014bc5ebf16b8b3851afcce1bc1336d0ee2573e6724ac12e50428e6",
+      "W7118132513",
+      "W7159911613",
+      "W4390643167"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 7,
+    "name": "AI 시대 노동 가치와 기본소득",
+    "keywords": [
+      "frey",
+      "society",
+      "jobs",
+      "basic income",
+      "labor",
+      "just",
+      "value",
+      "revolution",
+      "musk",
+      "century"
+    ],
+    "size": 56,
+    "representative_doc_ids": [
+      "54e57a7acfa8122404ff8ff25a996172465714ba65ffb4ecd72c00199deb8664",
+      "f60c3a9b5081226f9eab1ff498d7995513f8f5b5ba86817bb86efdd21ab9617e",
+      "58ee2272a0384ec5e8d85961a9ca2b0b5063c5aff83db9365a16464b0f6d6604",
+      "W4412411421",
+      "W7131269932",
+      "W4414392444"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 8,
+    "name": "금융권 AI 도입과 감원",
+    "keywords": [
+      "cut",
+      "cuts",
+      "company",
+      "staff",
+      "chief",
+      "chief executive",
+      "executive",
+      "banks",
+      "jobs",
+      "bank"
+    ],
+    "size": 53,
+    "representative_doc_ids": [
+      "1db13b1120ad891aa484573ec8f7d3c314df39caca55390610d388bae0e89405",
+      "907f507df39b514d3790693bdf8f1741c66d6a374afed2f0a1acd45044ab0b45",
+      "0de7c34ff297169e406ef0ff7dc2f609d6c1026849e93b7261f7f7ec9dc58b26",
+      "W4417076262",
+      "W7154852805",
+      "W7241653065"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 9,
+    "name": "AI 저작권과 창작 산업 보호",
+    "keywords": [
+      "music",
+      "copyright",
+      "artists",
+      "creative",
+      "musicians",
+      "australian",
+      "companies",
+      "government",
+      "creative industries",
+      "creatives"
+    ],
+    "size": 43,
+    "representative_doc_ids": [
+      "95c13e0d79bfa93749c9b6e9a8be8c9346076b168e4f2e955fb837977a7978f0",
+      "749affd7678cf62988fb0ca02cf864ad40410d9da1a1cf7b45bd6cbdafc0b4d1",
+      "12e4c176c71a72a884e0c96652647e2b4d3fd773062660a3d34e3330264f4973",
+      "W4417314361",
+      "W7165614087",
+      "W7134181471"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 10,
+    "name": "플랫폼 노동과 알고리즘 관리",
+    "keywords": [
+      "algorithmic",
+      "gig",
+      "algorithmic management",
+      "platform",
+      "gig workers",
+      "management",
+      "control",
+      "platform workers",
+      "platforms",
+      "workers"
+    ],
+    "size": 42,
+    "representative_doc_ids": [
+      "8d8862735ea34a63559745e8f5785a9fb39046c750f3eb64a2d4435fa4b18dbe",
+      "W7204471563",
+      "W7240943715",
+      "W4388933521"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 11,
+    "name": "의료·돌봄 분야 AI 도입",
+    "keywords": [
+      "healthcare",
+      "health",
+      "care",
+      "social work",
+      "patient",
+      "hospital",
+      "nurses",
+      "professional",
+      "clinical",
+      "social workers"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "97db6ed3cdc87764c05140c9305f11167e77fb81eabcb261b1c615295d782a0e",
+      "73f818c21deaf8405295d1fadf42b554028df2763ab0f38b217f89b1456bf1e8",
+      "c32ddd51c0d905cc2b5f842f6609fcd9a2ad69a2547b19f34843af36a8ff4da9",
+      "W7214003099",
+      "W7149894243",
+      "W4415169567"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 12,
+    "name": "AI 면접과 채용 챗봇",
+    "keywords": [
+      "interview",
+      "candidates",
+      "interviews",
+      "job interviews",
+      "chatbot",
+      "chatbots",
+      "ive",
+      "customer service",
+      "applicants",
+      "customer"
+    ],
+    "size": 35,
+    "representative_doc_ids": [
+      "22c0e165e32bcdb932ea9d03cdd81595d38b80a8f14e7cda5d15ad79a1cdbcc8",
+      "7ee29b98a541e1c09ce94b25fb78edb5a4d8a2ca221e8b85632ca229c973b6c7",
+      "4b237b39cb7c71b3cdb9e9b009a82d1da437fef99cbe61f1d5e73287166b4bc8",
+      "W4394766009",
+      "W7168030341",
+      "W4412723096"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 13,
+    "name": "이력서 스크리닝 AI 시스템",
+    "keywords": [
+      "marketing",
+      "recruitment",
+      "resume",
+      "candidate",
+      "matching",
+      "bias",
+      "job postings",
+      "screening",
+      "job",
+      "nlp"
+    ],
+    "size": 33,
+    "representative_doc_ids": [
+      "W7164414906",
+      "W7154997809",
+      "W4385245286"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 14,
+    "name": "디자이너·일러스트레이터의 생성형 AI 위협",
+    "keywords": [
+      "creative",
+      "designers",
+      "image",
+      "art",
+      "design",
+      "creative workers",
+      "images",
+      "graphic",
+      "creativity",
+      "photographers"
+    ],
+    "size": 31,
+    "representative_doc_ids": [
+      "85c9a485dcfd7d2bf991b160aa680cb7871310e6326f6683736b91165b679959",
+      "c6d3e768e05f1cdadff0e21cb42ad4fc36164bb0f8622bb90d9f8e436b125060",
+      "d2d65cc10b98fa6d3a2681286a0818d85e32a9e0c1f102071da4d8872f3fdfa4",
+      "W4387058523",
+      "W7124315008",
+      "W7169561172"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 15,
+    "name": "직장 내 AI 감시와 노조 대응",
+    "keywords": [
+      "google",
+      "workers",
+      "unions",
+      "surveillance",
+      "google deepmind",
+      "deepmind",
+      "facial recognition",
+      "facial",
+      "union",
+      "labor unions"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "9ed5b932ceb940eba2515d770d80672c262366b8769a19cea52dc30c7a31534b",
+      "73ec51c43bf30f9cab148ad0fd866c83745e0956a8cd981f01c551b1cdc74a2a",
+      "64c462c87525720e0c4e9dec4b82b637ae3de92e0a143cbda7af77b2e089ad88"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 16,
+    "name": "AI 시대 직무 전환 역량 개발",
+    "keywords": [
+      "learning",
+      "upskilling",
+      "workforce",
+      "reskilling",
+      "upskilling reskilling",
+      "future",
+      "skills",
+      "workforce development",
+      "automation",
+      "strategic"
+    ],
+    "size": 23,
+    "representative_doc_ids": [
+      "W7215200268",
+      "W7203464848",
+      "W7153030787"
+    ],
+    "name_verified": true,
+    "parent": null
+  },
+  {
+    "topic": 17,
+    "name": "AI 기반 HR 분석과 조직 민첩성",
+    "keywords": [
+      "agility",
+      "employee",
+      "hr",
+      "organizational",
+      "personjob",
+      "personjob fit",
+      "resilience",
+      "fit",
+      "employee performance",
+      "organizational agility"
+    ],
+    "size": 21,
+    "representative_doc_ids": [
+      "W7161575357",
+      "W7250358057",
+      "W7119090781"
+    ],
+    "name_verified": true,
+    "parent": null
+  }
+]

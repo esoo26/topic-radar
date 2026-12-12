@@ -30,7 +30,7 @@ MIN_CLUSTER_SHARE, MIN_CLUSTER_FLOOR, MIN_SAMPLES = 0.015, 15, 5
 
 def min_cluster_size(n_docs):
     return max(MIN_CLUSTER_FLOOR, round(n_docs * MIN_CLUSTER_SHARE))
-N_REP_PER_SOURCE = 3   # 토픽 이름 짓기(#9)에 넘길 대표 문서: 출처마다 최대 3건
+N_REP = 6   # 토픽 이름 짓기(#9)와 화면에 쓸 대표 문서 수. 출처 구성에 비례해 나눈다 (D-B09)
 N_KEYWORDS = 10
 # 키워드에서만 빼는 장르 단어 (군집에는 영향 없음: 군집은 임베딩으로 한다)
 GENRE_STOP = ["said", "says", "say", "told", "mr", "ms", "study", "paper", "research", "findings", "results",
@@ -114,18 +114,33 @@ def build_model(n_docs):
         top_n_words=N_KEYWORDS, calculate_probabilities=False)
 
 
+def allocate(counts, n):
+    """n건을 출처별 문서 수에 비례해 나눈다. 토픽의 10% 이상인 출처는 최소 1건."""
+    total = sum(counts.values())
+    alloc = {k: round(n * c / total) for k, c in counts.items()}
+    for k, c in counts.items():
+        if c / total >= 0.1 and alloc[k] == 0:
+            alloc[k] = 1
+    while sum(alloc.values()) > n:
+        alloc[max(alloc, key=alloc.get)] -= 1
+    while sum(alloc.values()) < n and any(alloc[k] < counts[k] for k in counts):
+        k = max((k for k in counts if alloc[k] < counts[k]), key=lambda k: counts[k] - alloc[k])
+        alloc[k] += 1
+    return {k: min(a, counts[k]) for k, a in alloc.items()}
+
+
 def representatives(emb, topics, doc_class, doc_ids):
-    """토픽 중심(평균 임베딩)에 가장 가까운 문서를 출처마다 최대 N_REP_PER_SOURCE건 고른다."""
+    """토픽 중심(평균 임베딩)에 가장 가까운 문서를 출처 구성에 비례해 N_REP건 고른다 (D-B09).
+    출처별로 똑같이 뽑으면 소수 출처의 문서가 이름에 과하게 반영된다."""
     reps = {}
     for t in sorted(set(topics) - {-1}):
         idx = np.where(topics == t)[0]
-        centre = emb[idx].mean(axis=0)
-        sim = emb[idx] @ centre
+        sim = emb[idx] @ emb[idx].mean(axis=0)
+        counts = {k: int((doc_class[idx] == k).sum()) for k in np.unique(doc_class[idx])}
         chosen = []
-        for k in ["news", "paper"]:
-            k_idx = idx[doc_class[idx] == k]
-            k_sim = sim[doc_class[idx] == k]
-            chosen += [doc_ids[i] for i in k_idx[np.argsort(-k_sim)[:N_REP_PER_SOURCE]]]
+        for k, a in allocate(counts, N_REP).items():
+            mask = doc_class[idx] == k
+            chosen += [doc_ids[i] for i in idx[mask][np.argsort(-sim[mask])[:a]]]
         reps[int(t)] = chosen
     return reps
 
