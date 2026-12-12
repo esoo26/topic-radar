@@ -5,7 +5,8 @@
   전체:                                   python src/screen.py 20261212-194856-collect
   끊겼을 때 이어서:                        python src/screen.py 20261212-194856-collect --resume <이전 판정ID>
 
-- 판정 입력(D-A01): 뉴스 = 제목 + 요약문, 논문 = 제목 + 초록. 기준은 relevance.AI_LABOUR_DEFINITION(D-014·D-016·D-018).
+- 판정 입력(D-A01): 뉴스 = 제목 + 요약문, 논문 = 제목 + 초록. 기준은 relevance.AI_LABOUR_DEFINITION(2판, D-A05).
+  어느 판의 기준을 썼는지 요약에 해시로 남긴다.
 - 40건씩 묶어 여러 묶음을 동시에 판정한다(--workers). 묶음마다 바로 저장해 끊겨도 이어서 돌릴 수 있다.
 - 묶음 안에서는 짧은 번호(n0001, p0001)로 넘긴다: 64자 해시 ID를 LLM이 옮겨 적다 틀리는 일을 막는다.
 - 출처 안에서 문서 순서를 시드 고정으로 섞은 뒤 묶는다: 같은 연도끼리 묶여 묶음 효과와 연도 효과가 섞이는 것을 막는다.
@@ -13,6 +14,7 @@
 - 말뭉치(원문 포함)는 data/<판정ID>/ (Git 제외), 요약과 관련 문서 ID 목록은 runs/<판정ID>/ (Git 포함).
 """
 import argparse
+import hashlib
 import json
 import os
 import random
@@ -22,7 +24,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from llm import BudgetExceeded, RUN_BUDGET_USD
-from relevance import judge
+from relevance import AI_LABOUR_DEFINITION, judge
 from tracing import ROOT, Tracer
 
 BATCH = 40
@@ -195,6 +197,8 @@ def main():
 
     summary = {"collect_id": a.collect_id, "limit": a.limit, "resume": a.resume, "seed": SEED, "batch": BATCH,
                "workers": a.workers, "judge_input": "뉴스 제목+요약문, 논문 제목+초록 (D-A01)",
+               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05)",
+               "definition_sha256": hashlib.sha256(AI_LABOUR_DEFINITION.encode()).hexdigest()[:12],
                "judge_sec": round(sec, 1), "missing": len(missing), "failed_batches": failed,
                "news": table("news"), "papers": table("paper")}
     for cls in ("news", "papers"):
