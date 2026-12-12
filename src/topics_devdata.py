@@ -66,19 +66,12 @@ def main():
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
-    # 5) 요약: 출처×연도·반기 건수, 뉴스 매체 상위 10, 텍스트 길이 (기간 단위 제안의 근거)
+    # 5) 요약: 출처×연도 건수(기간 단위는 1년, D-B05), 뉴스 매체 상위 10, 텍스트 길이
     c = pd.DataFrame(rows)
     c["words"] = c["text"].str.split().str.len()
-    month = pd.to_numeric(c["date"].str[5:7], errors="coerce")  # 연도만 있는 논문은 반기를 알 수 없다
-    c["half"] = c["year"].astype(str) + month.map(lambda m: "" if pd.isna(m) else ("H1" if m <= 6 else "H2"))
-
-    def count(col):
-        return {f"{k[0]}-{k[1]}": int(v) for k, v in c.groupby(["document_class", col]).size().items()}
-
     summary = {
         "source": REPO, "seed": SEED, "n": {"news": N_NEWS, "paper": N_PAPER}, "paper_min_year": MIN_YEAR,
-        "by_year": count("year"), "by_halfyear": count("half"),
-        "paper_year_only": int((c["document_class"].eq("paper") & month.isna()).sum()),
+        "by_year": {f"{k[0]}-{k[1]}": int(v) for k, v in c.groupby(["document_class", "year"]).size().items()},
         "top_outlets": {k: int(v) for k, v in c["outlet"].value_counts().head(10).items()},
         "words_median": {k: float(v) for k, v in c.groupby("document_class")["words"].median().items()},
     }
@@ -87,7 +80,7 @@ def main():
                         "paper": c.loc[c.document_class == "paper", "doc_id"].tolist()})
     tr.summary()
     print(f"  저장: {OUT / 'corpus.jsonl'} ({len(rows):,}건), 기록: runs/{tr.run_id}/")
-    print(json.dumps({k: summary[k] for k in ["by_year", "paper_year_only", "words_median"]}, ensure_ascii=False, indent=1))
+    print(json.dumps({k: summary[k] for k in ["by_year", "words_median"]}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
