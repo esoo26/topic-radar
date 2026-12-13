@@ -109,12 +109,13 @@ class Judgments(BaseModel):
     judgments: list[Judgment]
 
 
-def judge(docs, definition=AI_LABOUR_DEFINITION, tracer=None, batch_size=40, temperature=0):
+def judge(docs, definition=AI_LABOUR_DEFINITION, tracer=None, batch_size=40):
     """docs: [{"id", "title", "text"(선택)}] → {id: {"label", "relevant", "reason"}}
 
     label: relevant / borderline / irrelevant (3단계, D-A06). relevant는 label == "relevant"(엄격 기준).
     경계를 포함할지는 쓰는 쪽이 정한다(본판정 src/screen.py: 뉴스는 포함, 논문은 제외).
-    temperature=0: 같은 문서는 실행마다 같은 판정이 나오도록 무작위성을 끈다(D-A06).
+    온도(무작위성)는 고정할 수 없다: 현재 Claude API는 temperature 인자를 받지 않는다(D-A06 정정).
+    판정이 실행마다 흔들릴 수 있으므로, 확신이 없는 문서는 '경계'로 받아 결정 규칙으로 다룬다.
     """
     out = {}
     for i in range(0, len(docs), batch_size):
@@ -123,7 +124,7 @@ def judge(docs, definition=AI_LABOUR_DEFINITION, tracer=None, batch_size=40, tem
                                      ensure_ascii=False) for d in batch)
         user = f"<definition>\n{definition}\n</definition>\n\n<documents>\n{lines}\n</documents>"
         res = ask_json(SYSTEM, user, SCHEMA, Judgments, "record_judgments", "문서별 관련성 판정을 기록한다.",
-                       tracer=tracer, step=f"관련성 판정 {i // batch_size + 1}", temperature=temperature)
+                       tracer=tracer, step=f"관련성 판정 {i // batch_size + 1}")
         ids = {d["id"] for d in batch}
         got = {j.id: j for j in res.judgments if j.id in ids}
         for d in batch:
