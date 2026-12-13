@@ -85,7 +85,7 @@ def main(screen_id, rnd="v1"):
 
     sources, disagreements = estimate(key, revised, corpus)
     result = {"screen_id": screen_id, "round": rnd, "method": "층화 가중 추정, 구간은 제프리스 사후분포 모의 20,000회",
-              "labels": f"고친 라벨 {len(revisions)}건 반영 (eval/labels_revisions.csv, D-A05)" if revisions else "원본",
+              "labels": f"고친 라벨 {len(revisions)}건 반영 (eval/{rev_path.name})" if revisions else "원본",
               "sources": sources}
     if revisions:
         raw, _ = estimate(key, user, corpus)

@@ -1,0 +1,256 @@
+{
+  "screen_id": "20261213-163109-screen",
+  "round": "v3",
+  "method": "층화 가중 추정, 구간은 제프리스 사후분포 모의 20,000회",
+  "labels": "고친 라벨 3건 반영 (eval/labels_revisions_v3.csv)",
+  "sources": {
+    "news": {
+      "strata": [
+        {
+          "name": "relevant",
+          "llm": 1,
+          "N": 388,
+          "n": 5,
+          "y": 4,
+          "y_unsure_flipped": 4,
+          "unsure": 0,
+          "opened": 1
+        },
+        {
+          "name": "borderline",
+          "llm": 1,
+          "N": 548,
+          "n": 5,
+          "y": 3,
+          "y_unsure_flipped": 3,
+          "unsure": 0,
+          "opened": 0
+        },
+        {
+          "name": "irrelevant_fullonly",
+          "llm": 0,
+          "N": 2679,
+          "n": 4,
+          "y": 0,
+          "y_unsure_flipped": 0,
+          "unsure": 0,
+          "opened": 0
+        },
+        {
+          "name": "irrelevant_tag",
+          "llm": 0,
+          "N": 928,
+          "n": 6,
+          "y": 1,
+          "y_unsure_flipped": 1,
+          "unsure": 0,
+          "opened": 1
+        }
+      ],
+      "point": {
+        "precision": 0.683,
+        "recall": 0.805,
+        "f1": 0.739,
+        "kappa": 0.678,
+        "accuracy": 0.901,
+        "est_true_relevant": 793.867,
+        "est_missed": 154.667,
+        "est_false_pos": 296.8,
+        "llm_relevant": 936.0
+      },
+      "ci95": {
+        "precision": [
+          0.395,
+          0.882
+        ],
+        "recall": [
+          0.282,
+          0.921
+        ],
+        "f1": [
+          0.359,
+          0.842
+        ],
+        "kappa": [
+          0.133,
+          0.802
+        ],
+        "est_true_relevant": [
+          559.309,
+          2025.075
+        ],
+        "est_missed": [
+          53.062,
+          1408.904
+        ]
+      },
+      "precision_wilson": null,
+      "unsure_flipped_point": {
+        "precision": 0.683,
+        "recall": 0.805,
+        "f1": 0.739,
+        "kappa": 0.678
+      },
+      "sample_agreement": "16/20 (가중치 없는 표본 일치, 참고용)"
+    },
+    "paper": {
+      "strata": [
+        {
+          "name": "relevant",
+          "llm": 1,
+          "N": 619,
+          "n": 4,
+          "y": 4,
+          "y_unsure_flipped": 4,
+          "unsure": 0,
+          "opened": 1
+        },
+        {
+          "name": "borderline",
+          "llm": 1,
+          "N": 419,
+          "n": 3,
+          "y": 2,
+          "y_unsure_flipped": 2,
+          "unsure": 0,
+          "opened": 0
+        },
+        {
+          "name": "irrelevant",
+          "llm": 0,
+          "N": 404,
+          "n": 3,
+          "y": 0,
+          "y_unsure_flipped": 0,
+          "unsure": 0,
+          "opened": 0
+        }
+      ],
+      "point": {
+        "precision": 0.865,
+        "recall": 1.0,
+        "f1": 0.928,
+        "kappa": 0.783,
+        "accuracy": 0.903,
+        "est_true_relevant": 898.333,
+        "est_missed": 0.0,
+        "est_false_pos": 139.667,
+        "llm_relevant": 1038.0
+      },
+      "ci95": {
+        "precision": [
+          0.536,
+          0.965
+        ],
+        "recall": [
+          0.785,
+          1.0
+        ],
+        "f1": [
+          0.672,
+          0.971
+        ],
+        "kappa": [
+          0.188,
+          0.902
+        ],
+        "est_true_relevant": [
+          591.429,
+          1110.181
+        ],
+        "est_missed": [
+          0.062,
+          214.736
+        ]
+      },
+      "precision_wilson": null,
+      "unsure_flipped_point": {
+        "precision": 0.865,
+        "recall": 1.0,
+        "f1": 0.928,
+        "kappa": 0.783
+      },
+      "sample_agreement": "9/10 (가중치 없는 표본 일치, 참고용)"
+    }
+  },
+  "raw": {
+    "news": {
+      "point": {
+        "precision": 0.683,
+        "recall": 0.805,
+        "f1": 0.739,
+        "kappa": 0.678,
+        "accuracy": 0.901,
+        "est_true_relevant": 793.867,
+        "est_missed": 154.667,
+        "est_false_pos": 296.8,
+        "llm_relevant": 936.0
+      },
+      "ci95": {
+        "precision": [
+          0.395,
+          0.882
+        ],
+        "recall": [
+          0.282,
+          0.921
+        ],
+        "f1": [
+          0.359,
+          0.842
+        ],
+        "kappa": [
+          0.133,
+          0.802
+        ],
+        "est_true_relevant": [
+          559.309,
+          2025.075
+        ],
+        "est_missed": [
+          53.062,
+          1408.904
+        ]
+      }
+    },
+    "paper": {
+      "point": {
+        "precision": 1.0,
+        "recall": 0.794,
+        "f1": 0.885,
+        "kappa": 0.419,
+        "accuracy": 0.813,
+        "est_true_relevant": 1307.333,
+        "est_missed": 269.333,
+        "est_false_pos": 0.0,
+        "llm_relevant": 1038.0
+      },
+      "ci95": {
+        "precision": [
+          0.649,
+          0.997
+        ],
+        "recall": [
+          0.68,
+          0.928
+        ],
+        "f1": [
+          0.678,
+          0.939
+        ],
+        "kappa": [
+          -0.167,
+          0.766
+        ],
+        "est_true_relevant": [
+          878.005,
+          1383.37
+        ],
+        "est_missed": [
+          71.287,
+          387.875
+        ]
+      }
+    }
+  }
+}
