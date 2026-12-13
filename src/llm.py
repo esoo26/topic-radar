@@ -26,8 +26,12 @@ class BudgetExceeded(RuntimeError):
     pass
 
 
-def ask_json(system, user, schema, model_cls, tool_name, tool_desc, tracer=None, step="", max_tokens=8000):
-    """LLM에게 schema 형식의 JSON으로 답하게 하고, model_cls(pydantic)로 검사한 결과를 돌려준다."""
+def ask_json(system, user, schema, model_cls, tool_name, tool_desc, tracer=None, step="", max_tokens=8000,
+             temperature=None):
+    """LLM에게 schema 형식의 JSON으로 답하게 하고, model_cls(pydantic)로 검사한 결과를 돌려준다.
+
+    temperature: 지정하면 그 값으로 고정(예: 판정은 0, D-A06). 지정하지 않으면 API 기본값(이전과 같은 동작).
+    """
     global _client
     _client = _client or anthropic.Anthropic()
     if tracer and tracer.cost_usd >= RUN_BUDGET_USD:
@@ -37,8 +41,9 @@ def ask_json(system, user, schema, model_cls, tool_name, tool_desc, tracer=None,
     err = None
     for attempt in (1, 2):
         t = time.time()
+        extra = {} if temperature is None else {"temperature": temperature}
         resp = _client.messages.create(model=MODEL, max_tokens=max_tokens, system=system, tools=[tool],
-                                       tool_choice={"type": "tool", "name": tool_name}, messages=messages)
+                                       tool_choice={"type": "tool", "name": tool_name}, messages=messages, **extra)
         ms = (time.time() - t) * 1000
         u = resp.usage
         cost = u.input_tokens * PRICE_IN + u.output_tokens * PRICE_OUT

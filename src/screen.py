@@ -10,6 +10,8 @@
 - 40건씩 묶어 여러 묶음을 동시에 판정한다(--workers). 묶음마다 바로 저장해 끊겨도 이어서 돌릴 수 있다.
 - 묶음 안에서는 짧은 번호(n0001, p0001)로 넘긴다: 64자 해시 ID를 LLM이 옮겨 적다 틀리는 일을 막는다.
 - 출처 안에서 문서 순서를 시드 고정으로 섞은 뒤 묶는다: 같은 연도끼리 묶여 묶음 효과와 연도 효과가 섞이는 것을 막는다.
+- 판정은 3단계(관련·경계·무관), 온도 0(D-A06). 말뭉치의 relevant는 출처별 포함 규칙(INCLUDE)으로 정한다:
+  뉴스는 경계까지 포함(재현율 우선, D-020), 논문은 관련만(정밀도 우선). 3단계 판정은 judgment 칸에 남긴다.
 - 판정이 빠진 문서는 한 번 더 판정한다. 그래도 남으면 말뭉치를 만들지 않는다(데이터 약속: relevant는 참/거짓).
 - 말뭉치(원문 포함)는 data/<판정ID>/ (Git 제외), 요약과 관련 문서 ID 목록은 runs/<판정ID>/ (Git 포함).
 """
@@ -30,6 +32,11 @@ from tracing import ROOT, Tracer
 BATCH = 40
 SEED = 42
 BODY_WORDS = 150   # 분석용 텍스트에 넣을 본문 앞부분 (PROJECT_PLAN 4절)
+INCLUDE = {"news": {"relevant", "borderline"}, "paper": {"relevant"}}   # 말뭉치에 넣을 판정 (D-A06)
+
+
+def included(doc, j):
+    return j["label"] in INCLUDE[doc["document_class"]]
 
 
 class BatchTracer:
@@ -75,7 +82,7 @@ def corpus_row(doc, j):
     news = doc["document_class"] == "news"
     row = {"doc_id": doc["doc_id"], "document_class": doc["document_class"], "date": str(doc["date"]),
            "year": int(str(doc["date"])[:4]) if news else int(doc["year"]), "title": doc["title"],
-           "text": analysis_text(doc), "relevant": j["relevant"], "reason": j["reason"]}
+           "text": analysis_text(doc), "relevant": included(doc, j), "judgment": j["label"], "reason": j["reason"]}
     row["url" if news else "doi"] = doc["url"] if news else doc["doi"]
     return row
 
@@ -114,7 +121,7 @@ def run_batches(batches, tr, workers, save):
                 failed.append(name)
                 print(f"  ✗ {name} 실패: {err}")
                 continue
-            judged = {k: v for k, v in got.items() if v["relevant"] is not None}
+            judged = {k: v for k, v in got.items() if v.get("label") is not None}
             results.update(judged)
             save(judged)
             if done % 10 == 0 or done == len(batches):
@@ -150,7 +157,8 @@ def main():
         old = ROOT / "data" / a.resume / "judgments.jsonl"
         for l in open(old, encoding="utf-8"):
             r = json.loads(l)
-            results[r["doc_id"]] = {"relevant": r["relevant"], "reason": r["reason"]}
+            label = r.get("label") or ("relevant" if r["relevant"] else "irrelevant")   # 2판 이전 기록 호환
+            results[r["doc_id"]] = {"label": label, "relevant": label == "relevant", "reason": r["reason"]}
         print(f"  이어서: {a.resume}에서 {len(results):,}건 가져옴")
 
     lock = threading.Lock()
@@ -191,27 +199,31 @@ def main():
                 continue
             y = str(d["date"])[:4]
             t.setdefault(y, [0, 0])
-            t[y][0] += j["relevant"]
+            t[y][0] += included(d, j)
             t[y][1] += 1
         return {y: {"relevant": r, "judged": n, "share": round(r / n, 3)} for y, (r, n) in sorted(t.items())}
 
     summary = {"collect_id": a.collect_id, "limit": a.limit, "resume": a.resume, "seed": SEED, "batch": BATCH,
                "workers": a.workers, "judge_input": "뉴스 제목+요약문, 논문 제목+초록 (D-A01)",
-               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05)",
+               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05), 3단계 판정·온도 0 (D-A06)",
                "definition_sha256": hashlib.sha256(AI_LABOUR_DEFINITION.encode()).hexdigest()[:12],
-               "judge_sec": round(sec, 1), "missing": len(missing), "failed_batches": failed,
+               "judge_sec": round(sec, 1), "temperature": 0,
+               "inclusion": {k: sorted(v) for k, v in INCLUDE.items()},
+               "judgment_counts": {cls: {lab: sum(1 for d in by(cls) if results.get(d["doc_id"], {}).get("label") == lab)
+                                         for lab in ("relevant", "borderline", "irrelevant")} for cls in ("news", "paper")}, "missing": len(missing), "failed_batches": failed,
                "news": table("news"), "papers": table("paper")}
     for cls in ("news", "papers"):
         rows = summary[cls].values()
         r, n = sum(x["relevant"] for x in rows), sum(x["judged"] for x in rows)
         summary[cls + "_total"] = {"relevant": r, "judged": n, "share": round(r / n, 3) if n else None}
     tr.save("screen_summary", summary)
-    tr.save("relevant_ids", sorted(k for k, v in results.items() if v["relevant"]))  # 재현용 (원문 대신, D-008)
+    tr.save("relevant_ids", sorted(k for k, v in results.items() if included(docs[k], v)))  # 재현용 (원문 대신, D-008)
 
     print(f"\n뉴스: 판정 {summary['news_total']['judged']:,}건 중 관련 {summary['news_total']['relevant']:,}건 "
           f"({summary['news_total']['share']})")
     print(f"논문: 판정 {summary['papers_total']['judged']:,}건 중 관련 {summary['papers_total']['relevant']:,}건 "
           f"({summary['papers_total']['share']})")
+    print("3단계 판정", summary["judgment_counts"], "· 포함 규칙", summary["inclusion"])
     print("연도별 관련 수 뉴스", {y: v["relevant"] for y, v in summary["news"].items()},
           "/ 논문", {y: v["relevant"] for y, v in summary["papers"].items()})
 
