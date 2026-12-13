@@ -11,7 +11,8 @@
 - 묶음 안에서는 짧은 번호(n0001, p0001)로 넘긴다: 64자 해시 ID를 LLM이 옮겨 적다 틀리는 일을 막는다.
 - 출처 안에서 문서 순서를 시드 고정으로 섞은 뒤 묶는다: 같은 연도끼리 묶여 묶음 효과와 연도 효과가 섞이는 것을 막는다.
 - 판정은 3단계(관련·경계·무관)(D-A06). 말뭉치의 relevant는 출처별 포함 규칙(INCLUDE)으로 정한다:
-  뉴스는 경계까지 포함(재현율 우선, D-020), 논문은 관련만(정밀도 우선). 3단계 판정은 judgment 칸에 남긴다.
+  두 출처 모두 경계까지 포함(뉴스 D-A06, 논문 D-A07: 관련만 넣으면 재현율 0.47). 3단계 판정은 judgment 칸에 남긴다.
+- 포함 규칙만 바꿀 때는 --resume <판정ID>로 이미 받은 판정에서 말뭉치만 다시 만든다(LLM 호출 없음).
 - 판정이 빠진 문서는 한 번 더 판정한다. 그래도 남으면 말뭉치를 만들지 않는다(데이터 약속: relevant는 참/거짓).
 - 말뭉치(원문 포함)는 data/<판정ID>/ (Git 제외), 요약과 관련 문서 ID 목록은 runs/<판정ID>/ (Git 포함).
 """
@@ -32,7 +33,7 @@ from tracing import ROOT, Tracer
 BATCH = 40
 SEED = 42
 BODY_WORDS = 150   # 분석용 텍스트에 넣을 본문 앞부분 (PROJECT_PLAN 4절)
-INCLUDE = {"news": {"relevant", "borderline"}, "paper": {"relevant"}}   # 말뭉치에 넣을 판정 (D-A06)
+INCLUDE = {"news": {"relevant", "borderline"}, "paper": {"relevant", "borderline"}}   # 말뭉치에 넣을 판정 (D-A06, 논문 경계 포함 D-A07)
 
 
 def included(doc, j):
@@ -205,7 +206,7 @@ def main():
 
     summary = {"collect_id": a.collect_id, "limit": a.limit, "resume": a.resume, "seed": SEED, "batch": BATCH,
                "workers": a.workers, "judge_input": "뉴스 제목+요약문, 논문 제목+초록 (D-A01)",
-               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05), 3단계 판정·출처별 포함 규칙 (D-A06)",
+               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05), 3단계 판정, 관련+경계 포함 (D-A06·D-A07)",
                "definition_sha256": hashlib.sha256(AI_LABOUR_DEFINITION.encode()).hexdigest()[:12],
                "judge_sec": round(sec, 1),
                "inclusion": {k: sorted(v) for k, v in INCLUDE.items()},

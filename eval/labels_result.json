@@ -1,5 +1,6 @@
 {
   "screen_id": "20261212-201805-screen",
+  "round": "v1",
   "method": "층화 가중 추정, 구간은 제프리스 사후분포 모의 20,000회",
   "labels": "고친 라벨 10건 반영 (eval/labels_revisions.csv, D-A05)",
   "sources": {

@@ -113,7 +113,7 @@ def judge(docs, definition=AI_LABOUR_DEFINITION, tracer=None, batch_size=40):
     """docs: [{"id", "title", "text"(선택)}] → {id: {"label", "relevant", "reason"}}
 
     label: relevant / borderline / irrelevant (3단계, D-A06). relevant는 label == "relevant"(엄격 기준).
-    경계를 포함할지는 쓰는 쪽이 정한다(본판정 src/screen.py: 뉴스는 포함, 논문은 제외).
+    경계를 포함할지는 쓰는 쪽이 정한다(본판정 src/screen.py: 두 출처 모두 포함, D-A07).
     온도(무작위성)는 고정할 수 없다: 현재 Claude API는 temperature 인자를 받지 않는다(D-A06 정정).
     판정이 실행마다 흔들릴 수 있으므로, 확신이 없는 문서는 '경계'로 받아 결정 규칙으로 다룬다.
     """

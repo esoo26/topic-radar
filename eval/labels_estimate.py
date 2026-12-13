@@ -104,7 +104,10 @@ def estimate(key, user, corpus):
             rs = [r for r in rows if r["stratum"] == nm]
             y = sum(int(user[r["doc_id"]]["label"]) for r in rs)
             y_flip = sum(int(user[r["doc_id"]]["label"]) ^ int(user[r["doc_id"]]["unsure"] == "1") for r in rs)
-            strata.append({"name": nm, "llm": int(rs[0]["llm_relevant"]), "N": int(rs[0]["stratum_size"]),
+            # 말뭉치 포함 여부: 판정 결과(corpus의 relevant)를 우선. 포함 규칙이 표집 뒤 바뀔 수 있어서(D-A07)
+            incs = {int(corpus[r["doc_id"]]["relevant"]) if r["doc_id"] in corpus else int(r["llm_relevant"]) for r in rs}
+            assert len(incs) == 1, f"층 {nm} 안에서 포함 여부가 섞임"
+            strata.append({"name": nm, "llm": incs.pop(), "N": int(rs[0]["stratum_size"]),
                            "n": len(rs), "y": y, "y_unsure_flipped": y_flip,
                            "unsure": sum(user[r["doc_id"]]["unsure"] == "1" for r in rs),
                            "opened": sum(user[r["doc_id"]]["opened_original"] == "1" for r in rs)})
@@ -115,7 +118,8 @@ def estimate(key, user, corpus):
         ci = {m: [round(pct([x[m] for x in sims], .025), 3), round(pct([x[m] for x in sims], .975), 3)]
               for m in ("precision", "recall", "f1", "kappa", "est_true_relevant", "est_missed")}
         inc = [s for s in strata if s["llm"]]     # 말뭉치에 포함된 층(3판 뉴스는 관련+경계 두 층)
-        agree = sum(int(user[r["doc_id"]]["label"]) == int(r["llm_relevant"]) for r in rows)
+        incl = lambda r: int(corpus[r["doc_id"]]["relevant"]) if r["doc_id"] in corpus else int(r["llm_relevant"])  # noqa: E731
+        agree = sum(int(user[r["doc_id"]]["label"]) == incl(r) for r in rows)
         sources[cls] = {
             "strata": strata,
             "point": {k: round(v, 3) for k, v in point.items()},
@@ -126,10 +130,11 @@ def estimate(key, user, corpus):
         }
         for r in rows:
             u = user[r["doc_id"]]
-            if int(u["label"]) != int(r["llm_relevant"]):
+            inc = int(corpus[r["doc_id"]]["relevant"]) if r["doc_id"] in corpus else int(r["llm_relevant"])
+            if int(u["label"]) != inc:
                 c = corpus.get(r["doc_id"], {})
                 disagreements.append({"doc_id": r["doc_id"], "class": cls, "stratum": r["stratum"],
-                                      "llm": int(r["llm_relevant"]), "user": int(u["label"]),
+                                      "llm": inc, "user": int(u["label"]),
                                       "unsure": int(u["unsure"]), "opened": int(u["opened_original"]),
                                       "note": u["note"], "title": c.get("title"), "llm_reason": c.get("reason"),
                                       "date": c.get("date")})
