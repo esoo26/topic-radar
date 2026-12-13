@@ -1,19 +1,18 @@
-// 토픽 레이더 분석 화면. 서버가 준 숫자를 그리기만 하고 계산하지 않는다 (표시 형식만 바꾼다).
+// 토픽 레이더 분석 화면 (3페이지). 서버가 준 숫자를 그리기만 하고 계산하지 않는다 (표시 형식만 바꾼다).
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const pct = (x, d = 1) => (x * 100).toFixed(d) + "%";
-const pp = (x) => (x >= 0 ? "+" : "") + (x * 100).toFixed(1) + "%p";
-const SRC = { news: { name: "뉴스", color: "var(--series-news)" }, paper: { name: "논문", color: "var(--series-paper)" } };
+const pp = (x) => { const v = Math.round(x * 1000) / 10; return (v > 0 ? "+" : v < 0 ? "−" : "±") + Math.abs(v).toFixed(1) + "%p"; };
+const SRC = { news: { name: "언론", full: "가디언 뉴스", color: "var(--series-news)" }, paper: { name: "학계", full: "OpenAlex 논문", color: "var(--series-paper)" } };
 const TOPIC_COLORS = ["var(--topic-1)", "var(--topic-2)", "var(--topic-3)", "var(--topic-4)"];
 const SVGNS = "http://www.w3.org/2000/svg";
 
 const S = {
   R: null, run: null, tab: "summary",
   src: { news: true, paper: true },
-  trend: [], slot: {},            // 추이에서 비교하는 하위 주제, 하위 주제 → 색 칸 (한번 받은 색은 유지)
-  metric: "share", band: false,
-  year: "all", mapSel: null, docSel: null,
+  trend: [], slot: {},          // 비교 중인 하위 주제와 색 칸 (한번 받은 색은 유지)
+  metric: "share", band: false, mapSel: null,
 };
 
 function el(tag, attrs = {}, parent) {
@@ -28,304 +27,325 @@ async function getJSON(url) {
   if (!r.ok) throw new Error(j.error || `요청 실패 (${r.status})`);
   return j;
 }
-const topicName = (k) => S.R.rows.find((r) => r.topic === k)?.name ?? `하위 주제 ${k}`;
-const row = (k) => S.R.rows.find((r) => r.topic === k);
-const shareRow = (cls, year, k) => S.R.shares.find((r) => r.document_class === cls && r.period === year && r.topic === k);
-const activeSrc = () => ["news", "paper"].filter((c) => S.src[c]);
-const uncertain = (c) => (c.clear ? "" : ` <span class="tag tag-warn" title="변화의 95% 구간이 0을 포함">불확실</span>`);
+const V = () => S.R.view;
+const row = (k) => V().rows.find((r) => r.topic === k);
+const series = (k) => V().series[String(k)];
+const srcParam = () => ["news", "paper"].filter((c) => S.src[c]).join(",");
+const unsure = (c) => (c.clear ? "" : ` <span class="tag tag-warn" title="95% 구간이 0을 포함">불확실</span>`);
 function tipBox(box) { const t = document.createElement("div"); t.className = "tip"; t.hidden = true; box.appendChild(t); return t; }
+function spark(k, W = 96, H = 26) {
+  const pts = series(k).map((c) => c.share);
+  const max = Math.max(...V().rows.flatMap((r) => series(r.topic).map((c) => c.share)), 0.01);
+  const xy = pts.map((v, i) => `${(i / (pts.length - 1)) * (W - 4) + 2},${H - 2 - (v / max) * (H - 4)}`);
+  return `<svg width="${W}" height="${H}" aria-hidden="true"><polyline points="${xy.join(" ")}" fill="none" stroke="var(--violet)" stroke-width="2" stroke-linejoin="round"/></svg>`;
+}
 
-// ---------- 탭 ----------
+// ---------- 탭과 불러오기 ----------
 function showTab(name) {
   S.tab = name;
-  $$(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
+  $$(".tabs [role=tab]").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
   $$(".panel").forEach((p) => (p.hidden = p.dataset.panel !== name));
   history.replaceState(null, "", "#" + name);
   render();
 }
 function render() {
   if (!S.R) return;
-  ({ summary: renderSummary, trend: renderTrend, compare: renderCompare, map: renderMap, docs: renderDocs, run: renderRun })[S.tab]();
+  ({ summary: renderSummary, map: renderMap, trend: renderTrend, compare: renderCompare })[S.tab]();
+}
+async function load() {
+  try {
+    S.R = await getJSON(`/api/result?src=${srcParam()}`);
+  } catch (e) {
+    $("#kpis").innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}</p>`;
+    return;
+  }
+  // 출처를 바꾸면 하위 주제가 사라지지 않으므로 고른 것은 유지한다
+  renderCond();
+  render();
 }
 
 // ---------- 조건 바 ----------
 function renderCond() {
-  const R = S.R;
+  const R = S.R, ys = V().years;
   $("#topic-label").textContent = R.topic_label;
-  $("#period").textContent = `${R.years[0]}–${R.years[R.years.length - 1]} · 연 단위`;
+  $("#period").textContent = `${ys[0]}–${ys[ys.length - 1]} · 연 단위`;
   $("#source").innerHTML = (R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span> ` : "") + `<span class="meta">${esc(R.source)}</span>`;
+  const both = S.src.news && S.src.paper;
+  $("#src-note").textContent = both ? "언론과 학계를 합친 결과입니다 (기본). 체크를 풀면 한쪽 출처만 봅니다." : `${SRC[V().sources[0]].name}(${SRC[V().sources[0]].full})만 본 결과입니다.`;
+  $("#md-btn").href = `/api/report.md?src=${srcParam()}`;
 }
 async function toggleQuery() {
   const box = $("#query-box"), btn = $("#query-btn");
   if (!box.hidden) { box.hidden = true; btn.setAttribute("aria-expanded", "false"); return; }
   try {
     const q = await getJSON("/api/query");
-    const names = { news_query: "뉴스 · 전체 검색", news_tag: "뉴스 · 태그", news_tag_query: "뉴스 · 태그 안 검색", paper_query: "논문 · 제목+초록", paper_title_query: "논문 · 제목 조건" };
+    const names = { news_query: "언론 · 전체 검색", news_tag: "언론 · 태그", news_tag_query: "언론 · 태그 안 검색", paper_query: "학계 · 제목+초록", paper_title_query: "학계 · 제목 조건" };
     box.innerHTML = q.source
-      ? `<div class="subtle">사람이 승인한 수집 검색식 (뉴스 ${esc(q.rounds.news)}회차 · 논문 ${esc(q.rounds.paper)}회차) · ${esc(q.source)}</div>` +
+      ? `<div class="subtle">사람이 승인한 수집 검색식 (언론 ${esc(q.rounds.news)}회차 · 학계 ${esc(q.rounds.paper)}회차) · ${esc(q.source)}</div>` +
         Object.entries(q.queries).map(([k, v]) => `<div><strong>${esc(names[k] || k)}</strong><code>${esc(v)}</code></div>`).join("")
       : `<span class="subtle">승인 기록(approval.json)을 찾지 못했습니다.</span>`;
   } catch (e) { box.textContent = e.message; }
   box.hidden = false; btn.setAttribute("aria-expanded", "true");
 }
 
-// ---------- 요약 ----------
-function spark(k, cls) {
-  const pts = S.R.years.map((y) => shareRow(cls, y, k)?.share ?? 0);
-  const max = Math.max(...S.R.rows.flatMap((r) => S.R.years.map((y) => shareRow(cls, y, r.topic)?.share ?? 0)), 0.01);
-  const W = 90, H = 24;
-  const xy = pts.map((v, i) => `${(i / (pts.length - 1)) * (W - 4) + 2},${H - 2 - (v / max) * (H - 4)}`);
-  return `<svg width="${W}" height="${H}" aria-hidden="true"><polyline points="${xy.join(" ")}" fill="none" stroke="${SRC[cls].color}" stroke-width="2" stroke-linejoin="round"/></svg>`;
-}
+// ---------- 탭 1: 요약 ----------
 function renderSummary() {
-  const { kpis: K, rows, windows: w } = S.R;
+  const v = V(), K = v.kpis, w = v.window;
   const cards = [
-    { label: "관련 문서", value: `${(K.docs.news + K.docs.paper).toLocaleString()}건`, sub: `뉴스 ${K.docs.news.toLocaleString()} · 논문 ${K.docs.paper.toLocaleString()}` },
-    { label: "하위 주제", value: `${K.topics.count}개`, sub: `미분류 뉴스 ${pct(K.topics.outlier_news)} · 논문 ${pct(K.topics.outlier_paper)}` },
-    { label: `뉴스에서 가장 뜬 하위 주제 · ${K.rising.from_year}→${K.rising.to_year}`, value: esc(K.rising.name), cls: "name",
-      sub: `${pct(K.rising.from)} → ${pct(K.rising.to)} (${pp(K.rising.diff)})${uncertain(K.rising)}`, go: () => { addTrend(K.rising.topic); showTab("trend"); } },
-    { label: "언론·학계 차이가 가장 큰 하위 주제", value: esc(K.gap.name), cls: "name",
-      sub: `뉴스 ${pct(K.gap.news)} · 논문 ${pct(K.gap.paper)} (${pp(K.gap.gap)})${K.gap.clear ? "" : ` <span class="tag tag-warn">불확실</span>`}`, go: () => showTab("compare") },
-  ];
+    { label: "관련 문서", value: `${K.docs.toLocaleString()}건`, sub: v.sources.map((s) => `${SRC[s].name} ${(v.sources.length > 1 ? S.R.compare.totals[s] : K.docs).toLocaleString()}`).join(" · ") },
+    { label: "하위 주제", value: `${K.topics}개`, sub: `어디에도 묶이지 않은 문서(미분류) ${pct(K.outlier_share)}` },
+    K.biggest && { label: "가장 큰 하위 주제", value: esc(K.biggest.name), cls: "name", sub: `${K.biggest.n}건 · 전체의 ${pct(K.biggest.share)}`, go: () => openMap(K.biggest.topic) },
+    K.rising && { label: `가장 많이 늘어난 하위 주제 · ${K.rising.from_year}→${K.rising.to_year}`, value: esc(K.rising.name), cls: "name",
+      sub: `${pct(K.rising.from)} → ${pct(K.rising.to)} (${pp(K.rising.diff)})${unsure(K.rising)}`, go: () => { addTrend(K.rising.topic); showTab("trend"); } },
+  ].filter(Boolean);
   $("#kpis").innerHTML = cards.map((c, i) => `<div class="kpi" data-i="${i}" style="${c.go ? "cursor:pointer" : ""}"><div class="label">${c.label}</div>` +
     `<div class="value ${c.cls || ""}">${c.value}</div><div class="sub">${c.sub}</div></div>`).join("");
   $$("#kpis .kpi").forEach((d) => { const c = cards[+d.dataset.i]; if (c.go) d.addEventListener("click", c.go); });
 
-  const on = S.src;
-  const head = `<thead><tr><th>하위 주제 <span class="tag tag-ai">이름은 AI</span></th><th class="r">문서 수</th>` +
-    (on.news ? `<th class="r">뉴스 비중 · 전체</th><th class="r">뉴스 변화 ${w.news.start}→${w.news.end}</th><th>뉴스 추이</th>` : "") +
-    (on.paper ? `<th class="r">논문 비중 · 전체</th><th class="r">논문 변화 ${w.paper.start}→${w.paper.end}</th><th>논문 추이</th>` : "") + `</tr></thead>`;
-  const body = rows.slice().sort((a, b) => b.news.diff - a.news.diff).map((r) => `<tr data-topic="${r.topic}">` +
-    `<td>${esc(r.name)}${r.name_verified ? "" : ` <span class="tag tag-bad" title="토픽 이름 검사를 통과하지 못함">! 이름 미검증</span>`}</td><td class="r">${r.size}</td>` +
-    (on.news ? `<td class="r">${pct(r.news_overall.share)}</td><td class="r">${pp(r.news.diff)}${uncertain(r.news)}</td><td>${spark(r.topic, "news")}</td>` : "") +
-    (on.paper ? `<td class="r">${pct(r.paper_overall.share)}</td><td class="r">${pp(r.paper.diff)}${uncertain(r.paper)}</td><td>${spark(r.topic, "paper")}</td>` : "") +
-    `</tr>`).join("");
-  $("#summary-table").innerHTML = head + `<tbody>${body}</tbody>`;
-  $$("#summary-table tbody tr").forEach((tr) => tr.addEventListener("click", () => { addTrend(+tr.dataset.topic); showTab("trend"); }));
-  $("#summary-note").textContent = `변화 = 끝 연도 비중 - 시작 연도 비중. 시작 연도는 문서가 ${S.R.min_total}건 이상인 첫 해. ` +
-    `'불확실' = 변화의 95% 구간이 0을 포함. '전체' 비중은 연도를 합친 값이라 문서가 많은 최근 연도에 무게가 실립니다. ` +
-    `미분류 문서도 비중의 분모에 넣습니다 (D-B03).`;
+  const maxN = Math.max(...v.rows.map((r) => r.n), 1);
+  $("#summary-table").innerHTML = `<thead><tr><th class="r">#</th><th>하위 주제</th><th class="r">문서 수</th><th class="r">비중</th>` +
+    `<th>연도별 비중 ${v.years[0]}–${v.years[v.years.length - 1]}</th><th class="r">변화 ${w.from}→${w.to}</th></tr></thead><tbody>` +
+    v.rows.map((r, i) => `<tr data-topic="${r.topic}"><td class="r subtle">${i + 1}</td>` +
+      `<td>${esc(r.name)}${r.name_verified ? "" : ` <span class="tag tag-bad" title="토픽 이름 검사를 통과하지 못함">! 이름 미검증</span>`}</td>` +
+      `<td class="r"><span class="bar-cell"><span class="bar" style="width:${Math.max(2, (r.n / maxN) * 80)}px"></span>${r.n}</span></td>` +
+      `<td class="r">${pct(r.share)}</td><td>${spark(r.topic)}</td><td class="r">${pp(r.change.diff)}${unsure(r.change)}</td></tr>`).join("") + "</tbody>";
+  $$("#summary-table tbody tr").forEach((tr) => tr.addEventListener("click", () => openMap(+tr.dataset.topic)));
+  $("#summary-note").textContent = `비중 = 관련 문서 중 이 하위 주제를 주로 다룬 문서의 비율 (한 문서 한 하위 주제, 분모에 미분류 포함). ` +
+    `변화 = 전체 문서 ${S.R.rules.min_year_total}건 이상인 해 중 처음과 마지막 해의 비중 차이, '불확실' = 95% 구간(뉴컴)이 0을 포함.`;
 
-  $("#insights").innerHTML = S.R.insights.map((i) => `<div class="insight ai-surface">` +
-    (i.verified ? `<span class="tag tag-ok">✓ 숫자 대조 통과</span>` : `<span class="tag tag-bad">! 숫자 불일치 — 근거 표와 다름</span>`) +
-    `<p>${esc(i.text)}</p><div class="nums">문장 속 숫자: ${i.numbers.map(esc).join(", ")}</div></div>`).join("") || `<p class="empty">인사이트 문장이 없습니다.</p>`;
+  const ins = S.R.insights;
+  $("#insights").innerHTML = !ins ? `<p class="empty">아직 없습니다. 토픽 결과에 인사이트(insights.json)가 생기면 여기에 나옵니다.</p>`
+    : ins.map((i) => `<div class="insight ai-surface">` +
+      (i.verified ? `<span class="tag tag-ok">✓ 숫자 대조 통과</span>` : `<span class="tag tag-bad">! 숫자 불일치 — 근거 표와 다름</span>`) +
+      `<p>${esc(i.text)}</p><div class="nums">문장 속 숫자: ${(i.numbers || []).map(esc).join(", ")}</div></div>`).join("") || `<p class="empty">인사이트 문장이 없습니다.</p>`;
 }
 
-// ---------- 추이 ----------
+// ---------- 탭 2: 하위 주제 지도 ----------
+function openMap(k) { S.mapSel = k; showTab("map"); }
+function renderMap() {
+  const v = V();
+  if (S.mapSel === null || !row(S.mapSel)) S.mapSel = v.rows[0]?.topic ?? null;
+  const box = $("#map");
+  box.innerHTML = "";
+  const W = Math.max(340, box.clientWidth), pad = 24, rMax = 56;
+  let H = 520;
+  const maxN = Math.max(...v.rows.map((r) => r.n), 1);
+  const rad = (n) => Math.max(5, rMax * Math.sqrt(n / maxN));   // 원 넓이 ∝ 문서 수
+  const C = new Map(S.R.coords.map((c) => [c.topic, c]));
+  let pos;
+  if (C.size) {
+    const xs = [...C.values()].map((c) => c.x), ys = [...C.values()].map((c) => c.y);
+    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+    pos = (k) => { const c = C.get(k); if (!c) return null; return { x: pad + rMax + ((c.x - x0) / (x1 - x0 || 1)) * (W - 2 * pad - 2 * rMax - 120), y: pad + rMax + ((y1 - c.y) / (y1 - y0 || 1)) * (H - 2 * pad - 2 * rMax) }; };
+    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 가까울수록 문서 내용(임베딩)이 비슷합니다. 가로·세로 축 자체에는 의미가 없습니다.";
+  } else {
+    // 좌표가 아직 없으면(토픽 결과에 coords.csv 없음) 크기 순으로 줄지어 놓는다 — 거리에는 의미 없음
+    const place = {}; let x = pad, y = pad + rMax, lineH = 0;
+    v.rows.forEach((r) => { const d = Math.max(2 * rad(r.n) + 16, r.name.length * 12.5 + 16); if (x + d > W - pad) { x = pad; y += lineH + 34; lineH = 0; } place[r.topic] = { x: x + d / 2, y }; x += d; lineH = Math.max(lineH, 2 * rad(r.n)); });
+    pos = (k) => place[k];
+    H = Math.max(H, y + lineH / 2 + 50);
+    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 이 결과에는 지도 좌표(coords.csv)가 없어 크기 순으로만 늘어놓았습니다 — 위치에는 의미가 없습니다.";
+  }
+  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제 지도" }, box);
+  const tip = tipBox(box);
+  const order = v.rows.slice().sort((a, b) => b.n - a.n);   // 큰 원을 먼저 그려 작은 원이 위에 오게
+  for (const r of order) {
+    const p = pos(r.topic);
+    if (!p) continue;
+    const on = r.topic === S.mapSel, rr = rad(r.n);
+    const g = el("g", { style: "cursor:pointer" }, svg);
+    el("circle", { cx: p.x, cy: p.y, r: rr, fill: on ? "var(--violet)" : "var(--lavender)", "fill-opacity": on ? 0.95 : 0.75, stroke: on ? "var(--ink)" : "var(--surface)", "stroke-width": on ? 2 : 1.5 }, g);
+    g.addEventListener("click", () => { S.mapSel = r.topic; renderMap(); });
+    g.addEventListener("mouseenter", () => { tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)}`; tip.style.left = p.x + "px"; tip.style.top = p.y - rr + "px"; tip.hidden = false; });
+    g.addEventListener("mouseleave", () => (tip.hidden = true));
+  }
+  // 이름 라벨: 원 아래, 겹치면 아래로 비켜 놓기
+  const placed = [];
+  for (const r of order) {
+    const p = pos(r.topic);
+    if (!p) continue;
+    const w = r.name.length * 12.5, on = r.topic === S.mapSel;
+    let ly = p.y + rad(r.n) + 14;
+    while (placed.some((b) => Math.abs(p.x - b.x) < (w + b.w) / 2 && Math.abs(ly - b.y) < 15)) ly += 15;
+    placed.push({ x: p.x, y: ly, w });
+    el("text", { x: p.x, y: ly, "text-anchor": "middle", "font-size": 12.5, "font-weight": on ? 500 : 400, fill: on ? "var(--ink)" : "var(--ink-muted)", "pointer-events": "none" }, svg).textContent = r.name;
+  }
+  renderSide();
+}
+function renderSide() {
+  const r = row(S.mapSel);
+  if (!r) { $("#map-side").innerHTML = `<p class="empty">원을 눌러 하위 주제를 고르세요.</p>`; return; }
+  const ss = r.single_source;
+  const docs = r.representative_doc_ids.map((id) => {
+    const d = S.R.docs[id];
+    if (!d) return `<li><div class="t subtle">${esc(id)}</div><div class="m">제목을 찾지 못했습니다 (말뭉치 경로 확인)</div></li>`;
+    const href = d.url || (d.doi ? (String(d.doi).startsWith("http") ? d.doi : `https://doi.org/${d.doi}`) : null);
+    const s = SRC[d.document_class] || { name: d.document_class, color: "var(--ink-subtle)" };
+    const j = d.judgment === "borderline" ? ` <span class="tag tag-warn">판정: 경계</span>` : d.judgment === "relevant" ? ` <span class="tag tag-ok">판정: 관련</span>` : "";
+    return `<li><div class="t">${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)}</div>` +
+      `<div class="m"><span class="ldot" style="background:${s.color};margin:0"></span>${s.name} · ${esc(d.date || d.year)}${j}</div></li>`;
+  }).join("");
+  $("#map-side").innerHTML = `<h3>${esc(r.name)}</h3>` +
+    (r.name_verified ? `<span class="tag tag-ai">이름은 AI</span>` : `<span class="tag tag-bad">! 이름 미검증</span>`) +
+    (r.description ? `<p class="desc">${esc(r.description)} <span class="tag tag-ai">AI 설명</span></p>` : "") +
+    `<div class="kw">${r.keywords.map((k) => `<span>${esc(k)}</span>`).join("")}</div>` +
+    `<dl><dt>문서 수</dt><dd>${r.n}건 (${pct(r.share)})</dd>` +
+    `<dt>변화</dt><dd>${pct(r.change.from)} → ${pct(r.change.to)} (${pp(r.change.diff)}, ${r.change.from_year}→${r.change.to_year})${r.change.clear ? "" : " 불확실"}</dd>` +
+    `<dt>연도별</dt><dd>${spark(r.topic, 140, 30)}</dd>` +
+    (ss && V().sources.length > 1 ? `<dt>출처 구성</dt><dd>${SRC[ss.source].name} ${pct(ss.ratio, 0)}</dd>` : "") + `</dl>` +
+    `<button class="btn btn-secondary btn-sm" id="side-trend">시간에 따른 변화에서 보기</button>` +
+    `<h4>실제 글 (대표 문서 ${r.representative_doc_ids.length}건)</h4><ul class="doclist">${docs || `<li class="empty">대표 문서가 없습니다.</li>`}</ul>`;
+  $("#side-trend").addEventListener("click", () => { addTrend(r.topic); showTab("trend"); });
+}
+
+// ---------- 탭 3: 시간에 따른 변화 ----------
 function addTrend(k) {
   if (S.trend.includes(k)) return;
-  if (S.trend.length >= 4) S.trend.shift();       // 네 개까지만 (색 구분이 검증된 개수)
-  if (S.slot[k] === undefined) {
-    const used = new Set(S.trend.map((t) => S.slot[t]));
-    S.slot[k] = [0, 1, 2, 3].find((i) => !used.has(i));
-  }
+  if (S.trend.length >= 4) { const old = S.trend.shift(); delete S.slot[old]; }   // 네 개까지 (색 구분을 검증한 개수)
+  const used = new Set(S.trend.map((t) => S.slot[t]));
+  S.slot[k] = [0, 1, 2, 3].find((i) => !used.has(i));
   S.trend.push(k);
 }
 function renderTrend() {
-  if (!S.trend.length) [...S.R.rows].sort((a, b) => b.news.diff - a.news.diff).slice(0, 2).forEach((r) => addTrend(r.topic));
-  const chips = S.trend.map((k) => `<span class="chip on"><span class="sw" style="background:${TOPIC_COLORS[S.slot[k]]}"></span>${esc(topicName(k))}` +
-    `<span class="x" role="button" tabindex="0" aria-label="${esc(topicName(k))} 빼기" data-k="${k}">✕</span></span>`).join("");
-  const rest = S.R.rows.filter((r) => !S.trend.includes(r.topic));
-  $("#trend-chips").innerHTML = chips + (rest.length ? `<select class="chip add" id="trend-add" aria-label="하위 주제 추가"><option value="">+ 하위 주제 추가${S.trend.length >= 4 ? " (가장 먼저 넣은 것과 바꿈)" : ""}</option>` +
-    rest.map((r) => `<option value="${r.topic}">${esc(r.name)}</option>`).join("") + `</select>` : "");
-  $$("#trend-chips .x").forEach((x) => x.addEventListener("click", () => { S.trend = S.trend.filter((t) => t !== +x.dataset.k); delete S.slot[+x.dataset.k]; renderTrend(); }));
+  const v = V();
+  if (!S.trend.length) v.rows.slice(0, 3).forEach((r) => addTrend(r.topic));
+  const rest = v.rows.filter((r) => !S.trend.includes(r.topic));
+  $("#trend-chips").innerHTML = S.trend.map((k) => `<span class="chip on"><span class="sw" style="background:${TOPIC_COLORS[S.slot[k]]}"></span>${esc(row(k)?.name)}` +
+    `<span class="x" role="button" tabindex="0" aria-label="빼기" data-k="${k}">✕</span></span>`).join("") +
+    (rest.length ? `<select class="chip add" id="trend-add" aria-label="하위 주제 추가"><option value="">+ 하위 주제 추가${S.trend.length >= 4 ? " (가장 먼저 넣은 것과 바꿈)" : ""}</option>` +
+      rest.map((r) => `<option value="${r.topic}">${esc(r.name)}</option>`).join("") + `</select>` : "");
+  $$("#trend-chips .x").forEach((x) => x.addEventListener("click", () => { const k = +x.dataset.k; S.trend = S.trend.filter((t) => t !== k); delete S.slot[k]; renderTrend(); }));
   $("#trend-add")?.addEventListener("change", (e) => { if (e.target.value !== "") { addTrend(+e.target.value); renderTrend(); } });
   $$("[data-metric]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.metric === S.metric));
-  $("#show-band").checked = S.band;
-  $("#show-band").disabled = S.metric !== "share";
+  $("#show-band").checked = S.band; $("#show-band").disabled = S.metric !== "share";
 
-  const box = $("#trend-panels");
+  const box = $("#trend");
   box.innerHTML = "";
-  const srcs = activeSrc();
-  box.className = "two" + (srcs.length === 1 ? " one" : "");
-  if (!srcs.length) { box.innerHTML = `<div class="empty">위 조건 바에서 출처를 하나 이상 켜 주세요.</div>`; return; }
-  if (!S.trend.length) { box.innerHTML = `<div class="empty">하위 주제를 하나 이상 추가해 주세요.</div>`; return; }
-  const val = (r) => (S.metric === "share" ? r.share : r.n);
-  // 비중은 두 출처를 같은 눈금으로 (나란히 비교), 건수는 출처마다 규모가 달라 각자 눈금
-  const shared = Math.max(...srcs.flatMap((c) => S.trend.flatMap((k) => S.R.years.map((y) => { const r = shareRow(c, y, k); return S.band ? r.share + 1.96 * r.se : r.share; }))));
-  for (const cls of srcs) {
-    const cell = document.createElement("div");
-    box.appendChild(cell);
-    const ch = S.trend.map((k) => { const c = row(k)[cls]; return `<span class="cchip"><span class="ldot" style="background:${TOPIC_COLORS[S.slot[k]]};margin:0"></span>${pp(c.diff)} <span class="subtle">${c.from_year}→${c.to_year}</span>${c.clear ? "" : ` <span class="subtle">· 불확실</span>`}</span>`; }).join("");
-    cell.innerHTML = `<p class="chart-title"><span class="ldot" style="background:${SRC[cls].color};margin:0"></span>${SRC[cls].name} ${S.metric === "share" ? "비중" : "건수"}</p>` +
-      (S.metric === "share" ? `<div class="change-chips">${ch}</div>` : "");
-    const wrap = document.createElement("div"); wrap.className = "chart-wrap"; cell.appendChild(wrap);
-    const top = S.metric === "share" ? shared : Math.max(...S.trend.flatMap((k) => S.R.years.map((y) => shareRow(cls, y, k).n)), 1);
-    lineChart(wrap, cls, val, top);
-  }
-  $("#trend-note").textContent = `빈 점 = 그 해 그 출처의 관련 문서가 ${S.R.min_total}건 미만 (표본 적음, 비중이 크게 흔들림). ` +
-    (S.metric === "share" ? "두 출처는 같은 눈금입니다." : "건수는 출처마다 규모가 달라 눈금이 다릅니다. 해마다 전체 문서 수가 달라서, 관심의 크기는 비중으로 비교하세요.");
-}
-function lineChart(box, cls, val, topRaw) {
-  const W = Math.max(300, box.clientWidth), H = 260, m = { l: 44, r: 128, t: 10, b: 26 };
-  const ys = S.R.years;
+  if (!S.trend.length) { box.innerHTML = `<p class="empty">하위 주제를 하나 이상 추가해 주세요.</p>`; return; }
   const isShare = S.metric === "share";
-  const stepV = isShare ? (topRaw > 0.3 ? 0.1 : 0.05) : Math.max(1, Math.ceil(topRaw / 5 / 10) * 10);
-  const yMax = Math.max(stepV, Math.ceil(topRaw / stepV) * stepV);
+  const val = (c) => (isShare ? c.share : c.n);
+  const W = Math.max(340, box.clientWidth), H = 340, m = { l: 48, r: 170, t: 12, b: 46 };
+  const ys = v.years;
+  const top = Math.max(...S.trend.flatMap((k) => series(k).map((c) => (isShare && S.band ? c.hi : val(c)))), isShare ? 0.05 : 5);
+  const step = isShare ? (top > 0.3 ? 0.1 : 0.05) : Math.max(5, Math.ceil(top / 5 / 5) * 5);
+  const yMax = Math.ceil(top / step) * step;
   const x = (y) => m.l + (ys.indexOf(y) / (ys.length - 1)) * (W - m.l - m.r);
-  const y = (v) => H - m.b - (Math.max(0, v) / yMax) * (H - m.t - m.b);
-  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": `${SRC[cls].name} 하위 주제 추이` }, box);
-  for (let v = 0; v <= yMax + 1e-9; v += stepV) {
-    el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--hairline)" }, svg);
-    el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = isShare ? Math.round(v * 100) + "%" : v;
+  const y = (val_) => H - m.b - (Math.max(0, val_) / yMax) * (H - m.t - m.b);
+  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제별 연도 추이" }, box);
+  for (let t = 0; t <= yMax + 1e-9; t += step) {
+    el("line", { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), stroke: "var(--hairline)" }, svg);
+    el("text", { x: m.l - 8, y: y(t) + 4, "text-anchor": "end", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = isShare ? Math.round(t * 100) + "%" : t;
   }
-  ys.forEach((yr) => (el("text", { x: x(yr), y: H - 6, "text-anchor": "middle", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = yr));
+  ys.forEach((yr) => {
+    el("text", { x: x(yr), y: H - 24, "text-anchor": "middle", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = yr;
+    const t = v.year_total[yr], few = t < S.R.rules.min_year_total;   // 그 해 전체 문서 수
+    el("text", { x: x(yr), y: H - 6, "text-anchor": "middle", "font-size": 11, fill: few ? "var(--warn-fg)" : "var(--ink-subtle)" }, svg).textContent = `${t}건${few ? " (적음)" : ""}`;
+  });
   const ends = [];
   for (const k of S.trend) {
-    const color = TOPIC_COLORS[S.slot[k]];
-    const pts = ys.map((yr) => shareRow(cls, yr, k));
+    const color = TOPIC_COLORS[S.slot[k]], pts = series(k);
     if (isShare && S.band) {
-      const up = pts.map((r) => `${x(r.period)},${y(r.share + 1.96 * r.se)}`), lo = pts.slice().reverse().map((r) => `${x(r.period)},${y(r.share - 1.96 * r.se)}`);
+      const up = pts.map((c) => `${x(c.year)},${y(c.hi)}`), lo = pts.slice().reverse().map((c) => `${x(c.year)},${y(c.lo)}`);
       el("polygon", { points: up.concat(lo).join(" "), fill: color, "fill-opacity": 0.1 }, svg);
     }
-    el("polyline", { points: pts.map((r) => `${x(r.period)},${y(val(r))}`).join(" "), fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
-    pts.forEach((r) => { const few = r.total < S.R.min_total; el("circle", { cx: x(r.period), cy: y(val(r)), r: 4.5, fill: few ? "var(--surface)" : color, stroke: few ? color : "var(--surface)", "stroke-width": 2 }, svg); });
-    const last = pts[pts.length - 1];
-    const nm = topicName(k);
-    ends.push({ y: y(val(last)), text: (nm.length > 6 ? nm.slice(0, 6) + "…" : nm) + " " + (isShare ? pct(last.share) : last.n) });
+    for (let i = 1; i < pts.length; i++) {   // 표본 작은 칸과 이어지는 선은 점선 (D-B10)
+      const a = pts[i - 1], b = pts[i];
+      el("line", { x1: x(a.year), y1: y(val(a)), x2: x(b.year), y2: y(val(b)), stroke: color, "stroke-width": 2, "stroke-linecap": "round", "stroke-dasharray": a.small || b.small ? "4 4" : "none", "stroke-opacity": a.small || b.small ? 0.6 : 1 }, svg);
+    }
+    pts.forEach((c) => el("circle", { cx: x(c.year), cy: y(val(c)), r: 4.5, fill: c.small ? "var(--surface)" : color, stroke: c.small ? color : "var(--surface)", "stroke-width": 2 }, svg));
+    const last = pts[pts.length - 1], nm = row(k)?.name || "";
+    ends.push({ y: y(val(last)), text: (nm.length > 10 ? nm.slice(0, 10) + "…" : nm) + " " + (isShare ? pct(last.share) : last.n) });
   }
   ends.sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
   ends.forEach((e) => (el("text", { x: W - m.r + 8, y: e.y + 4, "font-size": 12, fill: "var(--ink)" }, svg).textContent = e.text));
-
   const tip = tipBox(box);
   const guide = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--ink-subtle)", "stroke-dasharray": "3 3", visibility: "hidden" }, svg);
-  const step = (W - m.l - m.r) / (ys.length - 1);
-  ys.forEach((yr) => {
-    const hit = el("rect", { x: x(yr) - step / 2, y: m.t, width: step, height: H - m.t - m.b, fill: "transparent" }, svg);
+  const colW = (W - m.l - m.r) / (ys.length - 1);
+  ys.forEach((yr, i) => {
+    const hit = el("rect", { x: x(yr) - colW / 2, y: m.t, width: colW, height: H - m.t - m.b, fill: "transparent" }, svg);
     hit.addEventListener("mouseenter", () => {
       guide.setAttribute("x1", x(yr)); guide.setAttribute("x2", x(yr)); guide.setAttribute("visibility", "visible");
-      const lines = S.trend.map((k) => { const r = shareRow(cls, yr, k); return `${esc(topicName(k))}: ${pct(r.share)} ±${(1.96 * r.se * 100).toFixed(1)}%p · ${r.n}/${r.total}건`; });
-      tip.innerHTML = `<strong>${SRC[cls].name} ${yr}</strong><br>${lines.join("<br>")}`;
-      tip.style.left = Math.min(Math.max(x(yr), 140), W - 140) + "px"; tip.style.top = H / 2 + "px"; tip.hidden = false;
+      tip.innerHTML = `<strong>${yr}</strong> · 전체 ${v.year_total[yr]}건<br>` + S.trend.map((k) => { const c = series(k)[i];
+        return `${esc(row(k)?.name)}: ${pct(c.share)} [${pct(c.lo)}, ${pct(c.hi)}] · ${c.n}건${c.small ? " · 표본 작음" : ""}`; }).join("<br>");
+      tip.style.left = Math.min(Math.max(x(yr), 190), W - 190) + "px"; tip.style.top = H * 0.45 + "px"; tip.hidden = false;
     });
     hit.addEventListener("mouseleave", () => { tip.hidden = true; guide.setAttribute("visibility", "hidden"); });
   });
+  const both = v.sources.length > 1;
+  $("#trend-note").textContent = `빈 점·점선 = 표본 작은 칸 (그 해 전체 ${S.R.rules.min_year_total}건 미만 또는 하위 주제 ${S.R.rules.min_cell_n}건 미만, D-B10). ` +
+    (isShare ? "" : "건수는 해마다 전체 문서 수가 달라 관심의 크기는 비중으로 보세요. ") +
+    (both ? "합친 비중은 해마다 언론·학계 문서 구성이 달라 그 영향을 받습니다 — 한 출처에 몰린 하위 주제는 출처 체크로 따로 확인하세요." : "");
 }
 
-// ---------- 언론 vs 학계 ----------
+// ---------- 탭 4: 출처별 비교 ----------
 function renderCompare() {
-  const ys = S.R.years;
-  $("#compare-years").innerHTML = [["all", "전체 기간"], ...ys.map((y) => [String(y), String(y)])]
-    .map(([v, t]) => `<button data-year="${v}" aria-pressed="${S.year === v}">${t}</button>`).join("");
-  $$("#compare-years button").forEach((b) => b.addEventListener("click", () => { S.year = b.dataset.year; renderCompare(); }));
+  const cmp = S.R.compare, data = cmp.rows;
   const box = $("#dumbbell");
   box.innerHTML = "";
-  if (!S.src.news || !S.src.paper) { box.innerHTML = `<p class="empty" style="padding:16px">비교하려면 조건 바에서 뉴스와 논문을 모두 켜 주세요.</p>`; return; }
-  const data = S.R.rows.map((r) => {
-    const g = S.R.gaps[r.topic][S.year];   // 서버(compare.gaps)가 계산한 차이와 구간
-    return { k: r.topic, name: r.name, a: g.news, b: g.paper, gap: g.gap, clear: g.clear };
-  }).sort((p, q) => q.gap - p.gap);
-  const W = Math.max(520, box.clientWidth), rowH = 40, m = { l: 230, r: 160, t: 30, b: 10 };
+  $("#compare-totals").textContent = `기간 전체 비중 (D-B10) · 언론 ${cmp.totals.news.toLocaleString()}건, 학계 ${cmp.totals.paper.toLocaleString()}건. 이 탭은 위 출처 체크와 상관없이 두 출처를 나란히 봅니다.`;
+  const W = Math.max(560, box.clientWidth), rowH = 34, m = { l: 260, r: 170, t: 28, b: 6 };
   const H = m.t + data.length * rowH + m.b;
-  const max = Math.max(...data.flatMap((d) => [d.a.share, d.b.share]), 0.05);
+  const max = Math.max(...data.flatMap((d) => [d.news.share, d.paper.share]), 0.05);
   const step = max > 0.3 ? 0.1 : 0.05, xMax = Math.ceil(max / step) * step;
-  const x = (v) => m.l + (v / xMax) * (W - m.l - m.r);
-  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제별 뉴스 비중과 논문 비중" }, box);
-  for (let v = 0; v <= xMax + 1e-9; v += step) {
-    el("line", { x1: x(v), x2: x(v), y1: m.t - 6, y2: H - m.b, stroke: "var(--hairline)" }, svg);
-    el("text", { x: x(v), y: m.t - 12, "text-anchor": "middle", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = Math.round(v * 100) + "%";
+  const x = (val) => m.l + (val / xMax) * (W - m.l - m.r);
+  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제별 언론 비중과 학계 비중" }, box);
+  for (let t = 0; t <= xMax + 1e-9; t += step) {
+    el("line", { x1: x(t), x2: x(t), y1: m.t - 6, y2: H - m.b, stroke: "var(--hairline)" }, svg);
+    el("text", { x: x(t), y: m.t - 12, "text-anchor": "middle", "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = Math.round(t * 100) + "%";
   }
-  el("text", { x: W - m.r + 40, y: m.t - 12, "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = "뉴스 - 논문";
+  el("text", { x: W - m.r + 36, y: m.t - 12, "font-size": 12, fill: "var(--ink-subtle)" }, svg).textContent = "언론 − 학계";
   const tip = tipBox(box);
   data.forEach((d, i) => {
     const cy = m.t + i * rowH + rowH / 2;
-    el("text", { x: m.l - 12, y: cy + 4, "text-anchor": "end", "font-size": 13, fill: "var(--ink)" }, svg).textContent = d.name;
-    el("line", { x1: x(d.a.share), x2: x(d.b.share), y1: cy, y2: cy, stroke: d.clear ? "var(--ink-subtle)" : "var(--hairline)", "stroke-width": 3, "stroke-linecap": "round" }, svg);
-    for (const [cls, r] of [["paper", d.b], ["news", d.a]]) {
-      const c = el("circle", { cx: x(r.share), cy, r: 6, fill: SRC[cls].color, stroke: "var(--surface)", "stroke-width": 2, style: "cursor:default" }, svg);
-      c.addEventListener("mouseenter", () => { tip.innerHTML = `${esc(d.name)}<br>${SRC[cls].name} ${pct(r.share)} ±${(1.96 * r.se * 100).toFixed(1)}%p · ${r.n}/${r.total}건`; tip.style.left = x(r.share) + "px"; tip.style.top = cy - 8 + "px"; tip.hidden = false; });
+    el("text", { x: m.l - 12, y: cy + 4, "text-anchor": "end", "font-size": 13, fill: "var(--ink)" }, svg).textContent = d.name.length > 18 ? d.name.slice(0, 18) + "…" : d.name;
+    el("line", { x1: x(d.news.share), x2: x(d.paper.share), y1: cy, y2: cy, stroke: d.clear ? "var(--ink-subtle)" : "var(--hairline)", "stroke-width": 3, "stroke-linecap": "round" }, svg);
+    for (const [cls, r] of [["paper", d.paper], ["news", d.news]]) {
+      const c = el("circle", { cx: x(r.share), cy, r: 6, fill: SRC[cls].color, stroke: "var(--surface)", "stroke-width": 2 }, svg);
+      c.addEventListener("mouseenter", () => { tip.innerHTML = `${esc(d.name)}<br>${SRC[cls].name} ${pct(r.share)} [${pct(r.lo)}, ${pct(r.hi)}] · ${r.n}건`; tip.style.left = x(r.share) + "px"; tip.style.top = cy - 8 + "px"; tip.hidden = false; });
       c.addEventListener("mouseleave", () => (tip.hidden = true));
     }
-    el("text", { x: W - m.r + 40, y: cy + 4, "font-size": 13, fill: d.clear ? "var(--ink)" : "var(--ink-subtle)", "font-variant-numeric": "tabular-nums" }, svg).textContent = pp(d.gap) + (d.clear ? "" : " 불확실");
+    el("text", { x: W - m.r + 36, y: cy + 4, "font-size": 13, fill: d.clear ? "var(--ink)" : "var(--ink-subtle)" }, svg).textContent = pp(d.diff) + (d.clear ? "" : " 불확실");
   });
+  $("#compare-note").textContent = (cmp.from_b ? "차이와 판정은 토픽 결과의 diffs.csv (뉴컴 구간, 여러 하위 주제를 함께 보므로 BH 보정 q < 0.05면 뚜렷). " : "차이의 95% 구간(뉴컴)이 0을 포함하면 '불확실'. ") +
+    "주의: 뉴스와 논문은 글의 장르가 달라, 비중 차이에는 실제 관심 차이와 문체 차이가 섞여 있을 수 있습니다 (D-B11).";
 }
 
-// ---------- 하위 주제 지도 ----------
-function renderMap() {
-  if (S.mapSel === null) S.mapSel = S.R.kpis.rising.topic;
-  const box = $("#map");
-  box.innerHTML = "";
-  const W = Math.max(320, box.clientWidth), H = 420, pad = 36;
-  const C = S.R.coords, xs = C.map((c) => c.x), ys = C.map((c) => c.y);
-  const sx = (v) => pad + ((v - Math.min(...xs)) / (Math.max(...xs) - Math.min(...xs) || 1)) * (W - 2 * pad - 150);
-  const sy = (v) => H - pad - ((v - Math.min(...ys)) / (Math.max(...ys) - Math.min(...ys) || 1)) * (H - 2 * pad);
-  const maxSize = Math.max(...S.R.rows.map((r) => r.size));
-  const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제 지도" }, box);
-  const placed = [];
-  const labelY = (lx, ly, w) => { let yy = ly; while (placed.some((b) => lx < b.x + b.w && b.x < lx + w && Math.abs(yy - b.y) < 15)) yy += 15; placed.push({ x: lx, y: yy, w }); return yy; };
-  for (const c of C.slice().sort((a, b) => b.y - a.y)) {
-    const r = row(c.topic);
-    if (!r) continue;
-    const on = c.topic === S.mapSel, rad = 7 + 18 * Math.sqrt(r.size / maxSize);
-    const g = el("g", { style: "cursor:pointer" }, svg);
-    el("circle", { cx: sx(c.x), cy: sy(c.y), r: rad, fill: on ? "var(--violet)" : "#b3b3b3", "fill-opacity": on ? 1 : 0.65, stroke: "var(--surface)", "stroke-width": 2 }, g);
-    const lx = sx(c.x) + rad + 5;
-    el("text", { x: lx, y: labelY(lx, sy(c.y) + 4, r.name.length * 12.5), "font-size": 13, "font-weight": on ? 500 : 400, fill: on ? "var(--ink)" : "var(--ink-muted)" }, g).textContent = r.name;
-    g.addEventListener("click", () => { S.mapSel = c.topic; renderMap(); });
-  }
-  const r = row(S.mapSel);
-  $("#map-side").innerHTML = `<h3>${esc(r.name)}</h3>` +
-    (r.name_verified ? `<span class="tag tag-ai">이름은 AI</span>` : `<span class="tag tag-bad">! 이름 미검증</span>`) +
-    `<div class="kw">${r.keywords.map((k) => `<span>${esc(k)}</span>`).join("")}</div>` +
-    `<dl><dt>문서 수</dt><dd>${r.size}건</dd>` +
-    `<dt>뉴스 비중</dt><dd>${pct(r.news_overall.share)} (전체) · ${pp(r.news.diff)} ${r.news.from_year}→${r.news.to_year}${r.news.clear ? "" : " 불확실"}</dd>` +
-    `<dt>논문 비중</dt><dd>${pct(r.paper_overall.share)} (전체) · ${pp(r.paper.diff)} ${r.paper.from_year}→${r.paper.to_year}${r.paper.clear ? "" : " 불확실"}</dd></dl>` +
-    `<div class="chip-row"><button class="btn btn-secondary btn-sm" id="map-trend">추이에 더하기</button><button class="btn btn-secondary btn-sm" id="map-docs">문서 보기</button></div>`;
-  $("#map-trend").addEventListener("click", () => { addTrend(S.mapSel); showTab("trend"); });
-  $("#map-docs").addEventListener("click", () => { S.docSel = S.mapSel; showTab("docs"); });
-}
-
-// ---------- 문서 ----------
-function renderDocs() {
-  if (S.docSel === null) S.docSel = S.R.kpis.rising.topic;
-  $("#docs-chips").innerHTML = S.R.rows.map((r) => `<button class="chip ${r.topic === S.docSel ? "on" : ""}" data-k="${r.topic}">${esc(r.name)}</button>`).join("");
-  $$("#docs-chips .chip").forEach((b) => b.addEventListener("click", () => { S.docSel = +b.dataset.k; renderDocs(); }));
-  const r = row(S.docSel);
-  const cards = r.representative_doc_ids.map((id) => {
-    const d = S.R.docs[id];
-    if (!d) return `<div class="doc"><div class="t subtle">${esc(id)}</div><div class="m">제목을 찾지 못했습니다 (CORPUS 설정 확인)</div></div>`;
-    const href = d.url || (d.doi ? `https://doi.org/${d.doi}` : null);
-    const cls = SRC[d.document_class] || { name: d.document_class, color: "var(--ink-subtle)" };
-    return `<div class="doc"><div class="m"><span class="ldot" style="background:${cls.color};margin:0"></span>${cls.name} · ${esc(d.date || d.year)}</div>` +
-      `<div class="t">${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)}</div></div>`;
-  }).join("");
-  $("#doc-cards").innerHTML = cards || `<p class="empty">대표 문서가 없습니다.</p>`;
-}
-
-// ---------- 실행 기록 ----------
-async function renderRun() {
+// ---------- 실행 기록 (펼치기) ----------
+async function toggleRun() {
+  const panel = $("#run-panel"), btn = $("#run-btn");
+  if (!panel.hidden) { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); return; }
+  panel.hidden = false; btn.setAttribute("aria-expanded", "true");
   if (!S.run) {
     try { S.run = await getJSON("/api/run"); } catch (e) { $("#run-steps").innerHTML = `<p>${esc(e.message)}</p>`; return; }
   }
   const run = S.run, s = run.summary, calls = s.api_calls || {};
   $("#run-source").textContent = (run.fake ? "가짜 실행 기록 (화면 개발용) · " : "") + run.source;
   $("#run-stats").innerHTML = [
-    ["걸린 시간", `${Math.floor(s.total_sec / 60)}분 ${Math.round(s.total_sec % 60)}초`], ["비용", `$${s.cost_usd.toFixed(3)}`],
+    ["걸린 시간", `${Math.floor(s.total_sec / 60)}분 ${Math.round(s.total_sec % 60)}초`], ["비용", `$${(s.cost_usd || 0).toFixed(3)}`],
     ["LLM 호출", `${calls.llm ?? 0}회`], ["가디언 호출", `${calls.guardian ?? 0}회`],
   ].map(([l, v]) => `<div><div class="label">${l}</div><div class="value">${v}</div></div>`).join("");
   $("#run-steps").innerHTML = run.steps.map((st) => `<details><summary><span>${esc(st.step)}</span><span class="tool-chip ${esc(st.tool)}">${esc(st.tool)}</span>` +
-    `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--lavender)">${esc(st.input)}</span>` +
+    `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--lavender)">${esc(typeof st.input === "string" ? st.input : JSON.stringify(st.input))}</span>` +
     `<span class="r">${(st.ms / 1000).toFixed(1)}초</span><span class="r">${st.cost_usd ? "$" + st.cost_usd.toFixed(4) : ""}</span></summary>` +
     `<pre>${esc(JSON.stringify(st.output, null, 2))}</pre></details>`).join("");
 }
 
 // ---------- 시작 ----------
-async function main() {
-  $$(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
+function main() {
+  $$(".tabs [role=tab]").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
   $("#query-btn").addEventListener("click", toggleQuery);
-  for (const c of ["news", "paper"]) $(`#src-${c}`).addEventListener("change", (e) => { S.src[c] = e.target.checked; render(); });
+  $("#run-btn").addEventListener("click", toggleRun);
+  for (const c of ["news", "paper"]) $(`#src-${c}`).addEventListener("change", (e) => {
+    S.src[c] = e.target.checked;
+    if (!S.src.news && !S.src.paper) { S.src[c] = true; e.target.checked = true; return; }   // 하나는 켜 둔다
+    load();
+  });
   $$("[data-metric]").forEach((b) => b.addEventListener("click", () => { S.metric = b.dataset.metric; renderTrend(); }));
   $("#show-band").addEventListener("change", (e) => { S.band = e.target.checked; renderTrend(); });
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
-  try {
-    S.R = await getJSON("/api/result");
-  } catch (e) {
-    $("#kpis").innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}</p>`;
-    return;
-  }
-  renderCond();
   const tab = location.hash.slice(1);
-  showTab(["summary", "trend", "compare", "map", "docs", "run"].includes(tab) ? tab : "summary");
+  S.tab = ["summary", "map", "trend", "compare"].includes(tab) ? tab : "summary";
+  load().then(() => showTab(S.tab));
 }
 main();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>토픽 레이더</title>
+  <title>토픽 레이더 · 분석</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -12,7 +12,7 @@
 <body>
   <header class="nav">
     <div class="frame nav-inner">
-      <div class="brand"><h1>토픽 레이더</h1><span class="meta">언론과 학계의 관심을 하위 주제별로 나란히</span></div>
+      <div class="brand"><h1>토픽 레이더</h1><span class="meta">주제 안의 하위 주제와 그 흐름</span></div>
       <div class="meta" id="source"></div>
     </div>
   </header>
@@ -23,45 +23,66 @@
       <div class="cond-row">
         <span class="cond-topic" id="topic-label">주제</span>
         <span class="cond-item num" id="period"></span>
-        <span class="cond-item">출처
-          <label class="toggle"><input type="checkbox" id="src-news" checked><span class="dot" style="background:var(--series-news)"></span>뉴스 · 가디언</label>
-          <label class="toggle"><input type="checkbox" id="src-paper" checked><span class="dot" style="background:var(--series-paper)"></span>논문 · OpenAlex</label>
+        <span class="cond-item" role="group" aria-label="출처">
+          <label class="toggle"><input type="checkbox" id="src-news" checked>언론 <span class="subtle">가디언 뉴스</span></label>
+          <label class="toggle"><input type="checkbox" id="src-paper" checked>학계 <span class="subtle">OpenAlex 논문</span></label>
         </span>
+        <span class="spacer"></span>
         <button class="btn btn-secondary btn-sm" id="query-btn" aria-expanded="false">검색식 보기</button>
+        <a class="btn btn-primary btn-sm" id="md-btn" href="/api/report.md">Markdown 다운로드</a>
       </div>
+      <p class="cond-note" id="src-note"></p>
       <div class="query-box" id="query-box" hidden></div>
     </section>
 
     <!-- 탭 -->
     <nav class="tabs" role="tablist" aria-label="분석 탭">
       <button role="tab" data-tab="summary" aria-selected="true">요약</button>
-      <button role="tab" data-tab="trend">추이</button>
-      <button role="tab" data-tab="compare">언론 vs 학계</button>
       <button role="tab" data-tab="map">하위 주제 지도</button>
-      <button role="tab" data-tab="docs">문서</button>
-      <button role="tab" data-tab="run">실행 기록</button>
+      <button role="tab" data-tab="trend">시간에 따른 변화</button>
+      <button role="tab" data-tab="compare">출처별 비교</button>
+      <span class="spacer"></span>
+      <button class="tab-aux" id="run-btn" aria-expanded="false">실행 기록</button>
     </nav>
+
+    <!-- 실행 기록 (펼치기) -->
+    <section class="chapter-indigo" id="run-panel" hidden aria-label="실행 기록">
+      <p class="question">에이전트가 이 결과를 내기까지 무엇을 했고, 얼마나 걸리고, 얼마가 들었나?</p>
+      <p class="note" id="run-source"></p>
+      <div class="run-stats" id="run-stats"></div>
+      <div class="run-steps" id="run-steps"></div>
+    </section>
 
     <!-- 요약 -->
     <section class="panel" data-panel="summary" role="tabpanel">
-      <p class="question">이 주제 안에 어떤 하위 주제가 있고, 무엇이 가장 크게 움직였나?</p>
+      <p class="question">이 주제 안에 어떤 하위 주제가 있고, 무엇이 크고 무엇이 커지고 있나?</p>
       <div class="kpis" id="kpis"></div>
       <div class="block">
-        <div class="block-head"><h3>하위 주제 한눈에</h3><span class="tag tag-code">코드 계산</span></div>
-        <p class="note">비중 = 그 출처의 관련 문서 중 이 하위 주제를 주로 다룬 문서의 비율 (한 문서 한 하위 주제, D-B01). 행을 누르면 추이 탭에 더해집니다.</p>
+        <div class="block-head"><h3>하위 주제</h3><span class="tag tag-code">코드 계산</span><span class="tag tag-ai">이름은 AI</span></div>
+        <p class="note">문서 수가 많은 순. 행을 누르면 하위 주제 지도에서 자세히 봅니다.</p>
         <div class="table-wrap"><table class="data" id="summary-table"></table></div>
         <p class="note" id="summary-note"></p>
       </div>
       <div class="block">
-        <div class="block-head"><h3>AI 리포트</h3><span class="tag tag-ai">AI 작성</span></div>
-        <p class="note">LLM이 쓴 문장입니다. 문장 속 숫자는 코드가 근거 표(shares.csv)와 자동 대조했습니다. 대조는 숫자만 확인하고, 해석이 맞는지는 확인하지 못합니다.</p>
+        <div class="block-head"><h3>AI 인사이트</h3><span class="tag tag-ai">AI 작성</span></div>
+        <p class="note">LLM이 쓴 문장입니다. 문장 속 숫자는 코드가 근거 표와 자동 대조했습니다. 대조는 숫자만 확인하고, 해석이 맞는지는 확인하지 못합니다.</p>
         <div id="insights"></div>
       </div>
     </section>
 
-    <!-- 추이 -->
+    <!-- 하위 주제 지도 -->
+    <section class="panel" data-panel="map" role="tabpanel" hidden>
+      <p class="question">하위 주제들은 무엇이고 서로 얼마나 가까운가? 원을 누르면 설명과 실제 글이 나옵니다.</p>
+      <div class="map-layout">
+        <div class="chart-wrap" id="map"></div>
+        <aside class="side" id="map-side"></aside>
+      </div>
+      <p class="note" id="map-note"></p>
+    </section>
+
+    <!-- 시간에 따른 변화 -->
     <section class="panel" data-panel="trend" role="tabpanel" hidden>
-      <p class="question">고른 하위 주제의 관심이 해마다 어떻게 변했나? 언론과 학계에서 따로 봅니다.</p>
+      <p class="question">고른 하위 주제의 비중이 해마다 어떻게 변했나?</p>
       <div class="chip-row" id="trend-chips"></div>
       <div class="row-between">
         <div class="seg" role="group" aria-label="값">
@@ -69,44 +90,19 @@
         </div>
         <label class="toggle"><input type="checkbox" id="show-band">95% 구간 보기</label>
       </div>
-      <div class="two" id="trend-panels"></div>
+      <div class="card"><div class="chart-wrap" id="trend"></div></div>
       <p class="note" id="trend-note"></p>
     </section>
 
-    <!-- 언론 vs 학계 -->
+    <!-- 출처별 비교 -->
     <section class="panel" data-panel="compare" role="tabpanel" hidden>
       <p class="question">같은 하위 주제를 언론과 학계가 얼마나 다르게 다루나?</p>
       <div class="row-between">
-        <div class="seg" role="group" aria-label="연도" id="compare-years"></div>
-        <div class="legend"><span><i class="ldot" style="background:var(--series-news)"></i>뉴스 비중</span><span><i class="ldot" style="background:var(--series-paper)"></i>논문 비중</span></div>
+        <p class="note" style="margin:0" id="compare-totals"></p>
+        <div class="legend"><span><i class="ldot" style="background:var(--series-news)"></i>언론 비중</span><span><i class="ldot" style="background:var(--series-paper)"></i>학계 비중</span></div>
       </div>
-      <div class="chart-wrap" id="dumbbell"></div>
-      <p class="note">위에서부터 '뉴스가 더 많이 다룸' → '논문이 더 많이 다룸' 순. 차이의 95% 구간이 0을 포함하면 회색 '불확실'.</p>
-    </section>
-
-    <!-- 하위 주제 지도 -->
-    <section class="panel" data-panel="map" role="tabpanel" hidden>
-      <p class="question">하위 주제들은 서로 얼마나 가까운가? 점을 누르면 그 하위 주제의 정보가 나옵니다.</p>
-      <div class="map-layout">
-        <div class="chart-wrap" id="map"></div>
-        <aside class="side" id="map-side"></aside>
-      </div>
-      <p class="note">가까울수록 문서 내용(임베딩)이 비슷합니다. 점 크기 = 문서 수. 좌표 축 자체에는 의미가 없습니다.</p>
-    </section>
-
-    <!-- 문서 -->
-    <section class="panel" data-panel="docs" role="tabpanel" hidden>
-      <p class="question">이 하위 주제는 실제로 어떤 기사와 논문으로 이루어져 있나?</p>
-      <div class="chip-row" id="docs-chips"></div>
-      <div class="doc-grid" id="doc-cards"></div>
-    </section>
-
-    <!-- 실행 기록 -->
-    <section class="panel chapter-indigo" data-panel="run" role="tabpanel" hidden>
-      <p class="question">에이전트가 이 결과를 내기까지 무엇을 했고, 얼마나 걸리고, 얼마가 들었나?</p>
-      <p class="note" id="run-source"></p>
-      <div class="run-stats" id="run-stats"></div>
-      <div class="run-steps" id="run-steps"></div>
+      <div class="card"><div class="chart-wrap" id="dumbbell"></div></div>
+      <p class="note" id="compare-note"></p>
     </section>
 
     <footer>디자인: docs/DESIGN.md (getdesign.md 제3자 분석 기반 시각 언어, 로고·브랜드 미사용). 숫자는 모두 코드가 계산합니다.</footer>

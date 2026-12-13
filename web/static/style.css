@@ -118,6 +118,7 @@ select.chip { padding: 0 12px; }
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); font-weight: 500; }
 
 /* 차트 */
+.card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px 18px; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--hairline); background: var(--surface); border-radius: 12px; }
 .two > div { padding: 16px 18px; min-width: 0; }
 .two > div + div { border-left: 1px solid var(--hairline); }
@@ -130,7 +131,6 @@ select.chip { padding: 0 12px; }
 .tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; font-size: 13px; padding: 6px 10px; border-radius: 8px; white-space: nowrap; transform: translate(-50%, -110%); font-variant-numeric: tabular-nums; z-index: 3; }
 .change-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 8px; }
 .cchip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 2px 10px; border-radius: 9999px; border: 1px solid var(--hairline); font-variant-numeric: tabular-nums; }
-#dumbbell { border: 1px solid var(--hairline); border-radius: 12px; padding: 8px 0; }
 
 /* 지도 */
 .map-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); border: 1px solid var(--hairline); border-radius: 12px; background: var(--surface); }
@@ -176,3 +176,25 @@ select.chip { padding: 0 12px; }
 .tool-chip.human { color: var(--mint); }
 @media (max-width: 900px) { .run-stats { grid-template-columns: repeat(2, minmax(0,1fr)); } .run-steps summary { grid-template-columns: 1fr 1fr; } }
 footer { padding: 24px 32px 48px; font-size: 12px; color: var(--ink-subtle); border-top: 1px solid var(--hairline); }
+
+/* 3페이지 재구성 (D-C03) */
+.spacer { flex: 1; }
+.cond-note { font-size: 13px; color: var(--ink-muted); margin: 8px 0 0; }
+.cond-note:empty { display: none; }
+.tabs { align-items: center; }
+.tabs .tab-aux { font: inherit; font-size: 13px; background: none; border: 1px solid var(--hairline); border-radius: 9999px; padding: 4px 12px; color: var(--ink-muted); cursor: pointer; white-space: nowrap; }
+.tabs .tab-aux[aria-expanded="true"] { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+#run-panel { padding: 20px 32px 28px; }
+#run-panel .question { color: #fff; }
+a.btn { text-decoration: none; }
+.bar-cell { display: flex; align-items: center; gap: 8px; justify-content: flex-end; }
+.bar-cell .bar { height: 6px; border-radius: 3px; background: var(--violet); opacity: 0.8; }
+.year-totals { display: flex; gap: 0; font-size: 12px; color: var(--ink-muted); margin-top: 4px; }
+.desc { font-size: 14px; color: var(--ink); margin: 6px 0 10px; line-height: 1.55; }
+.doclist { list-style: none; padding: 0; margin: 8px 0 0; }
+.doclist li { padding: 10px 0; border-top: 1px solid var(--hairline); }
+.doclist .t { font-size: 14px; line-height: 1.45; }
+.doclist .t a { color: var(--ink); }
+.doclist .m { font-size: 12px; color: var(--ink-muted); margin-top: 2px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.side h4 { font-size: 13px; font-weight: 500; color: var(--ink-muted); margin: 14px 0 0; letter-spacing: 0.24px; }
+.map-layout .side { max-height: 640px; overflow-y: auto; }

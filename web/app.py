@@ -1,25 +1,27 @@
-"""토픽 레이더 분석 화면 서버 (Flask). 13주차 ad-decision의 Flask 뼈대에서 필요한 장치만 가져왔다 (D-C02).
+"""토픽 레이더 분석 화면 서버 (Flask). 13주차 ad-decision의 Flask 뼈대에서 필요한 장치만 가져왔다 (D-029).
 
-- 서버는 숫자를 만들지 않는다. 토픽 결과 파일(데이터 약속 3)과 실행 기록(4)을 읽고,
-  화면에 쓰는 비교 숫자는 compare.py의 정해진 규칙으로 계산한다 (D-005).
-- 화면: 상단 조건 바 + 탭(요약 · 추이 · 언론 vs 학계 · 하위 주제 지도 · 문서 · 실행 기록).
+- 서버는 결과 파일(데이터 약속 3·4)을 읽고, 화면용 숫자는 compare.py의 정해진 규칙으로 계산한다 (D-005).
+- 분석 화면: 조건 바(출처 언론·학계 체크) + 탭 4개(요약 · 하위 주제 지도 · 시간에 따른 변화 · 출처별 비교) (D-C03)
+  + Markdown 다운로드 + 실행 기록 펼치기.
 
 실행 (맥 터미널):  cd ~/topic-radar && source .venv/bin/activate && python web/app.py
 접속: http://127.0.0.1:5001
 고르기(환경변수, 비우면 자동):
   TOPIC_RESULT_DIR=runs/<토픽ID>   RUN_DIR=runs/<실행ID>   APPROVAL=runs/<수집계획ID>/approval.json
-  CORPUS=data/<판정ID>/corpus.jsonl (대표 문서 제목)   TOPIC_LABEL="AI와 노동"
+  CORPUS=data/<판정ID>/corpus.jsonl (비우면 토픽 결과의 params.json에 적힌 말뭉치)   TOPIC_LABEL="AI와 노동"
 """
 import json
 import os
+from datetime import date
 from pathlib import Path
 
-from flask import Flask, jsonify
+from flask import Flask, Response, jsonify, request
 
 import compare
+import report
 
 APP_DIR = Path(__file__).resolve().parent
-ROOT = APP_DIR.parent
+ROOT = Path(os.environ.get("TOPIC_RADAR_ROOT", APP_DIR.parent))
 FIXTURES = APP_DIR / "fixtures"
 
 app = Flask(__name__, static_folder="static", static_url_path="")
@@ -42,11 +44,16 @@ def _newest(pattern, must_have, base="runs"):
 
 def result_dir():
     """토픽 결과: 환경변수 → runs/ 안의 가장 최근 토픽 결과(shares.csv 있는 것) → 가짜 결과."""
-    return _env_path("TOPIC_RESULT_DIR") or _newest("*topics*", "shares.csv") or FIXTURES / "fake-topics"
+    return _env_path("TOPIC_RESULT_DIR") or _newest("*-topics", "shares.csv") or FIXTURES / "fake-topics"
 
 
 def run_dir():
-    return _env_path("RUN_DIR") or _newest("*pipeline*", "trace.jsonl") or FIXTURES / "fake-run"
+    """실행 기록: 환경변수 → 가장 최근 파이프라인 실행 → 토픽 결과 폴더의 기록 → 가짜 기록."""
+    p = _env_path("RUN_DIR") or _newest("*pipeline*", "trace.jsonl")
+    if p:
+        return p
+    d = result_dir()
+    return d if (d / "trace.jsonl").exists() and (d / "summary.json").exists() else FIXTURES / "fake-run"
 
 
 def approval_path():
@@ -57,16 +64,19 @@ def approval_path():
     return d / "approval.json" if d else None
 
 
-def corpus_path():
-    p = _env_path("CORPUS")
-    if p:
-        return p
-    d = _newest("20*", "corpus.jsonl", base="data")   # 날짜로 시작하는 판정 결과만 (data/dev-mitwal 제외)
-    return d / "corpus.jsonl" if d else None
-
-
 def label(p):
+    p = Path(p)
     return str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)
+
+
+def sources_arg():
+    s = [x for x in (request.args.get("src") or "news,paper").split(",") if x in compare.SOURCES]
+    return s or list(compare.SOURCES)
+
+
+def load_data():
+    d = result_dir()
+    return d, compare.load(d, _env_path("CORPUS"), ROOT)
 
 
 # ---------- API ----------
@@ -78,19 +88,29 @@ def index():
 
 @app.get("/api/result")
 def result():
-    d = result_dir()
     try:
-        topics, shares, coords, insights, docs = compare.load(d, corpus_path())
-        rows = compare.summarize(topics, shares)
-        kpis = compare.kpis(rows, shares)
+        d, data = load_data()
+        view = compare.build(data, sources_arg())
+        comp = compare.source_compare(data)
     except (FileNotFoundError, KeyError, ValueError, StopIteration) as e:
-        return jsonify(error=f"토픽 결과를 읽지 못했습니다 ({label(d)}): {e}"), 422
+        return jsonify(error=f"토픽 결과를 읽지 못했습니다 ({label(result_dir())}): {e}"), 422
     return jsonify(
         source=label(d), fake=d.is_relative_to(FIXTURES), topic_label=os.environ.get("TOPIC_LABEL", "AI와 노동"),
-        years=compare.years(shares), min_total=compare.MIN_TOTAL,
-        windows={c: dict(zip(("start", "end"), compare.window(shares, c)[:2])) for c in ("news", "paper")},
-        kpis=kpis, rows=rows, shares=shares, insights=insights, docs=docs, gaps=compare.gaps(topics, shares),
-        coords=[{"topic": k, "x": v[0], "y": v[1]} for k, v in coords.items()])
+        corpus=label(data["corpus"]) if data["corpus"] else None,
+        view=view, compare=comp, insights=data["insights"], docs=data["docs"],
+        coords=[{"topic": k, "x": v[0], "y": v[1]} for k, v in data["coords"].items()],
+        rules={"min_year_total": compare.MIN_YEAR_TOTAL, "min_cell_n": compare.MIN_CELL_N})
+
+
+@app.get("/api/report.md")
+def report_md():
+    d, data = load_data()
+    srcs = sources_arg()
+    text = report.markdown(data, compare.build(data, srcs), os.environ.get("TOPIC_LABEL", "AI와 노동"), label(d),
+                           fake=d.is_relative_to(FIXTURES))
+    name = f"topic-radar-{date.today().isoformat()}-{'-'.join(srcs)}.md"
+    return Response(text, mimetype="text/markdown; charset=utf-8",
+                    headers={"Content-Disposition": f'attachment; filename="{name}"'})
 
 
 @app.get("/api/run")
