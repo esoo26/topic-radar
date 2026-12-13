@@ -80,7 +80,7 @@ insights.json    [{text, numbers[], verified(bool)}]                     ← 숫
 
 ## 6. 동시 작업 규칙 (모든 채팅 공통)
 
-1. **폴더 접근**: 새 채팅은 시작할 때 `~/topic-radar` 접근(+ Git용 삭제 권한)을 요청한다.
+1. **폴더 접근**: 새 채팅은 시작할 때 `~/topic-radar` 접근(+ Git용 삭제 권한)을 요청한다. **채팅이 오래 쉬었다 재개되면 삭제 권한이 풀릴 수 있다** — 커밋 뒤 `unable to unlink ... .lock` 경고가 나오면 삭제 권한을 다시 요청하고, 자기가 남긴 잠금 파일(.git/HEAD.lock, .git/index.lock, .git/objects/maintenance.lock)만 지운다(다른 git이 실행 중이 아닐 때).
 2. **실행 위치**: 수집·LLM 호출·화면 실행은 사용자의 맥 터미널에서 (`cd ~/topic-radar && source .venv/bin/activate`). Claude는 코드 작성·기록·결과 분석 (D-011).
 3. **파일 소유**: 각 채팅은 자기 영역 파일만 만든다/고친다. A: `src/agent_collect.py`, `src/collect.py`, `src/screen*.py`, `src/relevance.py`, `src/definition*.py`, `eval/labels*` / B: `src/topics*.py`, `src/insight*.py` / C: `web/`(Flask 서버·화면), `src/pipeline.py`, `docs/DESIGN.md` / D: `eval/`, `docs/report*`. 공용 파일(`src/tools.py`, `src/llm.py`, `src/tracing.py`, `src/filters.py`, `requirements.txt`)을 고쳐야 하면 PM에 먼저 알린다(패키지 추가는 한 줄 추가만 허용, 알림 필수).
 4. **커밋**: `git add <내 파일들>`로 자기 파일만 올린다 (`git add -A` 금지). 커밋 메시지 앞에 영역 표시: `[A]`, `[B]`, `[C]`, `[D]`, `[PM]`. `index.lock` 오류가 나면 잠시 뒤 다시 시도한다. 올리기는 사용자가 `bash scripts/push.sh`.
