@@ -15,3 +15,4 @@
 {"time": "2026-12-14T19:35:40", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 4342, "api_calls": 1, "cost_usd": 0.001257, "tokens": {"in": 7550, "out": 1004}}
 {"time": "2026-12-14T19:35:44", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 3574, "api_calls": 1, "cost_usd": 0.001677, "tokens": {"in": 13181, "out": 717}}
 {"time": "2026-12-14T19:35:44", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 1}, "ms": 8166, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T20:11:05", "step": "사람 검토 승인", "tool": "human", "input": {"insights": 3}, "output": {"해석 근거 있음": 1}, "ms": 1, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
