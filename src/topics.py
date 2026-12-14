@@ -1,8 +1,11 @@
 """토픽모델 (이슈 #8~#10): 판정된 말뭉치에서 하위 주제를 찾는다.
 
-맥에서 실행:
-  python src/topics.py embed data/dev-mitwal/corpus.jsonl     # 1단계: 문서 임베딩 계산·저장
-  python src/topics.py fit data/dev-mitwal/corpus.jsonl       # 2단계: 토픽 찾기 → runs/<실행ID>-topics/
+맥에서 실행 (한 번에):
+  python src/topics.py run data/<판정ID>/corpus.jsonl "AI와 노동"
+  → 임베딩(없거나 문서가 바뀌었을 때만) → 토픽 찾기 → 이름(#9) → 기간 비교(#10), 결과는 runs/<실행ID>-topics/
+단계별로:
+  python src/topics.py embed data/<판정ID>/corpus.jsonl       # 1단계: 문서 임베딩 계산·저장
+  python src/topics.py fit data/<판정ID>/corpus.jsonl         # 2단계: 토픽 찾기
 
 - 말뭉치 형식: PROJECT_PLAN 4절 (2). relevant == true인 문서만 쓴다.
 - 임베딩 모델: all-MiniLM-L6-v2 (D-B04). 한 번 계산해 말뭉치 옆에 저장하고 다시 쓴다.
@@ -32,6 +35,8 @@ def min_cluster_size(n_docs):
     return max(MIN_CLUSTER_FLOOR, round(n_docs * MIN_CLUSTER_SHARE))
 N_REP = 6   # 토픽 이름 짓기(#9)와 화면에 쓸 대표 문서 수. 출처 구성에 비례해 나눈다 (D-B09)
 N_KEYWORDS = 10
+# 경계 위주 토픽 (#22): 토픽 문서 중 판정이 '경계'인 비율이 이 값 이상이면 표시. 임시값, 실제 분포를 보고 확정.
+BORDERLINE_HEAVY = 0.7
 # 키워드에서만 빼는 장르 단어 (군집에는 영향 없음: 군집은 임베딩으로 한다)
 GENRE_STOP = ["said", "says", "say", "told", "mr", "ms", "study", "paper", "research", "findings", "results",
               "proposed", "approach", "article", "using", "based"]
@@ -183,6 +188,21 @@ def diagnostics(topics, doc_class):
     return out
 
 
+def borderline_diag(topics, doc_class, judgment):
+    """토픽별 '경계' 판정 비율 (#22, PM 8절 포함 문서 오염).
+    expected = 그 토픽의 출처 구성으로 기대되는 경계 비율(출처별 전체 경계 비율의 가중 평균).
+    관측이 기대보다 높으면 그 토픽에 애매한 문서가 몰렸다는 뜻."""
+    d = pd.DataFrame({"topic": topics, "cls": doc_class, "b": judgment == "borderline"})
+    rate = d.groupby("cls")["b"].mean()
+    out = {}
+    for t, g in d.groupby("topic"):
+        exp = float(g["cls"].map(rate).mean())
+        share = float(g["b"].mean())
+        out[int(t)] = {"borderline_share": round(share, 3), "expected": round(exp, 3),
+                       "heavy": bool(share >= BORDERLINE_HEAVY)}
+    return out
+
+
 def sensitivity(model, doc_class, n_docs):
     """최소 군집 크기를 고른 값의 0.8~1.2배로 바꿔 결과가 얼마나 흔들리는지 기록한다 (D-B08 보충).
     UMAP 좌표를 다시 쓰므로 몇 초면 된다. 토픽 수가 크게 바뀌면 고른 값이 경계에 있다는 뜻."""
@@ -212,6 +232,8 @@ def cmd_fit(corpus_path):
     topics, _ = model.fit_transform(df["text"].tolist(), embeddings=x)
     topics = np.asarray(topics)
     diag = diagnostics(topics, cls)
+    judg = df["judgment"].to_numpy() if "judgment" in df else np.full(len(df), "relevant")
+    diag["borderline"] = borderline_diag(topics, cls, judg)
     tr.log("토픽모델", "bertopic", {"corpus": corpus_path, "docs": len(df)},
            {k: diag[k] for k in ["n_topics", "outlier_share", "outlier_share_by_source", "single_source_topic_share"]},
            (time.time() - t) * 1000)
@@ -220,12 +242,16 @@ def cmd_fit(corpus_path):
     reps = representatives(x, topics, cls, ids)
     sizes = pd.Series(topics).value_counts()
     # parent: 상위 토픽은 None, 세부 토픽은 상위 번호 (D-030). 세부 토픽은 확장 과제라 지금은 상위만.
+    bd = diag["borderline"]
     topic_list = [{"topic": -1, "name": "미분류", "keywords": [], "size": int(sizes.get(-1, 0)),
-                   "representative_doc_ids": [], "name_verified": False, "parent": None}]
+                   "representative_doc_ids": [], "name_verified": False, "parent": None,
+                   "borderline_share": bd.get(-1, {}).get("borderline_share"), "borderline_heavy": False}]
     for tid in sorted(reps):
         topic_list.append({"topic": tid, "name": "", "keywords": [w for w, _ in model.get_topic(tid)],
                            "size": int(sizes[tid]), "representative_doc_ids": reps[tid], "name_verified": False,
-                           "parent": None})
+                           "parent": None,  # 세부 토픽은 하지 않음(D-033)
+                           # 추가 칸(하위 호환): 경계 판정 비율과 경계 위주 표시 (#22)
+                           "borderline_share": bd[tid]["borderline_share"], "borderline_heavy": bd[tid]["heavy"]})
     tr.save("topics", topic_list)
 
     # doc_topics.csv: 기간 = 연도 (D-B05), prob = 배정된 토픽의 소속 강도 (D-B01)
@@ -238,7 +264,7 @@ def cmd_fit(corpus_path):
     tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
                        "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,
                                    "floor": MIN_CLUSTER_FLOOR, "min_samples": MIN_SAMPLES},
-                       "genre_stop_words": GENRE_STOP})
+                       "genre_stop_words": GENRE_STOP, "borderline_heavy": BORDERLINE_HEAVY})
     diag["sensitivity"] = sensitivity(model, cls, len(df))
     tr.save("diagnostics", diag)
     tr.summary()
@@ -248,12 +274,42 @@ def cmd_fit(corpus_path):
         f"{r['min_cluster_size']}→{r['n_topics']}개 {r['outlier_share']:.0%}" for r in diag["sensitivity"]))
     print(f"  기록: runs/{tr.run_id}/")
     for tp in topic_list[1:]:
-        print(f"  {tp['topic']:>3} ({tp['size']:>3}건, 뉴스 {diag['news_share_by_topic'][tp['topic']]:.0%}) {', '.join(tp['keywords'][:6])}")
+        b = bd[tp["topic"]]
+        mark = "  ← 경계 위주" if b["heavy"] else ""
+        print(f"  {tp['topic']:>3} ({tp['size']:>3}건, 뉴스 {diag['news_share_by_topic'][tp['topic']]:.0%}, "
+              f"경계 {b['borderline_share']:.0%}/기대 {b['expected']:.0%}) {', '.join(tp['keywords'][:6])}{mark}")
+    return tr.dir
+
+
+def embeddings_ready(corpus_path):
+    """임베딩 파일이 있고 지금 말뭉치의 문서를 모두 담고 있으면 True."""
+    npy, ids_path = embed_paths(corpus_path)
+    if not (npy.exists() and ids_path.exists()):
+        return False
+    have = set(json.loads(ids_path.read_text()))
+    return set(load_corpus(corpus_path)["doc_id"]) <= have
+
+
+def cmd_run(corpus_path, subject):
+    """한 번에: 임베딩(필요할 때만) → 토픽 찾기 → 이름 → 기간 비교."""
+    import topics_name
+    import topics_shares
+
+    if embeddings_ready(corpus_path):
+        print("  [임베딩] 저장된 임베딩을 다시 씀")
+    else:
+        cmd_embed(corpus_path)
+    run_dir = cmd_fit(corpus_path)
+    topics_name.main(str(run_dir), subject)
+    topics_shares.main(str(run_dir))
 
 
 COMMANDS = {"embed": cmd_embed, "fit": cmd_fit}
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] not in COMMANDS:
+    if len(sys.argv) >= 4 and sys.argv[1] == "run":
+        cmd_run(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 3 and sys.argv[1] in COMMANDS:
+        COMMANDS[sys.argv[1]](sys.argv[2])
+    else:
         sys.exit(__doc__)
-    COMMANDS[sys.argv[1]](sys.argv[2])
