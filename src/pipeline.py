@@ -133,6 +133,13 @@ def is_case_topic(topic):
     return topic.replace(" ", "") in ("AI와노동", "AIandlabour", "AIandlabor")
 
 
+def def_path(ref):
+    """정의ID 또는 경로 → 저장소 기준 definition.json 경로 (manifest의 definition 칸)."""
+    import definition
+    p = definition.resolve(ref)
+    return str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)
+
+
 def get_definition(topic, ref, approve):
     """판정 기준을 정한다. 돌려주는 값: (정의ID 또는 경로, 기준 문장). 사례 주제는 (None, AI_LABOUR_DEFINITION)."""
     import definition
@@ -236,9 +243,10 @@ def cmd_run(a):
             return dry_run(m, tr, a)
         def_id, def_text = run_stage(m, tr, "definition", lambda: get_definition(a.topic, a.definition, a.approve))
         (tr.dir / "definition.txt").write_text(def_text, encoding="utf-8")   # 이번 실행이 쓴 기준 문장 (기록용)
-        m.set(definition=def_id or "relevance.AI_LABOUR_DEFINITION")
+        # 데이터 약속 (5): definition = 승인된 판정 기준 경로 (A의 정의 단계 결과 runs/<정의ID>/definition.json)
+        m.set(definition=def_path(def_id) if def_id else "relevance.AI_LABOUR_DEFINITION")
         if def_id:
-            m.stage("definition", def_id)
+            m.stage("definition", Path(def_path(def_id)).parent.name)   # 정의 단계 실행 ID (실행 기록 이어 붙이기용)
 
         agent_collect, collect, screen = inject(caps, a.approve)
         import topics
