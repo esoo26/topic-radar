@@ -1,0 +1,526 @@
+{
+  "collect_id": "20261212-194856-collect",
+  "definition_sha256": "467664791130",
+  "judgments": {
+    "d40497fbb909e8cebf7c4ade59d90eac45847bf4a7707459ef15683a387ecfb0": {
+      "label": "borderline",
+      "reason": "AI bias investigation mentions job rejections, but the focus is discrimination generally rather than AI's effect on work."
+    },
+    "f6a3cc3054c1681c6e28540354897ecc5fa7baca8878d390a7022176c4b22964": {
+      "label": "borderline",
+      "reason": "AI audiobook narration may affect voiceover actors' work and costs, but the excerpt treats it mainly as a product and market story."
+    },
+    "ac72ebbc284efab629ad84f7d48481a6bdf3bb423fbc9f0dced732e7a071bdd3": {
+      "label": "relevant",
+      "reason": "Covers workplace AI surveillance and management by algorithm with unions and MPs raising worker-rights concerns."
+    },
+    "678ee92e8dc8ecf26696397697748cab12e03b0d924a8fd8bda2199984122d99": {
+      "label": "irrelevant",
+      "reason": "Artist's defense of AI art after a photo contest controversy; no substantive analysis of labor effects."
+    },
+    "31bef1e19e123a7b364011338f300c59aee22b7bd3fbdf9e37d69f388f0b3be3": {
+      "label": "irrelevant",
+      "reason": "Profile of an artist's general optimism about AI; work effects not a substantive theme."
+    },
+    "9d5bfc273676ae2927f85281e2b63822455104975896082143e254906a1d78f4": {
+      "label": "irrelevant",
+      "reason": "General speculative piece on AI benefits; mentions dull jobs only in passing."
+    },
+    "9c37de0b008ecef026acaadb1b87a62d66286a1266ebc1a23b3762d4c3a84749": {
+      "label": "relevant",
+      "reason": "Directly discusses AI destroying and creating jobs and new occupational opportunities."
+    },
+    "84c368c9e6676e062e6024a469ce84a8b5d7fc766b4cda7da35236e97510c442": {
+      "label": "irrelevant",
+      "reason": "Product news about a personal life coach chatbot; no work effects discussed."
+    },
+    "691237c4b3b8ef14c935646c4a16afac682c2c4f482e84cc226497d01d32fe34": {
+      "label": "borderline",
+      "reason": "Copyright ruling on AI images is linked to creative workers' livelihoods, but labor effects are secondary to the legal topic."
+    },
+    "b03115cdb45e27dc4cb29fcb906181a4e6036f0c379169815a6a876bbc63d6c7": {
+      "label": "irrelevant",
+      "reason": "General political essay with no visible focus on AI or work."
+    },
+    "ac7d24a87488a225a0c5ecac33b03dcf6d2de1cd79cb25c67bba36156b9db04e": {
+      "label": "irrelevant",
+      "reason": "School absence policy with no AI component."
+    },
+    "f2a34624c8737e88d279f95f858056253b9dd12704c5b9a29a43d01b4d3d8b06": {
+      "label": "borderline",
+      "reason": "AI tools in fashion design touch creative work and access to the industry, but labor effects are not clearly analyzed."
+    },
+    "e582dbc8f308e216bde5c69f488aa6b9748ebbba7377906f2fd79b17db7f7bd8": {
+      "label": "irrelevant",
+      "reason": "Investigation of a deepfake app's operators; not about AI's effect on work."
+    },
+    "2027bb6b69efa91e9c2830cb6f2fcb49b7de8b6db4f55143741363f04b1f045c": {
+      "label": "irrelevant",
+      "reason": "Orchestra's AI-generated ad mockery; no workforce or labor effects."
+    },
+    "0ad1b8d45f4d6d728c3d224ce762141f730e7852a74194d955062f32f7dbbbe7": {
+      "label": "irrelevant",
+      "reason": "Profile of an AI executive's general concerns; no labor-specific analysis visible."
+    },
+    "27bbacd4f104101798003fdb41bafee27a4937839d59385c7dd80e08ec08b2ff": {
+      "label": "irrelevant",
+      "reason": "Weekly magazine preview on mass tourism with no AI or labor focus."
+    },
+    "2271f963b0b18911d3df8e581e7ca2b6e06d7a23b3fc448bd50a44db9e68fc64": {
+      "label": "irrelevant",
+      "reason": "Air traffic control integration policy with no AI or labor component."
+    },
+    "2544c22e3757cb6167dd07f5a0c6bad3f688b194f2f7aa9ff483d931045ba3ef": {
+      "label": "irrelevant",
+      "reason": "Journalists using AI avatars for safety; no analysis of labor effects."
+    },
+    "efea6c929cf0bb3fa37d0196c1188d9ccd132f0db72bfe8f6e0944e1dad70763": {
+      "label": "borderline",
+      "reason": "AI voice replica of a presenter raises performer-replacement questions, but the excerpt is mainly a novelty story."
+    },
+    "d9102850f862b545f84ed986bae367e3e4acf40dd0345a4d50d2a3414b72c276": {
+      "label": "irrelevant",
+      "reason": "Care worker shift rules case with no AI component."
+    },
+    "05b4dd9b0fbf0bbc289d48ff97743dcbd724a224a2efb881521750accc7fbf49": {
+      "label": "irrelevant",
+      "reason": "US political succession analysis with no AI or labor content."
+    },
+    "2655e9894ab829cdc8e0d9ab643feacdc18f8ea3a2abc26b3f7fdad9426bbf27": {
+      "label": "relevant",
+      "reason": "Creatives campaign against government policy that would let AI companies use their work, bearing on creative labor and livelihoods."
+    },
+    "ad24080bec7a40582de1ce77812f337214cf7c05586a9b1b88c6bdcd8f083160": {
+      "label": "relevant",
+      "reason": "Covers AI digital twins of fashion models and concerns about exploitation of model labor."
+    },
+    "e55615e22291c7453351bd8a5de99afeb09413a42d413a27a72b12842dd5992e": {
+      "label": "irrelevant",
+      "reason": "Funding cuts to AI cancer tech; healthcare tool without analysis of work effects."
+    },
+    "bb10fe6e198f2d869ff8f66b30cfc2ef42345c1843b076575f9fe2824d3a51d7": {
+      "label": "irrelevant",
+      "reason": "Meat company deforestation story with no AI or labor component."
+    },
+    "9ccf2cd892320e802c9f1773cf6f1c6d767f3a201ff9ef89fe073076182ffc37": {
+      "label": "irrelevant",
+      "reason": "Property migration story with no AI or labor content."
+    },
+    "6c8040fd4500b8887b33f66e73beee99440ebeb65e238a9ec19e0852170c5458": {
+      "label": "relevant",
+      "reason": "BT chief says AI could lead to more job cuts at the company, a firm-level staffing effect."
+    },
+    "b3f0a489c8e7c21c3a2de7235f946fc8bb8b6f8578af3219dd1af5684cfc28f2": {
+      "label": "relevant",
+      "reason": "Labor-market report linking weak graduate job postings to AI's rise."
+    },
+    "3647188f70537ca312dd1378427edf9d026fe9d35d968c05cd00e204d3051713": {
+      "label": "relevant",
+      "reason": "Research showing entry-level vacancies fell after ChatGPT, an AI-linked hiring effect."
+    },
+    "2a518ca898899f59d5e3b0ddd7720d68a2fde42b17ea02758469385aab746414": {
+      "label": "relevant",
+      "reason": "Audiobook actors respond to robot narrators replacing human work, a labor-displacement concern."
+    },
+    "ccf0c08de2e508059c9aeecf6a451c994c5a9631f2ecf01f444a26875d954ac4": {
+      "label": "borderline",
+      "reason": "AI tools changing film-making production speed touch creative work, but the excerpt centers on capability and copyright."
+    },
+    "c5a13612c12c29a37fb2d187bf51064143f1fdb6363fe40b32bae19d2f10b6de": {
+      "label": "irrelevant",
+      "reason": "Internal turmoil at a national AI institute; no analysis of AI's effect on work."
+    },
+    "00f825addb9d0eae135a255d75495a30940eddd86c3737d52d4a5601726657a2": {
+      "label": "relevant",
+      "reason": "TikTok moderator job cuts tied to a shift toward AI in trust and safety."
+    },
+    "f92da1788c1596382978219920f7eb214c858f091beb9efcbe2d9676291182c3": {
+      "label": "relevant",
+      "reason": "Bank job cuts alongside rising AI use in clerical and customer service roles."
+    },
+    "940fc728dc9161f13e0da5bc19ffc3689038722929120d1dc41e10ff57b375b8": {
+      "label": "irrelevant",
+      "reason": "Adult industry conference report where AI is one minor trouble among many."
+    },
+    "b874a32cb360f02e2ee5a0ef773300776c5a23392d005c48f8a4f1746b829cd7": {
+      "label": "irrelevant",
+      "reason": "Plant workplace safety and immigration raid; no AI component."
+    },
+    "b163a8b31c4dbc75028a28692624bcc91298f3aca1afdc0cc9dd0937eb41d850": {
+      "label": "relevant",
+      "reason": "Editorial on AI and jobs calling for worker voice in the workplace of the future, citing a TUC manifesto."
+    },
+    "30866badeb8508107d5a441a1c44094f911f8ab161af828f0872e39af31f60b4": {
+      "label": "borderline",
+      "reason": "Editorial on an AI actor raises concern for acting profession, but labor effects are only lightly developed in the excerpt."
+    },
+    "033bf8c6a6daae5124dfb0bcb5d07387505fc2a5a3894aab97f6439646510d8c": {
+      "label": "irrelevant",
+      "reason": "Robotaxi deployment article with no focus on workers or jobs."
+    },
+    "c17832341937b0da2ed0d7afb68ecb76127ab9e3c9af80d79e2ff7c090760b23": {
+      "label": "irrelevant",
+      "reason": "US election succession commentary with no AI or labor content."
+    },
+    "c4b6f009e13d82877ccc81b74427230318779b96c6cbc37b2bd936d25f7bd45f": {
+      "label": "irrelevant",
+      "reason": "TV-prophecy overview of AI futures; jobs mentioned only in passing."
+    },
+    "768d7d15860652379863c60ab00a95c9ef1dc776434bd699197fd24629ce6635": {
+      "label": "borderline",
+      "reason": "UBI policy response to AI automation and inequality; labor policy theme plausible but excerpt is brief and focused on UBI."
+    },
+    "3bbfdda4ed423b2c61107f4a9e2e76cc08e1ab9e26479a35020f41301d613ae5": {
+      "label": "relevant",
+      "reason": "Actors' union vote refusing AI digital scanning over protections is an AI-related labor dispute."
+    },
+    "9393d1ea124b8b6e7fc7ec91409f8eefe85b0542e91e7b8d15b904992f3c1886": {
+      "label": "irrelevant",
+      "reason": "Job posting for OpenAI safety role; AI risk focus, not effects on work."
+    },
+    "41c50cf28c8f10a82fe434421a2857a3b22765c5dff887fc03295bb9e4019527": {
+      "label": "irrelevant",
+      "reason": "AI climate and energy impact; no labor-market content."
+    },
+    "1f0e81286fbfa87130f27c439ed6c57c5b80efd1d2b8b7b28270fca77bc8f27f": {
+      "label": "irrelevant",
+      "reason": "Grok nonconsensual imagery; no work or labor effects."
+    },
+    "008e20a8069ada123438916dd22cc9c31465ec3db87ce281893db0dfe9a7f725": {
+      "label": "irrelevant",
+      "reason": "Grok image abuse commentary; no labor effects."
+    },
+    "faa04d6d7c4777bd45476c2fd1cfb3725f2524518c22bc4e77bd7a19fc7ee3d3": {
+      "label": "irrelevant",
+      "reason": "ICE use of Microsoft cloud and surveillance; not about work effects."
+    },
+    "9fb79cec8a87114c35835d454d5b0cd14b5daabdb22fd34502614f1e09571a5b": {
+      "label": "irrelevant",
+      "reason": "Datacenter tax policy; no AI effects on labor."
+    },
+    "7bd11c38993b44f9e1d566bfc975f204c4db7532d542582c22e46c75b78c2e78": {
+      "label": "irrelevant",
+      "reason": "Palantir CEO on electoral effects of automation; not about work."
+    },
+    "cce5c589b6a488816bf944809240fc90a80cc61d7443dad51bd1a554a9223b27": {
+      "label": "borderline",
+      "reason": "Worker dismissal over protest against military AI work; labor dispute but AI is not clearly a workplace-effects or bargaining issue."
+    },
+    "d6c95c2b2c29299e03cdbb4efaad057f977b7a88007183dfe96925ba54e6f7b5": {
+      "label": "borderline",
+      "reason": "Union talks over staff concern about military AI use; labor-organizing link to AI but focus is defence ethics, not work effects."
+    },
+    "6b2faf7d2a29b17432e2c4da5f967046fcb71e975dee3a82c92b048d3cbcbff4": {
+      "label": "borderline",
+      "reason": "Government AI jobs tool user feedback; touches job search, but unclear whether AI affects work itself."
+    },
+    "8fdfa58de018eb7ed26004e4bf95d966c788e5075a2934dfc4f8af0ac44fba8a": {
+      "label": "relevant",
+      "reason": "Bank hiring AI experts while noting AI adoption could lead to job cuts; staffing effects of AI."
+    },
+    "c7513c3dd4492e667fe711f53218118cd787aee76f20119de20bbda624dd665d": {
+      "label": "irrelevant",
+      "reason": "AI in classrooms concerns about education efficacy; not about work effects."
+    },
+    "f917db4f2b25001c30afa547f77c0e5a996c19438dc8269183b454d06251b0c6": {
+      "label": "relevant",
+      "reason": "Ford rehiring humans after AI camera system failed; workplace case on staffing and roles."
+    },
+    "338d2f70a2abc3d183770a71e3c8d1aa3d316505bb93791008d00d05803ddd80": {
+      "label": "borderline",
+      "reason": "AI chip boom wealth and bonuses; touches pay inequality but mostly about industry profits."
+    },
+    "bb0a7fc92d9fa2a202ff8b377c7db9619118599465ef3aa9764302155de627f6": {
+      "label": "borderline",
+      "reason": "Article on which jobs are safe from AI; occupational change theme but excerpt is brief."
+    },
+    "39be4c99b03cf3b25c1095889aee7dc7c4fcad9093747781b793ea92b778220e": {
+      "label": "irrelevant",
+      "reason": "Datacenter ratepayer pledge on electricity costs; no labor content."
+    },
+    "7dff8b7cdef707bb26dd254f5aeda21677c57c79a232b37ef9547b5590b2bbec": {
+      "label": "irrelevant",
+      "reason": "Datacenter siting backlash; no labor effects."
+    },
+    "cd7bf4d8c182d8e35b2435cffb2444b43ce4b5661f82d6230972e8329f137eac": {
+      "label": "irrelevant",
+      "reason": "Loneliness editorial; AI and jobs not central."
+    },
+    "ddd1098242bb278404de479c4f4f4bdfcfc1dcabcaf9b27eed9b16b26c688169": {
+      "label": "irrelevant",
+      "reason": "Executive pay package; no AI effect on work."
+    },
+    "2c9f9915eda96e34a3ea2277295f5802cb7785ad3487545f88a93d30ef72e819": {
+      "label": "borderline",
+      "reason": "Uber corporate layoffs for management overhaul; AI link not shown in excerpt."
+    },
+    "c48a2ecb4b5ca27fb0ed24739d15313a0103494dbfbe5ea3e853ae8ea0d40fce": {
+      "label": "borderline",
+      "reason": "Union call to act against AI datacenters for livelihoods; labor-organizing angle but mainly about datacenter siting."
+    },
+    "9f36f404a2067592f2bd92164e30f77e0179dbc3fb35f256d96cd6d38018d407": {
+      "label": "relevant",
+      "reason": "Teachers report stress from AI-based rating and monitoring of their work; algorithmic management case."
+    },
+    "db00823a32c986b5937736c1a540df53f3248d8dd7c643b5b736e5067da3b95b": {
+      "label": "relevant",
+      "reason": "Workplace AI regulations addressing workers' fear of job loss; policy on AI labor impact."
+    },
+    "9b274d38d0982250d134b9474f1def0d66323a76c192dc383bcbd8b6d25e5fed": {
+      "label": "irrelevant",
+      "reason": "BBC programme cuts; AI shows only as programme titles."
+    },
+    "7dd8c2087e64f20d6a09b505bfffa5ceb25fa38e8227d8c2b03e1492ecc61539": {
+      "label": "borderline",
+      "reason": "CTO opinion that AI cannot replace human judgment; touches work but is generic commentary."
+    },
+    "1709a78459e96b59b1796dbd71f840f791d0021b15b98d6a7a121eb5dd6967ec": {
+      "label": "irrelevant",
+      "reason": "General AI regulation options; no labor focus."
+    },
+    "4ebf7baf2e8f5273a4697d1e70d9ed3c0a12756d40abc657815e583fb8df70c1": {
+      "label": "irrelevant",
+      "reason": "History of AI risk institute; no labor content."
+    },
+    "W4415734283": {
+      "label": "relevant",
+      "reason": "Survey-based study of AI impact awareness on college students' employment risk perception."
+    },
+    "W4416791993": {
+      "label": "irrelevant",
+      "reason": "Unemployment forecasting with ML models; AI is a forecasting tool, not acting on work."
+    },
+    "W4390421314": {
+      "label": "irrelevant",
+      "reason": "AI optimization of maintenance workforce allocation; a scheduling tool without analysis of work effects."
+    },
+    "W7234628464": {
+      "label": "relevant",
+      "reason": "Audit study of LLM hiring screening and wage recommendations showing gender bias in AI-mediated labor markets."
+    },
+    "W4410540573": {
+      "label": "irrelevant",
+      "reason": "Oral health ML study of construction workers; no AI effect on work."
+    },
+    "W4285799230": {
+      "label": "irrelevant",
+      "reason": "Digital learning resources for care workers; no AI effect on work."
+    },
+    "W4387108114": {
+      "label": "irrelevant",
+      "reason": "Cloud job failure prediction; 'job' means computing jobs, not work."
+    },
+    "W7172493574": {
+      "label": "borderline",
+      "reason": "AI resume-job matching comparison; recruitment tool technique with only indirect labor implications."
+    },
+    "W4411619374": {
+      "label": "relevant",
+      "reason": "Study of generative AI effects on labor markets, employment, and policy in clerical and knowledge services."
+    },
+    "W7160132088": {
+      "label": "irrelevant",
+      "reason": "Virtual nurse assistant for patients; workforce strain is secondary to healthcare delivery."
+    },
+    "W7128928874": {
+      "label": "irrelevant",
+      "reason": "임금 정의와 윤리를 다루지만 AI와 노동의 관계가 제시되지 않는다."
+    },
+    "W7223109850": {
+      "label": "relevant",
+      "reason": "알고리즘 관리가 작업자 건강에 미치는 영향과 보호 요인을 다룬다."
+    },
+    "W4410286186": {
+      "label": "irrelevant",
+      "reason": "콜롬비아 실업률 예측 모델로, AI가 노동에 작용하는 효과를 분석하지 않는다."
+    },
+    "W7218004210": {
+      "label": "borderline",
+      "reason": "병원 공급망 최적화와 제로터치 인력 관리를 다루나 AI의 인력 영향 분석은 불분명하다."
+    },
+    "W4401973691": {
+      "label": "irrelevant",
+      "reason": "온라인 채용공고 데이터 처리 방법론으로 AI의 노동 영향 분석이 없다."
+    },
+    "W7217259217": {
+      "label": "relevant",
+      "reason": "AI가 직원의 학습·감정과 직무 성과에 미치는 영향을 실증 분석한다."
+    },
+    "W4393256664": {
+      "label": "irrelevant",
+      "reason": "의료 재입원 예측 머신러닝으로 노동 문제와 무관하다."
+    },
+    "W4385586860": {
+      "label": "irrelevant",
+      "reason": "유지보수 노동 생산성 예측 모델이나 AI가 노동에 미치는 효과를 다루지 않는다."
+    },
+    "W7167367201": {
+      "label": "relevant",
+      "reason": "AI 기반 자동화가 산업별 고용과 인적자본에 미치는 영향을 분석한다."
+    },
+    "W4415122943": {
+      "label": "irrelevant",
+      "reason": "직업고교생 역량 평가를 위한 딥러닝 연구로 노동 영향 분석이 없다."
+    },
+    "W7202271108": {
+      "label": "irrelevant",
+      "reason": "노동시장 데이터와 HR 분석 통합 문헌고찰로 AI가 노동에 작용하는 효과가 중심이 아니다."
+    },
+    "W7164021542": {
+      "label": "irrelevant",
+      "reason": "GDP와 실업의 극단 사건 예측 방법 비교로 AI의 노동 영향과 무관하다."
+    },
+    "W7168690772": {
+      "label": "relevant",
+      "reason": "서비스 노동자의 AI 적용 인식이 경력 적응 의도에 미치는 영향을 다룬다."
+    },
+    "W4409613014": {
+      "label": "irrelevant",
+      "reason": "졸업생 취업 대기기간 예측 모델로 AI가 노동에 작용하는 분석이 아니다."
+    },
+    "W7169551204": {
+      "label": "irrelevant",
+      "reason": "고용 상태와 소셜미디어 중독의 관계를 다루며 AI의 노동 영향이 없다."
+    },
+    "W4415611680": {
+      "label": "relevant",
+      "reason": "근로자의 AI 리터러시 개발 메커니즘을 다루어 직원 기술 수요와 역량을 분석한다."
+    },
+    "W7242584291": {
+      "label": "borderline",
+      "reason": "고등교육, 불평등, 노동시장 파괴를 함께 다루나 AI의 노동 효과가 얼마나 중심인지 제목으로 불확실하다."
+    },
+    "W7246516488": {
+      "label": "relevant",
+      "reason": "AI가 고용과 인력 관리, 조직 성과에 미치는 영향을 문헌 고찰한다."
+    },
+    "W7166255613": {
+      "label": "irrelevant",
+      "reason": "재택근무 담론 연구로 AI가 노동에 작용하는 내용이 없다."
+    },
+    "W7111861599": {
+      "label": "borderline",
+      "reason": "LLM이 작성한 직무기술서의 성별 편향과 임금 척도를 다루어 채용 관행과 연관될 수 있으나 노동 효과 분석은 불분명하다."
+    },
+    "W4401215132": {
+      "label": "borderline",
+      "reason": "GenAI 혁신이 직원 태도와 업무 성과에 미치는 영향을 다루나 고용·역할 변화 분석은 불분명하다."
+    },
+    "W7167033395": {
+      "label": "borderline",
+      "reason": "AI가 근로자의 업무 적합성 판정에 쓰이는 문제를 다루어 알고리즘 평가와 연관되나 노동 관계 중심성이 불확실하다."
+    },
+    "W7130929881": {
+      "label": "relevant",
+      "reason": "기업의 AI 도입과 노동생산성의 관계를 실증적으로 분석한다."
+    },
+    "W7170155954": {
+      "label": "irrelevant",
+      "reason": "AI 벤더 사례연구의 정당화 담론을 분석하며 노동 영향이 없다."
+    },
+    "W7160780050": {
+      "label": "borderline",
+      "reason": "국가 AI 정책의 노동시장 결과와 과업-기술 모델을 다루나 노동 영향 분석의 비중이 제목으로 불분명하다."
+    },
+    "W7161575357": {
+      "label": "borderline",
+      "reason": "AI 기반 HR 분석이 조직 민첩성과 인력 회복력에 미치는 영향을 다루나 노동 조건 분석은 부족하다."
+    },
+    "W7206208089": {
+      "label": "irrelevant",
+      "reason": "지식 노동을 분해하는 소프트웨어 아키텍처 연구로 노동 효과 분석이 중심이 아니다."
+    },
+    "W7170085936": {
+      "label": "irrelevant",
+      "reason": "가짜 채용공고 탐지 시스템으로 AI가 노동에 미치는 효과를 다루지 않는다."
+    },
+    "W7242542607": {
+      "label": "irrelevant",
+      "reason": "소형-대형 언어모델 협업 기법의 기술 논문이다."
+    },
+    "W7165375904": {
+      "label": "relevant",
+      "reason": "AI 불안이 직원의 고용 불안정성에 미치는 영향을 다룬다."
+    },
+    "W4405405621": {
+      "label": "irrelevant",
+      "reason": "일본 실업률의 신경망 예측으로 AI가 노동에 작용하는 분석이 아니다."
+    },
+    "W4206669647": {
+      "label": "irrelevant",
+      "reason": "의료진 정신건강 예측 머신러닝으로 AI의 노동 효과와 무관하다."
+    },
+    "W7201984446": {
+      "label": "relevant",
+      "reason": "AI 기반 고용 변화와 인력 전환 정책을 다룬다."
+    },
+    "W7220738408": {
+      "label": "borderline",
+      "reason": "스타트업의 AI 기반 HR 최적화와 인력 계획을 다루나 AI가 인력 역할에 미치는 영향 분석은 약하다."
+    },
+    "W7238635993": {
+      "label": "relevant",
+      "reason": "AI로 소멸·변화할 직업과 새로 생길 디지털 직업에 관한 전망을 다룬다."
+    },
+    "W4385257859": {
+      "label": "relevant",
+      "reason": "AI 학습데이터 작업자의 외주 노동과 저임금 조건을 다룬다."
+    },
+    "W7168099093": {
+      "label": "borderline",
+      "reason": "AI 에이전트의 업무 도입과 인재 유지 효과를 다루나 직무 영향 분석은 제목상 홍보성이 강하다."
+    },
+    "W7163632487": {
+      "label": "relevant",
+      "reason": "플랫폼 노동의 알고리즘 관리와 노동조건에 관한 ILO 협약 논의를 다룬다."
+    },
+    "W7118925007": {
+      "label": "relevant",
+      "reason": "AI가 유럽 노동시장의 고용 구조와 기술, 양극화에 미치는 영향을 다룬다."
+    },
+    "W7156629007": {
+      "label": "borderline",
+      "reason": "생성형 AI를 사용하는 숏폼 창작자의 노동 경험을 다루나 노동 조건·고용 측면은 간접적이다."
+    },
+    "W7153040512": {
+      "label": "borderline",
+      "reason": "AI/NLP career-prediction platform addresses skill gaps and job matching, but it is a tool description rather than an analysis of AI's effects on work."
+    },
+    "W7131976770": {
+      "label": "relevant",
+      "reason": "Examines how digitalization and AI reshape labor practices, equity, and coordination in cross-border joint ventures."
+    },
+    "W7164018452": {
+      "label": "relevant",
+      "reason": "Assesses which workforce tasks computer-use AI agents could execute, i.e., task-level occupational exposure to AI."
+    },
+    "W7238598554": {
+      "label": "relevant",
+      "reason": "Explicitly addresses the influence of AI and automation on the labor market and workforce."
+    },
+    "W4395960482": {
+      "label": "irrelevant",
+      "reason": "Sports-science education article; AI appears only as a passing reference to competencies for employment."
+    },
+    "W7220408516": {
+      "label": "relevant",
+      "reason": "Analyzes AI's direct and indirect effects on employment, productivity, and labor markets in India."
+    },
+    "W7239390024": {
+      "label": "irrelevant",
+      "reason": "Russian labor-market forecast focused on demographics and macro trends; AI is not a shown force on work."
+    },
+    "W4384499426": {
+      "label": "relevant",
+      "reason": "Examines AI-driven job displacement and the future of work."
+    },
+    "W7155160909": {
+      "label": "irrelevant",
+      "reason": "Wearable ML heat-stress prediction for construction workers is occupational health technology, not AI acting on work or labor."
+    },
+    "W7225064685": {
+      "label": "irrelevant",
+      "reason": "HR transformation ROI analytics is general HR analytics without AI shown acting on paid work."
+    }
+  }
+}

@@ -3,3 +3,7 @@
 {"time": "2026-12-14T18:18:45", "step": "관련성 판정 2", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 11165, "api_calls": 1, "cost_usd": 0.002328, "tokens": {"in": 9028, "out": 2851}}
 {"time": "2026-12-14T18:18:58", "step": "관련성 판정 3", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 12288, "api_calls": 1, "cost_usd": 0.00257, "tokens": {"in": 11206, "out": 2898}}
 {"time": "2026-12-14T18:51:39", "step": "주제 정의 수정", "tool": "llm", "input": "record_revision (시도 1)", "output": {"형식 검사": "통과"}, "ms": 5690, "api_calls": 1, "cost_usd": 0.000989, "tokens": {"in": 4808, "out": 1017}}
+{"time": "2026-12-14T19:03:36", "step": "관련성 판정 1", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 15673, "api_calls": 1, "cost_usd": 0.002518, "tokens": {"in": 7376, "out": 3560}}
+{"time": "2026-12-14T19:03:49", "step": "관련성 판정 2", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 12728, "api_calls": 1, "cost_usd": 0.002456, "tokens": {"in": 8545, "out": 3203}}
+{"time": "2026-12-14T19:04:00", "step": "관련성 판정 3", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 11155, "api_calls": 1, "cost_usd": 0.002548, "tokens": {"in": 11834, "out": 2730}}
+{"time": "2026-12-14T19:04:03", "step": "관련성 판정 4", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2922, "api_calls": 1, "cost_usd": 0.000749, "tokens": {"in": 4470, "out": 604}}
