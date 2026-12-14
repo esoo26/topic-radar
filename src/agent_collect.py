@@ -4,7 +4,12 @@
 마지막에 사람이 검색 조건을 승인한다 (Human-in-the-loop).
 
 맥에서 실행:  python src/agent_collect.py "AI와 노동"
+             python src/agent_collect.py "기후변화" --definition <정의ID> [--rounds 2]
+- 판정 기준: --definition으로 주제 정의 단계(#20, src/definition.py)에서 확정한 기준을 쓴다.
+  지정하지 않으면 사례 주제 기준(relevance.AI_LABOUR_DEFINITION).
+- --rounds: 최대 회차(종료 조건). 실시간 시연은 줄여서(D-032).
 """
+import argparse
 import json
 import math
 import re
@@ -19,6 +24,7 @@ from tools import YEARS, ToolError, guardian_counts_and_sample, guardian_tags, o
 from tracing import Tracer
 
 MAX_ROUNDS = 3  # 종료 조건
+DEF_TEXT = AI_LABOUR_DEFINITION   # 이번 실행의 판정 기준 (run()에서 정함)
 
 SYSTEM = """You design search queries for building a research corpus on a topic, from two sources:
 1) The Guardian Content API (news). Boolean syntax: quoted phrases, uppercase AND/OR/NOT, parentheses.
@@ -33,11 +39,12 @@ How each source is used next (this decides what "good" means):
   (recall). Low precision only costs screening time; up to about 4,000 matched articles is fine.
 - PAPERS: matched papers are randomly sampled down to about 1,500 before screening, so the relevant papers we end
   up with = 1,500 x precision. Papers precision MUST be >= 0.6 while keeping at least about 2,000 matches.
-  Requiring labour terms in the title (paper_title_query) is the main tool for this; do not drop it if precision falls.
+  Requiring a core topic term in the title (paper_title_query) is the main tool for this; do not drop it if precision falls.
 Rules:
-- Use NOT only to remove homonyms (e.g. 'Labor' = Australian party, 'labor' = childbirth). NEVER use NOT on words that
-  can appear in relevant documents (e.g. healthcare, scheduling, deepfake, data centre), and never on words that
-  appeared only by chance in a small sample.
+- Use NOT only to remove homonyms (e.g. a political party, person or product that shares a name with a topic term,
+  or an unrelated sense of a common word). NEVER use NOT on words that can appear in relevant documents (e.g. names
+  of sectors, technologies or places that relevant documents may mention), and never on words that appeared only
+  by chance in a small sample.
 - Sample precision has wide confidence intervals. If the 95% intervals of two rounds overlap, treat them as NOT
   different; do not chase small differences.
 - If you choose "revise", you MUST actually change at least one query. If nothing should change, choose "accept".
@@ -126,7 +133,7 @@ def act_and_observe(q, tr, rnd, tag_ids):
         tr.log(f"{rnd}회차 행동", "openalex", q.paper_query, {"실패": str(e)[:200]}, (time.time() - t) * 1000)
 
     for name, r in obs["sources"].items():
-        res = judge(r["sample"], AI_LABOUR_DEFINITION, tracer=tr) if r["sample"] else {}
+        res = judge(r["sample"], DEF_TEXT, tracer=tr) if r["sample"] else {}
         k = sum(1 for v in res.values() if v["relevant"])
         m = sum(1 for v in res.values() if v["relevant"] is not None)
         lo, hi = wilson(k, m)
@@ -159,17 +166,24 @@ def observation_text(obs, tags):
     return "\n".join(lines)
 
 
-def run(topic):
+def run(topic, definition=None, max_rounds=MAX_ROUNDS):
+    """definition: 정의ID 또는 definition.json 경로(#20). 없으면 사례 주제 기준."""
+    global DEF_TEXT
+    if definition:
+        from definition import load_definition_text
+        DEF_TEXT, def_ref = load_definition_text(definition)
+    else:
+        DEF_TEXT, def_ref = AI_LABOUR_DEFINITION, "relevance.AI_LABOUR_DEFINITION"
     tr = Tracer("agent-collect")
-    print(f"실행 ID: {tr.run_id} / 주제: {topic}\n")
-    user0 = f"Topic: {topic}\n<definition>\n{AI_LABOUR_DEFINITION}\n</definition>\nPropose initial queries. Leave news_tag empty for now."
+    print(f"실행 ID: {tr.run_id} / 주제: {topic} / 판정 기준: {def_ref} / 최대 {max_rounds}회\n")
+    user0 = f"Topic: {topic}\n<definition>\n{DEF_TEXT}\n</definition>\nPropose initial queries. Leave news_tag empty for now."
     q = ask_json(SYSTEM, user0, PLAN_SCHEMA, Plan, "propose_queries", "초기 검색 조건을 제안한다.", tracer=tr, step="0회차 생각")
     print(f"  생각: {q.reason}")
     tags, n = guardian_tags(q.tag_search)
     tr.log("0회차 행동", "guardian", f"태그 찾기: {q.tag_search}", tags, 0, calls=n)
 
     history = []
-    for rnd in range(1, MAX_ROUNDS + 1):
+    for rnd in range(1, max_rounds + 1):
         obs = act_and_observe(q, tr, rnd, {t["id"] for t in tags})
         history.append(obs)
         text = "\n\n".join(observation_text(o, tags) for o in history)
@@ -179,10 +193,10 @@ def run(topic):
                   f"(95% CI {p['ci95']}), 추정 관련 문서 {r['est_relevant_total']}")
         for e in obs["errors"]:
             print(f"  관찰 {rnd}회차 오류: {e[:200]}")
-        if rnd == MAX_ROUNDS:
+        if rnd == max_rounds:
             print("  종료 조건: 최대 회차 도달")
             break
-        rv = ask_json(SYSTEM, f"Topic: {topic}\n<definition>\n{AI_LABOUR_DEFINITION}\n</definition>\n\n"
+        rv = ask_json(SYSTEM, f"Topic: {topic}\n<definition>\n{DEF_TEXT}\n</definition>\n\n"
                               f"Observations so far:\n{text}\n\nDecide: accept the latest queries, or revise them.",
                       REVIEW_SCHEMA, Review, "review_queries", "관찰을 보고 수용하거나 수정한다.", tracer=tr, step=f"{rnd}회차 생각")
         print(f"  생각 {rnd}회차: {rv.decision} — {rv.reason}")
@@ -197,7 +211,7 @@ def run(topic):
         q = new_q
 
     loop_sec = round(time.time() - tr.t0, 1)   # 사람의 승인 시간은 빼고 잰다
-    tr.save("agent_collect", {"topic": topic, "definition": AI_LABOUR_DEFINITION, "tag_candidates": tags,
+    tr.save("agent_collect", {"topic": topic, "definition": DEF_TEXT, "definition_ref": def_ref, "tag_candidates": tags,
                               "history": history, "loop_sec": loop_sec})
     print(f"\n=== 회차별 비교 (루프 {loop_sec}초) ===")
     print("판단 기준 — 뉴스: 전부 모아 판정하므로 '추정 관련 문서 수'가 클수록 좋음 / "
@@ -220,11 +234,17 @@ def run(topic):
         print(json.dumps(chosen, ensure_ascii=False, indent=2))
     else:
         chosen = None
-    tr.save("approval", {"approved": bool(chosen), "news_round": choice[0] if chosen else None,
+    tr.save("approval", {"approved": bool(chosen), "topic": topic, "definition_ref": def_ref,
+                         "news_round": choice[0] if chosen else None,
                          "paper_round": choice[1] if chosen else None, "queries": chosen})
     s = tr.summary()
     print(f"\n승인: {bool(chosen)}. 루프 {loop_sec}초, 호출 {s['api_calls']}, 비용 ${s['cost_usd']}, 기록: runs/{tr.run_id}/")
 
 
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "AI와 노동")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("topic", nargs="?", default="AI와 노동")
+    ap.add_argument("--definition", help="주제 정의 단계(#20)에서 확정한 정의ID 또는 definition.json 경로")
+    ap.add_argument("--rounds", type=int, default=MAX_ROUNDS, help="최대 회차(종료 조건)")
+    a = ap.parse_args()
+    run(a.topic, a.definition, a.rounds)

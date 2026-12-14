@@ -13,6 +13,7 @@
 - 판정은 3단계(관련·경계·무관)(D-A06). 말뭉치의 relevant는 출처별 포함 규칙(INCLUDE)으로 정한다:
   두 출처 모두 경계까지 포함(뉴스 D-A06, 논문 D-A07: 관련만 넣으면 재현율 0.47). 3단계 판정은 judgment 칸에 남긴다.
 - 포함 규칙만 바꿀 때는 --resume <판정ID>로 이미 받은 판정에서 말뭉치만 다시 만든다(LLM 호출 없음).
+- 새 주제: --definition <정의ID>로 주제 정의 단계(#20, src/definition.py)에서 확정한 기준을 쓴다.
 - 판정이 빠진 문서는 한 번 더 판정한다. 그래도 남으면 말뭉치를 만들지 않는다(데이터 약속: relevant는 참/거짓).
 - 말뭉치(원문 포함)는 data/<판정ID>/ (Git 제외), 요약과 관련 문서 ID 목록은 runs/<판정ID>/ (Git 포함).
 """
@@ -94,7 +95,7 @@ def make_batches(docs, prefix, size):
     return [docs[i:i + size] for i in range(0, len(docs), size)], prefix
 
 
-def run_batches(batches, tr, workers, save):
+def run_batches(batches, tr, workers, save, definition=AI_LABOUR_DEFINITION):
     """batches: [(이름, [문서])] → {doc_id: 판정}. 실패한 묶음 이름 목록도 돌려준다."""
     results, failed, stop = {}, [], threading.Event()
 
@@ -104,7 +105,7 @@ def run_batches(batches, tr, workers, save):
         short = {f"{name[0]}{i:04d}": d for i, d in enumerate(docs)}
         payload = [{"id": k, "title": d["title"], "text": judge_input(d)} for k, d in short.items()]
         try:
-            out = judge(payload, tracer=BatchTracer(tr, name), batch_size=len(payload))
+            out = judge(payload, definition=definition, tracer=BatchTracer(tr, name), batch_size=len(payload))
         except BudgetExceeded as e:
             stop.set()
             return name, None, str(e)
@@ -136,7 +137,13 @@ def main():
     ap.add_argument("--limit", type=int, help="시험: 출처마다 이 수만 판정 (기록은 runs/ 밖)")
     ap.add_argument("--workers", type=int, default=4, help="동시에 판정할 묶음 수")
     ap.add_argument("--resume", help="이전 판정ID: 이미 판정한 문서는 건너뛴다")
+    ap.add_argument("--definition", help="주제 정의 단계(#20)의 정의ID 또는 definition.json 경로 (없으면 AI·노동 기준)")
     a = ap.parse_args()
+    if a.definition:
+        from definition import load_definition_text
+        def_text, def_ref = load_definition_text(a.definition)
+    else:
+        def_text, def_ref = AI_LABOUR_DEFINITION, "AI_LABOUR_DEFINITION 2판 (D-A05)"
 
     if a.limit and not os.getenv("TRACE_DIR"):
         os.environ["TRACE_DIR"] = "/tmp/topic-radar-test"   # 시험 기록은 runs/ 밖에 (12/12 일지)
@@ -185,7 +192,7 @@ def main():
         for group, prefix in ((todo_news, "n"), (todo_pap, "p")):
             chunks, _ = make_batches(group, prefix, size)
             batches += [(f"{prefix}{attempt}-{i + 1:03d}", c) for i, c in enumerate(chunks)]
-        got, failed = run_batches(batches, tr, a.workers, save)
+        got, failed = run_batches(batches, tr, a.workers, save, def_text)
         results.update(got)
     sec = time.time() - t0
 
@@ -206,8 +213,8 @@ def main():
 
     summary = {"collect_id": a.collect_id, "limit": a.limit, "resume": a.resume, "seed": SEED, "batch": BATCH,
                "workers": a.workers, "judge_input": "뉴스 제목+요약문, 논문 제목+초록 (D-A01)",
-               "definition": "AI_LABOUR_DEFINITION 2판 (D-A05), 3단계 판정, 관련+경계 포함 (D-A06·D-A07)",
-               "definition_sha256": hashlib.sha256(AI_LABOUR_DEFINITION.encode()).hexdigest()[:12],
+               "definition": f"{def_ref}, 3단계 판정, 관련+경계 포함 (D-A06·D-A07)",
+               "definition_sha256": hashlib.sha256(def_text.encode()).hexdigest()[:12],
                "judge_sec": round(sec, 1),
                "inclusion": {k: sorted(v) for k, v in INCLUDE.items()},
                "judgment_counts": {cls: {lab: sum(1 for d in by(cls) if results.get(d["doc_id"], {}).get("label") == lab)
