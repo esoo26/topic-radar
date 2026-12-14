@@ -21,7 +21,13 @@
     "INCLUDE single-firm or single-site case reports that describe AI's effects on staffing, roles, or working conditions, even when they do not generalize to the whole economy.",
     "Label documents where AI is a substantive but secondary theme of work analysis as BORDERLINE, not INCLUDE."
   ],
-  "clarifications": [],
+  "clarifications": [
+    "Exclude documents where AI is only a tool or topic in a field (e.g., forecasting, healthcare diagnostics, education, accounting technology) unless the document explicitly analyzes effects on jobs, staffing, skills demand, roles, pay, or working conditions; mere mention of 'workforce' or 'workforce readiness' does not qualify.",
+    "Exclude studies of general HR analytics, job-design modelling, or education-policy effects on jobs when AI is not shown acting on paid work; treat these as not relevant even if they involve machine learning.",
+    "Include AI-related labor disputes, such as strikes or bargaining where AI use or AI protections are a core issue, even if the excerpt does not state this explicitly; label as BORDERLINE when AI is only one of several issues and the excerpt does not show it.",
+    "Include single-firm reports where a company's AI adoption is described as changing creative, content, or staffing roles; a firm announcing AI use for work output without any workforce or role implication should be BORDERLINE at most.",
+    "Include documents on workforce transformation or the formation and preservation of staff potential by AI in enterprises, where the analysis addresses how AI changes personnel, skills, or labor capacity."
+  ],
   "answers": {
     "q1": {
       "question": "AI가 '노동'에 미치는 영향만 다루는가, 아니면 AI 자체가 노동 대상이 되는 문서(예: 데이터 라벨러 처우, 크라우드워커의 AI 학습 작업)도 포함하는가?",
@@ -42,8 +48,56 @@
       "default": false
     }
   },
-  "revisions": [],
-  "frozen": false,
-  "text": "Topic: AI and labor (artificial intelligence and work).\nDocuments about how artificial intelligence affects work, workers, jobs, wages, skills, or labor relations, including the policies, institutions, and workplace practices that respond to those effects. The central object is AI as a force acting on paid work or the labor market.\nINCLUDE documents about:\n- Studies or news on AI-driven job loss, job creation, task automation, or occupational change (e.g., a report that customer-service roles will shrink because of chatbots)\n- Workers' experience of AI at work: surveillance, algorithmic management, scheduling or evaluation by software, and AI-related deskilling or skill demands\n- Labor-market effects of AI on wages, inequality, productivity, hiring, or employment levels, including econometric studies of AI adoption and employment\n- Union, strike, collective bargaining, or worker-organizing actions over AI or automation (e.g., a screenwriters' or dock workers' dispute over generative AI or automation clauses)\n- Policy and regulation on AI's labor impact: retraining programs, job-guarantee proposals, worker-data rules, or laws on algorithmic hiring and management\n- Workplace case studies of firms deploying AI that report effects on staffing, roles, or working conditions\nEXCLUDE documents about:\n- Technical papers that use labor-market datasets only as a benchmark or example for a new AI model, with no analysis of work effects\n- General AI capability, safety, or ethics coverage that mentions jobs only in passing, such as a product launch article with one sentence about workers\n- Pure automation engineering on factory robots or industrial machinery with no AI component and no focus on workers or jobs\n- Generic productivity-tool tutorials or software how-to content that does not discuss effects on work or employment\nBoundary decisions (set by the researcher):\n- INCLUDE documents about labor conditions, pay, or organizing of workers who produce or maintain AI systems (data labeling, content moderation, crowdwork for AI training).\n- INCLUDE single-firm or single-site case reports that describe AI's effects on staffing, roles, or working conditions, even when they do not generalize to the whole economy.\n- Label documents where AI is a substantive but secondary theme of work analysis as BORDERLINE, not INCLUDE.\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
-  "sha256": "a4643f6ba5e4"
+  "revisions": [
+    {
+      "summary": "연구자 라벨과 모델 라벨이 갈린 문서들을 보면, 도구나 분야 중심의 AI 문서(예: 예측, 의료, 교육, HR 분석)는 노동 영향을 분석하지 않는 한 제외해야 한다. 반대로 AI 관련 노동 쟁의, 기업 내 AI 도입에 따른 역할·인력 변화를 다룬 사례는 관련 있는 것으로 명확히 했다. 기존 정의 문장은 모순되지 않아 수정하지 않고 명확화 조항만 추가했다.",
+      "changes": [
+        {
+          "action": "add",
+          "target": "clarifications",
+          "old": "",
+          "new": "Exclude documents where AI is only a tool or topic in a field (e.g., forecasting, healthcare diagnostics, education, accounting technology) unless the document explicitly analyzes effects on jobs, staffing, skills demand, roles, pay, or working conditions; mere mention of 'workforce' or 'workforce readiness' does not qualify.",
+          "reason": "Researcher labelled tool-focused and education-focused AI documents as irrelevant unless they analyze work effects, and rejected generic workforce framing.",
+          "applied": "add"
+        },
+        {
+          "action": "add",
+          "target": "clarifications",
+          "old": "",
+          "new": "Exclude studies of general HR analytics, job-design modelling, or education-policy effects on jobs when AI is not shown acting on paid work; treat these as not relevant even if they involve machine learning.",
+          "reason": "The researcher rejected HR-analytics, job-autonomy ML models, and education-expansion job studies that lack an AI-labor effect.",
+          "applied": "add"
+        },
+        {
+          "action": "add",
+          "target": "clarifications",
+          "old": "",
+          "new": "Include AI-related labor disputes, such as strikes or bargaining where AI use or AI protections are a core issue, even if the excerpt does not state this explicitly; label as BORDERLINE when AI is only one of several issues and the excerpt does not show it.",
+          "reason": "The researcher labelled the actors' and writers' strike as relevant, indicating labor disputes over AI count even when the excerpt is thin.",
+          "applied": "add"
+        },
+        {
+          "action": "add",
+          "target": "clarifications",
+          "old": "",
+          "new": "Include single-firm reports where a company's AI adoption is described as changing creative, content, or staffing roles; a firm announcing AI use for work output without any workforce or role implication should be BORDERLINE at most.",
+          "reason": "The researcher marked the travel firm's AI content-creation case as relevant, so firm-level AI deployment with role implications counts.",
+          "applied": "add"
+        },
+        {
+          "action": "add",
+          "target": "clarifications",
+          "old": "",
+          "new": "Include documents on workforce transformation or the formation and preservation of staff potential by AI in enterprises, where the analysis addresses how AI changes personnel, skills, or labor capacity.",
+          "reason": "The researcher labelled enterprise labor-potential and accounting workforce-transformation documents as relevant, so enterprise workforce change by AI counts.",
+          "applied": "add"
+        }
+      ],
+      "disagreements": 7,
+      "n_docs": 12
+    }
+  ],
+  "frozen": true,
+  "text": "Topic: AI and labor (artificial intelligence and work).\nDocuments about how artificial intelligence affects work, workers, jobs, wages, skills, or labor relations, including the policies, institutions, and workplace practices that respond to those effects. The central object is AI as a force acting on paid work or the labor market.\nINCLUDE documents about:\n- Studies or news on AI-driven job loss, job creation, task automation, or occupational change (e.g., a report that customer-service roles will shrink because of chatbots)\n- Workers' experience of AI at work: surveillance, algorithmic management, scheduling or evaluation by software, and AI-related deskilling or skill demands\n- Labor-market effects of AI on wages, inequality, productivity, hiring, or employment levels, including econometric studies of AI adoption and employment\n- Union, strike, collective bargaining, or worker-organizing actions over AI or automation (e.g., a screenwriters' or dock workers' dispute over generative AI or automation clauses)\n- Policy and regulation on AI's labor impact: retraining programs, job-guarantee proposals, worker-data rules, or laws on algorithmic hiring and management\n- Workplace case studies of firms deploying AI that report effects on staffing, roles, or working conditions\nEXCLUDE documents about:\n- Technical papers that use labor-market datasets only as a benchmark or example for a new AI model, with no analysis of work effects\n- General AI capability, safety, or ethics coverage that mentions jobs only in passing, such as a product launch article with one sentence about workers\n- Pure automation engineering on factory robots or industrial machinery with no AI component and no focus on workers or jobs\n- Generic productivity-tool tutorials or software how-to content that does not discuss effects on work or employment\nBoundary decisions (set by the researcher):\n- INCLUDE documents about labor conditions, pay, or organizing of workers who produce or maintain AI systems (data labeling, content moderation, crowdwork for AI training).\n- INCLUDE single-firm or single-site case reports that describe AI's effects on staffing, roles, or working conditions, even when they do not generalize to the whole economy.\n- Label documents where AI is a substantive but secondary theme of work analysis as BORDERLINE, not INCLUDE.\nClarifications (after the researcher reviewed ambiguous documents):\n- Exclude documents where AI is only a tool or topic in a field (e.g., forecasting, healthcare diagnostics, education, accounting technology) unless the document explicitly analyzes effects on jobs, staffing, skills demand, roles, pay, or working conditions; mere mention of 'workforce' or 'workforce readiness' does not qualify.\n- Exclude studies of general HR analytics, job-design modelling, or education-policy effects on jobs when AI is not shown acting on paid work; treat these as not relevant even if they involve machine learning.\n- Include AI-related labor disputes, such as strikes or bargaining where AI use or AI protections are a core issue, even if the excerpt does not state this explicitly; label as BORDERLINE when AI is only one of several issues and the excerpt does not show it.\n- Include single-firm reports where a company's AI adoption is described as changing creative, content, or staffing roles; a firm announcing AI use for work output without any workforce or role implication should be BORDERLINE at most.\n- Include documents on workforce transformation or the formation and preservation of staff potential by AI in enterprises, where the analysis addresses how AI changes personnel, skills, or labor capacity.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "467664791130"
 }

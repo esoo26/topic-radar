@@ -1,8 +1,8 @@
 {
   "run_id": "20261214-181704-definition",
-  "total_sec": 114.0,
+  "total_sec": 119.7,
   "api_calls": {
-    "llm": 4
+    "llm": 5
   },
-  "cost_usd": 0.008545
+  "cost_usd": 0.009534
 }

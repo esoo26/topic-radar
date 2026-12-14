@@ -20,6 +20,7 @@
               python src/definition.py apply <정의ID> --answers '{"q1":"a","q2":"b","q3":"a"}'
                                                                          → runs/<정의ID>/definition.json
   보기:       python src/definition.py show <정의ID>
+  #21 재료:   python src/definition.py eval-labels <정의ID>   이 기준으로 정답 라벨 문서를 판정하고 1차 100건 가중 추정
 
 다른 단계에서 쓰기:  python src/agent_collect.py "기후변화" --definition <정의ID>
                      python src/screen.py <수집ID> --definition <정의ID>
@@ -318,6 +319,36 @@ def revise_definition(defn, marked, tracer=None):
     return new
 
 
+# ---------------------------------------------------------------- #21 재료: 정답 라벨 문서 판정
+def weighted_eval(rows, pred):
+    """rows: [{doc_id, document_class, stratum_size, sampled, label}] (층화 표본), pred: {doc_id: 0/1}
+    → 출처별 가중 정밀도·재현율(점추정). 가중치 = 층 크기 / 뽑은 수(D-026, D-A04)."""
+    out = {}
+    for cls in ("news", "paper"):
+        rs = [r for r in rows if r["document_class"] == cls and r["doc_id"] in pred]
+        w = {r["doc_id"]: int(r["stratum_size"]) / int(r["sampled"]) for r in rs}
+        tp = sum(w[r["doc_id"]] for r in rs if pred[r["doc_id"]] and r["label"])
+        fp = sum(w[r["doc_id"]] for r in rs if pred[r["doc_id"]] and not r["label"])
+        fn = sum(w[r["doc_id"]] for r in rs if not pred[r["doc_id"]] and r["label"])
+        prec = tp / (tp + fp) if tp + fp else None
+        rec = tp / (tp + fn) if tp + fn else None
+        f1 = 2 * prec * rec / (prec + rec) if prec and rec else None
+        out[cls] = {k: (round(v, 3) if v is not None else None) for k, v in
+                    {"precision": prec, "recall": rec, "f1": f1}.items()} | {"n": len(rs)}
+    return out
+
+
+def label_rows(sfx=""):
+    """정답 라벨(사용자 판정 + 수정 내역 반영)과 층 정보."""
+    key = {r["doc_id"]: r for r in csv.DictReader(open(ROOT / "eval" / f"labels_key{sfx}.csv", encoding="utf-8"))}
+    user = {r["doc_id"]: r for r in csv.DictReader(open(ROOT / "eval" / f"labels_user{sfx}.csv", encoding="utf-8-sig"))}
+    rev = ROOT / "eval" / f"labels_revisions{sfx}.csv"
+    if rev.exists():
+        for r in csv.DictReader(open(rev, encoding="utf-8")):
+            user[r["doc_id"]]["label"] = r["new_label"]
+    return [{**key[k], "label": int(user[k]["label"])} for k in key]
+
+
 # ---------------------------------------------------------------- 터미널 명령
 def ask_terminal(draft):
     print("\n경계 질문 — 번호를 고르세요 (Enter = 추천 보기)\n")
@@ -388,6 +419,9 @@ def main():
     p.add_argument("--labels", help="라벨 CSV (기본: data/<정의ID>/definition_user.csv)")
     p = sub.add_parser("show")
     p.add_argument("run_id")
+    p = sub.add_parser("eval-labels")
+    p.add_argument("run_id")
+    p.add_argument("--collect", help="정답 라벨 문서의 수집 ID (기본: 긴 경로에서 쓴 수집 ID)")
     a = ap.parse_args()
 
     if a.cmd in ("fast", "draft", "full"):
@@ -458,6 +492,47 @@ def main():
 
     if a.cmd == "show":
         show(resolve(a.run_id))
+        return
+
+    if a.cmd == "eval-labels":
+        tr = reopen(a.run_id)
+        text, _ = load_definition_text(a.run_id)
+        amb = tr.dir / "ambiguous.json"
+        collect = a.collect or (json.loads(amb.read_text())["collect_id"] if amb.exists() else None)
+        if not collect:
+            sys.exit("--collect <수집ID>를 주세요.")
+        sets = {"v1": label_rows(""), "v3": label_rows("_v3")}
+        ids = {r["doc_id"] for rows in sets.values() for r in rows}
+        docs = []
+        for name, cls in (("news.jsonl", "news"), ("papers.jsonl", "paper")):
+            for l in open(ROOT / "data" / collect / name, encoding="utf-8"):
+                x = json.loads(l)
+                if x["doc_id"] in ids:   # 판정 입력은 본판정과 같게(D-A01)
+                    docs.append({"id": x["doc_id"], "title": x["title"], "text": x["trail"] if cls == "news" else x["abstract"]})
+        print(f"정답 라벨 문서 {len(docs)}건을 이 기준으로 판정 중")
+        res = judge(docs, definition=text, tracer=tr)
+        tr.save("labels_judgments", {"collect_id": collect, "definition_sha256": json.loads((tr.dir / "definition.json").read_text())["sha256"],
+                                     "judgments": {k: {"label": v["label"], "reason": v["reason"]} for k, v in res.items()}})
+        rows = sets["v1"]
+        strict = {k: int(v["label"] == "relevant") for k, v in res.items() if v["label"]}
+        loose = {k: int(v["label"] in ("relevant", "borderline")) for k, v in res.items() if v["label"]}
+        manual = {r["doc_id"]: int(r["llm_relevant"]) for r in rows}      # 수작업 기준 1판 판정(층을 정한 판정)
+        result = {"labels": "1차 100건(고친 라벨), 층화 가중 점추정 — 구간은 D(#21)가 계산",
+                  "manual_v1": weighted_eval(rows, manual),
+                  "auto_relevant_only": weighted_eval(rows, strict),
+                  "auto_relevant_or_borderline": weighted_eval(rows, loose),
+                  "auto_label_counts": {lab: sum(1 for v in res.values() if v["label"] == lab)
+                                        for lab in ("relevant", "borderline", "irrelevant")}}
+        tr.save("labels_eval", result)
+        s = summary_merge(tr)
+        print(f"판정 {result['auto_label_counts']} · 비용 누계 ${s['cost_usd']}")
+        print("\n1차 100건 가중 점추정 (정밀도 / 재현율 / F1)")
+        for name, key_ in (("수작업 기준 1판", "manual_v1"), ("자동 기준, 관련만", "auto_relevant_only"),
+                           ("자동 기준, 관련+경계", "auto_relevant_or_borderline")):
+            r = result[key_]
+            print(f"  {name:16s} 뉴스 {r['news']['precision']} / {r['news']['recall']} / {r['news']['f1']}   "
+                  f"논문 {r['paper']['precision']} / {r['paper']['recall']} / {r['paper']['f1']}")
+        print(f"기록: runs/{a.run_id}/labels_judgments.json, labels_eval.json")
 
 
 if __name__ == "__main__":
