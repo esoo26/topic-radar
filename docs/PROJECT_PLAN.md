@@ -2,7 +2,7 @@
 
 여러 작업 채팅이 함께 보는 기준 문서다. **PM 채팅만 이 문서를 고친다.** 작업 채팅은 시작할 때 이 문서를 읽고, 바꿀 것이 생기면 PM 채팅에 요청한다.
 - 정본: 저장소 `~/topic-radar/docs/PROJECT_PLAN.md` (Git 기록). 프로젝트 문서 「기말 프로젝트 토픽 레이더 PM 기준」은 같은 내용의 사본이다.
-- 최종 갱신: 2026-12-14 14:05 (PM 채팅) — #22 최종 토픽 결과, 화면 구성 D-C03, topics.json 추가 칸, 주제 A manifest 단계 ID
+- 최종 갱신: 2026-12-14 20:25 (PM 채팅) — #20·#11 완료, 파이프라인(D-C04), insights.json 새 형식(D-B17), 오늘 밤 통합 실행 명령
 
 ## 1. 무엇을 만드나
 
@@ -16,12 +16,13 @@
 
 | 단계 | 내용 | 상태 | 파일 |
 |---|---|---|---|
-| ① 수집 계획 (ReAct) | LLM 검색식 제안 → 규모·표본 관찰 → 수정(최대 3회) → 사람이 출처별 회차 승인 | ✅ 완료 | `src/agent_collect.py` |
+| ⓪ 주제 정의 | LLM 기준 초안·경계 질문 → 답 반영(짧은 경로, 시연용) / 애매한 문서로 1회 수정(긴 경로) (D-A08) | ✅ #20 완료. 기후변화 정의 `runs/20261214-181543-definition`(1분, $0.001). `python src/definition.py fast "<주제>"` | `src/definition.py` |
+| ① 수집 계획 (ReAct) | LLM 검색식 제안 → 규모·표본 관찰 → 수정(최대 3회) → 사람이 출처별 회차 승인. `--definition <정의ID>`, `--rounds N` | ✅ 완료 | `src/agent_collect.py` |
 | ② 본수집 | 승인된 검색식으로 뉴스 전부 + 논문 1,500건 무작위 | ✅ 뉴스 4,593·논문 1,492 (`runs/20261212-194856-collect`) | `src/collect.py` |
 | ③ 관련성 판정 | Haiku 3단계 판정(관련·경계·무관), 두 출처 모두 관련+경계 포함 (D-A06, D-A07) | ✅ #7 완료. **최종 말뭉치 `data/20261213-163109-screen/corpus.jsonl`** (뉴스 969 = 관련 407 + 경계 562, 논문 1,066 = 관련 639 + 경계 427). 새 표본 평가: 뉴스 정밀도 0.68 [0.40, 0.88]·재현율 0.81 [0.28, 0.92], 논문 0.87 [0.54, 0.96]·1.00 [0.79, 1.0] (`eval/labels_result_v3.json`). 1판은 뉴스 0.92·0.56 | `src/relevance.py`, `src/screen*.py` |
 | ④ 토픽모델 | BERTopic 모델 하나(두 출처 합쳐, 출처별 평균 빼기 D-B06), LLM 토픽 이름 | ✅ #22 최종 결과 **`runs/20261214-100333-topics`**: 토픽 20, 미분류 18.1%, 이름 20개 검증 통과, 경계 위주 토픽 7개. 한 번에 실행: `python src/topics.py run <corpus> <주제>` | `src/topics*.py` |
-| ⑤ 비교·인사이트 | 출처별·기간별 비중(코드), 인사이트 문장(LLM, 숫자 대조) | 🟡 기간 비교 완료(#22 실행에 포함), **인사이트(#11) 남음** | `src/topics*.py` |
-| ⑥ 화면 | Flask + HTML·JS·CSS, 하위 주제 중심·출처 합침(D-C03), Mixpanel 디자인(D-C01) | 🟡 분석 화면 재구성·실제 결과 형식 지원(#12), 실행 중 화면(#23)·파이프라인(#18) 남음 | `web/` |
+| ⑤ 비교·인사이트 | 출처별·기간별 비중(코드), 인사이트 = 표를 엮어야 보이는 패턴 3개(겹침·변화의 장소·사건과 지속), 코드 계산 + LLM 문장 + 숫자 대조·해석 확인 (D-B17) | ✅ #11 완료(주제 A, 사람 검토 승인). 주제 B는 `topics.py run`에 포함되어 자동 생성 | `src/insight.py`, `src/topics*.py` |
+| ⑥ 화면·통합 | Flask + HTML·JS·CSS, 하위 주제 중심·출처 합침(D-C03), Mixpanel 디자인(D-C01). 파이프라인 `src/pipeline.py`(D-C04) | 🟡 분석 화면(#12, 인사이트 새 형식 반영 필요), 파이프라인 코드 완료·**실제 통합 실행 전**(#18), 실행 중 화면(#23) 남음 | `web/`, `src/pipeline.py` |
 | ⑦ 평가 | 안전과 통제 6항목, 품질 평가 | 🟡 트레이싱·비용·가드레일 일부 완료 | `src/tracing.py`, `src/llm.py` |
 
 확정된 수집 조건: `runs/20261212-185647-agent-collect/approval.json` (D-021). 최종 말뭉치(3판) 연도별 포함 문서: 뉴스 23 · 204 · 130 · 241 · 371 (2022~2026, 계 969), 논문 37 · 62 · 130 · 273 · 564 (계 1,066). 1판(뉴스 544)보다 뉴스가 크게 늘었지만 2022년은 여전히 적음 → D-031 처리 유지.
@@ -62,7 +63,10 @@ topics.json      [{topic, name, keywords[], size, representative_doc_ids[], name
 doc_topics.csv   doc_id, document_class, year, period, topic, prob, subtopic   ← period = 연도(D-B05), subtopic은 없으면 빈 값(D-030)
 shares.csv       document_class, period, topic, n, total, share, se      ← 비중은 출처별·기간별, 코드 계산
 coords.csv       topic, x, y                                             ← 하위 주제 지도용 2차원 좌표
-insights.json    [{text, numbers[], verified(bool)}]                     ← 숫자 대조 결과 포함 (#11)
+insights.json    [{text(제목 한 줄), details[](근거 문장 2~3개), verified(숫자 대조, 제목+근거), interpretation(supported|partial|unsupported),
+                   interpretation_reason, evidence_doc_ids[], human_review{status, at, note}(주제 A만), written_by(llm|code-fallback),
+                   kind(겹침|변화의 장소|사건과 지속)}]   ← D-B17, 하위 호환
+insight_notes.json  코드가 쓴 해석 주의 문구(화면 하단에 그대로)
 (그 밖에 B가 추가로 내는 파일: shares_all.csv 출처 합친 비중(D-C03), diffs.csv 뉴스−논문 차이, trends.csv 연도 추세, diagnostics.json, params.json, names.json)
 ```
 
@@ -75,8 +79,8 @@ insights.json    [{text, numbers[], verified(bool)}]                     ← 숫
  error(실패 시 이유)}
 ```
 - 화면은 manifest 목록으로 실행을 고르고(창마다 다른 실행), 실행 중이면 current_stage와 trace로 진행을 보여 준다.
-- 주제 A 사례(AI와 노동)는 이미 따로 돈 단계 실행ID들을 묶은 manifest(mode=precomputed)를 만들어 쓴다: agent_collect `20261212-185647-agent-collect`, collect `20261212-194856-collect`, screen `20261213-163109-screen`, topics `20261214-100333-topics` (#11 인사이트가 나오면 같은 토픽 실행에 추가).
-- 18a는 토픽 단계를 `python src/topics.py run <corpus> <주제>`로 부른다(B 제공).
+- 주제 A 사례 묶음: **`runs/20261214-145719-pipeline`** (mode=precomputed; agent_collect 20261212-185647, collect 20261212-194856, screen 20261213-163109, topics 20261214-100333 — 인사이트는 토픽 실행 폴더 안). definition 칸 = runs/<정의ID>/definition.json 경로(사례 주제는 relevance.AI_LABOUR_DEFINITION).
+- 파이프라인 명령 (D-C04): `python src/pipeline.py run "<주제>" [--definition <정의ID>] [--mode live|full] [--approve ask|auto|"1 2"] [--news-cap N] [--paper-cap N] [--rounds N] [--max-guardian-calls 120] [--dry-run]`, 묶음 등록 `register`, 목록 `list`. 실시간 모드 임시 상한: ReAct 2회차, 논문 800, 판정 뉴스 1,500, 본수집 가디언 120회(넘으면 본수집 전 멈춤).
 
 ## 5. 일정 (12/14 재조정, D-033)
 
@@ -130,9 +134,10 @@ insights.json    [{text, numbers[], verified(bool)}]                     ← 숫
 
 - **C 채팅 참고 자료 (D-027)**: `~/Desktop/AI 공부/13주차/` (읽기 전용으로 접근 요청). 가져올 것은 장치뿐(D-029). 핵심 파일: `DSS 실습 프로젝트/codebase/ad-decision/`(app.py, agent.py의 실행·진행 장치, static/), `DSS 실습 프로젝트/rules/의사결정지원 화면 기준.md`(에이전트 표시 규칙 부분만), `DSS 실습 프로젝트/workflow/2026-11-25_REQ-003·004`, `02_실습가이드 2/에이전트-UX-UI-실습가이드_v03.md`, 화면 예시 `02_실습가이드 2/images/screen-0*.png`. 13주차 폴더 파일은 고치지 않고, 필요한 것은 `web/`으로 복사해 고친다. 일부 파일은 iCloud에만 있어 내려받기가 필요하다.
 
-- **임의 주제 확장 (D-023, #20)**: 판정 기준이 코드에 AI·노동으로 고정돼 있어 다른 주제를 넣으면 잘못 판정한다. 기준 초안 → 표본 보정 → 승인 단계를 만든다. 한 번에 끝나도록 경계 질문을 먼저 묻고 애매한 문서를 골라 보여 준다(D-025). 승인 UI는 C(#18)와 연결. 리허설에서 두 번째 주제(기후변화)로 검증. 평가: 자동 기준 vs 수작업 기준을 정답 라벨로 비교(#21, D-026).
+- **#21 비교 실험 재료 (A 완료)**: `runs/20261214-181704-definition/labels_judgments.json`, `labels_eval.json`, 과정은 `eval/labels_build_log.md` '자동 기준' 절. 1차 100건 가중 점추정: 논문 자동 0.85/0.94 ≈ 수작업 0.88/0.94, 뉴스 자동 0.55/0.53 vs 수작업 0.92/0.56(뉴스 정밀도 하락은 가중치 큰 층의 오판 1건이 주원인 → 층화 가중 추정이 작은 층 오판에 민감, 구간은 D가 계산).
 
-- **B 실행 시간 (D-032)**: 목표 10분 이내(발표 10~15분). 지금 그대로면 루프 2분 + 수집 1~3분 + 판정(뉴스 4,600건에 337초) + 토픽 → 12~15분 추정. 실시간 모드: ReAct 수정 1회, 문서 상한은 18a에서 측정으로 결정. 기후변화는 문서가 넘칠 가능성 → 상한·무작위 추출 필수. 사람 승인은 시작 단계에 몰아서(1~3분) 끝내고 이후 무인 실행.
+- **B 실행 시간 (D-032) — 오늘 밤 첫 통합 실행으로 측정**: 목표 10분 이내. 임시 상한(D-C04, 사용자 확인 대기): ReAct 2회차, 논문 800, 판정 뉴스 1,500, 가디언 120회. 기후변화는 본수집에서 기사를 전부 받으므로 가디언 호출이 상한을 넘을 수 있음 → 넘으면 본수집 전에 멈추도록 되어 있음. 측정 후 상한 확정. 실행 명령: `python src/pipeline.py run "기후변화" --definition 20261214-181543-definition` (검색 조건 회차는 터미널에서 승인).
+- **D 채팅 진행 없음 (12/14 20시 기준 [D] 커밋 0건)**: #17 보고서·#14 리허설·#15 발표가 모두 필수인데 시작 흔적이 없음. 남은 시간이 12/15 하루뿐이라 가장 큰 일정 위험.
 - 논문은 초록 있는 것만 → 초록 미제공 출판사 편향 (보고서 한계에 기록).
 - 보고서 형식과 분량: 교수님 지침 미공개. 확인되면 D에 전달.
 
