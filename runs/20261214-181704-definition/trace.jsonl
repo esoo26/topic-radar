@@ -1,0 +1,4 @@
+{"time": "2026-12-14T18:17:15", "step": "주제 정의 초안", "tool": "llm", "input": "record_definition_draft (시도 1)", "output": {"형식 검사": "통과"}, "ms": 11112, "api_calls": 1, "cost_usd": 0.001203, "tokens": {"in": 1447, "out": 2116}}
+{"time": "2026-12-14T18:18:34", "step": "관련성 판정 1", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 14069, "api_calls": 1, "cost_usd": 0.002445, "tokens": {"in": 6892, "out": 3511}}
+{"time": "2026-12-14T18:18:45", "step": "관련성 판정 2", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 11165, "api_calls": 1, "cost_usd": 0.002328, "tokens": {"in": 9028, "out": 2851}}
+{"time": "2026-12-14T18:18:58", "step": "관련성 판정 3", "tool": "llm", "input": "record_judgments (시도 1)", "output": {"형식 검사": "통과"}, "ms": 12288, "api_calls": 1, "cost_usd": 0.00257, "tokens": {"in": 11206, "out": 2898}}

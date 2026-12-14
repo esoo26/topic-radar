@@ -1,0 +1,85 @@
+{
+  "topic": "AI와 노동",
+  "topic_en": "AI and labor (artificial intelligence and work)",
+  "core": "Documents about how artificial intelligence affects work, workers, jobs, wages, skills, or labor relations, including the policies, institutions, and workplace practices that respond to those effects. The central object is AI as a force acting on paid work or the labor market.",
+  "include": [
+    "Studies or news on AI-driven job loss, job creation, task automation, or occupational change (e.g., a report that customer-service roles will shrink because of chatbots)",
+    "Workers' experience of AI at work: surveillance, algorithmic management, scheduling or evaluation by software, and AI-related deskilling or skill demands",
+    "Labor-market effects of AI on wages, inequality, productivity, hiring, or employment levels, including econometric studies of AI adoption and employment",
+    "Union, strike, collective bargaining, or worker-organizing actions over AI or automation (e.g., a screenwriters' or dock workers' dispute over generative AI or automation clauses)",
+    "Policy and regulation on AI's labor impact: retraining programs, job-guarantee proposals, worker-data rules, or laws on algorithmic hiring and management",
+    "Workplace case studies of firms deploying AI that report effects on staffing, roles, or working conditions"
+  ],
+  "exclude": [
+    "Technical papers that use labor-market datasets only as a benchmark or example for a new AI model, with no analysis of work effects",
+    "General AI capability, safety, or ethics coverage that mentions jobs only in passing, such as a product launch article with one sentence about workers",
+    "Pure automation engineering on factory robots or industrial machinery with no AI component and no focus on workers or jobs",
+    "Generic productivity-tool tutorials or software how-to content that does not discuss effects on work or employment"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "AI가 '노동'에 미치는 영향만 다루는가, 아니면 AI 자체가 노동 대상이 되는 문서(예: 데이터 라벨러 처우, 크라우드워커의 AI 학습 작업)도 포함하는가?",
+      "why": "데이터 라벨링 노동, 콘텐츠 모더레이션 같은 AI 공급망 노동은 문서 수가 많고 '노동' 문제이지만 AI가 도구가 아니라 일터 자체여서 경계가 크게 갈린다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: AI 개발·학습을 위한 노동(라벨러, 모더레이터 등)도 노동 문제로 포함",
+          "clause": "INCLUDE documents about labor conditions, pay, or organizing of workers who produce or maintain AI systems (data labeling, content moderation, crowdwork for AI training)."
+        },
+        {
+          "id": "b",
+          "label": "제외: AI가 노동에 주는 영향만 다루고, AI 공급망 노동은 제외",
+          "clause": "EXCLUDE documents about labor conditions of workers who produce, label, or moderate data for AI systems, unless they also analyze AI's effect on jobs in the wider economy."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "개별 기업 사례(예: 한 콜센터가 챗봇을 도입해 인력을 줄인 뉴스)는 주제의 핵심으로 보는가, 아니면 국가·산업 수준 분석만 핵심으로 보는가?",
+      "why": "기업 사례 기사는 기사 수가 가장 많아, 포함 여부에 따라 전체 코퍼스 구성이 크게 달라진다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 개별 기업·현장 사례도 노동 영향을 보고하면 포함",
+          "clause": "INCLUDE single-firm or single-site case reports that describe AI's effects on staffing, roles, or working conditions, even when they do not generalize to the whole economy."
+        },
+        {
+          "id": "b",
+          "label": "제외: 국가·산업·노동시장 수준 분석만 포함, 개별 사례는 경계(borderline)로 분류",
+          "clause": "Label single-firm anecdotes as BORDERLINE unless they are framed as evidence about labor markets, sectors, or national policy."
+        },
+        {
+          "id": "c",
+          "label": "제외: 개별 기업 사례는 제외",
+          "clause": "EXCLUDE single-firm or single-site case reports, including company announcements of AI-driven restructuring, unless they report economy-wide or sector-wide analysis."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "AI가 주요 주제는 아니지만 노동 문제를 실질적으로 다루는 문서(예: 전반적인 디지털 전환이나 플랫폼 경제 기사에서 알고리즘 배차가 기사 노동자 임금에 미치는 영향을 한 장 분량으로 설명하는 경우)는 어떻게 분류하는가?",
+      "why": "플랫폼 노동, 디지털 전환, 자동화 일반 문헌에 AI가 부분적으로 등장하는 문서가 많아 이 경계가 대량의 문서 라벨을 바꾼다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: AI(알고리즘·자동화 시스템)가 노동 결과를 실질적으로 다루면 포함",
+          "clause": "INCLUDE documents where AI or algorithmic systems are a substantive part (a full section or main finding) of the analysis of work outcomes, even if AI is not the document's overall focus."
+        },
+        {
+          "id": "b",
+          "label": "경계: 실질적 분량이 있어도 경계(borderline)로 분류",
+          "clause": "Label documents where AI is a substantive but secondary theme of work analysis as BORDERLINE, not INCLUDE."
+        },
+        {
+          "id": "c",
+          "label": "제외: AI가 문서의 주요 주제일 때만 포함",
+          "clause": "EXCLUDE documents where AI or algorithmic systems are secondary to a broader topic such as digital transformation or platform work in general."
+        }
+      ]
+    }
+  ]
+}

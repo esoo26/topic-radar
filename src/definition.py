@@ -64,6 +64,8 @@ MANY documents. Do not ask about trivia. Typical kinds of boundary (use the ones
 For each question give 2-3 options. Each option has a short Korean label and an English clause: the exact
 instruction to add to the definition if the option is chosen ("INCLUDE ..." or "EXCLUDE ..."). The clauses of
 different options must lead to different labels for the documents the question is about.
+Each option must be decidable from a document's title and a short excerpt (the screening model never sees the full
+text), so do not refer to "anywhere in the body" or to details only the full text would show.
 Set recommended to the option that gives a broad but coherent corpus.
 Write question, why and option labels in Korean: short, concrete, with an everyday example in the question."""
 
@@ -199,6 +201,9 @@ def definition_text(defn):
     if defn["clarifications"]:
         lines += ["Clarifications (after the researcher reviewed ambiguous documents):"]
         lines += [f"- {x}" for x in defn["clarifications"]]
+    if defn["boundary"] or defn["clarifications"]:
+        lines.append("When a boundary decision or clarification conflicts with the general lists above, follow the "
+                     "boundary decision or clarification (the researcher set them).")
     lines.append("If the title and excerpt do not show that the document is about the topic, EXCLUDE.")
     return "\n".join(lines)
 

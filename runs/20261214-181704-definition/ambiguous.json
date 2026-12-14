@@ -1,0 +1,83 @@
+{
+  "collect_id": "20261212-194856-collect",
+  "pool": 120,
+  "pool_judgments": {
+    "relevant": 36,
+    "borderline": 26,
+    "irrelevant": 58
+  },
+  "docs": [
+    {
+      "doc_id": "432d2fad2f87796f84f7009b0ba7e1015c4870556f697b9f72e29a7588c89a0e",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "Fashion forecasters using AI may involve changed roles, but the excerpt focuses on forecasting tools rather than work effects."
+    },
+    {
+      "doc_id": "9f05bfa59784bde003dd24f1bcaae0996c9e8251b630a4d2074271c9c82e290f",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "AI institute redundancy consultation concerns job cuts at an AI body, but the excerpt does not show AI itself acting on work."
+    },
+    {
+      "doc_id": "4f4856865baba76c1e4c09a5742e4dba6347315bb6901c209f56a190fb69ceb6",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "Actors' and writers' strike; the excerpt omits that AI is a core dispute issue, so AI-labor link is not shown in the excerpt."
+    },
+    {
+      "doc_id": "fdab82ac98fcfd3243f5324ee8f4772fe0f02ebe37d46f200ba0ba54f6694ca3",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "Smart factory shutdown after a cyberattack touches on automation, but the AI and workforce angle is unclear."
+    },
+    {
+      "doc_id": "43fe812d8a2d376f23ac9c42f4e6dd53afd61a33bf2bd66ffd5b64290daf7905",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "AI video creation at a travel firm may affect creative staffing, but the excerpt does not address workers or jobs."
+    },
+    {
+      "doc_id": "bd84eb07981888e67f71264b1787385af5214495e402f38cad18227b5e00f81a",
+      "cls": "news",
+      "llm_label": "borderline",
+      "llm_reason": "Generative AI in healthcare and class divide; touches on clinician work but mainly patient-care diagnostics rather than labor."
+    },
+    {
+      "doc_id": "W7128216468",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "인사 분석과 머신러닝을 이용한 workforce agility 연구로 AI의 노동 영향 여부가 제목·발췌에서 불분명하다."
+    },
+    {
+      "doc_id": "W4406079221",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "AI integration in IT education and workforce readiness; skills-gap theme is present but mainly about education."
+    },
+    {
+      "doc_id": "W4413335767",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "IT 업계 직무 자율성과 행복을 높이는 AI 모델을 제시하나 노동 조건 분석보다 분류 모델 기술 비중이 커 보인다."
+    },
+    {
+      "doc_id": "W7113370402",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "회계 분야 AI 도입의 기회와 위험, 인력 변화를 언급하지만 노동 영향이 실질적 주제인지 불분명하다."
+    },
+    {
+      "doc_id": "W4281565225",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "AI 기술을 기업 인적 잠재력 형성과 보존에 활용하는 방안을 다루어 노동 관련성이 있으나 발췌가 불명확하다."
+    },
+    {
+      "doc_id": "W4321768875",
+      "cls": "paper",
+      "llm_label": "borderline",
+      "llm_reason": "교육 확대가 직무 내용과 고숙련 일자리 기회에 미치는 영향을 다루나 AI와의 관계가 제목·발췌에서 보이지 않는다."
+    }
+  ]
+}

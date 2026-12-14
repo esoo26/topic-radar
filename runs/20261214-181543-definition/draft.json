@@ -1,0 +1,91 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, impacts on people and ecosystems, and the mitigation and adaptation responses aimed at it. A document counts when climate change, or the warming and greenhouse-gas problem behind it, is the central object of the text rather than a side mention.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, sea-level rise, extreme weather attribution, and climate projections (e.g., IPCC reports, studies of heatwaves linked to global warming)",
+    "Impacts of climate change on health, agriculture, water, ecosystems, or coastal cities (e.g., crop losses or flooding explicitly attributed to warming)",
+    "Climate policy and governance: international agreements (UNFCCC, Paris Agreement), national net-zero targets, carbon taxes, emissions trading, and climate litigation",
+    "Mitigation and adaptation measures aimed at climate change: renewable energy transition, carbon capture, climate-resilient infrastructure, and adaptation plans",
+    "Business, finance, and corporate responses to climate change: carbon disclosure, climate risk in investment, company net-zero pledges, and greenwashing controversies",
+    "Public opinion, communication, and climate misinformation about climate change, including media coverage and climate activism"
+  ],
+  "exclude": [
+    "General environmental pollution (air, water, plastic, or soil contamination) with no link to greenhouse gases or warming",
+    "Weather forecasts or daily weather reports that do not discuss climate change or its long-term trend",
+    "Papers or articles that use climate data, climate models, or temperature records only as a method or background for a study on another subject (e.g., a crop-genetics paper that uses a weather dataset for inputs)",
+    "Energy-industry or technology news about a product or market (e.g., a new battery chemistry or EV sales figures) that does not frame itself around climate change or emissions",
+    "Biodiversity loss or conservation discussed without climate change as a central driver"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기후 변화 자체가 아닌 '재생에너지 설비 투자 뉴스'는 어떻게 볼까요? 예: 해상풍력 발전소 착공 기사에 '탄소중립 달성에 기여'라는 문구만 한 줄 들어간 경우.",
+      "why": "에너지·산업 기사 중 기후 목적을 한 줄로만 언급하는 문서가 많아, 이 기준에 따라 대량의 기사가 관련/무관으로 갈립니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "탄소·온난화 목적이 제목이나 도입부에서 명시된 경우만 포함",
+          "clause": "INCLUDE energy or industry documents only when the title or opening paragraph explicitly frames the project, product or market in terms of emissions, carbon neutrality, or warming."
+        },
+        {
+          "id": "b",
+          "label": "기후 목적이 본문 어디에든 언급되면 포함",
+          "clause": "INCLUDE energy or industry documents whenever the text mentions climate change, emissions reduction, or carbon neutrality as a purpose anywhere in the body, even if it is not the main theme."
+        },
+        {
+          "id": "c",
+          "label": "재생에너지 기사는 모두 제외",
+          "clause": "EXCLUDE renewable-energy deployment, technology, and market news unless the document itself analyses climate change or emissions policy as its main subject."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "기후 모델이나 기온 자료를 '방법'으로만 쓴 논문은 어떻게 볼까요? 예: 가뭄 시기 작물 수확량을 예측하는 농학 논문이 기후 시나리오 데이터를 입력값으로 쓰는 경우.",
+      "why": "데이터 분석 중심 논문과 응용 연구가 많아, 기후를 방법으로 쓰는 문서를 포함할지에 따라 결과가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "기후 변화의 영향·대응을 다루면 포함, 방법 도구로만 쓰면 제외",
+          "clause": "INCLUDE studies that use climate data or models as inputs only when the study's research question concerns the effects of or responses to climate change; EXCLUDE studies that use climate data merely as a technical input to a question about something else."
+        },
+        {
+          "id": "b",
+          "label": "기후 자료를 쓰면 모두 포함",
+          "clause": "INCLUDE any study that uses climate models, climate projections, or long-term climate datasets as a substantive part of its method, regardless of the research question."
+        },
+        {
+          "id": "c",
+          "label": "기후 모델 자체를 개발·검증하는 연구만 포함",
+          "clause": "INCLUDE only studies that develop, evaluate, or improve climate models; EXCLUDE all applied studies that use climate models or data for other purposes."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "대기오염(미세먼지, 황사)과 온실가스 배출을 함께 다루는 기사는 어떻게 볼까요? 예: 석탄발전소 감축 정책이 미세먼지와 온실가스를 동시에 줄인다고 보도하는 경우.",
+      "why": "대기질과 기후가 겹치는 정책 문서가 많아, 온실가스·온난화 언급 여부에 따라 관련 문서 수가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "온실가스·기후 변화 언급이 있으면 포함",
+          "clause": "INCLUDE air-pollution documents when they explicitly discuss greenhouse-gas emissions, warming, or climate change as a substantive theme; EXCLUDE air-pollution documents that concern only particulates, smog, or local air quality with no climate link."
+        },
+        {
+          "id": "b",
+          "label": "대기오염 문서는 모두 포함",
+          "clause": "INCLUDE all air-pollution documents, including those on particulates and local air quality, because they share emission sources with climate change."
+        },
+        {
+          "id": "c",
+          "label": "대기오염 문서는 모두 제외",
+          "clause": "EXCLUDE air-pollution documents entirely, even when they mention greenhouse gases, unless climate change is the main subject."
+        }
+      ]
+    }
+  ]
+}

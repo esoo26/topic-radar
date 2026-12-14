@@ -1,0 +1,50 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, impacts on people and ecosystems, and the mitigation and adaptation responses aimed at it. A document counts when climate change, or the warming and greenhouse-gas problem behind it, is the central object of the text rather than a side mention.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, sea-level rise, extreme weather attribution, and climate projections (e.g., IPCC reports, studies of heatwaves linked to global warming)",
+    "Impacts of climate change on health, agriculture, water, ecosystems, or coastal cities (e.g., crop losses or flooding explicitly attributed to warming)",
+    "Climate policy and governance: international agreements (UNFCCC, Paris Agreement), national net-zero targets, carbon taxes, emissions trading, and climate litigation",
+    "Mitigation and adaptation measures aimed at climate change: renewable energy transition, carbon capture, climate-resilient infrastructure, and adaptation plans",
+    "Business, finance, and corporate responses to climate change: carbon disclosure, climate risk in investment, company net-zero pledges, and greenwashing controversies",
+    "Public opinion, communication, and climate misinformation about climate change, including media coverage and climate activism"
+  ],
+  "exclude": [
+    "General environmental pollution (air, water, plastic, or soil contamination) with no link to greenhouse gases or warming",
+    "Weather forecasts or daily weather reports that do not discuss climate change or its long-term trend",
+    "Papers or articles that use climate data, climate models, or temperature records only as a method or background for a study on another subject (e.g., a crop-genetics paper that uses a weather dataset for inputs)",
+    "Energy-industry or technology news about a product or market (e.g., a new battery chemistry or EV sales figures) that does not frame itself around climate change or emissions",
+    "Biodiversity loss or conservation discussed without climate change as a central driver"
+  ],
+  "boundary": [
+    "INCLUDE energy or industry documents whenever the text mentions climate change, emissions reduction, or carbon neutrality as a purpose anywhere in the body, even if it is not the main theme.",
+    "INCLUDE studies that use climate data or models as inputs only when the study's research question concerns the effects of or responses to climate change; EXCLUDE studies that use climate data merely as a technical input to a question about something else.",
+    "INCLUDE air-pollution documents when they explicitly discuss greenhouse-gas emissions, warming, or climate change as a substantive theme; EXCLUDE air-pollution documents that concern only particulates, smog, or local air quality with no climate link."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기후 변화 자체가 아닌 '재생에너지 설비 투자 뉴스'는 어떻게 볼까요? 예: 해상풍력 발전소 착공 기사에 '탄소중립 달성에 기여'라는 문구만 한 줄 들어간 경우.",
+      "option": "b",
+      "label": "기후 목적이 본문 어디에든 언급되면 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "기후 모델이나 기온 자료를 '방법'으로만 쓴 논문은 어떻게 볼까요? 예: 가뭄 시기 작물 수확량을 예측하는 농학 논문이 기후 시나리오 데이터를 입력값으로 쓰는 경우.",
+      "option": "a",
+      "label": "기후 변화의 영향·대응을 다루면 포함, 방법 도구로만 쓰면 제외",
+      "default": false
+    },
+    "q3": {
+      "question": "대기오염(미세먼지, 황사)과 온실가스 배출을 함께 다루는 기사는 어떻게 볼까요? 예: 석탄발전소 감축 정책이 미세먼지와 온실가스를 동시에 줄인다고 보도하는 경우.",
+      "option": "a",
+      "label": "온실가스·기후 변화 언급이 있으면 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Climate change.\nDocuments whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, impacts on people and ecosystems, and the mitigation and adaptation responses aimed at it. A document counts when climate change, or the warming and greenhouse-gas problem behind it, is the central object of the text rather than a side mention.\nINCLUDE documents about:\n- Climate science on warming, greenhouse-gas emissions, sea-level rise, extreme weather attribution, and climate projections (e.g., IPCC reports, studies of heatwaves linked to global warming)\n- Impacts of climate change on health, agriculture, water, ecosystems, or coastal cities (e.g., crop losses or flooding explicitly attributed to warming)\n- Climate policy and governance: international agreements (UNFCCC, Paris Agreement), national net-zero targets, carbon taxes, emissions trading, and climate litigation\n- Mitigation and adaptation measures aimed at climate change: renewable energy transition, carbon capture, climate-resilient infrastructure, and adaptation plans\n- Business, finance, and corporate responses to climate change: carbon disclosure, climate risk in investment, company net-zero pledges, and greenwashing controversies\n- Public opinion, communication, and climate misinformation about climate change, including media coverage and climate activism\nEXCLUDE documents about:\n- General environmental pollution (air, water, plastic, or soil contamination) with no link to greenhouse gases or warming\n- Weather forecasts or daily weather reports that do not discuss climate change or its long-term trend\n- Papers or articles that use climate data, climate models, or temperature records only as a method or background for a study on another subject (e.g., a crop-genetics paper that uses a weather dataset for inputs)\n- Energy-industry or technology news about a product or market (e.g., a new battery chemistry or EV sales figures) that does not frame itself around climate change or emissions\n- Biodiversity loss or conservation discussed without climate change as a central driver\nBoundary decisions (set by the researcher):\n- INCLUDE energy or industry documents whenever the text mentions climate change, emissions reduction, or carbon neutrality as a purpose anywhere in the body, even if it is not the main theme.\n- INCLUDE studies that use climate data or models as inputs only when the study's research question concerns the effects of or responses to climate change; EXCLUDE studies that use climate data merely as a technical input to a question about something else.\n- INCLUDE air-pollution documents when they explicitly discuss greenhouse-gas emissions, warming, or climate change as a substantive theme; EXCLUDE air-pollution documents that concern only particulates, smog, or local air quality with no climate link.\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "087a4f4c9103"
+}
