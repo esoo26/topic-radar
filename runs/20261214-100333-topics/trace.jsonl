@@ -3,3 +3,15 @@
 {"time": "2026-12-14T10:04:05", "step": "기간 비교", "tool": "code", "input": {"doc_topics": 2035}, "output": {"cells": 210, "small_cells": 129, "diffs_q05": 20, "trends_q05": 8}, "ms": 52, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
 {"time": "2026-12-14T18:17:28", "step": "인사이트", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2474, "api_calls": 1, "cost_usd": 0.000525, "tokens": {"in": 2282, "out": 593}}
 {"time": "2026-12-14T18:17:28", "step": "숫자 대조", "tool": "guard", "input": {"insights": 5}, "output": {"검증됨": 5, "미검증": 0}, "ms": 2541, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T18:59:54", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 4243, "api_calls": 1, "cost_usd": 0.001583, "tokens": {"in": 11006, "out": 964}}
+{"time": "2026-12-14T18:59:58", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 4883, "api_calls": 1, "cost_usd": 0.002683, "tokens": {"in": 22613, "out": 844}}
+{"time": "2026-12-14T18:59:58", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 4}, "output": {"숫자 검증": 4, "해석 근거 있음": 1}, "ms": 9320, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T19:16:35", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 1987, "api_calls": 1, "cost_usd": 0.001279, "tokens": {"in": 11123, "out": 334}}
+{"time": "2026-12-14T19:16:38", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2761, "api_calls": 1, "cost_usd": 0.001862, "tokens": {"in": 16147, "out": 494}}
+{"time": "2026-12-14T19:16:38", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 0}, "ms": 4959, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T19:20:01", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 3315, "api_calls": 1, "cost_usd": 0.001997, "tokens": {"in": 17085, "out": 576}}
+{"time": "2026-12-14T19:20:01", "step": "해석 확인(다시)", "tool": "guard", "input": {"insights": 3}, "output": {"해석 근거 있음": 0}, "ms": 3461, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T19:20:04", "step": "사람 검토 승인", "tool": "human", "input": {"insights": 3}, "output": {"해석 근거 있음": 0}, "ms": 0, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-14T19:35:40", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 4342, "api_calls": 1, "cost_usd": 0.001257, "tokens": {"in": 7550, "out": 1004}}
+{"time": "2026-12-14T19:35:44", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 3574, "api_calls": 1, "cost_usd": 0.001677, "tokens": {"in": 13181, "out": 717}}
+{"time": "2026-12-14T19:35:44", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 1}, "ms": 8166, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
