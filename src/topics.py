@@ -2,7 +2,8 @@
 
 맥에서 실행 (한 번에):
   python src/topics.py run data/<판정ID>/corpus.jsonl "AI와 노동"
-  → 임베딩(없거나 문서가 바뀌었을 때만) → 토픽 찾기 → 이름(#9) → 기간 비교(#10), 결과는 runs/<실행ID>-topics/
+  → 임베딩(없거나 문서가 바뀌었을 때만) → 토픽 찾기 → 이름(#9) → 기간 비교(#10) → 인사이트(#11),
+    결과는 runs/<실행ID>-topics/
 단계별로:
   python src/topics.py embed data/<판정ID>/corpus.jsonl       # 1단계: 문서 임베딩 계산·저장
   python src/topics.py fit data/<판정ID>/corpus.jsonl         # 2단계: 토픽 찾기
@@ -291,7 +292,8 @@ def embeddings_ready(corpus_path):
 
 
 def cmd_run(corpus_path, subject):
-    """한 번에: 임베딩(필요할 때만) → 토픽 찾기 → 이름 → 기간 비교."""
+    """한 번에: 임베딩(필요할 때만) → 토픽 찾기 → 이름 → 기간 비교 → 인사이트."""
+    import insight
     import topics_name
     import topics_shares
 
@@ -302,6 +304,7 @@ def cmd_run(corpus_path, subject):
     run_dir = cmd_fit(corpus_path)
     topics_name.main(str(run_dir), subject)
     topics_shares.main(str(run_dir))
+    insight.main(str(run_dir), subject)
 
 
 COMMANDS = {"embed": cmd_embed, "fit": cmd_fit}
