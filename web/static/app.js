@@ -9,8 +9,9 @@ const TOPIC_COLORS = ["var(--topic-1)", "var(--topic-2)", "var(--topic-3)", "var
 const SVGNS = "http://www.w3.org/2000/svg";
 
 const S = {
-  R: null, run: null, tab: "summary",
-  src: { news: true, paper: true },
+  R: null, run: null, tab: "summary", cache: {},
+  // 출처 체크는 탭마다 따로 (D-C03). 출처별 비교 탭은 항상 두 출처.
+  src: { summary: { news: true, paper: true }, map: { news: true, paper: true }, trend: { news: true, paper: true } },
   trend: [], slot: {},          // 비교 중인 하위 주제와 색 칸 (한번 받은 색은 유지)
   metric: "share", band: false, mapSel: null,
 };
@@ -30,7 +31,8 @@ async function getJSON(url) {
 const V = () => S.R.view;
 const row = (k) => V().rows.find((r) => r.topic === k);
 const series = (k) => V().series[String(k)];
-const srcParam = () => ["news", "paper"].filter((c) => S.src[c]).join(",");
+const tabSrc = (tab = S.tab) => S.src[tab] || { news: true, paper: true };
+const srcParam = (tab = S.tab) => ["news", "paper"].filter((c) => tabSrc(tab)[c]).join(",");
 const unsure = (c) => (c.clear ? "" : ` <span class="tag tag-warn" title="95% 구간이 0을 포함">불확실</span>`);
 function tipBox(box) { const t = document.createElement("div"); t.className = "tip"; t.hidden = true; box.appendChild(t); return t; }
 function spark(k, W = 96, H = 26) {
@@ -48,20 +50,17 @@ function showTab(name) {
   history.replaceState(null, "", "#" + name);
   render();
 }
-function render() {
-  if (!S.R) return;
-  ({ summary: renderSummary, map: renderMap, trend: renderTrend, compare: renderCompare })[S.tab]();
-}
-async function load() {
+async function render() {
+  // 지금 탭의 출처 선택에 맞는 결과를 가져온다 (같은 선택은 한 번만 받아 둔다)
+  const key = srcParam();
   try {
-    S.R = await getJSON(`/api/result?src=${srcParam()}`);
+    S.R = S.cache[key] || (S.cache[key] = await getJSON(`/api/result?src=${key}`));
   } catch (e) {
     $("#kpis").innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}</p>`;
     return;
   }
-  // 출처를 바꾸면 하위 주제가 사라지지 않으므로 고른 것은 유지한다
   renderCond();
-  render();
+  ({ summary: renderSummary, map: renderMap, trend: renderTrend, compare: renderCompare })[S.tab]();
 }
 
 // ---------- 조건 바 ----------
@@ -70,9 +69,15 @@ function renderCond() {
   $("#topic-label").textContent = R.topic_label;
   $("#period").textContent = `${ys[0]}–${ys[ys.length - 1]} · 연 단위`;
   $("#source").innerHTML = (R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span> ` : "") + `<span class="meta">${esc(R.source)}</span>`;
-  const both = S.src.news && S.src.paper;
-  $("#src-note").textContent = both ? "언론과 학계를 합친 결과입니다 (기본). 체크를 풀면 한쪽 출처만 봅니다." : `${SRC[V().sources[0]].name}(${SRC[V().sources[0]].full})만 본 결과입니다.`;
+  const both = V().sources.length > 1;
+  $$(".src-row").forEach((r) => {
+    const t = tabSrc(r.dataset.srcFor);
+    r.querySelectorAll("input[data-src]").forEach((i) => (i.checked = t[i.dataset.src]));
+    const b = t.news && t.paper, one = t.news ? "news" : "paper";
+    r.querySelector(".src-note").textContent = b ? "언론과 학계를 합친 결과 (기본). 체크를 풀면 한쪽 출처만 봅니다." : `${SRC[one].name}(${SRC[one].full})만 본 결과입니다.`;
+  });
   $("#md-btn").href = `/api/report.md?src=${srcParam()}`;
+  $("#md-btn").title = both ? "언론+학계 합친 결과로 내려받기" : `${SRC[V().sources[0]].name}만 본 결과로 내려받기`;
 }
 async function toggleQuery() {
   const box = $("#query-box"), btn = $("#query-btn");
@@ -176,7 +181,9 @@ function renderSide() {
   const r = row(S.mapSel);
   if (!r) { $("#map-side").innerHTML = `<p class="empty">원을 눌러 하위 주제를 고르세요.</p>`; return; }
   const ss = r.single_source;
-  const docs = r.representative_doc_ids.map((id) => {
+  // 대표 문서는 하위 주제 단위로 뽑힌 것이라, 이 탭에서 고른 출처의 글만 보여 준다
+  const ids = r.representative_doc_ids.filter((id) => !S.R.docs[id] || V().sources.includes(S.R.docs[id].document_class));
+  const docs = ids.map((id) => {
     const d = S.R.docs[id];
     if (!d) return `<li><div class="t subtle">${esc(id)}</div><div class="m">제목을 찾지 못했습니다 (말뭉치 경로 확인)</div></li>`;
     const href = d.url || (d.doi ? (String(d.doi).startsWith("http") ? d.doi : `https://doi.org/${d.doi}`) : null);
@@ -194,7 +201,8 @@ function renderSide() {
     `<dt>연도별</dt><dd>${spark(r.topic, 140, 30)}</dd>` +
     (ss && V().sources.length > 1 ? `<dt>출처 구성</dt><dd>${SRC[ss.source].name} ${pct(ss.ratio, 0)}</dd>` : "") + `</dl>` +
     `<button class="btn btn-secondary btn-sm" id="side-trend">시간에 따른 변화에서 보기</button>` +
-    `<h4>실제 글 (대표 문서 ${r.representative_doc_ids.length}건)</h4><ul class="doclist">${docs || `<li class="empty">대표 문서가 없습니다.</li>`}</ul>`;
+    `<h4>실제 글 (대표 문서 ${ids.length}건${ids.length < r.representative_doc_ids.length ? ` · 고른 출처만, 전체 ${r.representative_doc_ids.length}건` : ""})</h4>` +
+    `<ul class="doclist">${docs || `<li class="empty">고른 출처에는 이 하위 주제의 대표 문서가 없습니다.</li>`}</ul>`;
   $("#side-trend").addEventListener("click", () => { addTrend(r.topic); showTab("trend"); });
 }
 
@@ -336,16 +344,17 @@ function main() {
   $$(".tabs [role=tab]").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
   $("#query-btn").addEventListener("click", toggleQuery);
   $("#run-btn").addEventListener("click", toggleRun);
-  for (const c of ["news", "paper"]) $(`#src-${c}`).addEventListener("change", (e) => {
-    S.src[c] = e.target.checked;
-    if (!S.src.news && !S.src.paper) { S.src[c] = true; e.target.checked = true; return; }   // 하나는 켜 둔다
-    load();
-  });
+  $$(".src-row input[data-src]").forEach((i) => i.addEventListener("change", (e) => {
+    const t = S.src[e.target.closest(".src-row").dataset.srcFor], c = e.target.dataset.src;
+    t[c] = e.target.checked;
+    if (!t.news && !t.paper) { t[c] = true; e.target.checked = true; return; }   // 하나는 켜 둔다
+    render();
+  }));
   $$("[data-metric]").forEach((b) => b.addEventListener("click", () => { S.metric = b.dataset.metric; renderTrend(); }));
   $("#show-band").addEventListener("change", (e) => { S.band = e.target.checked; renderTrend(); });
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
   const tab = location.hash.slice(1);
   S.tab = ["summary", "map", "trend", "compare"].includes(tab) ? tab : "summary";
-  load().then(() => showTab(S.tab));
+  showTab(S.tab);
 }
 main();
