@@ -1,0 +1,24 @@
+{
+  "run_id": "20261214-145719-pipeline",
+  "topic": "AI와 노동",
+  "created": "2026-12-14T14:57:19",
+  "updated": "2026-12-14T14:57:19",
+  "mode": "precomputed",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "news": null,
+    "papers": null,
+    "react_rounds": null
+  },
+  "definition": "runs/20261214-145719-pipeline/definition.txt",
+  "stages": {
+    "agent_collect": "20261212-185647-agent-collect",
+    "collect": "20261212-194856-collect",
+    "screen": "20261213-163109-screen",
+    "topics": "20261214-100333-topics"
+  },
+  "stage_sec": {},
+  "error": null,
+  "definition_source": "agent_collect.json"
+}

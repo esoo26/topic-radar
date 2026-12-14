@@ -338,3 +338,13 @@
 - 출력 가드레일(코드): 질문 수 상한, 내용 없는 보기 제거, 보기 2개 미만 질문 제외, 보기 id·추천 보기 정리.
 - 입출력(C의 #18a·#23): draft(주제) → runs/<정의ID>/draft.json(질문) → 화면이 답을 받음 → apply(정의ID, 답 JSON) → runs/<정의ID>/definition.json. 다른 단계는 --definition <정의ID>로 받음(agent_collect.py, screen.py). 지정하지 않으면 사례 주제 기준(AI_LABOUR_DEFINITION 2판).
 - 함께 바꾼 것: agent_collect.py 지시문의 AI·노동 예시를 주제 중립으로('labour terms in the title' → 'a core topic term', 'Labor' 동음이의 예 → 일반 예), --rounds(최대 회차) 인자 추가(실시간 시연에서 줄임, D-032).
+
+## D-C04 통합 실행(#18a) 설계: src/pipeline.py (2026-12-14, Claude 판단 — 사용자 확인 대기 항목 표시)
+- 순서(코드가 고정, D-004): 주제 정의(A의 definition.py fast) → 수집 계획(agent_collect, ReAct) → 가디언 한도 점검 → 본수집(collect) → 판정(screen) → 토픽·이름·기간 비교·인사이트(B의 topics.py run). 사람 승인 두 번(주제 정의 경계 질문, 검색 조건 회차)은 시작 쪽에 몰려 있고 그 뒤는 무인(D-032).
+- 공식 입구 사용: 판정 기준은 정의ID(--definition), ReAct 회차는 --rounds (A, D-A08). 사례 주제 'AI와 노동'은 정의 단계 없이 relevance.AI_LABOUR_DEFINITION.
+- 공식 인자가 아직 없어 이번 실행에만 바꿔 끼우는 것: 논문 무작위 추출 수(collect.PAPER_SAMPLE), 판정할 뉴스 상한(screen.load 뒤 무작위 추출, 시드 42), 자동 승인(시험용). A가 인자를 만들면 그쪽으로 바꾼다.
+- 실시간 모드 기본 상한(측정 전 임시값, 12/14 밤 통합 실행에서 다시 정함 — 사용자 확인 대기): ReAct 최대 2회차(수정 1회, D-033), 논문 800건, 판정 뉴스 1,500건. 전체 모드: 3회차, 논문 1,500건, 뉴스 상한 없음. 판정할 뉴스를 무작위로 줄여도 비중은 편향 없이 추정되지만 표준오차가 커진다.
+- 실행 가드레일: 승인된 회차의 연도별 건수로 본수집 가디언 호출 수(200건/쪽)를 미리 계산해, 이번 실행 상한(기본 120회)이나 오늘 남은 호출(+여유 10회)을 넘으면 본수집 전에 멈춘다. 이유: 기후변화처럼 기사가 많은 주제는 본수집이 전체 기사를 다 받으므로 공유 한도(하루 500회)를 크게 쓸 수 있음. 본수집 단계에서 기사 수 자체를 줄이는 방법(연도별 층화 추출 등)은 collect.py(A) 영역이라 필요하면 A에 요청.
+- 기록: runs/<ID>-pipeline/manifest.json(데이터 약속 (5)) + trace.jsonl(단계별 시간) + definition.txt. 단계 실행 ID는 tracing.Tracer가 만들어질 때 받아 적어 알아낸다(단계 함수가 ID를 돌려주지 않으므로).
+- 주제 A 사례 묶음: runs/20261214-145719-pipeline (precomputed). B의 인사이트가 토픽 실행에 추가되면 다시 묶는다.
+- 화면: / = 1·2·4페이지(첫 화면·검색어 입력·분석 방법), /analysis?run=<묶음ID> = 3페이지. 웹에서 바로 실행 시작은 #23(실행 중 화면, 승인 포함)과 함께.

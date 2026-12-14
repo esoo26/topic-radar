@@ -7,6 +7,8 @@ const pp = (x) => { const v = Math.round(x * 1000) / 10; return (v > 0 ? "+" : v
 const SRC = { news: { name: "언론", full: "가디언 뉴스", color: "var(--series-news)" }, paper: { name: "학계", full: "OpenAlex 논문", color: "var(--series-paper)" } };
 const TOPIC_COLORS = ["var(--topic-1)", "var(--topic-2)", "var(--topic-3)", "var(--topic-4)"];
 const SVGNS = "http://www.w3.org/2000/svg";
+const RUN = new URLSearchParams(location.search).get("run");          // 실행 묶음 ID (없으면 가장 최근 완료된 것)
+const api = (path, q = "") => `${path}?${[q, RUN && `run=${encodeURIComponent(RUN)}`].filter(Boolean).join("&")}`;
 
 const S = {
   R: null, run: null, tab: "summary", cache: {},
@@ -34,6 +36,7 @@ const series = (k) => V().series[String(k)];
 const tabSrc = (tab = S.tab) => S.src[tab] || { news: true, paper: true };
 const srcParam = (tab = S.tab) => ["news", "paper"].filter((c) => tabSrc(tab)[c]).join(",");
 const unsure = (c) => (c.clear ? "" : ` <span class="tag tag-warn" title="95% 구간이 0을 포함">불확실</span>`);
+const heavy = (r) => (r.borderline_heavy ? ` <span class="tag tag-warn" title="이 하위 주제 문서의 ${pct(r.borderline_share, 0)}가 관련성 판정에서 '경계'였습니다. 주제와의 관련이 약한 문서가 많아 해석에 주의하세요.">경계 위주</span>` : "");
 function tipBox(box) { const t = document.createElement("div"); t.className = "tip"; t.hidden = true; box.appendChild(t); return t; }
 function spark(k, W = 96, H = 26) {
   const pts = series(k).map((c) => c.share);
@@ -54,7 +57,7 @@ async function render() {
   // 지금 탭의 출처 선택에 맞는 결과를 가져온다 (같은 선택은 한 번만 받아 둔다)
   const key = srcParam();
   try {
-    S.R = S.cache[key] || (S.cache[key] = await getJSON(`/api/result?src=${key}`));
+    S.R = S.cache[key] || (S.cache[key] = await getJSON(api("/api/result", `src=${key}`)));
   } catch (e) {
     $("#kpis").innerHTML = `<p class="err" style="padding:16px">${esc(e.message)}</p>`;
     return;
@@ -68,7 +71,9 @@ function renderCond() {
   const R = S.R, ys = V().years;
   $("#topic-label").textContent = R.topic_label;
   $("#period").textContent = `${ys[0]}–${ys[ys.length - 1]} · 연 단위`;
-  $("#source").innerHTML = (R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span> ` : "") + `<span class="meta">${esc(R.source)}</span>`;
+  const mode = R.run ? ({ precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" }[R.run.mode] || R.run.mode) : null;
+  $("#source").innerHTML = (R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span> ` : "") +
+    (mode ? `<span class="tag tag-code">${esc(mode)}</span> ` : "") + `<span class="meta">${esc(R.run ? R.run.run_id : R.source)}</span>`;
   const both = V().sources.length > 1;
   $$(".src-row").forEach((r) => {
     const t = tabSrc(r.dataset.srcFor);
@@ -76,14 +81,14 @@ function renderCond() {
     const b = t.news && t.paper, one = t.news ? "news" : "paper";
     r.querySelector(".src-note").textContent = b ? "언론과 학계를 합친 결과 (기본). 체크를 풀면 한쪽 출처만 봅니다." : `${SRC[one].name}(${SRC[one].full})만 본 결과입니다.`;
   });
-  $("#md-btn").href = `/api/report.md?src=${srcParam()}`;
+  $("#md-btn").href = api("/api/report.md", `src=${srcParam()}`);
   $("#md-btn").title = both ? "언론+학계 합친 결과로 내려받기" : `${SRC[V().sources[0]].name}만 본 결과로 내려받기`;
 }
 async function toggleQuery() {
   const box = $("#query-box"), btn = $("#query-btn");
   if (!box.hidden) { box.hidden = true; btn.setAttribute("aria-expanded", "false"); return; }
   try {
-    const q = await getJSON("/api/query");
+    const q = await getJSON(api("/api/query"));
     const names = { news_query: "언론 · 전체 검색", news_tag: "언론 · 태그", news_tag_query: "언론 · 태그 안 검색", paper_query: "학계 · 제목+초록", paper_title_query: "학계 · 제목 조건" };
     box.innerHTML = q.source
       ? `<div class="subtle">사람이 승인한 수집 검색식 (언론 ${esc(q.rounds.news)}회차 · 학계 ${esc(q.rounds.paper)}회차) · ${esc(q.source)}</div>` +
@@ -111,7 +116,7 @@ function renderSummary() {
   $("#summary-table").innerHTML = `<thead><tr><th class="r">#</th><th>하위 주제</th><th class="r">문서 수</th><th class="r">비중</th>` +
     `<th>연도별 비중 ${v.years[0]}–${v.years[v.years.length - 1]}</th><th class="r">변화 ${w.from}→${w.to}</th></tr></thead><tbody>` +
     v.rows.map((r, i) => `<tr data-topic="${r.topic}"><td class="r subtle">${i + 1}</td>` +
-      `<td>${esc(r.name)}${r.name_verified ? "" : ` <span class="tag tag-bad" title="토픽 이름 검사를 통과하지 못함">! 이름 미검증</span>`}</td>` +
+      `<td>${esc(r.name)}${r.name_verified ? "" : ` <span class="tag tag-bad" title="토픽 이름 검사를 통과하지 못함">! 이름 미검증</span>`}${heavy(r)}</td>` +
       `<td class="r"><span class="bar-cell"><span class="bar" style="width:${Math.max(2, (r.n / maxN) * 80)}px"></span>${r.n}</span></td>` +
       `<td class="r">${pct(r.share)}</td><td>${spark(r.topic)}</td><td class="r">${pp(r.change.diff)}${unsure(r.change)}</td></tr>`).join("") + "</tbody>";
   $$("#summary-table tbody tr").forEach((tr) => tr.addEventListener("click", () => openMap(+tr.dataset.topic)));
@@ -132,7 +137,7 @@ function renderMap() {
   if (S.mapSel === null || !row(S.mapSel)) S.mapSel = v.rows[0]?.topic ?? null;
   const box = $("#map");
   box.innerHTML = "";
-  const W = Math.max(340, box.clientWidth), pad = 24, rMax = 56;
+  const W = Math.max(340, box.clientWidth), pad = 24, rMax = v.rows.length > 14 ? 44 : 56;
   let H = 520;
   const maxN = Math.max(...v.rows.map((r) => r.n), 1);
   const rad = (n) => Math.max(5, rMax * Math.sqrt(n / maxN));   // 원 넓이 ∝ 문서 수
@@ -164,17 +169,30 @@ function renderMap() {
     g.addEventListener("mouseenter", () => { tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)}`; tip.style.left = p.x + "px"; tip.style.top = p.y - rr + "px"; tip.hidden = false; });
     g.addEventListener("mouseleave", () => (tip.hidden = true));
   }
-  // 이름 라벨: 원 아래, 겹치면 아래로 비켜 놓기
+  // 이름 라벨: 원의 아래·위·오른쪽·왼쪽 중 다른 이름과 겹치지 않는 자리에. 자리가 없으면 숨김(마우스를 올리면 보임).
+  // 고른 하위 주제와 큰 원부터 자리를 잡는다.
   const placed = [];
-  for (const r of order) {
+  const fits = (b) => b.x0 >= 2 && b.x1 <= W - 2 && b.y0 >= 2 && b.y1 <= H - 2 &&
+    !placed.some((o) => b.x0 < o.x1 && o.x0 < b.x1 && b.y0 < o.y1 && o.y0 < b.y1);
+  const byPriority = order.slice().sort((a, b) => (b.topic === S.mapSel) - (a.topic === S.mapSel) || b.n - a.n);
+  let hidden = 0;
+  for (const r of byPriority) {
     const p = pos(r.topic);
     if (!p) continue;
-    const w = r.name.length * 12.5, on = r.topic === S.mapSel;
-    let ly = p.y + rad(r.n) + 14;
-    while (placed.some((b) => Math.abs(p.x - b.x) < (w + b.w) / 2 && Math.abs(ly - b.y) < 15)) ly += 15;
-    placed.push({ x: p.x, y: ly, w });
-    el("text", { x: p.x, y: ly, "text-anchor": "middle", "font-size": 12.5, "font-weight": on ? 500 : 400, fill: on ? "var(--ink)" : "var(--ink-muted)", "pointer-events": "none" }, svg).textContent = r.name;
+    const w = r.name.length * 12.2 + 4, h = 15, rr = rad(r.n), on = r.topic === S.mapSel;
+    const cands = [
+      { x: p.x, y: p.y + rr + 13, a: "middle" }, { x: p.x, y: p.y - rr - 5, a: "middle" },
+      { x: p.x + rr + 5, y: p.y + 4, a: "start" }, { x: p.x - rr - 5, y: p.y + 4, a: "end" },
+    ].map((c) => ({ ...c, b: { x0: c.a === "middle" ? c.x - w / 2 : c.a === "start" ? c.x : c.x - w, y0: c.y - h + 3, y1: c.y + 4 } }))
+     .map((c) => ({ ...c, b: { ...c.b, x1: c.b.x0 + w } }));
+    let c = cands.find((k) => fits(k.b));
+    if (!c && on) c = cands[0];
+    if (!c) { hidden++; continue; }
+    placed.push(c.b);
+    el("text", { x: c.x, y: c.y, "text-anchor": c.a, "font-size": 12.5, "font-weight": on ? 500 : 400, fill: on ? "var(--ink)" : "var(--ink-muted)", "pointer-events": "none",
+      "paint-order": "stroke", stroke: "var(--surface)", "stroke-width": 3, "stroke-linejoin": "round" }, svg).textContent = r.name;
   }
+  if (hidden) $("#map-note").textContent += ` 이름이 겹치는 ${hidden}개는 숨겼습니다 — 원에 마우스를 올리면 보입니다.`;
   renderSide();
 }
 function renderSide() {
@@ -194,6 +212,7 @@ function renderSide() {
   }).join("");
   $("#map-side").innerHTML = `<h3>${esc(r.name)}</h3>` +
     (r.name_verified ? `<span class="tag tag-ai">이름은 AI</span>` : `<span class="tag tag-bad">! 이름 미검증</span>`) +
+    (r.borderline_heavy ? `<p class="note">경계 위주: 이 하위 주제 문서의 ${pct(r.borderline_share, 0)}가 관련성 판정에서 '경계'였습니다. 주제와의 관련이 약한 문서가 많아 해석에 주의하세요.</p>` : "") +
     (r.description ? `<p class="desc">${esc(r.description)} <span class="tag tag-ai">AI 설명</span></p>` : "") +
     `<div class="kw">${r.keywords.map((k) => `<span>${esc(k)}</span>`).join("")}</div>` +
     `<dl><dt>문서 수</dt><dd>${r.n}건 (${pct(r.share)})</dd>` +
@@ -325,7 +344,7 @@ async function toggleRun() {
   if (!panel.hidden) { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); return; }
   panel.hidden = false; btn.setAttribute("aria-expanded", "true");
   if (!S.run) {
-    try { S.run = await getJSON("/api/run"); } catch (e) { $("#run-steps").innerHTML = `<p>${esc(e.message)}</p>`; return; }
+    try { S.run = await getJSON(api("/api/run")); } catch (e) { $("#run-steps").innerHTML = `<p>${esc(e.message)}</p>`; return; }
   }
   const run = S.run, s = run.summary, calls = s.api_calls || {};
   $("#run-source").textContent = (run.fake ? "가짜 실행 기록 (화면 개발용) · " : "") + run.source;
@@ -333,7 +352,7 @@ async function toggleRun() {
     ["걸린 시간", `${Math.floor(s.total_sec / 60)}분 ${Math.round(s.total_sec % 60)}초`], ["비용", `$${(s.cost_usd || 0).toFixed(3)}`],
     ["LLM 호출", `${calls.llm ?? 0}회`], ["가디언 호출", `${calls.guardian ?? 0}회`],
   ].map(([l, v]) => `<div><div class="label">${l}</div><div class="value">${v}</div></div>`).join("");
-  $("#run-steps").innerHTML = run.steps.map((st) => `<details><summary><span>${esc(st.step)}</span><span class="tool-chip ${esc(st.tool)}">${esc(st.tool)}</span>` +
+  $("#run-steps").innerHTML = run.steps.map((st) => `<details><summary><span>${st.stage ? `<span style="color:var(--lavender)">${esc(st.stage)} · </span>` : ""}${esc(st.step)}</span><span class="tool-chip ${esc(st.tool)}">${esc(st.tool)}</span>` +
     `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--lavender)">${esc(typeof st.input === "string" ? st.input : JSON.stringify(st.input))}</span>` +
     `<span class="r">${(st.ms / 1000).toFixed(1)}초</span><span class="r">${st.cost_usd ? "$" + st.cost_usd.toFixed(4) : ""}</span></summary>` +
     `<pre>${esc(JSON.stringify(st.output, null, 2))}</pre></details>`).join("");

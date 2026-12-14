@@ -42,24 +42,64 @@ def _newest(pattern, must_have, base="runs"):
     return max(dirs, key=lambda p: p.name) if dirs else None
 
 
+def manifests():
+    """실행 묶음 목록 (데이터 약속 5절 (5)). 최근 것부터."""
+    out = []
+    for p in sorted((ROOT / "runs").glob("*-pipeline/manifest.json"), reverse=True):
+        try:
+            out.append(json.loads(p.read_text(encoding="utf-8")))
+        except (json.JSONDecodeError, OSError):
+            continue
+    return out
+
+
+def manifest(run_id):
+    if not run_id:
+        return None
+    p = ROOT / "runs" / Path(run_id).name / "manifest.json"      # Path().name: 다른 폴더를 가리키는 값 막기
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def current_manifest():
+    """?run=<실행 묶음 ID>가 있으면 그것, 없으면 가장 최근 완료된 묶음."""
+    m = manifest(request.args.get("run"))
+    if m is None and not request.args.get("run"):
+        m = next((x for x in manifests() if x.get("status") == "done" and not x.get("dry_run") and x["stages"].get("topics")
+                  and (ROOT / "runs" / x["stages"]["topics"] / "shares.csv").exists()), None)
+    return m
+
+
 def result_dir():
-    """토픽 결과: 환경변수 → runs/ 안의 가장 최근 토픽 결과(shares.csv 있는 것) → 가짜 결과."""
-    return _env_path("TOPIC_RESULT_DIR") or _newest("*-topics", "shares.csv") or FIXTURES / "fake-topics"
+    """토픽 결과: 환경변수 → 실행 묶음의 토픽 단계 → runs/ 안의 가장 최근 토픽 결과 → 가짜 결과."""
+    env = _env_path("TOPIC_RESULT_DIR")
+    if env:
+        return env
+    m = current_manifest()
+    if m and m["stages"].get("topics"):
+        return ROOT / "runs" / m["stages"]["topics"]
+    return _newest("*-topics", "shares.csv") or FIXTURES / "fake-topics"
 
 
-def run_dir():
-    """실행 기록: 환경변수 → 가장 최근 파이프라인 실행 → 토픽 결과 폴더의 기록 → 가짜 기록."""
-    p = _env_path("RUN_DIR") or _newest("*pipeline*", "trace.jsonl")
-    if p:
-        return p
+def run_dirs():
+    """실행 기록 폴더들: 실행 묶음이면 단계 순서대로, 아니면 토픽 결과 폴더 하나 (없으면 가짜 기록)."""
+    env = _env_path("RUN_DIR")
+    if env:
+        return [("", env)]
+    m = current_manifest()
+    if m:
+        dirs = [(k, ROOT / "runs" / v) for k, v in m["stages"].items() if v]
+        return [(k, d) for k, d in dirs if (d / "trace.jsonl").exists()] or [("", FIXTURES / "fake-run")]
     d = result_dir()
-    return d if (d / "trace.jsonl").exists() and (d / "summary.json").exists() else FIXTURES / "fake-run"
+    return [("", d)] if (d / "trace.jsonl").exists() and (d / "summary.json").exists() else [("", FIXTURES / "fake-run")]
 
 
 def approval_path():
     p = _env_path("APPROVAL")
     if p:
         return p
+    m = current_manifest()
+    if m and m["stages"].get("agent_collect"):
+        return ROOT / "runs" / m["stages"]["agent_collect"] / "approval.json"
     d = _newest("*agent-collect*", "approval.json")
     return d / "approval.json" if d else None
 
@@ -82,8 +122,20 @@ def load_data():
 # ---------- API ----------
 
 @app.get("/")
-def index():
-    return app.send_static_file("index.html")
+def home():
+    return app.send_static_file("home.html")          # 1·2·4페이지 (첫 화면 → 검색어 입력 → 분석 방법)
+
+
+@app.get("/analysis")
+def analysis():
+    return app.send_static_file("analysis.html")      # 3페이지 (분석 결과), ?run=<실행 묶음 ID>
+
+
+@app.get("/api/runs")
+def runs():
+    """저장된 분석 목록 (2페이지). 실행 중인 것도 함께."""
+    keep = ("run_id", "topic", "created", "updated", "mode", "status", "current_stage", "caps", "stage_sec", "error", "dry_run")
+    return jsonify(runs=[{k: m.get(k) for k in keep} | {"has_result": bool(m["stages"].get("topics"))} for m in manifests()])
 
 
 @app.get("/api/result")
@@ -94,8 +146,10 @@ def result():
         comp = compare.source_compare(data)
     except (FileNotFoundError, KeyError, ValueError, StopIteration) as e:
         return jsonify(error=f"토픽 결과를 읽지 못했습니다 ({label(result_dir())}): {e}"), 422
+    m = current_manifest()
     return jsonify(
-        source=label(d), fake=d.is_relative_to(FIXTURES), topic_label=os.environ.get("TOPIC_LABEL", "AI와 노동"),
+        source=label(d), fake=d.is_relative_to(FIXTURES), run=m and {k: m.get(k) for k in ("run_id", "mode", "status", "topic")},
+        topic_label=(m or {}).get("topic") or os.environ.get("TOPIC_LABEL", "AI와 노동"),
         corpus=label(data["corpus"]) if data["corpus"] else None,
         view=view, compare=comp, insights=data["insights"], docs=data["docs"],
         coords=[{"topic": k, "x": v[0], "y": v[1]} for k, v in data["coords"].items()],
@@ -106,22 +160,37 @@ def result():
 def report_md():
     d, data = load_data()
     srcs = sources_arg()
-    text = report.markdown(data, compare.build(data, srcs), os.environ.get("TOPIC_LABEL", "AI와 노동"), label(d),
+    m = current_manifest()
+    text = report.markdown(data, compare.build(data, srcs), (m or {}).get("topic") or os.environ.get("TOPIC_LABEL", "AI와 노동"), label(d),
                            fake=d.is_relative_to(FIXTURES))
     name = f"topic-radar-{date.today().isoformat()}-{'-'.join(srcs)}.md"
     return Response(text, mimetype="text/markdown; charset=utf-8",
                     headers={"Content-Disposition": f'attachment; filename="{name}"'})
 
 
+STAGE_LABEL = {"definition": "주제 정의", "agent_collect": "수집 계획", "collect": "본수집", "screen": "관련성 판정", "topics": "하위 주제"}
+
+
 @app.get("/api/run")
 def run():
-    d = run_dir()
-    try:
-        steps = [json.loads(line) for line in (d / "trace.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
-        summary = json.loads((d / "summary.json").read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError) as e:
-        return jsonify(error=f"실행 기록을 읽지 못했습니다 ({label(d)}): {e}"), 422
-    return jsonify(source=label(d), fake=d.is_relative_to(FIXTURES), steps=steps, summary=summary)
+    """실행 기록. 실행 묶음이면 단계별 기록을 차례로 이어 붙이고 시간·비용·호출 수를 더한다."""
+    steps, total = [], {"total_sec": 0.0, "cost_usd": 0.0, "api_calls": {}}
+    dirs = run_dirs()
+    for stage, d in dirs:
+        try:
+            for line in (d / "trace.jsonl").read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    steps.append({**json.loads(line), "stage": STAGE_LABEL.get(stage, "")})
+            s = json.loads((d / "summary.json").read_text(encoding="utf-8")) if (d / "summary.json").exists() else {}
+        except (OSError, json.JSONDecodeError) as e:
+            return jsonify(error=f"실행 기록을 읽지 못했습니다 ({label(d)}): {e}"), 422
+        total["total_sec"] += s.get("total_sec") or 0
+        total["cost_usd"] += s.get("cost_usd") or 0
+        for k, v in (s.get("api_calls") or {}).items():
+            total["api_calls"][k] = total["api_calls"].get(k, 0) + v
+    m = current_manifest()
+    return jsonify(source=m["run_id"] if m else label(dirs[0][1]), fake=dirs[0][1].is_relative_to(FIXTURES),
+                   steps=steps, summary=total, stage_sec=(m or {}).get("stage_sec"))
 
 
 @app.get("/api/query")

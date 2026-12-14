@@ -130,7 +130,8 @@ def build(data, srcs):
                      "n": overall[k]["n"], "share": overall[k]["share"], "lo": overall[k]["lo"], "hi": overall[k]["hi"],
                      "change": {"from_year": first, "to_year": last, "from": b["share"], "to": a["share"],
                                 "diff": d, "lo": lo, "hi": hi, "clear": lo > 0 or hi < 0},
-                     "single_source": _single_source(data, k)})
+                     "single_source": _single_source(data, k),
+                     "borderline_share": t.get("borderline_share"), "borderline_heavy": bool(t.get("borderline_heavy"))})
     rows.sort(key=lambda r: -r["n"])
 
     out = overall.get(OUTLIER, cell(0, grand))

@@ -8,6 +8,11 @@ AI 글과 코드 숫자 구분, 실패해도 숫자 유지. 디자인: docs/DESI
     pip install -r requirements.txt     # flask 포함
     python web/app.py                   # http://127.0.0.1:5001
 
+페이지 (D-C03)
+- /                      1 첫 화면 → 2 검색어 입력(주제 입력, 저장된 분석 목록) → 4 분석 방법 (한 페이지, 스크롤)
+- /analysis?run=<실행 묶음 ID>   3 분석 결과. run이 없으면 가장 최근 완료된 묶음
+- 웹에서 실행을 바로 시작하는 기능은 실행 중 화면(#23)과 함께. 지금은 2페이지가 터미널 명령을 보여 준다.
+
 분석 화면 (3페이지, D-C03): 조건 바(주제·기간·출처 언론/학계 체크·검색식 보기·Markdown 다운로드) + 탭 4개 + 실행 기록 펼치기
 - 기본은 언론+학계를 합친 결과. 체크를 풀면 한쪽 출처만.
 - 요약: 지표 카드, 하위 주제 표(문서 수·비중·연도별 비중·변화), AI 인사이트(숫자 대조 결과)
@@ -16,9 +21,10 @@ AI 글과 코드 숫자 구분, 실패해도 숫자 유지. 디자인: docs/DESI
 - 출처별 비교: 기간 전체 언론 비중 vs 학계 비중 (B의 diffs.csv가 있으면 그 값)
 - Markdown 다운로드: 지금 고른 출처 기준의 요약·하위 주제 표·연도별 비중·인사이트 (report.py)
 
-보여 줄 결과 (환경변수, 비우면 자동)
-- TOPIC_RESULT_DIR=runs/<토픽ID>   비우면 runs/ 안에서 이름에 'topics'가 들어간 가장 최근 폴더(shares.csv 있는 것), 없으면 가짜 결과
-- RUN_DIR=runs/<실행ID>            비우면 이름에 'pipeline'이 들어간 가장 최근 폴더 → 토픽 결과 폴더의 기록 → 가짜 기록
+보여 줄 결과: 실행 묶음(runs/<ID>-pipeline/manifest.json, src/pipeline.py가 만듦)의 토픽 단계. 묶음이 없으면 가장 최근 토픽 결과 → 가짜 결과.
+실행 기록은 묶음의 단계별 trace.jsonl을 차례로 이어 붙인다. 환경변수로 직접 고를 수도 있다 (비우면 자동):
+- TOPIC_RESULT_DIR=runs/<토픽ID>
+- RUN_DIR=runs/<실행ID>
 - APPROVAL=runs/<수집계획ID>/approval.json   비우면 가장 최근 agent-collect 승인 기록
 - CORPUS=data/<판정ID>/corpus.jsonl          대표 문서 제목. 비우면 토픽 결과의 params.json에 적힌 말뭉치
 - TOPIC_LABEL="AI와 노동"
@@ -29,10 +35,11 @@ AI 글과 코드 숫자 구분, 실패해도 숫자 유지. 디자인: docs/DESI
 - compare.py        화면용 숫자 (합친 비중, 윌슨 구간, 변화의 뉴컴 구간, 표본 작은 칸, 출처 비교) — 코드 계산, LLM 없음
 - report.py         Markdown 보고서
 - make_fixtures.py  가짜 결과 만들기: python3 web/make_fixtures.py → fixtures/
-- static/           index.html, app.js(그리기만), style.css
+- static/           home.html·home.js(1·2·4페이지), analysis.html·app.js(3페이지, 그리기만), style.css
 
 API
-    GET /api/result?src=news,paper   토픽 결과 + 지표 + 화면용 숫자
+    GET /api/runs                    실행 묶음 목록 (2페이지)
+    GET /api/result?src=news,paper&run=ID   토픽 결과 + 지표 + 화면용 숫자
     GET /api/report.md?src=...      Markdown 보고서 내려받기
     GET /api/run      실행 기록
     GET /api/query    승인된 수집 검색식
