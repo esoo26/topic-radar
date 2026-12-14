@@ -38,6 +38,7 @@ def load(result_dir, corpus_override=None, root=None):
                "n": int(r["n"]), "total": int(r["total"])} for r in _csv(d / "shares.csv")]
     coords = {int(r["topic"]): (float(r["x"]), float(r["y"])) for r in _csv(d / "coords.csv")} if (d / "coords.csv").exists() else {}
     insights = json.loads((d / "insights.json").read_text(encoding="utf-8")) if (d / "insights.json").exists() else None
+    notes = json.loads((d / "insight_notes.json").read_text(encoding="utf-8")) if (d / "insight_notes.json").exists() else []
     names = json.loads((d / "names.json").read_text(encoding="utf-8")) if (d / "names.json").exists() else {}
     diffs = {int(r["topic"]): r for r in _csv(d / "diffs.csv")} if (d / "diffs.csv").exists() else {}
     corpus = corpus_override
@@ -45,18 +46,18 @@ def load(result_dir, corpus_override=None, root=None):
         c = json.loads((d / "params.json").read_text(encoding="utf-8")).get("corpus")
         if c:
             corpus = Path(c) if Path(c).is_absolute() else Path(root or d.parents[1]) / c
-    docs = load_docs(d, topics, corpus)
-    return {"topics": topics, "shares": shares, "coords": coords, "insights": insights,
+    docs = load_docs(d, topics, corpus, extra_ids={i for x in (insights or []) for i in x.get("evidence_doc_ids", [])})
+    return {"topics": topics, "shares": shares, "coords": coords, "insights": insights, "insight_notes": notes,
             "descriptions": {int(k): v.get("description") for k, v in names.get("topics", {}).items()},
             "diffs": diffs, "docs": docs, "corpus": str(corpus) if corpus else None}
 
 
-def load_docs(result_dir, topics, corpus_path):
-    """대표 문서의 제목·날짜·링크·판정. 가짜 결과는 docs.json, 실제 결과는 판정 말뭉치에서 찾는다."""
+def load_docs(result_dir, topics, corpus_path, extra_ids=()):
+    """대표 문서(+인사이트 근거 문서)의 제목·날짜·링크·판정. 가짜 결과는 docs.json, 실제 결과는 판정 말뭉치에서 찾는다."""
     p = Path(result_dir) / "docs.json"
     if p.exists():
         return json.loads(p.read_text(encoding="utf-8"))
-    want = {i for t in topics for i in t.get("representative_doc_ids", [])}
+    want = {i for t in topics for i in t.get("representative_doc_ids", [])} | set(extra_ids)
     docs = {}
     if corpus_path and Path(corpus_path).exists():
         with open(corpus_path, encoding="utf-8") as f:

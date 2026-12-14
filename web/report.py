@@ -47,7 +47,19 @@ def markdown(data, v, topic_label, source_label, fake=False):
     if data.get("insights"):
         L += ["", "## AI 인사이트 (LLM 작성, 숫자는 코드가 대조)", ""]
         for i in data["insights"]:
-            L.append(f"- {'[숫자 대조 통과]' if i.get('verified') else '[숫자 불일치]'} {i['text']}")
+            flags = ["숫자 대조 통과" if i.get("verified") else "숫자 불일치"]
+            if i.get("interpretation") in ("partial", "unsupported"):
+                flags.append({"partial": "해석 일부만 확인", "unsupported": "해석 확인 안 됨"}[i["interpretation"]])
+            hr = i.get("human_review") or {}
+            flags.append("사람 검토 완료" if hr.get("status") == "approved" else "사람 검토 전")
+            L.append(f"### {(i.get('kind') + ': ') if i.get('kind') else ''}{i['text']}")
+            L.append(f"_{' · '.join(flags)}_")
+            L += [f"- {x}" for x in i.get("details", [])]
+            if i.get("interpretation_reason") and i.get("interpretation") != "supported":
+                L.append(f"- (해석 확인) {i['interpretation_reason']}")
+            L.append("")
+        if data.get("insight_notes"):
+            L += ["인사이트 읽는 법:"] + [f"- {n}" for n in data["insight_notes"]]
     L += ["", "## 읽는 법과 한계", "",
           "- 비중 = 그 해 관련 문서 중 이 하위 주제를 주로 다룬 문서의 비율 (한 문서 한 하위 주제, 미분류 포함 분모).",
           "- 변화는 전체 문서 30건 이상인 해 중 처음과 마지막 해를 비교한 값이고, 95% 구간은 뉴컴 방법(윌슨 구간 결합).",

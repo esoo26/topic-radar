@@ -151,7 +151,7 @@ def result():
         source=label(d), fake=d.is_relative_to(FIXTURES), run=m and {k: m.get(k) for k in ("run_id", "mode", "status", "topic")},
         topic_label=(m or {}).get("topic") or os.environ.get("TOPIC_LABEL", "AI와 노동"),
         corpus=label(data["corpus"]) if data["corpus"] else None,
-        view=view, compare=comp, insights=data["insights"], docs=data["docs"],
+        view=view, compare=comp, insights=data["insights"], insight_notes=data["insight_notes"], docs=data["docs"],
         coords=[{"topic": k, "x": v[0], "y": v[1]} for k, v in data["coords"].items()],
         rules={"min_year_total": compare.MIN_YEAR_TOTAL, "min_cell_n": compare.MIN_CELL_N})
 

@@ -123,11 +123,40 @@ function renderSummary() {
   $("#summary-note").textContent = `비중 = 관련 문서 중 이 하위 주제를 주로 다룬 문서의 비율 (한 문서 한 하위 주제, 분모에 미분류 포함). ` +
     `변화 = 전체 문서 ${S.R.rules.min_year_total}건 이상인 해 중 처음과 마지막 해의 비중 차이, '불확실' = 95% 구간(뉴컴)이 0을 포함.`;
 
+  renderInsights();
+}
+
+// AI 인사이트 (D-B17): 제목 한 줄 + '자세히'로 근거 문장, 숫자 대조·해석 확인·사람 검토 표시, 근거 문서는 원문으로
+function docHref(d) {
+  return d && (d.url || (d.doi ? (String(d.doi).startsWith("http") ? d.doi : `https://doi.org/${d.doi}`) : null));
+}
+function renderInsights() {
   const ins = S.R.insights;
-  $("#insights").innerHTML = !ins ? `<p class="empty">아직 없습니다. 토픽 결과에 인사이트(insights.json)가 생기면 여기에 나옵니다.</p>`
-    : ins.map((i) => `<div class="insight ai-surface">` +
-      (i.verified ? `<span class="tag tag-ok">✓ 숫자 대조 통과</span>` : `<span class="tag tag-bad">! 숫자 불일치 — 근거 표와 다름</span>`) +
-      `<p>${esc(i.text)}</p><div class="nums">문장 속 숫자: ${(i.numbers || []).map(esc).join(", ")}</div></div>`).join("") || `<p class="empty">인사이트 문장이 없습니다.</p>`;
+  $("#insight-notes").innerHTML = (S.R.insight_notes || []).map((n) => `<li>${esc(n)}</li>`).join("");
+  if (!ins) { $("#insights").innerHTML = `<p class="empty">아직 없습니다. 토픽 결과에 인사이트(insights.json)가 생기면 여기에 나옵니다.</p>`; return; }
+  const INT = { partial: ["tag-warn", "해석 일부만 확인"], unsupported: ["tag-bad", "해석 확인 안 됨"] };
+  $("#insights").innerHTML = ins.map((i) => {
+    const hr = i.human_review || {};
+    const tags = [
+      i.kind ? `<span class="tag tag-code">${esc(i.kind)}</span>` : "",
+      i.verified ? `<span class="tag tag-ok">✓ 숫자 대조 통과</span>` : `<span class="tag tag-bad">! 숫자 불일치</span>`,
+      INT[i.interpretation] ? `<span class="tag ${INT[i.interpretation][0]}" title="${esc(i.interpretation_reason || "")}">${INT[i.interpretation][1]}</span>` : "",
+      hr.status === "approved" ? `<span class="tag tag-ok" title="${esc([hr.at, hr.note].filter(Boolean).join(" · "))}">✓ 사람 검토 완료</span>` : `<span class="tag tag-ai">AI 작성 · 사람 검토 전</span>`,
+      i.written_by === "code-fallback" ? `<span class="tag tag-code">기본 문장(코드)</span>` : "",
+    ].join("");
+    const ev = (i.evidence_doc_ids || []).map((id) => {
+      const d = S.R.docs[id], href = docHref(d);
+      return d ? `<li>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)} <span class="subtle">· ${(SRC[d.document_class] || {}).name || ""} ${esc(d.date || d.year || "")}</span></li>` : "";
+    }).filter(Boolean);
+    const details = i.details || [];
+    return `<div class="insight ai-surface"><div class="i-head">${tags}</div><p class="i-title">${esc(i.text)}</p>` +
+      (details.length || ev.length || i.interpretation_reason ? `<details><summary>자세히</summary>` +
+        (details.length ? `<ul>${details.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") +
+        (INT[i.interpretation] && i.interpretation_reason ? `<p class="i-reason">해석 확인: ${esc(i.interpretation_reason)}</p>` : "") +
+        (hr.status === "approved" && hr.note ? `<p class="i-reason">사람 검토 메모: ${esc(hr.note)}</p>` : "") +
+        (ev.length ? `<div class="ev"><span class="subtle">근거 문서 ${ev.length}건</span><ul>${ev.join("")}</ul></div>` : "") +
+        `</details>` : "") + `</div>`;
+  }).join("") || `<p class="empty">인사이트 문장이 없습니다.</p>`;
 }
 
 // ---------- 탭 2: 하위 주제 지도 ----------
@@ -147,7 +176,8 @@ function renderMap() {
     const xs = [...C.values()].map((c) => c.x), ys = [...C.values()].map((c) => c.y);
     const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
     pos = (k) => { const c = C.get(k); if (!c) return null; return { x: pad + rMax + ((c.x - x0) / (x1 - x0 || 1)) * (W - 2 * pad - 2 * rMax - 120), y: pad + rMax + ((y1 - c.y) / (y1 - y0 || 1)) * (H - 2 * pad - 2 * rMax) }; };
-    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 가까울수록 문서 내용(임베딩)이 비슷합니다. 가로·세로 축 자체에는 의미가 없습니다.";
+    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 가까울수록 문서 내용(임베딩)이 비슷합니다. 가로·세로 축 자체에는 의미가 없습니다." +
+      (v.rows.some((r) => r.borderline_heavy) ? " 흐린 점선 원 = 경계 위주(관련성 판정이 '경계'인 문서가 70% 이상, 해석 주의)." : "");
   } else {
     // 좌표가 아직 없으면(토픽 결과에 coords.csv 없음) 크기 순으로 줄지어 놓는다 — 거리에는 의미 없음
     const place = {}; let x = pad, y = pad + rMax, lineH = 0;
@@ -164,7 +194,9 @@ function renderMap() {
     if (!p) continue;
     const on = r.topic === S.mapSel, rr = rad(r.n);
     const g = el("g", { style: "cursor:pointer" }, svg);
-    el("circle", { cx: p.x, cy: p.y, r: rr, fill: on ? "var(--violet)" : "var(--lavender)", "fill-opacity": on ? 0.95 : 0.75, stroke: on ? "var(--ink)" : "var(--surface)", "stroke-width": on ? 2 : 1.5 }, g);
+    el("circle", { cx: p.x, cy: p.y, r: rr, fill: on ? "var(--violet)" : "var(--lavender)", "fill-opacity": on ? 0.95 : (r.borderline_heavy ? 0.4 : 0.75),
+      stroke: on ? "var(--ink)" : r.borderline_heavy ? "var(--warn-fg)" : "var(--surface)", "stroke-width": on || r.borderline_heavy ? 1.8 : 1.5,
+      "stroke-dasharray": r.borderline_heavy ? "4 3" : "none" }, g);   // 경계 위주 하위 주제: 흐린 원 + 점선 테두리
     g.addEventListener("click", () => { S.mapSel = r.topic; renderMap(); });
     g.addEventListener("mouseenter", () => { tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)}`; tip.style.left = p.x + "px"; tip.style.top = p.y - rr + "px"; tip.hidden = false; });
     g.addEventListener("mouseleave", () => (tip.hidden = true));
