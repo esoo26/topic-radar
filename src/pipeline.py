@@ -15,7 +15,7 @@
   ─ 사전 점검  가상환경·패키지·키·판정 기준·임베딩 모델·가디언 남은 호출 (API를 쓰기 전에, 실패하면 멈춤)
   1 수집 계획  src/agent_collect.py (ReAct 루프) → 출처별 회차 선택: 터미널(ask) 또는 판단 기준으로 자동(rule, D-034)
   ─ 점검     승인된 검색식의 예상 가디언 호출 수 vs 오늘 남은 호출 수 (실행 가드레일, 공유 한도 하루 500회)
-  2 본수집    src/collect.py
+  2 본수집    src/collect.py  (실시간 모드: 연도별 비례 배분 + 무작위 쪽 추출로 뉴스 목표 건수만, #24·D-A09)
   3 판정     src/screen.py (실시간 모드는 판정할 문서 수에 상한: 무작위 추출, 시드 고정)
   4 토픽     src/topics.py run (B) → 토픽·이름·기간 비교·인사이트
 
@@ -96,12 +96,17 @@ def new_manifest(tr, topic, mode, caps):
 # A·B의 단계 함수는 실행 ID를 돌려주지 않는다. 모두 tracing.Tracer로 기록하므로,
 # Tracer가 만들어질 때마다 그 ID를 받아 적어 두면 어느 단계가 어떤 폴더에 기록했는지 알 수 있다.
 CREATED = []
+LIVE_MANIFEST = []          # 실행 중인 묶음: 단계가 기록 폴더를 만드는 즉시 manifest의 dirs에 적어 화면이 진행을 읽게 한다
 _orig_init = Tracer.__init__
 
 
 def _recording_init(self, label):
     _orig_init(self, label)
     CREATED.append((label, self.run_id))
+    if LIVE_MANIFEST and label != "pipeline":
+        m = LIVE_MANIFEST[0]
+        m.data.setdefault("dirs", {})[label] = self.run_id
+        m.set()
 
 
 Tracer.__init__ = _recording_init
@@ -244,9 +249,8 @@ def inject(caps, approve):
     import collect
     import screen
 
-    # 논문 무작위 추출 수 (collect.py에 아직 인자가 없어 이번 실행에만 바꾼다)
-    collect.PAPER_SAMPLE = caps["papers"]
-    # 판정 문서 상한: 본수집 결과에서 무작위로(시드 고정) 뽑아 판정한다. 비중은 무작위 표본이라 편향 없이 추정된다.
+    # 뉴스 목표·논문 추출 수는 collect.main 인자로 넘긴다(#24, D-A09). 아래 판정 상한은 안전장치로 남긴다
+    # (실시간 모드는 본수집에서 이미 목표 건수만 받으므로 보통 아무 일도 하지 않는다).
     orig_load = screen.load
 
     def capped_load(collect_id):
@@ -306,8 +310,9 @@ def choose_rounds(ac_run_id, paper_cap):
 
 # ---------- 점검: 가디언 호출 수 ----------
 
-def guardian_check(ac_id, budget):
-    """승인된 회차의 연도별 건수로 본수집에 필요한 가디언 호출 수를 미리 계산하고, 오늘 남은 횟수와 비교한다."""
+def guardian_check(ac_id, budget, news_target=None):
+    """승인된 회차의 연도별 건수로 본수집에 필요한 가디언 호출 수를 미리 계산하고, 오늘 남은 횟수와 비교한다.
+    실시간 모드(news_target)는 무작위 쪽만 받으므로 collect.planned_guardian_calls 상한과 전부 받을 때 중 작은 값(#24)."""
     d = ROOT / "runs" / ac_id
     ap = json.loads((d / "approval.json").read_text(encoding="utf-8"))
     hist = {str(o["round"]): o for o in json.loads((d / "agent_collect.json").read_text(encoding="utf-8"))["history"]}
@@ -315,6 +320,9 @@ def guardian_check(ac_id, budget):
     n_full = sum(src.get("news_full", {}).get("by_year", {}).values())
     n_tag = sum(src.get("news_tag", {}).get("by_year", {}).values()) if ap["queries"].get("news_tag") else 0
     need = math.ceil(n_full / GUARDIAN_PAGE) + (math.ceil(n_tag / GUARDIAN_PAGE) if n_tag else 0)
+    if news_target:
+        import collect
+        need = min(need, collect.planned_guardian_calls(news_target, 2 if n_tag else 1))
     from tools import _guardian_get, guardian_params
     _, left = _guardian_get({**guardian_params("test"), "page-size": 1})
     out = {"뉴스 예상 건수": n_full + n_tag, "예상 호출": need, "오늘 남은 호출": left, "상한": budget}
@@ -336,7 +344,8 @@ def cmd_run(a):
             caps[k] = (v or None) if k == "news" else v
     tr = new_tracer()
     m = new_manifest(tr, a.topic, "live" if a.mode == "live" else "full", caps)
-    m.set(approval=a.approve, dry_run=a.dry_run)
+    m.set(approval=a.approve, dry_run=a.dry_run, pid=os.getpid())
+    LIVE_MANIFEST.append(m)
     print(f"실행 묶음: {tr.run_id} · 주제: {a.topic} · 모드: {a.mode} · 상한 {caps}"
           + (" · 시험(dry-run)" if a.dry_run else ""))
     try:
@@ -364,9 +373,9 @@ def cmd_run(a):
         tr.log("검색 조건 승인", "pipeline", a.approve, {"뉴스 회차": ap["news_round"], "논문 회차": ap["paper_round"],
                                                      "이유": m.data["approval_reason"]}, 0)
 
-        m.set(guardian=run_stage(m, tr, "check", lambda: guardian_check(ac, a.max_guardian_calls)))
+        m.set(guardian=run_stage(m, tr, "check", lambda: guardian_check(ac, a.max_guardian_calls, caps["news"])))
 
-        run_stage(m, tr, "collect", lambda: collect.main(ac))
+        run_stage(m, tr, "collect", lambda: collect.main(ac, news_target=caps["news"], paper_sample=caps["papers"]))
         co = last_created("collect")
         m.stage("collect", co)
 

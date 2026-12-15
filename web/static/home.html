@@ -39,18 +39,14 @@
     <!-- 2페이지: 검색어 입력 -->
     <section class="start" id="start" aria-labelledby="start-title">
       <h2 id="start-title">어떤 주제를 들여다볼까요?</h2>
-      <p class="muted">주제를 넣으면 에이전트가 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 실시간 실행은 10분 안팎이 걸립니다.</p>
+      <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 10분 안팎이 걸립니다.</p>
       <form class="search-box" id="start-form" autocomplete="off">
         <input id="topic" name="topic" placeholder="예: 기후변화" aria-label="분석할 주제" maxlength="60">
         <div class="search-opts">
           <span class="chip static">기간 2022–2026</span>
           <span class="chip static">출처 뉴스·논문</span>
-          <select class="chip" id="mode" aria-label="실행 방식">
-            <option value="live">실시간 (문서 수 상한)</option>
-            <option value="full">전체 (상한 없음, 오래 걸림)</option>
-          </select>
           <span class="spacer"></span>
-          <button class="btn btn-primary" type="submit">분석 시작</button>
+          <button class="btn btn-primary" type="submit">다음</button>
         </div>
         <p class="err" id="topic-err" role="alert"></p>
       </form>

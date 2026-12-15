@@ -12,13 +12,14 @@
 """
 import json
 import os
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 from flask import Flask, Response, jsonify, request
 
 import compare
 import report
+import runner
 
 APP_DIR = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get("TOPIC_RADAR_ROOT", APP_DIR.parent))
@@ -131,6 +132,107 @@ def analysis():
     return app.send_static_file("analysis.html")      # 3페이지 (분석 결과), ?run=<실행 묶음 ID>
 
 
+@app.get("/run")
+def run_page():
+    return app.send_static_file("run.html")           # 실행 중 화면 (#23), ?run=<실행 묶음 ID>
+
+
+# ---------- 웹에서 실행 (#23, D-034): 주제 → 경계 질문 → 분석 시작 → 진행 ----------
+
+def _topic(data):
+    t = " ".join(str(data.get("topic") or "").split())
+    if not t or len(t) > 60:
+        raise runner.RunError("주제를 1~60자로 입력하세요.")
+    return t
+
+
+@app.post("/api/definition/draft")
+def definition_draft():
+    try:
+        topic = _topic(request.get_json(silent=True) or {})
+        if runner.is_case_topic(topic):        # 사례 주제는 사람이 다듬은 기준을 쓴다 (질문 없음)
+            return jsonify(topic=topic, case=True)
+        def_id, d = runner.draft(ROOT, topic)
+    except runner.RunError as e:
+        return jsonify(error=str(e)), e.status
+    except Exception as e:                       # 시간 초과 등
+        return jsonify(error=f"판정 기준 초안을 만들지 못했어요: {type(e).__name__}"), 502
+    return jsonify(topic=topic, def_id=def_id, core=d.get("core"), include=d.get("include", []),
+                   exclude=d.get("exclude", []), questions=d.get("questions", []))
+
+
+@app.post("/api/start")
+def start_run():
+    data = request.get_json(silent=True) or {}
+    try:
+        topic = _topic(data)
+        def_id = data.get("def_id")
+        if def_id:
+            def_id = Path(str(def_id)).name                    # 다른 폴더를 가리키는 값 막기
+            dpath = ROOT / "runs" / def_id / "draft.json"
+            if not dpath.exists():
+                raise runner.RunError("판정 기준 초안을 찾지 못했어요. 처음부터 다시 시작하세요.", 404)
+            qs = {q["id"]: {o["id"] for o in q["options"]} for q in json.loads(dpath.read_text(encoding="utf-8"))["questions"]}
+            answers = {k: v for k, v in (data.get("answers") or {}).items() if k in qs and v in qs[k]}   # 모르는 값은 버림 → 추천 보기
+            runner.apply(ROOT, def_id, answers)
+        elif not runner.is_case_topic(topic):
+            raise runner.RunError("경계 질문에 먼저 답해 주세요.")
+        run_id = runner.start(ROOT, topic, def_id)
+    except runner.RunError as e:
+        return jsonify(error=str(e)), e.status
+    return jsonify(run_id=run_id), 202
+
+
+PROGRESS_STAGES = [("preflight", "사전 점검"), ("definition", "주제 정의"), ("agent_collect", "수집 계획 (ReAct)"),
+                   ("check", "가디언 한도 점검"), ("collect", "본수집"), ("screen", "관련성 판정"), ("topics", "하위 주제·인사이트")]
+
+
+def _trace_lines(d, limit=40):
+    p = ROOT / "runs" / d / "trace.jsonl"
+    if not p.exists():
+        return []
+    out = []
+    for line in p.read_text(encoding="utf-8").splitlines()[-limit:]:
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    return out
+
+
+@app.get("/api/progress")
+def progress():
+    m = manifest(request.args.get("run"))
+    if m is None:
+        return jsonify(error="없는 실행이에요."), 404
+    sec = m.get("stage_sec") or {}
+    stages = []
+    for key, name in PROGRESS_STAGES:
+        if key == "definition" and not m["stages"].get("definition") and "definition" not in sec:
+            continue
+        st = "done" if key in sec else "running" if m.get("current_stage") == key else "pending"
+        if m["status"] == "failed" and m.get("current_stage") == key:
+            st = "failed"
+        stages.append({"key": key, "name": name, "state": st, "sec": sec.get(key)})
+    # 지금 하는 일: 단계들이 만든 기록 폴더의 trace를 시각 순으로 합쳐 마지막 몇 줄
+    acts = []
+    for label, d in (m.get("dirs") or {}).items():
+        for r in _trace_lines(d):
+            acts.append({"time": r.get("time"), "step": r.get("step"), "tool": r.get("tool"),
+                         "input": r.get("input") if isinstance(r.get("input"), str) else json.dumps(r.get("input"), ensure_ascii=False)[:160],
+                         "sec": round((r.get("ms") or 0) / 1000, 1)})
+    acts.sort(key=lambda x: x["time"] or "")
+    created = datetime.fromisoformat(m["created"])
+    end = datetime.now() if m["status"] == "running" else datetime.fromisoformat(m.get("updated") or m["created"])
+    backup = next((x for x in manifests() if x["topic"] == m["topic"] and x["run_id"] != m["run_id"] and x.get("status") == "done"
+                   and x["stages"].get("topics") and not x.get("dry_run")), None)
+    return jsonify(run_id=m["run_id"], topic=m["topic"], status=m["status"], mode=m.get("mode"), error=m.get("error"),
+                   current_stage=m.get("current_stage"), stages=stages, activity=acts[-10:],
+                   elapsed_s=round((end - created).total_seconds()), approval_reason=m.get("approval_reason"),
+                   guardian=m.get("guardian"), caps=m.get("caps"), job=runner.job_info(m["run_id"]),
+                   backup=backup and {"run_id": backup["run_id"], "mode": backup.get("mode"), "created": backup.get("created")})
+
+
 @app.get("/api/runs")
 def runs():
     """저장된 분석 목록 (2페이지). 실행 중인 것도 함께."""
@@ -206,4 +308,6 @@ def query():
 
 if __name__ == "__main__":
     # macOS는 5000번을 AirPlay 수신이 쓰므로 5001번을 쓴다
-    app.run(host="127.0.0.1", port=5001, debug=True)
+    # 실행 중인 분석을 서버가 들고 있으므로 코드가 바뀌어도 서버를 다시 띄우지 않는다(use_reloader=False).
+    # threaded: 한 창이 초안(약 12초)을 기다리는 동안에도 다른 창이 응답받게.
+    app.run(host="127.0.0.1", port=5001, debug=os.environ.get("FLASK_DEBUG") == "1", use_reloader=False, threaded=True)

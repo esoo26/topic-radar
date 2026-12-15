@@ -8,6 +8,11 @@ const SRC = { news: { name: "언론", full: "가디언 뉴스", color: "var(--se
 const TOPIC_COLORS = ["var(--topic-1)", "var(--topic-2)", "var(--topic-3)", "var(--topic-4)"];
 const SVGNS = "http://www.w3.org/2000/svg";
 const RUN = new URLSearchParams(location.search).get("run");          // 실행 묶음 ID (없으면 가장 최근 완료된 것)
+// 아직 실행 중인 묶음이면 실행 중 화면으로 보낸다 (#23)
+if (RUN) fetch("/api/runs").then((r) => r.json()).then((j) => {
+  const m = (j.runs || []).find((x) => x.run_id === RUN);
+  if (m && m.status === "running") location.replace(`/run?run=${encodeURIComponent(RUN)}`);
+}).catch(() => {});
 const api = (path, q = "") => `${path}?${[q, RUN && `run=${encodeURIComponent(RUN)}`].filter(Boolean).join("&")}`;
 
 const S = {

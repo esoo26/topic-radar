@@ -1,4 +1,4 @@
-// 첫 화면(1)·검색어 입력(2)·분석 방법(4). 웹에서 바로 실행을 시작하는 기능은 실행 중 화면(#23)과 함께 붙인다.
+// 첫 화면(1)·검색어 입력(2)·분석 방법(4).
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const MODE = { precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" };
@@ -20,28 +20,72 @@ async function loadRuns() {
     const body = `<div class="rc-top">${state}<span class="tag tag-code">${esc(MODE[r.mode] || r.mode)}</span></div>` +
       `<div class="rc-topic">${esc(r.topic)}</div><div class="note">${esc((r.created || "").replace("T", " "))} · ${esc(r.run_id)}</div>` +
       (r.status === "failed" && r.error ? `<div class="note err">${esc(r.error)}</div>` : "");
+    if (r.status === "running") return `<a class="run-card" href="/run?run=${encodeURIComponent(r.run_id)}">${body}</a>`;
     return r.has_result ? `<a class="run-card" href="/analysis?run=${encodeURIComponent(r.run_id)}">${body}</a>` : `<div class="run-card off">${body}</div>`;
   }).join("") || `<p class="empty">아직 저장된 분석이 없습니다.</p>`;
 }
 
-function onStart(e) {
+// 2페이지 → 실행 (#23, D-034): 주제 → 경계 질문 3개(추천 보기 미리 선택) → 분석 시작 → 실행 중 화면
+let DRAFT = null;
+
+async function postJSON(url, body) {
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || `요청 실패 (${r.status})`);
+  return j;
+}
+
+async function onStart(e) {
   e.preventDefault();
   const topic = $("#topic").value.trim();
   if (!topic) { $("#topic-err").textContent = "분석할 주제를 입력하세요."; $("#topic").focus(); return; }
   $("#topic-err").textContent = "";
-  const done = RUNS.find((r) => r.status === "done" && r.has_result && r.topic.replace(/\s/g, "") === topic.replace(/\s/g, ""));
-  const mode = $("#mode").value;
-  const isAiLabour = ["AI와노동"].includes(topic.replace(/\s/g, ""));
-  const cmd = `python src/pipeline.py run "${topic.replace(/"/g, "")}"${mode === "full" ? " --mode full" : ""}${isAiLabour ? "" : " --definition <판정 기준 파일>"}`;
+  const btn = $("#start-form button[type=submit]");
+  btn.disabled = true;
   const box = $("#start-result");
-  box.innerHTML = (done ? `<p><strong>${esc(topic)}</strong>은 이미 분석한 결과가 있습니다. <a class="btn btn-secondary btn-sm" href="/analysis?run=${encodeURIComponent(done.run_id)}">결과 보기</a></p>` : "") +
-    `<p class="muted">웹에서 바로 실행하는 기능은 실행 중 화면(승인 포함)과 함께 연결됩니다. 지금은 맥 터미널에서 아래 명령으로 실행하면, 끝난 뒤 '저장된 분석'에 나타납니다.</p>` +
-    `<div class="cmd"><code id="cmd">${esc(cmd)}</code><button class="btn btn-secondary btn-sm" type="button" id="copy">복사</button></div>` +
-    (isAiLabour ? "" : `<p class="note">AI와 노동 외의 주제는 판정 기준이 필요합니다. 주제 정의 단계(#20)가 연결되면 이 단계도 화면에서 합니다.</p>`);
   box.hidden = false;
-  $("#copy").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(cmd); $("#copy").textContent = "복사됨"; } catch { $("#copy").textContent = "직접 복사하세요"; }
-  });
+  const t0 = Date.now();
+  const wait = setInterval(() => (box.innerHTML = `<p class="muted"><span class="spinner"></span> 에이전트가 '${esc(topic)}'의 판정 기준 초안과 경계 질문을 만드는 중… ${Math.round((Date.now() - t0) / 1000)}초 (보통 15초 안팎)</p>`), 250);
+  try {
+    DRAFT = await postJSON("/api/definition/draft", { topic });
+  } catch (err) {
+    clearInterval(wait); btn.disabled = false;
+    box.innerHTML = `<p class="err">${esc(err.message)}</p>`;
+    return;
+  }
+  clearInterval(wait); btn.disabled = false;
+  const done = RUNS.find((r) => r.status === "done" && r.has_result && r.topic.replace(/\s/g, "") === topic.replace(/\s/g, ""));
+  if (DRAFT.case) {
+    box.innerHTML = `<p><strong>${esc(topic)}</strong>은 사례 주제라 사람이 다듬은 판정 기준을 씁니다 (경계 질문 없음).</p>` +
+      (done ? `<p class="muted">이미 분석한 결과가 있습니다. 새로 실행하면 가디언 호출을 약 150회 씁니다.</p>` : "") +
+      `<div class="row">${done ? `<a class="btn btn-primary" href="/analysis?run=${encodeURIComponent(done.run_id)}">저장된 결과 보기</a>` : ""}` +
+      `<button class="btn ${done ? "btn-secondary" : "btn-primary"}" type="button" id="go">새로 분석 시작</button></div><p class="err" id="go-err"></p>`;
+  } else {
+    box.innerHTML = `<p class="label-sm">에이전트가 세운 판정 기준 <span class="tag tag-ai">AI 초안</span></p><p class="core">${esc(DRAFT.core || "")}</p>` +
+      `<p class="muted">경계가 애매한 부분을 정해 주세요. 추천 보기가 미리 골라져 있어 그대로 '분석 시작'을 눌러도 됩니다.</p>` +
+      DRAFT.questions.map((q) => `<fieldset class="q"><legend>${esc(q.question)}</legend>` +
+        (q.why ? `<p class="note">${esc(q.why)}</p>` : "") +
+        q.options.map((o) => `<label class="opt"><input type="radio" name="${esc(q.id)}" value="${esc(o.id)}" ${o.id === q.recommended ? "checked" : ""}>` +
+          `<span>${esc(o.label)}${o.id === q.recommended ? ` <span class="tag tag-code">추천</span>` : ""}</span></label>`).join("") + `</fieldset>`).join("") +
+      `<div class="row"><button class="btn btn-primary" type="button" id="go">분석 시작</button>` +
+      (done ? `<a class="btn btn-secondary" href="/analysis?run=${encodeURIComponent(done.run_id)}">저장된 결과 보기</a>` : "") + `</div>` +
+      `<p class="note">시작하면 검색 조건은 판단 기준으로 자동 선택되고, 끝날 때까지 사람이 할 일은 없습니다 (약 5~10분).</p><p class="err" id="go-err"></p>`;
+  }
+  $("#go").addEventListener("click", go);
+}
+
+async function go() {
+  const btn = $("#go");
+  btn.disabled = true; btn.textContent = "시작하는 중…";
+  const answers = {};
+  if (DRAFT && !DRAFT.case) DRAFT.questions.forEach((q) => { const c = document.querySelector(`input[name="${CSS.escape(q.id)}"]:checked`); if (c) answers[q.id] = c.value; });
+  try {
+    const j = await postJSON("/api/start", { topic: DRAFT.topic, def_id: DRAFT.def_id || null, answers });
+    location.href = `/run?run=${encodeURIComponent(j.run_id)}`;
+  } catch (err) {
+    btn.disabled = false; btn.textContent = "분석 시작";
+    $("#go-err").textContent = err.message;
+  }
 }
 
 $("#start-form").addEventListener("submit", onStart);
