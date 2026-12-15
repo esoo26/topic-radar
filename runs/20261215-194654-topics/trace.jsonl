@@ -4,3 +4,9 @@
 {"time": "2026-12-15T19:47:38", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 3061, "api_calls": 1, "cost_usd": 0.001414, "tokens": {"in": 10575, "out": 713}}
 {"time": "2026-12-15T19:47:40", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2353, "api_calls": 1, "cost_usd": 0.001803, "tokens": {"in": 15910, "out": 424}}
 {"time": "2026-12-15T19:47:40", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 0}, "ms": 5538, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T23:11:36", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2679, "api_calls": 1, "cost_usd": 0.001342, "tokens": {"in": 10684, "out": 547}}
+{"time": "2026-12-15T23:11:38", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2175, "api_calls": 1, "cost_usd": 0.001757, "tokens": {"in": 15734, "out": 368}}
+{"time": "2026-12-15T23:11:38", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 1}, "ms": 4950, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T23:16:47", "step": "인사이트 문장", "tool": "llm", "input": "record_insights (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2723, "api_calls": 1, "cost_usd": 0.001338, "tokens": {"in": 10684, "out": 540}}
+{"time": "2026-12-15T23:16:49", "step": "해석 확인", "tool": "llm", "input": "record_checks (시도 1)", "output": {"형식 검사": "통과"}, "ms": 2599, "api_calls": 1, "cost_usd": 0.001779, "tokens": {"in": 15710, "out": 416}}
+{"time": "2026-12-15T23:16:49", "step": "숫자 대조·해석 확인", "tool": "guard", "input": {"insights": 3}, "output": {"숫자 검증": 3, "해석 근거 있음": 0}, "ms": 5461, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
