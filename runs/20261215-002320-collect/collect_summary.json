@@ -1,0 +1,40 @@
+{
+  "approval_run": "20261215-000001-agent-collect",
+  "queries": {
+    "news_query": "\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate policy\" OR \"net zero\" OR \"greenhouse gas emissions\" OR \"carbon emissions\" OR \"Paris Agreement\" OR \"climate breakdown\"",
+    "news_tag": "",
+    "news_tag_query": "\"climate change\"",
+    "paper_query": "\"climate change\" OR \"global warming\" OR \"greenhouse gas\" OR \"carbon emissions\" OR \"net zero\" OR \"climate policy\" OR \"climate adaptation\" OR \"climate mitigation\"",
+    "paper_title_query": "\"climate change\" OR \"global warming\" OR \"climate policy\" OR \"net zero\" OR \"greenhouse gas\" OR \"climate adaptation\" OR \"climate mitigation\" OR \"carbon emissions\""
+  },
+  "news": {
+    "raw": 23089,
+    "roundup": 722,
+    "dedup": 22367,
+    "by_year": {
+      "2022": 5338,
+      "2023": 5220,
+      "2024": 4574,
+      "2025": 4068,
+      "2026": 3167
+    },
+    "matched_by": {
+      "news_full": 22367,
+      "news_tag": 0,
+      "both": 0
+    }
+  },
+  "papers": {
+    "sampled": 800,
+    "non_english": 10,
+    "kept": 790,
+    "seed": 42,
+    "by_year": {
+      "2022": 104,
+      "2023": 117,
+      "2024": 175,
+      "2025": 209,
+      "2026": 185
+    }
+  }
+}

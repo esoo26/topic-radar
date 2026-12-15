@@ -1,0 +1,43 @@
+{
+  "run_id": "20261214-235958-pipeline",
+  "topic": "기후변화",
+  "created": "2026-12-14T23:59:58",
+  "updated": "2026-12-15T00:32:43",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "runs/20261214-181543-definition/definition.json",
+  "stages": {
+    "definition": "20261214-181543-definition",
+    "agent_collect": "20261215-000001-agent-collect",
+    "collect": "20261215-002320-collect",
+    "screen": "20261215-003000-screen",
+    "topics": "20261215-003206-topics"
+  },
+  "stage_sec": {
+    "definition": 1.3,
+    "agent_collect": 1397.6,
+    "check": 1.3,
+    "collect": 400.3,
+    "screen": 105.2,
+    "topics": 57.9
+  },
+  "error": null,
+  "approval": "ask",
+  "dry_run": false,
+  "approved_rounds": {
+    "news": "1",
+    "papers": "2"
+  },
+  "guardian": {
+    "뉴스 예상 건수": 23089,
+    "예상 호출": 116,
+    "오늘 남은 호출": 499,
+    "상한": 120
+  }
+}

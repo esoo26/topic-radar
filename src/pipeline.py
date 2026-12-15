@@ -314,16 +314,40 @@ def dry_run(m, tr, a):
 # ---------- register / list ----------
 
 def cmd_register(a):
-    for k, v in (("agent-collect", a.agent_collect), ("collect", a.collect), ("screen", a.screen), ("topics", a.topics)):
-        if not (ROOT / "runs" / v).exists():
+    """이미 돌린 단계들을 묶음으로 등록한다. --from <묶음ID>면 그 묶음의 단계·기준·상한·시간을 그대로 옮긴다(백업용)."""
+    src = None
+    if a.from_run:
+        p = ROOT / "runs" / a.from_run / "manifest.json"
+        if not p.exists():
+            raise SystemExit(f"없음: {p}")
+        src = json.loads(p.read_text(encoding="utf-8"))
+        if src.get("status") != "done":
+            raise SystemExit(f"{a.from_run}은 끝나지 않은 실행이에요 (status={src.get('status')})")
+        stages = dict(src["stages"])
+        if a.topics:                                  # 토픽 단계만 다시 돌린 판으로 바꿀 때 (예: B의 고친 이름·인사이트)
+            stages["topics"] = a.topics
+        topic = a.topic or src["topic"]
+    else:
+        if not (a.topic and a.agent_collect and a.collect and a.screen and a.topics):
+            raise SystemExit("주제와 --agent-collect --collect --screen --topics를 모두 주거나, --from <묶음ID>를 주세요.")
+        stages = {"agent_collect": a.agent_collect, "collect": a.collect, "screen": a.screen, "topics": a.topics}
+        topic = a.topic
+    for k, v in stages.items():
+        if v and not (ROOT / "runs" / v).exists():
             raise SystemExit(f"없음: runs/{v} ({k})")
     tr = new_tracer()
-    m = new_manifest(tr, a.topic, a.mode, {"news": None, "papers": None, "react_rounds": None})
-    ac = json.loads((ROOT / "runs" / a.agent_collect / "agent_collect.json").read_text(encoding="utf-8"))
-    (tr.dir / "definition.txt").write_text(ac.get("definition", ""), encoding="utf-8")
-    m.data["stages"] = {"agent_collect": a.agent_collect, "collect": a.collect, "screen": a.screen, "topics": a.topics}
-    m.set(status="done", definition=f"runs/{tr.run_id}/definition.txt", definition_source="agent_collect.json")
-    tr.log("묶기", "pipeline", "이미 돌린 단계 묶기", m.data["stages"], 0)
+    m = new_manifest(tr, topic, a.mode, (src or {}).get("caps") or {"news": None, "papers": None, "react_rounds": None})
+    m.data["stages"] = {k: stages.get(k) for k in STAGES}
+    if src:
+        (tr.dir / "definition.txt").write_text((ROOT / "runs" / a.from_run / "definition.txt").read_text(encoding="utf-8")
+                                              if (ROOT / "runs" / a.from_run / "definition.txt").exists() else "", encoding="utf-8")
+        m.set(status="done", definition=src.get("definition"), source_run=a.from_run, stage_sec=src.get("stage_sec", {}),
+              approved_rounds=src.get("approved_rounds"), guardian=src.get("guardian"))
+    else:
+        ac = json.loads((ROOT / "runs" / stages["agent_collect"] / "agent_collect.json").read_text(encoding="utf-8"))
+        (tr.dir / "definition.txt").write_text(ac.get("definition", ""), encoding="utf-8")
+        m.set(status="done", definition=f"runs/{tr.run_id}/definition.txt", definition_source="agent_collect.json")
+    tr.log("묶기", "pipeline", f"이미 돌린 단계 묶기 ({a.mode})", {**m.data["stages"], "원본 묶음": a.from_run}, 0)
     tr.summary()
     print(f"묶음: {tr.run_id} ({a.mode}) → {m.data['stages']}")
 
@@ -360,9 +384,10 @@ def main():
     r.add_argument("--dry-sec", type=float, default=2.0)
     r.set_defaults(fn=cmd_run)
     g = sub.add_parser("register", help="이미 돌린 단계 실행 ID들을 묶음으로 등록")
-    g.add_argument("topic")
+    g.add_argument("topic", nargs="?")
+    g.add_argument("--from", dest="from_run", help="이미 끝난 실행 묶음 ID: 그 단계들을 그대로 묶는다 (백업)")
     for k in ("--agent-collect", "--collect", "--screen", "--topics"):
-        g.add_argument(k, required=True)
+        g.add_argument(k)
     g.add_argument("--mode", choices=["precomputed", "backup"], default="precomputed")
     g.set_defaults(fn=cmd_register)
     sub.add_parser("list").set_defaults(fn=cmd_list)

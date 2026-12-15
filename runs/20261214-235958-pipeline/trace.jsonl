@@ -1,0 +1,6 @@
+{"time": "2026-12-15T00:00:00", "step": "주제 정의", "tool": "pipeline", "input": "definition", "output": {"결과": "완료"}, "ms": 1300, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T00:23:18", "step": "수집 계획", "tool": "pipeline", "input": "agent_collect", "output": {"결과": "완료"}, "ms": 1397600, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T00:23:20", "step": "가디언 한도 점검", "tool": "pipeline", "input": "check", "output": {"뉴스 예상 건수": 23089, "예상 호출": 116, "오늘 남은 호출": 499, "상한": 120}, "ms": 1300, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T00:30:00", "step": "본수집", "tool": "pipeline", "input": "collect", "output": {"결과": "완료"}, "ms": 400300, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T00:31:45", "step": "관련성 판정", "tool": "pipeline", "input": "screen", "output": {"결과": "완료"}, "ms": 105200, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T00:32:43", "step": "하위 주제 찾기", "tool": "pipeline", "input": "topics", "output": {"결과": "완료"}, "ms": 57900, "api_calls": 0, "cost_usd": 0.0, "tokens": null}

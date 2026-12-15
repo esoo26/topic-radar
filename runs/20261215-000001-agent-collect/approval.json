@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "기후변화",
+  "definition_ref": "runs/20261214-181543-definition/definition.json",
+  "news_round": "1",
+  "paper_round": "2",
+  "queries": {
+    "news_query": "\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate policy\" OR \"net zero\" OR \"greenhouse gas emissions\" OR \"carbon emissions\" OR \"Paris Agreement\" OR \"climate breakdown\"",
+    "news_tag": "",
+    "news_tag_query": "\"climate change\"",
+    "paper_query": "\"climate change\" OR \"global warming\" OR \"greenhouse gas\" OR \"carbon emissions\" OR \"net zero\" OR \"climate policy\" OR \"climate adaptation\" OR \"climate mitigation\"",
+    "paper_title_query": "\"climate change\" OR \"global warming\" OR \"climate policy\" OR \"net zero\" OR \"greenhouse gas\" OR \"climate adaptation\" OR \"climate mitigation\" OR \"carbon emissions\""
+  }
+}
