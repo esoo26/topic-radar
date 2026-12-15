@@ -23,7 +23,7 @@ const S = {
   trend: [], slot: {},          // 비교 중인 하위 주제와 색 칸 (한번 받은 색은 유지)
   metric: "share", band: false, mapSel: null,
   view: "map", sizes: { big: true, mid: false, small: false },     // 지도: 보기 방식, 이름을 띄울 크기 그룹
-  explain: LS.get("tr-map-explain-hide") !== "1",                  // 지도 설명 (다시 보지 않기 → 이 브라우저에 기억)
+  explain: true,                                                   // 지도 읽는 법: 지도 탭을 처음 열 때 펼쳐 둠, ✕로 닫기
 };
 
 function el(tag, attrs = {}, parent) {
@@ -153,7 +153,6 @@ function renderInsights() {
       return `<li>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)} <span class="subtle">· ${(SRC[d.document_class] || {}).name || ""} ${esc(d.date || d.year || "")}</span></li>`;
     });
     const details = (i.details || []).map((x) => `<li>${esc(x)}</li>`);
-    if (i.interpretation_reason && i.interpretation && i.interpretation !== "supported") details.push(`<li class="subtle">해석 확인: ${esc(i.interpretation_reason)}</li>`);
     if (hr.status === "approved" && hr.note) details.push(`<li class="subtle">사람 검토 메모: ${esc(hr.note)}</li>`);
     return `<div class="insight ai-surface">${tags ? `<div class="i-head">${tags}</div>` : ""}<p class="i-title">${esc(i.text)}</p>` +
       `<details><summary>자세히</summary><ul>${details.join("")}</ul>` +
@@ -324,8 +323,7 @@ function drawMap() {
 }
 const EXPLAIN = () => `<div class="explain"><div class="side-head"><h3>토픽 모델링을 통해 추출한 주제들 간의 관계를 직관적으로 파악할 수 있는 2차원 지도</h3><button class="x-btn" id="explain-x" aria-label="닫기">✕</button></div>
   <p>지도 위의 각 점은 하나의 토픽을 나타내며, 토픽 간의 거리는 주제의 의미적 유사성을 반영한다. 서로 가까이 위치한 토픽일수록 유사한 내용을 다루고 있으며, 멀리 떨어져 있을수록 상대적으로 이질적인 내용을 다룬다. 이를 통해 개별 토픽의 내용을 넘어, 어떤 주제들이 서로 밀접하게 연결되어 있고 어떠한 주제군을 형성하는지, 나아가 전체 담론이 어떠한 구조를 이루고 있는지를 한눈에 파악할 수 있다.</p>
-  <p>가로축과 세로축은 고차원의 의미 공간을 2차원으로 축소하는 과정에서 생성된 좌표축으로, 각 축 자체는 특정한 의미를 갖지 않는다. 따라서 지도의 절대적인 위치나 방향보다는 토픽 간의 상대적인 거리와 군집을 중심으로 해석해야 한다.</p>
-  <div class="row"><button class="btn btn-secondary btn-sm" id="explain-close">닫기</button><button class="btn btn-sm btn-ghost" id="explain-never">다시 보지 않기</button></div></div>`;
+  <p>가로축과 세로축은 고차원의 의미 공간을 2차원으로 축소하는 과정에서 생성된 좌표축으로, 각 축 자체는 특정한 의미를 갖지 않는다. 따라서 지도의 절대적인 위치나 방향보다는 토픽 간의 상대적인 거리와 군집을 중심으로 해석해야 한다.</p></div>`;
 function renderSide() {
   const side = $("#map-side");
   side.scrollTop = 0;
@@ -333,10 +331,7 @@ function renderSide() {
   if (!r) {
     if (!S.explain) { side.innerHTML = ""; return; }
     side.innerHTML = EXPLAIN();
-    const close = () => { S.explain = false; renderMap(); };
-    $("#explain-x").addEventListener("click", close);
-    $("#explain-close").addEventListener("click", close);
-    $("#explain-never").addEventListener("click", () => { LS.set("tr-map-explain-hide", "1"); close(); });
+    $("#explain-x").addEventListener("click", () => { S.explain = false; renderMap(); });
     return;
   }
   const ss = r.single_source;

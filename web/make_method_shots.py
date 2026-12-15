@@ -85,8 +85,8 @@ async def main():
             (".stage-list .st.running", "관련성 판정 단계"), ("#now", "글마다 판정 기준으로 관련·경계·무관"),
             ("#activity", "40건씩 묶어 6개를 동시에 판정")])
         await pg.goto(A + "#map", wait_until="networkidle")
-        if await pg.locator("#explain-close").count():
-            await pg.click("#explain-close")
+        if await pg.locator("#explain-x").count():
+            await pg.click("#explain-x")
         G = '#map svg g[style="cursor:pointer"]'                        # 원(하위 주제) 묶음만
         for k in range(await pg.locator(G).count()):                     # '경계' 글이 보이는 하위 주제를 고른다
             await pg.locator(G).nth(k).dispatch_event("click")
@@ -99,8 +99,8 @@ async def main():
 
         # 5 하위 주제 찾기: 지도
         await pg.goto(A + "#map", wait_until="networkidle")
-        if await pg.locator("#explain-close").count():
-            await pg.click("#explain-close")
+        if await pg.locator("#explain-x").count():
+            await pg.click("#explain-x")
         await pg.locator('#map svg g[style="cursor:pointer"]').nth(0).dispatch_event("click")
         m = await shoot(pg, "step-5", "#map-layout", [
             ("#map svg", "원 하나 = 하위 주제, 넓이 = 문서 수"), ("#map-side .side-head h3", "AI가 붙인 이름 (코드가 검사)"),
