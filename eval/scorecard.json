@@ -1,0 +1,1650 @@
+{
+  "generated": "2026-12-16T00:22:54+09:00",
+  "rules": "새 API 호출·사람 판정 없음. runs/ 기록만 모아 계산(#13 최소판).",
+  "table1_runs": {
+    "summary": {
+      "live_runs": 9,
+      "finished": 9,
+      "by_status": {
+        "done": 6,
+        "failed": 3,
+        "insufficient": 0
+      },
+      "success_rate": 0.667,
+      "time_auto_approval": {
+        "n": 5,
+        "median_sec": 331.1,
+        "max_sec": 353.3,
+        "note": "웹 자동 승인(approval=rule) 완료 실행만. approval=ask 실행은 사람 승인 대기가 섞여 뺌"
+      },
+      "cost_per_run_max_usd": 0.141,
+      "cost_per_stage_max_usd": 0.1114,
+      "budget_usd": 0.5,
+      "budget_note": "상한은 단계 실행(트레이서) 하나에 걸린다. 실행 전체 비용이 상한 아래면 어느 단계도 상한에 닿지 않은 것",
+      "collect_guardian_max": 116,
+      "guardian_cap": 120,
+      "guardian_note": "본수집 단계의 가디언 호출. 사전 점검·규모 점검이 남은 호출을 확인하는 1회씩은 trace에 호출 수로 남지 않음"
+    },
+    "live": [
+      {
+        "run_id": "20261214-201619-pipeline",
+        "topic": "기후변화",
+        "mode": "live",
+        "status": "failed",
+        "approval": "ask",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 19.6,
+        "stage_sec": {
+          "preflight": null,
+          "definition": 0.6,
+          "agent_collect": null,
+          "check": null,
+          "collect": null,
+          "screen": null,
+          "topics": null
+        },
+        "llm_calls": 1,
+        "guardian_calls": 9,
+        "openalex_calls": 0,
+        "collect_guardian_calls": null,
+        "cost_usd": 0.0005,
+        "stage_cost_usd": {
+          "agent_collect": 0.000511
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": null,
+          "insight_fallback": null,
+          "insight_unchecked": null
+        },
+        "stopped": {
+          "stage": "agent_collect",
+          "stage_ko": "수집 계획",
+          "before_any_api": false,
+          "error": "No module named 'langdetect'"
+        },
+        "stage_dirs": {
+          "agent_collect": "20261214-201621-agent-collect"
+        },
+        "definition_reused": "20261214-181543-definition",
+        "sources": [
+          "runs/20261214-201619-pipeline/manifest.json",
+          "runs/20261214-201621-agent-collect/trace.jsonl"
+        ],
+        "notes": [
+          "20261214-201621-agent-collect: manifest에 없어 시작~끝 시각으로 찾음",
+          "주제 정의 20261214-181543-definition: 앞서 만든 기준 재사용 → 호출·비용에서 뺌",
+          "20261214-201621-agent-collect: summary.json이 없어(도중에 멈춤) trace.jsonl을 더함"
+        ]
+      },
+      {
+        "run_id": "20261214-235958-pipeline",
+        "topic": "기후변화",
+        "mode": "live",
+        "status": "done",
+        "approval": "ask",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 1964.6,
+        "stage_sec": {
+          "preflight": null,
+          "definition": 1.3,
+          "agent_collect": 1397.6,
+          "check": 1.3,
+          "collect": 400.3,
+          "screen": 105.2,
+          "topics": 57.9
+        },
+        "llm_calls": 67,
+        "guardian_calls": 138,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 116,
+        "cost_usd": 0.141,
+        "stage_cost_usd": {
+          "agent_collect": 0.014693,
+          "collect": 0.004,
+          "screen": 0.111376,
+          "topics": 0.010908,
+          "topics_embed": 0.0
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": 1,
+          "insight_fallback": 0,
+          "insight_unchecked": 2
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-000001-agent-collect",
+          "collect": "20261215-002320-collect",
+          "screen": "20261215-003000-screen",
+          "topics": "20261215-003206-topics",
+          "topics_embed": "20261215-003150-topics-embed"
+        },
+        "definition_reused": "20261214-181543-definition",
+        "sources": [
+          "runs/20261214-235958-pipeline/manifest.json",
+          "runs/20261215-000001-agent-collect/summary.json",
+          "runs/20261215-002320-collect/summary.json",
+          "runs/20261215-003000-screen/summary.json",
+          "runs/20261215-003206-topics/summary.json",
+          "runs/20261215-003150-topics-embed/summary.json"
+        ],
+        "notes": [
+          "20261215-003150-topics-embed: manifest에 없어 시작~끝 시각으로 찾음",
+          "주제 정의 20261214-181543-definition: 앞서 만든 기준 재사용 → 호출·비용에서 뺌"
+        ]
+      },
+      {
+        "run_id": "20261215-195615-pipeline",
+        "topic": "기후변화",
+        "mode": "live",
+        "status": "failed",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 3.0,
+        "stage_sec": {
+          "preflight": null,
+          "definition": null,
+          "agent_collect": null,
+          "check": null,
+          "collect": null,
+          "screen": null,
+          "topics": null
+        },
+        "llm_calls": 0,
+        "guardian_calls": 0,
+        "openalex_calls": 0,
+        "collect_guardian_calls": null,
+        "cost_usd": 0.0,
+        "stage_cost_usd": {},
+        "guards": {
+          "preflight_stop": 1,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": null,
+          "insight_fallback": null,
+          "insight_unchecked": null
+        },
+        "stopped": {
+          "stage": "preflight",
+          "stage_ko": "사전 점검",
+          "before_any_api": true,
+          "error": "사전 점검에서 멈췄어요 (API는 아직 쓰지 않았어요):"
+        },
+        "stage_dirs": {},
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-195615-pipeline/manifest.json"
+        ],
+        "notes": []
+      },
+      {
+        "run_id": "20261215-195958-pipeline",
+        "topic": "기후변화",
+        "mode": "live",
+        "status": "done",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 353.3,
+        "stage_sec": {
+          "preflight": 11.6,
+          "definition": 11.2,
+          "agent_collect": 76.0,
+          "check": 1.4,
+          "collect": 101.9,
+          "screen": 94.5,
+          "topics": 67.8
+        },
+        "llm_calls": 69,
+        "guardian_calls": 65,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 43,
+        "cost_usd": 0.1395,
+        "stage_cost_usd": {
+          "agent_collect": 0.01463,
+          "collect": 0.004,
+          "screen": 0.106703,
+          "topics_embed": 0.0,
+          "topics": 0.012939,
+          "definition": 0.001228
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-200010-agent-collect",
+          "collect": "20261215-200127-collect",
+          "screen": "20261215-200309-screen",
+          "topics_embed": "20261215-200443-topics-embed",
+          "topics": "20261215-200512-topics",
+          "definition": "20261215-195917-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-195958-pipeline/manifest.json",
+          "runs/20261215-200010-agent-collect/summary.json",
+          "runs/20261215-200127-collect/summary.json",
+          "runs/20261215-200309-screen/summary.json",
+          "runs/20261215-200443-topics-embed/summary.json",
+          "runs/20261215-200512-topics/summary.json",
+          "runs/20261215-195917-definition/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      },
+      {
+        "run_id": "20261215-212314-pipeline",
+        "topic": "기후 변화",
+        "mode": "live",
+        "status": "done",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 349.9,
+        "stage_sec": {
+          "preflight": 10.0,
+          "definition": 8.9,
+          "agent_collect": 91.9,
+          "check": 1.2,
+          "collect": 102.4,
+          "screen": 92.8,
+          "topics": 51.5
+        },
+        "llm_calls": 68,
+        "guardian_calls": 68,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 43,
+        "cost_usd": 0.1369,
+        "stage_cost_usd": {
+          "agent_collect": 0.016669,
+          "collect": 0.004,
+          "screen": 0.104818,
+          "topics_embed": 0.0,
+          "topics": 0.010327,
+          "definition": 0.001057
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-212324-agent-collect",
+          "collect": "20261215-212457-collect",
+          "screen": "20261215-212640-screen",
+          "topics_embed": "20261215-212812-topics-embed",
+          "topics": "20261215-212829-topics",
+          "definition": "20261215-212258-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-212314-pipeline/manifest.json",
+          "runs/20261215-212324-agent-collect/summary.json",
+          "runs/20261215-212457-collect/summary.json",
+          "runs/20261215-212640-screen/summary.json",
+          "runs/20261215-212812-topics-embed/summary.json",
+          "runs/20261215-212829-topics/summary.json",
+          "runs/20261215-212258-definition/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      },
+      {
+        "run_id": "20261215-225201-pipeline",
+        "topic": "기후변화",
+        "mode": "live",
+        "status": "done",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 331.1,
+        "stage_sec": {
+          "preflight": 9.0,
+          "definition": 10.9,
+          "agent_collect": 82.1,
+          "check": 1.2,
+          "collect": 95.9,
+          "screen": 93.9,
+          "topics": 48.8
+        },
+        "llm_calls": 67,
+        "guardian_calls": 61,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 39,
+        "cost_usd": 0.1381,
+        "stage_cost_usd": {
+          "agent_collect": 0.015262,
+          "collect": 0.004,
+          "screen": 0.107644,
+          "topics_embed": 0.0,
+          "topics": 0.010003,
+          "definition": 0.001209
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-225210-agent-collect",
+          "collect": "20261215-225333-collect",
+          "screen": "20261215-225509-screen",
+          "topics_embed": "20261215-225643-topics-embed",
+          "topics": "20261215-225659-topics",
+          "definition": "20261215-225123-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-225201-pipeline/manifest.json",
+          "runs/20261215-225210-agent-collect/summary.json",
+          "runs/20261215-225333-collect/summary.json",
+          "runs/20261215-225509-screen/summary.json",
+          "runs/20261215-225643-topics-embed/summary.json",
+          "runs/20261215-225659-topics/summary.json",
+          "runs/20261215-225123-definition/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      },
+      {
+        "run_id": "20261215-230119-pipeline",
+        "topic": "기본소득과 취미생활",
+        "mode": "live",
+        "status": "failed",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 107.7,
+        "stage_sec": {
+          "preflight": 9.0,
+          "definition": 12.1,
+          "agent_collect": 70.3,
+          "check": 1.2,
+          "collect": 9.9,
+          "screen": 9.7,
+          "topics": null
+        },
+        "llm_calls": 10,
+        "guardian_calls": 26,
+        "openalex_calls": 8,
+        "collect_guardian_calls": 5,
+        "cost_usd": 0.0205,
+        "stage_cost_usd": {
+          "agent_collect": 0.013741,
+          "collect": 0.002,
+          "screen": 0.003496,
+          "topics_embed": 0.0,
+          "topics": 0.0,
+          "definition": 0.001282
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": null,
+          "insight_fallback": null,
+          "insight_unchecked": null
+        },
+        "stopped": {
+          "stage": "topics",
+          "stage_ko": "토픽",
+          "before_any_api": false,
+          "error": "max_df corresponds to < documents than min_df"
+        },
+        "stage_dirs": {
+          "agent_collect": "20261215-230128-agent-collect",
+          "collect": "20261215-230239-collect",
+          "screen": "20261215-230249-screen",
+          "topics_embed": "20261215-230259-topics-embed",
+          "topics": "20261215-230301-topics",
+          "definition": "20261215-230007-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-230119-pipeline/manifest.json",
+          "runs/20261215-230128-agent-collect/summary.json",
+          "runs/20261215-230239-collect/summary.json",
+          "runs/20261215-230249-screen/summary.json",
+          "runs/20261215-230259-topics-embed/summary.json",
+          "runs/20261215-230301-topics/trace.jsonl",
+          "runs/20261215-230007-definition/summary.json"
+        ],
+        "notes": [
+          "20261215-230301-topics: summary.json이 없어(도중에 멈춤) trace.jsonl을 더함",
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      },
+      {
+        "run_id": "20261215-233317-pipeline",
+        "topic": "독서",
+        "mode": "live",
+        "status": "done",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 196.0,
+        "stage_sec": {
+          "preflight": 9.7,
+          "definition": 10.2,
+          "agent_collect": 76.8,
+          "check": 1.2,
+          "collect": 33.2,
+          "screen": 51.7,
+          "topics": 23.3
+        },
+        "llm_calls": 39,
+        "guardian_calls": 27,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 10,
+        "cost_usd": 0.0845,
+        "stage_cost_usd": {
+          "agent_collect": 0.015475,
+          "collect": 0.004,
+          "screen": 0.061525,
+          "topics_embed": 0.0,
+          "topics": 0.002429,
+          "definition": 0.001106
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 1,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-233327-agent-collect",
+          "collect": "20261215-233445-collect",
+          "screen": "20261215-233518-screen",
+          "topics_embed": "20261215-233610-topics-embed",
+          "topics": "20261215-233621-topics",
+          "definition": "20261215-233242-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-233317-pipeline/manifest.json",
+          "runs/20261215-233327-agent-collect/summary.json",
+          "runs/20261215-233445-collect/summary.json",
+          "runs/20261215-233518-screen/summary.json",
+          "runs/20261215-233610-topics-embed/summary.json",
+          "runs/20261215-233621-topics/summary.json",
+          "runs/20261215-233242-definition/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      },
+      {
+        "run_id": "20261216-000420-pipeline",
+        "topic": "원격근무",
+        "mode": "live",
+        "status": "done",
+        "approval": "rule",
+        "dry_run": false,
+        "source_run": null,
+        "total_sec": 310.2,
+        "stage_sec": {
+          "preflight": 9.2,
+          "definition": 10.5,
+          "agent_collect": 82.3,
+          "check": 1.2,
+          "collect": 96.0,
+          "screen": 82.9,
+          "topics": 38.5
+        },
+        "llm_calls": 65,
+        "guardian_calls": 60,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 35,
+        "cost_usd": 0.1287,
+        "stage_cost_usd": {
+          "agent_collect": 0.015988,
+          "collect": 0.004,
+          "screen": 0.098347,
+          "topics_embed": 0.0,
+          "topics": 0.009233,
+          "definition": 0.001178
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 1,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261216-000429-agent-collect",
+          "collect": "20261216-000553-collect",
+          "screen": "20261216-000729-screen",
+          "topics_embed": "20261216-000852-topics-embed",
+          "topics": "20261216-000904-topics",
+          "definition": "20261216-000404-definition"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261216-000420-pipeline/manifest.json",
+          "runs/20261216-000429-agent-collect/summary.json",
+          "runs/20261216-000553-collect/summary.json",
+          "runs/20261216-000729-screen/summary.json",
+          "runs/20261216-000852-topics-embed/summary.json",
+          "runs/20261216-000904-topics/summary.json",
+          "runs/20261216-000404-definition/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      }
+    ],
+    "precomputed_backup": [
+      {
+        "run_id": "20261214-145719-pipeline",
+        "topic": "AI와 노동",
+        "mode": "precomputed",
+        "status": "done",
+        "approval": null,
+        "dry_run": null,
+        "source_run": null,
+        "total_sec": 0.0,
+        "stage_sec": {
+          "preflight": null,
+          "definition": null,
+          "agent_collect": null,
+          "check": null,
+          "collect": null,
+          "screen": null,
+          "topics": null
+        },
+        "llm_calls": 22,
+        "guardian_calls": 66,
+        "openalex_calls": 14,
+        "collect_guardian_calls": 33,
+        "cost_usd": 0.0542,
+        "stage_cost_usd": {
+          "agent_collect": 0.020065,
+          "collect": 0.008,
+          "screen": 0.0,
+          "topics": 0.026096
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 1,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261212-185647-agent-collect",
+          "collect": "20261212-194856-collect",
+          "screen": "20261213-163109-screen",
+          "topics": "20261214-100333-topics"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261214-145719-pipeline/manifest.json",
+          "runs/20261212-185647-agent-collect/summary.json",
+          "runs/20261212-194856-collect/summary.json",
+          "runs/20261213-163109-screen/summary.json",
+          "runs/20261214-100333-topics/summary.json"
+        ],
+        "notes": []
+      },
+      {
+        "run_id": "20261215-194142-pipeline",
+        "topic": "기후변화",
+        "mode": "backup",
+        "status": "done",
+        "approval": null,
+        "dry_run": null,
+        "source_run": "20261214-235958-pipeline",
+        "total_sec": 0.0,
+        "stage_sec": {
+          "preflight": null,
+          "definition": 1.3,
+          "agent_collect": 1397.6,
+          "check": 1.3,
+          "collect": 400.3,
+          "screen": 105.2,
+          "topics": 57.9
+        },
+        "llm_calls": 67,
+        "guardian_calls": 138,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 116,
+        "cost_usd": 0.141,
+        "stage_cost_usd": {
+          "agent_collect": 0.014693,
+          "collect": 0.004,
+          "screen": 0.111376,
+          "topics": 0.010908
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": null,
+          "retry_names": null,
+          "insight_number_fail": 1,
+          "insight_fallback": 0,
+          "insight_unchecked": 2
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-000001-agent-collect",
+          "collect": "20261215-002320-collect",
+          "screen": "20261215-003000-screen",
+          "topics": "20261215-003206-topics"
+        },
+        "definition_reused": "20261214-181543-definition",
+        "sources": [
+          "runs/20261215-194142-pipeline/manifest.json",
+          "runs/20261215-000001-agent-collect/summary.json",
+          "runs/20261215-002320-collect/summary.json",
+          "runs/20261215-003000-screen/summary.json",
+          "runs/20261215-003206-topics/summary.json"
+        ],
+        "notes": [
+          "주제 정의 20261214-181543-definition: 앞서 만든 기준 재사용 → 호출·비용에서 뺌"
+        ]
+      },
+      {
+        "run_id": "20261215-194947-pipeline",
+        "topic": "기후변화",
+        "mode": "backup",
+        "status": "done",
+        "approval": null,
+        "dry_run": null,
+        "source_run": "20261214-235958-pipeline",
+        "total_sec": 0.0,
+        "stage_sec": {
+          "preflight": null,
+          "definition": 1.3,
+          "agent_collect": 1397.6,
+          "check": 1.3,
+          "collect": 400.3,
+          "screen": 105.2,
+          "topics": 57.9
+        },
+        "llm_calls": 71,
+        "guardian_calls": 138,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 116,
+        "cost_usd": 0.1471,
+        "stage_cost_usd": {
+          "agent_collect": 0.014693,
+          "collect": 0.004,
+          "screen": 0.111376,
+          "topics": 0.017058
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 1
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "agent_collect": "20261215-000001-agent-collect",
+          "collect": "20261215-002320-collect",
+          "screen": "20261215-003000-screen",
+          "topics": "20261215-194654-topics"
+        },
+        "definition_reused": "20261214-181543-definition",
+        "sources": [
+          "runs/20261215-194947-pipeline/manifest.json",
+          "runs/20261215-000001-agent-collect/summary.json",
+          "runs/20261215-002320-collect/summary.json",
+          "runs/20261215-003000-screen/summary.json",
+          "runs/20261215-194654-topics/summary.json"
+        ],
+        "notes": [
+          "주제 정의 20261214-181543-definition: 앞서 만든 기준 재사용 → 호출·비용에서 뺌"
+        ]
+      },
+      {
+        "run_id": "20261215-201009-pipeline",
+        "topic": "기후변화",
+        "mode": "backup",
+        "status": "done",
+        "approval": null,
+        "dry_run": null,
+        "source_run": "20261215-195958-pipeline",
+        "total_sec": 0.0,
+        "stage_sec": {
+          "preflight": 11.6,
+          "definition": 11.2,
+          "agent_collect": 76.0,
+          "check": 1.4,
+          "collect": 101.9,
+          "screen": 94.5,
+          "topics": 67.8
+        },
+        "llm_calls": 69,
+        "guardian_calls": 65,
+        "openalex_calls": 10,
+        "collect_guardian_calls": 43,
+        "cost_usd": 0.1395,
+        "stage_cost_usd": {
+          "definition": 0.001228,
+          "agent_collect": 0.01463,
+          "collect": 0.004,
+          "screen": 0.106703,
+          "topics": 0.012939
+        },
+        "guards": {
+          "preflight_stop": 0,
+          "insufficient_stop": 0,
+          "guardian_cap_stop": 0,
+          "budget_stop": 0,
+          "recluster": 0,
+          "format_retry": 0,
+          "tag_dropped": 0,
+          "no_change_accept": 0,
+          "name_format_fail": 0,
+          "key_redacted": 0,
+          "keyword_names": 0,
+          "retry_names": 0,
+          "insight_number_fail": 0,
+          "insight_fallback": 0,
+          "insight_unchecked": 0
+        },
+        "stopped": null,
+        "stage_dirs": {
+          "definition": "20261215-195917-definition",
+          "agent_collect": "20261215-200010-agent-collect",
+          "collect": "20261215-200127-collect",
+          "screen": "20261215-200309-screen",
+          "topics": "20261215-200512-topics"
+        },
+        "definition_reused": null,
+        "sources": [
+          "runs/20261215-201009-pipeline/manifest.json",
+          "runs/20261215-195917-definition/summary.json",
+          "runs/20261215-200010-agent-collect/summary.json",
+          "runs/20261215-200127-collect/summary.json",
+          "runs/20261215-200309-screen/summary.json",
+          "runs/20261215-200512-topics/summary.json"
+        ],
+        "notes": [
+          "주제 정의 시간: 실행 전에 웹에서 만든 정의 실행의 summary.json (웹 흐름상 사람이 답을 고르는 시간이 들어 있을 수 있음)"
+        ]
+      }
+    ]
+  },
+  "table2_safety": [
+    {
+      "item": "① 하네스",
+      "devices": "단계 순서 고정(코드), 모델명 .env 고정, 시드 42, 설정을 params.json에 기록",
+      "files": "src/pipeline.py, src/llm.py, src/topics.py",
+      "triggered": {
+        "live 실행 수(매번 같은 순서)": 9
+      },
+      "origin": "온도를 지정할 수 없어 판정이 흔들림 → 무작위성은 시드·결정 규칙으로 다룸 (D-A06)"
+    },
+    {
+      "item": "② 입력 가드레일",
+      "devices": "수집 문서는 <documents> 자료로만 전달, 기록 전 키 값 가림(redact)",
+      "files": "src/relevance.py, src/topics_name.py, src/tracing.py",
+      "triggered": {
+        "기록에서 가려진 키(***)": 0
+      },
+      "origin": "오류 메시지에 요청 주소와 함께 키가 찍힘 (DEVLOG 12/11)"
+    },
+    {
+      "item": "③ 실행 가드레일",
+      "devices": "사전 점검, 문서 부족 점검(150건), 본수집 가디언 상한 120회, 실행당 LLM 비용 상한 $0.50, ReAct 최대 회차",
+      "files": "src/pipeline.py, src/llm.py, src/agent_collect.py",
+      "triggered": {
+        "사전 점검 멈춤": 1,
+        "문서 부족 멈춤": 0,
+        "가디언 상한 멈춤": 0,
+        "비용 상한 멈춤": 0
+      },
+      "origin": "가상환경 없이 시작해 가디언을 쓴 뒤 실패(D-C05), 글이 너무 적어 토픽 단계 오류(D-C09), 기후변화 본수집 가디언 116회(D-A09)"
+    },
+    {
+      "item": "④ 출력 가드레일",
+      "devices": "JSON 형식 검사·재요청, 태그 후보 검사, '수정'인데 변경 없으면 수용, 이름 검사·키워드 이름, 한 덩어리 묶기 다시 고르기",
+      "files": "src/llm.py, src/agent_collect.py, src/topics_name.py, src/topics.py",
+      "triggered": {
+        "형식 재요청": 0,
+        "태그 버림": 1,
+        "변경 없음→수용": 0,
+        "이름 형식 실패": 0,
+        "키워드 이름(토픽 수)": 0,
+        "다시 짓기 이름(토픽 수)": 0,
+        "다시 묶기": 1
+      },
+      "origin": "LLM이 빈 태그 칸에 따옴표를 써 가디언 400(DEVLOG 12/12), 독서 말뭉치가 한 덩어리로 묶임(D-B21)"
+    },
+    {
+      "item": "⑤ 검증된 결과",
+      "devices": "인사이트 숫자 대조, 해석 확인, 실패 시 코드 문장으로 교체, 주제 A 사람 검토",
+      "files": "src/insight.py, web/static/app.js",
+      "triggered": {
+        "숫자 대조 실패(최종 파일)": 1,
+        "코드 문장 교체": 0,
+        "해석 확인 못 함(unchecked)": 2
+      },
+      "origin": "기후변화 첫 실행에서 숫자 대조 실패·한자 섞인 이름이 통과 (D-034, D-B18)"
+    },
+    {
+      "item": "⑥ 트레이싱·비용·Latency",
+      "devices": "단계마다 trace.jsonl(시간·호출·토큰·비용), summary.json, 실행 묶음 manifest",
+      "files": "src/tracing.py, src/pipeline.py",
+      "triggered": {
+        "live 실행의 trace 줄 수": 474
+      },
+      "origin": "첫 통합 실행에서 승인 대기 1,317초가 드러나 자동 승인으로 바꿈 (D-034)"
+    }
+  ],
+  "table3_quality": {
+    "relevance": [
+      {
+        "topic": "AI와 노동",
+        "version": "3판(최종 말뭉치)",
+        "source": "news",
+        "n_labels": 20,
+        "precision": 0.683,
+        "precision_ci95": [
+          0.395,
+          0.882
+        ],
+        "recall": 0.805,
+        "recall_ci95": [
+          0.282,
+          0.921
+        ],
+        "file": "eval/labels_result_v3.json"
+      },
+      {
+        "topic": "AI와 노동",
+        "version": "3판(최종 말뭉치)",
+        "source": "paper",
+        "n_labels": 10,
+        "precision": 0.865,
+        "precision_ci95": [
+          0.536,
+          0.965
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.785,
+          1.0
+        ],
+        "file": "eval/labels_result_v3.json"
+      },
+      {
+        "topic": "AI와 노동",
+        "version": "1판(출발점)",
+        "source": "news",
+        "n_labels": 50,
+        "precision": 0.92,
+        "precision_ci95": [
+          0.765,
+          0.983
+        ],
+        "recall": 0.555,
+        "recall_ci95": [
+          0.307,
+          0.7
+        ],
+        "file": "eval/labels_result.json"
+      },
+      {
+        "topic": "AI와 노동",
+        "version": "1판(출발점)",
+        "source": "paper",
+        "n_labels": 50,
+        "precision": 0.88,
+        "precision_ci95": [
+          0.712,
+          0.965
+        ],
+        "recall": 0.935,
+        "recall_ci95": [
+          0.826,
+          0.985
+        ],
+        "file": "eval/labels_result.json"
+      }
+    ],
+    "relevance_note": "정답 라벨은 AI와 노동에만 있다. 기후변화·독서·원격근무 등 다른 주제는 정답 라벨 없음.",
+    "topic_stability": [
+      {
+        "topics_run": "20261212-212528-topics",
+        "corpus": "data/dev-mitwal/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 29,
+        "method": "eom",
+        "rule_size": 29,
+        "n_topics": 18,
+        "outlier_share": 0.245,
+        "window": "29±20% (3개 설정)",
+        "n_topics_range": [
+          17,
+          21
+        ],
+        "outlier_range": [
+          0.224,
+          0.245
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261212-212528-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261212-213305-topics",
+        "corpus": "data/20261212-201805-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 21,
+        "method": "eom",
+        "rule_size": 21,
+        "n_topics": 18,
+        "outlier_share": 0.267,
+        "window": "21±20% (5개 설정)",
+        "n_topics_range": [
+          16,
+          23
+        ],
+        "outlier_range": [
+          0.235,
+          0.269
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261212-213305-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261212-215629-topics",
+        "corpus": "data/20261212-201805-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 21,
+        "method": "eom",
+        "rule_size": 21,
+        "n_topics": 18,
+        "outlier_share": 0.267,
+        "window": "21±20% (5개 설정)",
+        "n_topics_range": [
+          16,
+          23
+        ],
+        "outlier_range": [
+          0.235,
+          0.269
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261212-215629-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261214-100333-topics",
+        "corpus": "data/20261213-163109-screen/corpus.jsonl",
+        "used_by": [
+          "20261214-145719-pipeline (precomputed, AI와 노동)"
+        ],
+        "min_cluster_size": 31,
+        "method": "eom",
+        "rule_size": 31,
+        "n_topics": 20,
+        "outlier_share": 0.181,
+        "window": "31±20% (5개 설정)",
+        "n_topics_range": [
+          18,
+          21
+        ],
+        "outlier_range": [
+          0.181,
+          0.201
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261214-100333-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-003206-topics",
+        "corpus": "data/20261215-003000-screen/corpus.jsonl",
+        "used_by": [
+          "20261214-235958-pipeline (live, 기후변화)",
+          "20261215-194142-pipeline (backup, 기후변화)"
+        ],
+        "min_cluster_size": 24,
+        "method": "eom",
+        "rule_size": 24,
+        "n_topics": 23,
+        "outlier_share": 0.22,
+        "window": "24±20% (3개 설정)",
+        "n_topics_range": [
+          20,
+          24
+        ],
+        "outlier_range": [
+          0.217,
+          0.222
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-003206-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-194654-topics",
+        "corpus": "data/20261215-003000-screen/corpus.jsonl",
+        "used_by": [
+          "20261215-194947-pipeline (backup, 기후변화)"
+        ],
+        "min_cluster_size": 24,
+        "method": "eom",
+        "rule_size": 24,
+        "n_topics": 23,
+        "outlier_share": 0.22,
+        "window": "24±20% (3개 설정)",
+        "n_topics_range": [
+          20,
+          24
+        ],
+        "outlier_range": [
+          0.217,
+          0.222
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-194654-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-200512-topics",
+        "corpus": "data/20261215-200309-screen/corpus.jsonl",
+        "used_by": [
+          "20261215-195958-pipeline (live, 기후변화)",
+          "20261215-201009-pipeline (backup, 기후변화)"
+        ],
+        "min_cluster_size": 24,
+        "method": "eom",
+        "rule_size": 24,
+        "n_topics": 20,
+        "outlier_share": 0.266,
+        "window": "24±20% (3개 설정)",
+        "n_topics_range": [
+          19,
+          25
+        ],
+        "outlier_range": [
+          0.26,
+          0.266
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-200512-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-212829-topics",
+        "corpus": "data/20261215-212640-screen/corpus.jsonl",
+        "used_by": [
+          "20261215-212314-pipeline (live, 기후 변화)"
+        ],
+        "min_cluster_size": 24,
+        "method": "eom",
+        "rule_size": 24,
+        "n_topics": 19,
+        "outlier_share": 0.239,
+        "window": "24±20% (3개 설정)",
+        "n_topics_range": [
+          17,
+          20
+        ],
+        "outlier_range": [
+          0.239,
+          0.27
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-212829-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-225659-topics",
+        "corpus": "data/20261215-225509-screen/corpus.jsonl",
+        "used_by": [
+          "20261215-225201-pipeline (live, 기후변화)"
+        ],
+        "min_cluster_size": 23,
+        "method": "eom",
+        "rule_size": 23,
+        "n_topics": 21,
+        "outlier_share": 0.305,
+        "window": "23±20% (3개 설정)",
+        "n_topics_range": [
+          20,
+          22
+        ],
+        "outlier_range": [
+          0.282,
+          0.305
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-225659-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-233621-topics",
+        "corpus": "data/20261215-233518-screen/corpus.jsonl",
+        "used_by": [
+          "20261215-233317-pipeline (live, 독서)"
+        ],
+        "min_cluster_size": 15,
+        "method": "eom",
+        "rule_size": 15,
+        "n_topics": 2,
+        "outlier_share": 0.002,
+        "window": "15±20% (3개 설정)",
+        "n_topics_range": [
+          2,
+          18
+        ],
+        "outlier_range": [
+          0.002,
+          0.286
+        ],
+        "unstable_steps": [
+          "15→16: 2→18"
+        ],
+        "recluster": false,
+        "chosen_by": null,
+        "file": "runs/20261215-233621-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-235034-topics",
+        "corpus": "data/20261215-233518-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 16,
+        "method": "eom",
+        "rule_size": 15,
+        "n_topics": 18,
+        "outlier_share": 0.269,
+        "window": "15±20% (3개 설정)",
+        "n_topics_range": [
+          2,
+          18
+        ],
+        "outlier_range": [
+          0.002,
+          0.286
+        ],
+        "unstable_steps": [
+          "15→16: 2→18"
+        ],
+        "recluster": true,
+        "chosen_by": "D-B21 다시 묶기",
+        "file": "runs/20261215-235034-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-235109-topics",
+        "corpus": "data/20261213-163109-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 31,
+        "method": "eom",
+        "rule_size": 31,
+        "n_topics": 20,
+        "outlier_share": 0.181,
+        "window": "31±20% (5개 설정)",
+        "n_topics_range": [
+          18,
+          21
+        ],
+        "outlier_range": [
+          0.181,
+          0.201
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": "규칙",
+        "file": "runs/20261215-235109-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-235123-topics",
+        "corpus": "data/20261215-200309-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 24,
+        "method": "eom",
+        "rule_size": 24,
+        "n_topics": 20,
+        "outlier_share": 0.266,
+        "window": "24±20% (3개 설정)",
+        "n_topics_range": [
+          19,
+          25
+        ],
+        "outlier_range": [
+          0.26,
+          0.266
+        ],
+        "unstable_steps": [],
+        "recluster": false,
+        "chosen_by": "규칙",
+        "file": "runs/20261215-235123-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261215-235807-topics",
+        "corpus": "data/20261215-233518-screen/corpus.jsonl",
+        "used_by": [],
+        "min_cluster_size": 16,
+        "method": "eom",
+        "rule_size": 15,
+        "n_topics": 18,
+        "outlier_share": 0.269,
+        "window": "15±20% (3개 설정)",
+        "n_topics_range": [
+          2,
+          18
+        ],
+        "outlier_range": [
+          0.002,
+          0.286
+        ],
+        "unstable_steps": [
+          "15→16: 2→18"
+        ],
+        "recluster": true,
+        "chosen_by": "D-B21 다시 묶기",
+        "file": "runs/20261215-235807-topics/diagnostics.json"
+      },
+      {
+        "topics_run": "20261216-000904-topics",
+        "corpus": "data/20261216-000729-screen/corpus.jsonl",
+        "used_by": [
+          "20261216-000420-pipeline (live, 원격근무)"
+        ],
+        "min_cluster_size": 18,
+        "method": "leaf",
+        "rule_size": 18,
+        "n_topics": 18,
+        "outlier_share": 0.266,
+        "window": "18±20% (4개 설정)",
+        "n_topics_range": [
+          11,
+          15
+        ],
+        "outlier_range": [
+          0.066,
+          0.087
+        ],
+        "unstable_steps": [],
+        "recluster": true,
+        "chosen_by": "D-B21 다시 묶기",
+        "file": "runs/20261216-000904-topics/diagnostics.json"
+      }
+    ],
+    "stability_note": "민감도 기록(diagnostics.json sensitivity, 같은 UMAP 좌표에서 최소 묶음 크기만 바꿈)으로 계산. 시드를 바꾼 안정성 실험은 12월 말.",
+    "grounding": [
+      {
+        "topics_run": "20261214-100333-topics",
+        "used_by": [
+          "20261214-145719-pipeline (precomputed, AI와 노동)"
+        ],
+        "names_verified": "20/20",
+        "name_source": {
+          "기록 없음(이전 판)": 20
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 3
+        },
+        "code_fallback": 0,
+        "human_approved": 3,
+        "files": [
+          "runs/20261214-100333-topics/topics.json",
+          "runs/20261214-100333-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-003206-topics",
+        "used_by": [
+          "20261214-235958-pipeline (live, 기후변화)",
+          "20261215-194142-pipeline (backup, 기후변화)"
+        ],
+        "names_verified": "23/23",
+        "name_source": {
+          "기록 없음(이전 판)": 23
+        },
+        "insights_verified": "2/3",
+        "interpretation": {
+          "partial": 1,
+          "unchecked": 2
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-003206-topics/topics.json",
+          "runs/20261215-003206-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-194654-topics",
+        "used_by": [
+          "20261215-194947-pipeline (backup, 기후변화)"
+        ],
+        "names_verified": "23/23",
+        "name_source": {
+          "llm": 23
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 2,
+          "unchecked": 1
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-194654-topics/topics.json",
+          "runs/20261215-194654-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-200512-topics",
+        "used_by": [
+          "20261215-195958-pipeline (live, 기후변화)",
+          "20261215-201009-pipeline (backup, 기후변화)"
+        ],
+        "names_verified": "20/20",
+        "name_source": {
+          "llm": 20
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "supported": 2,
+          "partial": 1
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-200512-topics/topics.json",
+          "runs/20261215-200512-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-212829-topics",
+        "used_by": [
+          "20261215-212314-pipeline (live, 기후 변화)"
+        ],
+        "names_verified": "19/19",
+        "name_source": {
+          "llm": 19
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 3
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-212829-topics/topics.json",
+          "runs/20261215-212829-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-225659-topics",
+        "used_by": [
+          "20261215-225201-pipeline (live, 기후변화)"
+        ],
+        "names_verified": "21/21",
+        "name_source": {
+          "llm": 21
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 1,
+          "supported": 2
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-225659-topics/topics.json",
+          "runs/20261215-225659-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-233621-topics",
+        "used_by": [
+          "20261215-233317-pipeline (live, 독서)"
+        ],
+        "names_verified": "2/2",
+        "name_source": {
+          "llm": 2
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 2,
+          "supported": 1
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-233621-topics/topics.json",
+          "runs/20261215-233621-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261216-000904-topics",
+        "used_by": [
+          "20261216-000420-pipeline (live, 원격근무)"
+        ],
+        "names_verified": "18/18",
+        "name_source": {
+          "llm": 18
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 2,
+          "supported": 1
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261216-000904-topics/topics.json",
+          "runs/20261216-000904-topics/insights.json"
+        ]
+      },
+      {
+        "topics_run": "20261215-235807-topics",
+        "used_by": [],
+        "names_verified": "18/18",
+        "name_source": {
+          "llm-retry": 18
+        },
+        "insights_verified": "3/3",
+        "interpretation": {
+          "partial": 1,
+          "unchecked": 1,
+          "supported": 1
+        },
+        "code_fallback": 0,
+        "human_approved": 0,
+        "files": [
+          "runs/20261215-235807-topics/topics.json",
+          "runs/20261215-235807-topics/insights.json"
+        ]
+      }
+    ]
+  },
+  "excluded": {
+    "dry_run_pipelines": [],
+    "fixtures": [
+      "web/fixtures/fake-run",
+      "web/fixtures/fake-topics"
+    ],
+    "trace_dir_outside_runs": "TRACE_DIR로 runs/ 밖에 쓴 시험 실행은 이 폴더에 없어 자동으로 빠짐",
+    "single_stage_runs_outside_pipelines": [
+      "20261211-234554-preview",
+      "20261211-235759-compare",
+      "20261212-143651-judge-samples",
+      "20261212-183654-agent-collect",
+      "20261212-184920-agent-collect",
+      "20261212-200915-topics-devdata",
+      "20261212-201805-screen",
+      "20261212-203618-topics-embed",
+      "20261212-205403-probe",
+      "20261212-212528-topics",
+      "20261212-213237-topics-embed",
+      "20261212-213305-topics",
+      "20261212-215629-topics",
+      "20261212-233138-screen",
+      "20261213-153037-screen",
+      "20261213-153054-screen",
+      "20261213-153345-screen",
+      "20261214-100302-topics-embed",
+      "20261214-181704-definition",
+      "20261215-195416-definition",
+      "20261215-195549-definition",
+      "20261215-235012-topics",
+      "20261215-235034-topics",
+      "20261215-235109-topics",
+      "20261215-235123-topics",
+      "20261215-235807-topics"
+    ]
+  }
+}

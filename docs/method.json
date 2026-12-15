@@ -305,6 +305,11 @@
         "label": "3판 전체 판정 시간·비용",
         "value": "320.9초, $0.26",
         "source": "runs/20261213-153345-screen/summary.json"
+      },
+      {
+        "label": "정답 라벨이 있는 주제",
+        "value": "AI와 노동만 (3판 평가 뉴스 20·논문 10건). 기후변화·독서·원격근무는 정답 라벨 없음",
+        "source": "eval/scorecard.json"
       }
     ]
   },
@@ -392,6 +397,21 @@
         "label": "기후변화 첫 실행 하위 주제 수 · 미분류 비율",
         "value": "23개 · 22.0%",
         "source": "runs/20261215-003206-topics/diagnostics.json"
+      },
+      {
+        "label": "토픽 안정성: AI와 노동, 최소 묶음 31 ±20%",
+        "value": "토픽 18~21개, 미분류 18.1~20.1%",
+        "source": "eval/scorecard.json"
+      },
+      {
+        "label": "토픽 안정성: 독서, 최소 묶음 15 → 16",
+        "value": "토픽 2개 → 18개 (불안정 → 다시 묶기 규칙의 계기)",
+        "source": "eval/scorecard.json"
+      },
+      {
+        "label": "완료된 live 실행 6건의 토픽 이름 검사",
+        "value": "103개 중 103개 통과",
+        "source": "eval/scorecard.json"
       }
     ]
   },
@@ -481,6 +501,16 @@
         "label": "예(꾸준한 주제): 논문 'AI 불안과 직무 불안정성' 비중",
         "value": "2022년 0.0% → 2026년 16.1%, 해마다 오름",
         "source": "runs/20261214-100333-topics/insights.json"
+      },
+      {
+        "label": "완료된 live 실행 6건의 인사이트 숫자 대조",
+        "value": "18개 중 17개 통과 (실패 1개는 첫 실행, 그 뒤 코드 문장 교체 장치 추가)",
+        "source": "eval/scorecard.json"
+      },
+      {
+        "label": "완료된 live 실행 6건의 해석 확인",
+        "value": "supported 6 · partial 10 · unchecked 2",
+        "source": "eval/scorecard.json"
       }
     ]
   },
@@ -549,34 +579,34 @@
     ],
     "numbers": [
       {
-        "label": "실행당 LLM 비용 상한",
-        "value": "$0.50",
-        "source": "src/llm.py (RUN_BUDGET_USD)"
+        "label": "무대 방식(live) 실행",
+        "value": "9건: 완료 6, 실패 3 (가상환경 없이 시작 1, 사전 점검 멈춤 1, 글 부족으로 토픽 단계 오류 1)",
+        "source": "eval/scorecard.json"
       },
       {
-        "label": "기후변화 첫 실행 본수집 전 점검",
-        "value": "예상 호출 116회, 오늘 남은 499회, 상한 120회",
-        "source": "runs/20261214-235958-pipeline/trace.jsonl"
+        "label": "웹 자동 승인 완료 실행의 총 시간",
+        "value": "5건 중앙값 331.1초, 최댓값 353.3초",
+        "source": "eval/scorecard.json"
       },
       {
-        "label": "기후변화 첫 실행 단계별 시간 (본수집 · 판정 · 하위 주제)",
-        "value": "400.3초 · 105.2초 · 57.9초",
-        "source": "runs/20261214-235958-pipeline/trace.jsonl"
+        "label": "실행당 비용 최댓값 (LLM + OpenAlex)",
+        "value": "$0.141 (단계 하나 최댓값 $0.1114, 단계마다 상한 $0.50)",
+        "source": "eval/scorecard.json"
       },
       {
-        "label": "가상환경 없이 시작한 실행이 멈춘 이유",
-        "value": "No module named 'langdetect'",
-        "source": "runs/20261214-201619-pipeline/manifest.json"
+        "label": "본수집 가디언 호출 최댓값",
+        "value": "116회 (상한 120회)",
+        "source": "eval/scorecard.json"
       },
       {
-        "label": "'기본소득과 취미생활'(점검 전): 수집 계획의 판단",
-        "value": "추정 관련 뉴스 1건, 논문 정밀도 0.17 → 그대로 진행해 토픽 단계 오류로 실패",
-        "source": "runs/20261215-230119-pipeline/trace.jsonl, manifest.json"
+        "label": "기록에 남은 가드레일 작동 (live 9건)",
+        "value": "사전 점검 멈춤 1(API 쓰기 전) · 태그 버림 1 · 다시 묶기 1 · 숫자 대조 실패 1 · 해석 unchecked 2 · 키 가림 0",
+        "source": "eval/scorecard.json"
       },
       {
-        "label": "'독서'(점검 뒤 첫 실제 실행): 점검 통과 후 전체 시간",
-        "value": "196.0초 (3분 16초)",
-        "source": "runs/20261215-233317-pipeline/summary.json"
+        "label": "트레이싱: live 실행의 trace 기록 줄 수",
+        "value": "474",
+        "source": "eval/scorecard.json"
       }
     ]
   }
