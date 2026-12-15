@@ -66,6 +66,64 @@
         "value": "3개",
         "source": "runs/20261214-181543-definition/definition.json"
       }
+    ],
+    "marks": [
+      {
+        "shot": "step-1.png",
+        "n": 1,
+        "body": "주제 이름만 받은 LLM(Claude Haiku)이 판정 기준 초안을 쓴다: 핵심 정의 한 문단과 포함·제외 목록이다. 판정할 글(가디언 기사, OpenAlex 초록)이 영어이고 이 기준 문장이 판정 LLM에 그대로 넘어가므로 영어로 쓴다. 초안은 사람이 고치지 않고, 아래 경계 질문의 답만 덧붙는다(src/definition.py draft_definition).",
+        "facts": [
+          {
+            "label": "이 실행의 초안",
+            "value": "포함 6줄 · 제외 5줄",
+            "source": "runs/20261215-195917-definition/draft.json"
+          },
+          {
+            "label": "초안 LLM 호출",
+            "value": "11.2초, $0.0012",
+            "source": "runs/20261215-195917-definition/summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-1.png",
+        "n": 2,
+        "body": "애매한 글을 넣을지 뺄지는 LLM이 알 수 없는 사용자의 판단이라, 글을 모으기 전에 객관식으로 먼저 묻는다. 질문 유형은 AI와 노동에서 늦게 발견한 경계를 일반화한 것이다: 핵심 개념의 범위, 주제인가 도구·방법인가, 혼동되는 인접 주제(D-A08). 보기마다 '고르면 기준에 들어갈 영어 문장'이 붙어 있어, 고른 답이 기준의 어느 줄이 되는지 추적된다.",
+        "facts": [
+          {
+            "label": "이 실행의 경계 질문",
+            "value": "3개, 보기 2·3·3개",
+            "source": "runs/20261215-195917-definition/draft.json"
+          },
+          {
+            "label": "AI와 노동에서 사람이 기준을 다듬은 횟수",
+            "value": "3번 (D-014 → D-016 → D-018)",
+            "source": "docs/DECISIONS.md"
+          }
+        ]
+      },
+      {
+        "shot": "step-1.png",
+        "n": 3,
+        "body": "추천 보기는 LLM이 초안을 쓰면서 함께 고른 것이고, 화면이 미리 골라 둔다. 서비스 사용자에게 세부 결정을 맡기지 않고 '바꾸고 싶을 때만 바꾸기'로 사람의 일을 줄이기 위해서다(D-034). 답이 빠지거나 없는 보기가 오면 코드가 추천 보기로 채우고 그 사실을 기록한다(apply_answers의 default)."
+      },
+      {
+        "shot": "step-1.png",
+        "n": 4,
+        "body": "누르면 고른 보기의 문장이 기준에 붙어 definition.json으로 고정되고, 파이프라인이 백그라운드에서 시작된다(src/pipeline.py run --approve rule, D-C06). 그 뒤 검색 조건 회차도 판단 기준으로 자동 선택하므로 끝날 때까지 사람 차례가 없다(D-034). 대신 사전 점검이나 문서 부족 점검에 걸리면 API를 더 쓰기 전에 멈추고 이유를 보여 준다(D-C05, D-C09).",
+        "facts": [
+          {
+            "label": "이 실행의 전체 시간",
+            "value": "353.3초",
+            "source": "runs/20261215-195958-pipeline/summary.json"
+          },
+          {
+            "label": "웹 자동 승인으로 끝난 실행 5건",
+            "value": "중앙값 331.1초, 최댓값 353.3초",
+            "source": "eval/scorecard.json"
+          }
+        ]
+      }
     ]
   },
   {
@@ -139,6 +197,64 @@
         "label": "기후변화 루프 시간",
         "value": "78.1초",
         "source": "runs/20261215-000001-agent-collect/agent_collect.json"
+      }
+    ],
+    "marks": [
+      {
+        "shot": "step-2.png",
+        "n": 1,
+        "body": "수집 계획은 ReAct 루프로, 무대 실행에서는 최대 2회차(수정 1번)만 돈다. 발표 중 실행을 10분 안에 끝내려고 회차를 줄였다(D-032, D-033). 이 실행은 1회차를 보고 검색식을 고쳐 2회차까지 갔다.",
+        "facts": [
+          {
+            "label": "수집 계획 시간",
+            "value": "76.0초",
+            "source": "runs/20261215-200010-agent-collect/agent_collect.json"
+          },
+          {
+            "label": "호출·비용",
+            "value": "LLM 6 · 가디언 22 · OpenAlex 6회, $0.0146",
+            "source": "runs/20261215-200010-agent-collect/summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-2.png",
+        "n": 2,
+        "body": "기록 한 줄 한 줄이 ReAct의 한 걸음이다. 생각: LLM이 검색식을 제안하거나 고친다. 행동: 코드가 가디언·OpenAlex에서 연도별 건수와 무작위 표본(약 30건)을 받는다. 관찰: 같은 판정기로 표본을 판정해 주제에 맞는 비율과 95% 구간을 LLM에 돌려준다(src/agent_collect.py act_and_observe).",
+        "facts": [
+          {
+            "label": "1회차 뉴스 표본",
+            "value": "8/29 = 0.28 [0.15, 0.46] → 추정 관련 6,471건",
+            "source": "runs/20261215-200010-agent-collect/agent_collect.json"
+          },
+          {
+            "label": "2회차 뉴스 표본",
+            "value": "9/28 = 0.32 [0.18, 0.51] → 추정 관련 7,540건",
+            "source": "runs/20261215-200010-agent-collect/agent_collect.json"
+          },
+          {
+            "label": "2회차에 더한 가디언 태그 검색",
+            "value": "0건",
+            "source": "runs/20261215-200010-agent-collect/agent_collect.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-2.png",
+        "n": 3,
+        "body": "회차는 사람이 아니라 정해 둔 판단 기준으로 고른다. 뉴스는 받은 글을 판정하므로 추정 관련 문서 수가 가장 큰 회차, 논문은 일부만 뽑아 판정하므로 정밀도 0.6 이상 중 '뽑을 수 × 정밀도'가 가장 큰 회차다(D-020, D-034, src/pipeline.py choose_rounds). 이 규칙은 지난 실행 두 건에서 사람이 고른 회차와 같았다(D-C05). 다만 이번 뉴스 1·2회차는 95% 구간이 겹쳐, 2회차가 실제로 더 낫다고 단정할 수는 없다.",
+        "facts": [
+          {
+            "label": "고른 회차",
+            "value": "뉴스 2회차 · 논문 1회차",
+            "source": "runs/20261215-200010-agent-collect/approval.json"
+          },
+          {
+            "label": "논문 1회차 표본",
+            "value": "25/30 = 0.83 [0.66, 0.93], 800건 추출 시 관련 약 664건",
+            "source": "runs/20261215-195958-pipeline/manifest.json"
+          }
+        ]
       }
     ]
   },
@@ -217,6 +333,69 @@
         "label": "기후변화 첫 실행(전부 받기)",
         "value": "23,089건, 400.3초, 가디언 116회 → 무작위 쪽 추출로 바꾼 이유",
         "source": "runs/20261215-002320-collect/collect_summary.json, summary.json"
+      }
+    ],
+    "marks": [
+      {
+        "shot": "step-3.png",
+        "n": 1,
+        "body": "본수집은 고른 검색식으로 글을 실제로 받는 단계다. 시작 전에 필요한 가디언 호출 수를 미리 계산해 오늘 남은 수와 이번 실행 상한(120회)을 넘지 않는지 확인한다(D-C04). 가디언 키는 하루 500회를 모든 실행이 나눠 쓰기 때문이다(D-003).",
+        "facts": [
+          {
+            "label": "본수집 시간",
+            "value": "101.8초",
+            "source": "runs/20261215-200127-collect/summary.json"
+          },
+          {
+            "label": "가디언 호출: 미리 계산 · 오늘 남은 · 실제",
+            "value": "40회 · 492회 · 43회 (결과 0건인 태그 검색도 연도별 확인 5회를 씀)",
+            "source": "runs/20261215-195958-pipeline/manifest.json, runs/20261215-200127-collect/collect_summary.json"
+          },
+          {
+            "label": "OpenAlex 호출",
+            "value": "4회",
+            "source": "runs/20261215-200127-collect/summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-3.png",
+        "n": 2,
+        "body": "기후변화 뉴스는 검색 결과가 2만 건이 넘어, 전부 받으면 본수집만 400초·가디언 116회가 들고 판정 비용도 그만큼 커진다. 그래서 무대 실행은 발표 시간 안에 끝나도록 판정할 뉴스 1,500건, 논문 800건으로 상한을 둔다(D-032, D-C04). 뉴스는 검색 결과 수에 비례해 연도별로 나눈 뒤 연도 안에서 무작위 쪽(쪽당 50건)을 뽑아 정확히 맞추고(Guardian Content API, D-A09), 논문은 OpenAlex의 무작위 추출(sample=800, seed=42)로 받는다.",
+        "facts": [
+          {
+            "label": "뉴스 검색 결과 → 받은 수",
+            "value": "23,459건 → 1,500건",
+            "source": "runs/20261215-200127-collect/collect_summary.json"
+          },
+          {
+            "label": "연도별 배정 (2022~2026)",
+            "value": "362 · 349 · 305 · 271 · 213건, 추출률 0.0639~0.0641",
+            "source": "runs/20261215-200127-collect/collect_summary.json"
+          },
+          {
+            "label": "전부 받았던 첫 실행",
+            "value": "23,089건 · 400.3초 · 가디언 116회",
+            "source": "runs/20261215-002320-collect/summary.json, collect_summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-3.png",
+        "n": 3,
+        "body": "받은 글은 바로 정리한다: 뉴스레터·묶음 기사를 제목·태그 규칙으로 빼고, 두 검색에 겹친 기사를 하나로 합치고, 초록이 영어가 아닌 논문을 뺀다(src/filters.py). 연도별 추출률이 같아 비중을 가중치 없이 계산할 수 있다(D-A09). 기사 원문은 이 컴퓨터의 data/에만 두고 Git에는 올리지 않는다(D-008).",
+        "facts": [
+          {
+            "label": "뉴스",
+            "value": "1,500건 → 묶음 기사 50건 제외 → 1,450건",
+            "source": "runs/20261215-200127-collect/collect_summary.json"
+          },
+          {
+            "label": "논문",
+            "value": "800건 → 비영어 8건 제외 → 792건",
+            "source": "runs/20261215-200127-collect/collect_summary.json"
+          }
+        ]
       }
     ]
   },
@@ -310,6 +489,93 @@
         "label": "정답 라벨이 있는 주제",
         "value": "AI와 노동만 (3판 평가 뉴스 20·논문 10건). 기후변화·독서·원격근무는 정답 라벨 없음",
         "source": "eval/scorecard.json"
+      }
+    ],
+    "marks": [
+      {
+        "shot": "step-4.png",
+        "n": 1,
+        "body": "판정 단계는 받은 글 전부를 1단계에서 확정한 기준(definition.json)으로 하나씩 판정한다. LLM을 가장 많이 부르는 단계라 실행 비용의 대부분이 여기서 나온다. 이 결과를 통과한 글만 하위 주제 찾기로 넘어간다.",
+        "facts": [
+          {
+            "label": "판정 시간·호출·비용",
+            "value": "94.5초, LLM 57회, $0.1067",
+            "source": "runs/20261215-200309-screen/summary.json"
+          },
+          {
+            "label": "이 실행 전체 비용",
+            "value": "$0.1395",
+            "source": "eval/scorecard.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-4.png",
+        "n": 2,
+        "body": "판정 입력은 뉴스 제목+요약문, 논문 제목+초록(600자까지)이고, 결과는 관련·경계·무관 셋 중 하나와 한 줄 이유다(D-A01). '경계'는 맞을 수도 있지만 제목·발췌만으로 확신하기 어려운 글로, LLM의 무작위성을 끌 수 없어 확신 없는 판단을 따로 드러내려고 만든 칸이다(D-A06). 관련과 경계를 모두 분석에 넣는다(D-A07).",
+        "facts": [
+          {
+            "label": "뉴스",
+            "value": "1,450건 → 관련 469 · 경계 370 · 무관 611 → 839건 포함",
+            "source": "runs/20261215-200309-screen/screen_summary.json"
+          },
+          {
+            "label": "논문",
+            "value": "792건 → 관련 670 · 경계 119 · 무관 3 → 789건 포함",
+            "source": "runs/20261215-200309-screen/screen_summary.json"
+          },
+          {
+            "label": "정답 라벨",
+            "value": "없음 (AI와 노동에만 있음). 논문 통과율 789/792가 정확한 검색 덕인지 느슨한 판정 탓인지 구분할 수 없음",
+            "source": "eval/scorecard.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-4.png",
+        "n": 3,
+        "body": "글 40건을 LLM 호출 한 번에 묶어 호출 수와 비용을 줄이고, 6묶음을 동시에 보내 시간을 줄인다(src/screen.py, 파이프라인 --workers 6). 답은 정해진 JSON 형식으로만 받아 검사하고, 묶음에서 빠진 글은 지어내지 않고 '미판정'으로 남긴다. 묶음마다 바로 저장해 중간에 끊겨도 이어서 돌릴 수 있다.",
+        "facts": [
+          {
+            "label": "묶음 수",
+            "value": "57개 (뉴스 1,450건·논문 792건을 40건씩)",
+            "source": "runs/20261215-200309-screen/summary.json"
+          },
+          {
+            "label": "미판정 · 실패 묶음",
+            "value": "0건 · 0개",
+            "source": "runs/20261215-200309-screen/screen_summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-4-2.png",
+        "n": 1,
+        "body": "원을 누르면 그 하위 주제의 대표 글 6건이 나온다. 대표 글은 하위 주제 중심에 가장 가까운 글을 출처 구성에 비례해 고른 것이다(D-B09, src/topics.py representatives). 제목은 가디언 기사 주소나 논문 DOI로 이어져, 분석 결과를 실제 글로 바로 확인할 수 있다.",
+        "facts": [
+          {
+            "label": "'극한 폭염과 도시 열 대응'",
+            "value": "113건, 언론 69%",
+            "source": "runs/20261215-200512-topics/topics.json, web/compare.py build() ← runs/20261215-200512-topics/shares.csv"
+          }
+        ]
+      },
+      {
+        "shot": "step-4-2.png",
+        "n": 2,
+        "body": "판정이 '경계'였던 글에는 표시가 붙는다. 경계 글이 많은 하위 주제에는 관련 없는 글이 섞였을 수 있어, 글을 직접 열어 보고 판단할 수 있게 했다. 경계 비율이 70% 이상인 하위 주제는 지도에서 점선 원으로 따로 표시하고 인사이트에서 뺀다(D-B12).",
+        "facts": [
+          {
+            "label": "'극한 폭염과 도시 열 대응'의 경계 비율",
+            "value": "0.345",
+            "source": "runs/20261215-200512-topics/topics.json"
+          },
+          {
+            "label": "이 실행의 경계 위주 하위 주제",
+            "value": "'극한 홍수와 몬순 폭우 피해' 24건, 경계 0.792",
+            "source": "runs/20261215-200512-topics/topics.json"
+          }
+        ]
       }
     ]
   },
@@ -413,6 +679,71 @@
         "value": "103개 중 103개 통과",
         "source": "eval/scorecard.json"
       }
+    ],
+    "marks": [
+      {
+        "shot": "step-5.png",
+        "n": 1,
+        "body": "원 하나가 하위 주제, 원 넓이가 문서 수다. 글을 문장 임베딩(all-MiniLM-L6-v2)으로 바꾸고 출처별 평균을 뺀 뒤, UMAP으로 5차원까지 줄여 HDBSCAN으로 빽빽한 무리를 찾는다(D-B06, D-B08). 원의 위치는 하위 주제 중심의 2차원 PCA 좌표지만 원끼리 겹치지 않게 밀어내므로, 대략적인 거리만 의미가 있다(D-B11, D-C07).",
+        "facts": [
+          {
+            "label": "하위 주제 · 미분류",
+            "value": "20개 · 26.6%",
+            "source": "runs/20261215-200512-topics/diagnostics.json"
+          },
+          {
+            "label": "최소 묶음 크기",
+            "value": "24 (문서 1,628건의 1.5%)",
+            "source": "runs/20261215-200512-topics/params.json"
+          },
+          {
+            "label": "최소 묶음 ±20%에서 하위 주제 수",
+            "value": "19~25개",
+            "source": "eval/scorecard.json"
+          },
+          {
+            "label": "임베딩 시간",
+            "value": "29.0초",
+            "source": "runs/20261215-200443-topics-embed/summary.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-5.png",
+        "n": 2,
+        "body": "이름은 LLM이 대표 글 6건과 무작위 표본 제목 12건을 보고 짓는다(D-B09). 코드는 근거로 든 글이 넘겨준 글 안에 있는지, 빈 이름·중복·30자 초과·허용되지 않은 문자(한자 등)가 없는지 검사하고, 실패하면 다시 짓게 한 뒤 그래도 안 되면 키워드로 이름을 만든다(src/topics_name.py check, D-B18, D-B22). 이 검사는 형식 검사라 이름이 내용에 맞는지까지 보장하지는 않는다.",
+        "facts": [
+          {
+            "label": "이 실행의 이름 검사",
+            "value": "20개 중 20개 통과, 모두 첫 요청(llm)",
+            "source": "runs/20261215-200512-topics/topics.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-5.png",
+        "n": 3,
+        "body": "키워드는 그 하위 주제에서 다른 하위 주제보다 두드러지게 많이 쓰인 단어·두 단어 묶음이다(c-TF-IDF, BERTopic). 임베딩과 달리 글 전체를 세므로 앞 256토큰만 읽는 제한의 영향을 받지 않는다(D-B07). said·study 같은 문체 단어는 따로 빼서 뉴스체·논문체 단어가 키워드에 올라오지 않게 한다(src/topics.py GENRE_STOP).",
+        "facts": [
+          {
+            "label": "하위 주제마다 키워드",
+            "value": "10개",
+            "source": "src/topics.py (N_KEYWORDS)"
+          }
+        ]
+      },
+      {
+        "shot": "step-5.png",
+        "n": 4,
+        "body": "문서 수는 이 하위 주제로 묶인 글 수와 전체(미분류 포함) 대비 비율이다. 최근 5년 변화는 6단계의 추세 검정 결과(증가·감소·일정)이고, 출처 구성은 언론과 학계 중 많은 쪽의 비율이다. 한 출처가 대부분인 하위 주제는 출처별 비교 탭에서 따로 보는 것이 안전하다(D-C03).",
+        "facts": [
+          {
+            "label": "'기후 인식과 청년·교육 소통'",
+            "value": "161건(9.9%), 변화 '일정'(q = 0.538), 학계 61%",
+            "source": "web/compare.py build() ← runs/20261215-200512-topics/shares.csv"
+          }
+        ]
+      }
     ]
   },
   {
@@ -512,6 +843,71 @@
         "value": "supported 6 · partial 10 · unchecked 2",
         "source": "eval/scorecard.json"
       }
+    ],
+    "marks": [
+      {
+        "shot": "step-6.png",
+        "n": 1,
+        "body": "[증가]는 처음·마지막 두 해만 비교한 것이 아니라, 전체 30건 이상인 모든 해의 비중으로 추세 검정(코크란-아미티지)을 한 결과다. 하위 주제 20개를 한꺼번에 검정하므로 BH 보정을 하고, q < 0.05면 증가·감소, 아니면 '일정'으로 표시한다(D-C07, web/compare.py). '일정'은 변화가 없다는 증거가 아니라 뚜렷한 증감이 확인되지 않았다는 뜻이다.",
+        "facts": [
+          {
+            "label": "'극한 폭염과 도시 열 대응'",
+            "value": "6.1%(2022) → 13.5%(2026), q = 0.018",
+            "source": "web/compare.py build() ← runs/20261215-200512-topics/shares.csv"
+          },
+          {
+            "label": "이 실행의 변화 태그",
+            "value": "증가 1 · 감소 3 · 일정 16",
+            "source": "docs/DECISIONS.md (D-C07)"
+          }
+        ]
+      },
+      {
+        "shot": "step-6.png",
+        "n": 2,
+        "body": "인사이트 문장은 LLM이 쓰지만, 근거가 되는 사실은 코드가 먼저 계산해 넘긴다(늘고 줄어든 주제 · 반짝 주제와 꾸준한 주제 · 뉴스와 논문의 관심 차이, D-B17·D-B19). 문장 속 숫자는 코드가 그 사실과 하나씩 대조하고, 틀리면 그 문장을 코드 문장으로 바꾼다(D-B18). 내용 설명은 LLM이 같은 하위 주제의 다른 글 8건과 한 번 더 대조한다(D-B16).",
+        "facts": [
+          {
+            "label": "숫자 대조 · 해석 확인",
+            "value": "3개 모두 통과 · supported 2, partial 1",
+            "source": "runs/20261215-200512-topics/insights.json"
+          },
+          {
+            "label": "예: '우크라이나 전쟁 이후 북해 석유·가스 논쟁'",
+            "value": "뉴스 27건 중 18건(67%)이 2022년",
+            "source": "runs/20261215-200512-topics/insights.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-6.png",
+        "n": 3,
+        "body": "주의 문구는 LLM이 아니라 코드가 결과에 맞춰 쓴다(insight_notes.json). 무엇을 AI가 썼고 무엇을 코드가 확인했는지, 그 확인의 한계, 경계 글이 많아 인사이트에서 뺀 하위 주제를 밝힌다. 사람 검토는 미리 돌린 주제(AI와 노동)에만 있어, 현장 실행 결과에는 '사람이 검토하지 않음'이 붙는다(D-B14).",
+        "facts": [
+          {
+            "label": "인사이트에서 뺀 하위 주제",
+            "value": "극한 홍수와 몬순 폭우 피해",
+            "source": "runs/20261215-200512-topics/insight_notes.json"
+          }
+        ]
+      },
+      {
+        "shot": "step-6-2.png",
+        "n": 1,
+        "body": "하위 주제를 최대 4개까지 골라 같은 그래프에 겹쳐 본다(구글 트렌드 방식, D-C07). 고른 순서대로 색을 고정해, 출처 체크를 바꿔도 같은 하위 주제는 같은 색을 유지한다. 출처(언론·학계) 체크는 이 탭에만 적용된다(D-C03)."
+      },
+      {
+        "shot": "step-6-2.png",
+        "n": 2,
+        "body": "점 하나는 그해 전체 글 중 그 하위 주제의 비중이다. 언론+학계를 합친 비중은 두 출처의 문서 수를 더해 나누므로, 해마다 뉴스·논문 구성이 바뀌면 실제 관심 변화 없이도 움직일 수 있다(D-C03). 그해 전체 30건 미만이거나 하위 주제 5건 미만인 칸은 빈 점·점선으로 그리고, '95% 구간 보기'로 윌슨 구간을 겹쳐 볼 수 있다(D-B10, D-B11).",
+        "facts": [
+          {
+            "label": "해마다 전체 글 (2022~2026)",
+            "value": "310 · 329 · 330 · 363 · 296건",
+            "source": "web/compare.py build() ← runs/20261215-200512-topics/shares.csv"
+          }
+        ]
+      }
     ]
   },
   {
@@ -607,6 +1003,47 @@
         "label": "트레이싱: live 실행의 trace 기록 줄 수",
         "value": "474",
         "source": "eval/scorecard.json"
+      }
+    ],
+    "marks": [
+      {
+        "shot": "step-7.png",
+        "n": 1,
+        "body": "위 네 숫자는 단계마다 남긴 summary.json의 시간·비용·호출 수를 더한 값이다. 단계 시간의 합이라 사전 점검·규모 점검·임베딩 같은 사이 시간이 빠져, 실행 묶음 전체 시간보다 짧다. 비용은 LLM 토큰 비용과 OpenAlex 호출 비용(1회 $0.001)을 더한 것이고, 가디언은 무료 키라 호출 수만 센다.",
+        "facts": [
+          {
+            "label": "단계별 시간",
+            "value": "주제 정의 11.2 · 수집 계획 76.0 · 본수집 101.8 · 판정 94.5 · 하위 주제 45.1초",
+            "source": "각 단계 summary.json"
+          },
+          {
+            "label": "실행 묶음 전체 시간",
+            "value": "353.3초",
+            "source": "runs/20261215-195958-pipeline/summary.json"
+          },
+          {
+            "label": "OpenAlex 단가",
+            "value": "1회 $0.001",
+            "source": "src/tools.py (OPENALEX_COST_PER_CALL)"
+          }
+        ]
+      },
+      {
+        "shot": "step-7.png",
+        "n": 2,
+        "body": "모든 단계는 한 줄에 한 동작씩 trace.jsonl에 남긴다: 시각, 단계, 도구, 입력 요약, 결과, 걸린 시간, 호출 수, 비용, 토큰(src/tracing.py). 기록 전에 키 값을 ***로 가리고, 이 표는 그 기록을 단계 순서대로 이어 붙인 것이다. 어느 단계가 시간·비용을 많이 쓰는지와 어디서 실패했는지를 여기서 찾는다.",
+        "facts": [
+          {
+            "label": "단계별 비용",
+            "value": "주제 정의 $0.0012 · 수집 계획 $0.0146 · 본수집 $0.004 · 판정 $0.1067 · 하위 주제 $0.0129",
+            "source": "각 단계 summary.json"
+          },
+          {
+            "label": "이 실행의 trace 기록 (수집 계획~하위 주제)",
+            "value": "81줄",
+            "source": "runs/20261215-200010-agent-collect, runs/20261215-200127-collect, runs/20261215-200309-screen, runs/20261215-200512-topics /trace.jsonl"
+          }
+        ]
       }
     ]
   }
