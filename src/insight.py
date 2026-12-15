@@ -67,6 +67,8 @@ For each insight write:
 - headline: ONE short Korean sentence, at most 45 characters, at most 1 number. Say the pattern simply.
 - details: exactly 2 Korean sentences, each at most 60 characters, one fact per sentence, with the numbers.
 Plain-language rules:
+- End EVERY sentence in polite 해요체 (~어요, ~예요, ~었어요). Never use ~습니다, ~다, or noun endings like ~함/~듦.
+- The headline may only mention topics that the two detail sentences also mention.
 - Say "주제" instead of "하위 주제". Say "뉴스" and "논문".
 - Do NOT use statistical or technical words: 유의, 유의하게, 통계, 검정, q, BH, 코크란, 추세 검정, 비중, 출처, 경계, 분포.
   Instead of "비중" write e.g. "뉴스 기사 중 18.6%" or "논문의 12.1%".
