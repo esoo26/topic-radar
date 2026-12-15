@@ -41,7 +41,7 @@ import tracing                     # noqa: E402
 from tracing import ROOT, Tracer, redact   # noqa: E402
 
 STAGES = ["definition", "agent_collect", "collect", "screen", "topics"]
-STAGE_NAMES = {"preflight": "사전 점검", "definition": "주제 정의", "agent_collect": "수집 계획", "check": "가디언 한도 점검",
+STAGE_NAMES = {"preflight": "사전 점검", "definition": "주제 정의", "agent_collect": "수집 계획", "check": "규모·가디언 점검",
                "collect": "본수집", "screen": "관련성 판정", "topics": "하위 주제 찾기"}
 # 실시간 모드 기본값 (D-032: 10분 이내 목표). 12/14 밤 통합 실행에서 시간을 재고 다시 정한다.
 LIVE = {"react_rounds": 2, "news": 1500, "papers": 800}     # ReAct 수정 1회(D-033) = 최대 2회차
@@ -308,6 +308,80 @@ def choose_rounds(ac_run_id, paper_cap):
     return n_round, p_round, why
 
 
+# ---------- 점검: 문서가 너무 적은 주제 (#27, D-C09) ----------
+# 하위 주제와 5년 흐름을 보려면 관련 문서가 최소 150건 = 5년 × 해마다 30건(D-B10 '표본 작음' 기준) 필요하다.
+# ① 수집 계획 직후: 읽어 본 표본의 정밀도로 '본수집·판정 뒤 남을 관련 문서'를 추정하고, 넉넉히(정밀도 95% 구간 위끝) 잡아도
+#    150건이 안 되면 본수집 전에 멈춘다 — 가디언·LLM을 더 쓰지 않는다. 추정이 불확실하므로 위끝으로만 멈춘다(괜히 멈추지 않게).
+# ② 판정 직후: 실제로 남은 문서가 150건 미만이면 토픽 단계 전에 멈춘다. ③ 토픽 단계의 안전망(B, D-B20)도 같은 '문서 부족'으로 처리.
+MIN_DOCS = 150
+
+
+class Insufficient(RuntimeError):
+    """관련 문서가 너무 적어 분석을 멈춤. 메시지는 화면에 그대로 쓰는 문장, info는 숫자 기록."""
+
+    def __init__(self, msg, info):
+        super().__init__(msg)
+        self.info = info
+
+
+def expected_docs(ac_id, caps):
+    """승인된 회차의 검색 결과 수와 표본 정밀도로, 본수집·판정 뒤 남을 관련 문서 수를 추정한다 (추정값, 95% 위끝)."""
+    d = ROOT / "runs" / ac_id
+    ap = json.loads((d / "approval.json").read_text(encoding="utf-8"))
+    hist = {str(o["round"]): o for o in json.loads((d / "agent_collect.json").read_text(encoding="utf-8"))["history"]}
+    ns = hist[str(ap["news_round"])]["sources"]
+    jobs = [(k, ns.get(k) or {}) for k in ("news_full", "news_tag") if (k == "news_full" or ap["queries"].get("news_tag"))]
+    tot = {k: sum((v.get("by_year") or {}).values()) for k, v in jobs}
+    whole, target = sum(tot.values()), caps.get("news")
+    news_est = news_hi = 0.0
+    for k, v in jobs:
+        pr = v.get("precision") or {}
+        if pr.get("p") is None:
+            continue
+        got = tot[k] if not target or whole <= target else target * tot[k] / whole   # 실시간 모드: 목표를 검색별 비례 배분(#24)
+        news_est += got * pr["p"]
+        news_hi += got * (pr.get("ci95") or [0, pr["p"]])[1]
+    ps = hist[str(ap["paper_round"])]["sources"].get("papers") or {}
+    pr = ps.get("precision") or {}
+    got = min(sum((ps.get("by_year") or {}).values()), caps.get("papers") or 10 ** 9)
+    paper_est = got * (pr.get("p") or 0)
+    paper_hi = got * ((pr.get("ci95") or [0, pr.get("p") or 0])[1])
+    return {"news_est": round(news_est), "paper_est": round(paper_est), "est": round(news_est + paper_est),
+            "hi": round(news_hi + paper_hi), "min_docs": MIN_DOCS}
+
+
+def size_check(topic, ac_id, caps):
+    e = expected_docs(ac_id, caps)
+    print(f"  관련 문서 추정: 뉴스 약 {e['news_est']:,}건 + 논문 약 {e['paper_est']:,}건 = 약 {e['est']:,}건 "
+          f"(넉넉히 {e['hi']:,}건, 필요 {MIN_DOCS}건)")
+    if e["hi"] < MIN_DOCS:
+        raise Insufficient(
+            f"'{topic}'에 맞는 글이 충분히 모이지 않을 것 같아 본수집 전에 멈췄어요. 검색 결과에서 읽어 본 글로 추정하면 "
+            f"관련 글은 뉴스 약 {e['news_est']:,}건, 논문 약 {e['paper_est']:,}건(넉넉히 잡아도 {e['hi']:,}건)인데, "
+            f"하위 주제와 최근 5년 흐름을 보려면 {MIN_DOCS}건 이상이 필요해요. 더 넓은 주제로 다시 시도해 주세요.",
+            {"stage": "check", **e})
+    return e
+
+
+def corpus_check(topic, corpus):
+    n_news = n_paper = 0
+    with open(corpus, encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                if json.loads(line).get("document_class") == "news":
+                    n_news += 1
+                else:
+                    n_paper += 1
+    n = n_news + n_paper
+    print(f"  판정을 통과한 문서: {n:,}건 (뉴스 {n_news:,}, 논문 {n_paper:,}) · 필요 {MIN_DOCS}건")
+    if n < MIN_DOCS:
+        raise Insufficient(
+            f"'{topic}'에 맞는 글이 {n:,}건(뉴스 {n_news:,}건, 논문 {n_paper:,}건)만 남아 하위 주제를 찾기 전에 멈췄어요. "
+            f"하위 주제와 최근 5년 흐름을 보려면 {MIN_DOCS}건 이상이 필요해요. 더 넓은 주제로 다시 시도해 주세요.",
+            {"stage": "screen", "n_docs": n, "n_news": n_news, "n_paper": n_paper, "min_docs": MIN_DOCS})
+    return {"n_docs": n, "n_news": n_news, "n_paper": n_paper}
+
+
 # ---------- 점검: 가디언 호출 수 ----------
 
 def guardian_check(ac_id, budget, news_target=None):
@@ -373,7 +447,10 @@ def cmd_run(a):
         tr.log("검색 조건 승인", "pipeline", a.approve, {"뉴스 회차": ap["news_round"], "논문 회차": ap["paper_round"],
                                                      "이유": m.data["approval_reason"]}, 0)
 
-        m.set(guardian=run_stage(m, tr, "check", lambda: guardian_check(ac, a.max_guardian_calls, caps["news"])))
+        def do_check():
+            m.set(expected=size_check(a.topic, ac, caps))           # 문서가 너무 적으면 본수집 전에 멈춤 (#27)
+            return guardian_check(ac, a.max_guardian_calls, caps["news"])
+        m.set(guardian=run_stage(m, tr, "check", do_check))
 
         run_stage(m, tr, "collect", lambda: collect.main(ac, news_target=caps["news"], paper_sample=caps["papers"]))
         co = last_created("collect")
@@ -392,8 +469,14 @@ def cmd_run(a):
         corpus = ROOT / "data" / sc / "corpus.jsonl"
         if not corpus.exists():
             raise RuntimeError(f"판정이 끝나지 않아 말뭉치가 없어요. 이어서: python src/screen.py {co} --resume {sc}")
+        m.set(corpus_size=corpus_check(a.topic, corpus))           # 판정 뒤 남은 문서가 너무 적으면 멈춤 (#27)
 
-        run_stage(m, tr, "topics", lambda: topics.cmd_run(str(corpus.relative_to(ROOT)), a.topic))
+        def do_topics():
+            try:
+                return topics.cmd_run(str(corpus.relative_to(ROOT)), a.topic)
+            except topics.TooFewTopics as e:                       # B의 안전망 (D-B20): 하위 주제 2개 미만
+                raise Insufficient(str(e), {"stage": "topics", **(getattr(e, "info", None) or {})}) from e
+        run_stage(m, tr, "topics", do_topics)
         tp = last_created("topics")
         m.stage("topics", tp)
 
@@ -401,6 +484,12 @@ def cmd_run(a):
         s = tr.summary()
         print(f"\n완료: {tr.run_id} · 총 {s['total_sec']}초 · 단계별 {m.data['stage_sec']}")
         print(f"화면: python web/app.py → http://127.0.0.1:5001/analysis?run={tr.run_id}")
+    except Insufficient as e:                                       # 오류가 아니라 '문서 부족' (#27): 화면이 안내로 보여 준다
+        m.set(status="insufficient", error=str(e), insufficient=e.info)
+        tr.log("문서 부족으로 멈춤", "pipeline", e.info.get("stage"), e.info, 0)
+        tr.summary()
+        print(f"\n멈춤(문서 부족): {e}\n기록: runs/{tr.run_id}/manifest.json")
+        sys.exit(3)
     except (Exception, KeyboardInterrupt, SystemExit) as e:
         msg = "사용자가 중단했어요" if isinstance(e, KeyboardInterrupt) else redact(str(e))
         m.set(status="failed", error=msg)

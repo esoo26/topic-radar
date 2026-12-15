@@ -331,3 +331,5 @@ table.data th.c, table.data td.c { text-align: center; }
 .src-detail { max-width: 760px; margin-top: 10px; }
 .explain p { font-size: 14px; line-height: 1.7; color: var(--ink-muted); margin: 10px 0; }
 .explain h3 { font-size: 16px; line-height: 1.45; }
+.result-box.low { border-color: var(--warn-fg); background: #fffaf0; }
+.st.stopped .st-icon { border-color: var(--warn-fg); color: var(--warn-fg); }

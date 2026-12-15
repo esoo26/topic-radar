@@ -190,7 +190,7 @@ def start_run():
 
 
 PROGRESS_STAGES = [("preflight", "사전 점검"), ("definition", "주제 정의"), ("agent_collect", "수집 계획 (ReAct)"),
-                   ("check", "가디언 한도 점검"), ("collect", "본수집"), ("screen", "관련성 판정"), ("topics", "하위 주제·인사이트")]
+                   ("check", "규모·가디언 점검"), ("collect", "본수집"), ("screen", "관련성 판정"), ("topics", "하위 주제·인사이트")]
 
 
 def _trace_lines(d, limit=40):
@@ -209,6 +209,8 @@ def _trace_lines(d, limit=40):
 def plain(step, tool, label):
     """실행 기록 한 줄을 사람이 읽는 말로 (D-C07, 사용자 요청: '실제로 하는 일' 표현). 모르는 줄은 기록 이름 그대로."""
     step = step or ""
+    if label == "pipeline" and step.startswith("문서 부족"):
+        return "관련 글이 너무 적어 분석을 멈춤"
     if label == "pipeline" and step != "검색 조건 승인":
         return f"'{step}' 단계를 마침"
     m = re.match(r"(\d+)회차 (생각|행동)", step)
@@ -259,6 +261,8 @@ def progress():
         st = "done" if key in sec else "running" if m.get("current_stage") == key else "pending"
         if m["status"] == "failed" and m.get("current_stage") == key:
             st = "failed"
+        if m["status"] == "insufficient" and m.get("current_stage") == key:
+            st = "stopped"                                  # 문서 부족으로 멈춤 (#27) — 오류가 아님
         stages.append({"key": key, "name": name, "state": st, "sec": sec.get(key)})
     # 지금 하는 일: 단계들이 만든 기록 폴더의 trace를 시각 순으로 합쳐 마지막 몇 줄
     acts = []

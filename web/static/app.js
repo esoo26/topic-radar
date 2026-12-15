@@ -12,7 +12,7 @@ const RUN = new URLSearchParams(location.search).get("run");          // 실행 
 // 아직 실행 중인 묶음이면 실행 중 화면으로 보낸다 (#23)
 if (RUN) fetch("/api/runs").then((r) => r.json()).then((j) => {
   const m = (j.runs || []).find((x) => x.run_id === RUN);
-  if (m && m.status === "running") location.replace(`/run?run=${encodeURIComponent(RUN)}`);
+  if (m && (m.status === "running" || m.status === "insufficient")) location.replace(`/run?run=${encodeURIComponent(RUN)}`);
 }).catch(() => {});
 const api = (path, q = "") => `${path}?${[q, RUN && `run=${encodeURIComponent(RUN)}`].filter(Boolean).join("&")}`;
 

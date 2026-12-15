@@ -13,13 +13,14 @@ function tick() {
 function render(p) {
   last = p;
   base = p.elapsed_s; baseAt = Date.now();
-  document.title = `토픽 레이더 · ${p.topic} ${p.status === "running" ? "분석 중" : p.status === "done" ? "완료" : "실패"}`;
+  const LOW = p.status === "insufficient";   // 문서가 너무 적어 멈춤 (#27) — 오류가 아니라 안내
+  document.title = `토픽 레이더 · ${p.topic} ${p.status === "running" ? "분석 중" : p.status === "done" ? "완료" : LOW ? "글 부족" : "실패"}`;
   $("#run-id").textContent = p.run_id;
-  $("#title").textContent = `'${p.topic}' ${p.status === "running" ? "분석 중" : p.status === "done" ? "분석 완료" : "분석이 멈췄어요"}`;
-  $("#status-line").textContent = p.status === "running" ? "무인 실행 중 · 목표 10분 이내" : p.status === "done" ? "완료" : "실패";
+  $("#title").textContent = `'${p.topic}' ${p.status === "running" ? "분석 중" : p.status === "done" ? "분석 완료" : LOW ? "관련 글이 부족해요" : "분석이 멈췄어요"}`;
+  $("#status-line").textContent = p.status === "running" ? "무인 실행 중 · 목표 10분 이내" : p.status === "done" ? "완료" : LOW ? "글 부족으로 멈춤" : "실패";
   $("#clock").textContent = fmt(p.elapsed_s);
   $("#stages").innerHTML = p.stages.map((s) => {
-    const icon = s.state === "done" ? "✓" : s.state === "running" ? "" : s.state === "failed" ? "!" : "";
+    const icon = s.state === "done" ? "✓" : s.state === "running" ? "" : s.state === "failed" ? "!" : s.state === "stopped" ? "–" : "";
     return `<li class="st ${s.state}"><span class="st-icon" aria-hidden="true">${icon}</span><span class="st-name">${esc(s.name)}</span>` +
       `<span class="st-sec num">${s.sec != null ? fmt(s.sec) : s.state === "running" ? "진행 중" : ""}</span></li>`;
   }).join("");
@@ -30,7 +31,7 @@ function render(p) {
     preflight: "실행 전에 파이썬 환경·패키지·키·오늘 남은 가디언 호출 수를 확인하고 있어요.",
     definition: "판정 기준을 정리하고 있어요.",
     agent_collect: "에이전트가 어떤 검색어로 찾을지 정하고, 몇 건이 나오는지 세어 보고, 일부를 읽어 보며 검색어를 다듬고 있어요.",
-    check: "본수집에 필요한 가디언 호출 수를 계산해 오늘 남은 수와 비교하고 있어요.",
+    check: "본수집 뒤 남을 관련 글 수를 추정하고, 필요한 가디언 호출 수를 오늘 남은 수와 비교하고 있어요.",
     collect: `고른 검색어로 기사${caps.news ? ` ${caps.news.toLocaleString()}건` : ""}과 논문${caps.papers ? ` ${caps.papers.toLocaleString()}건` : ""}을 받고 있어요.`,
     screen: "받은 글을 하나씩 읽고 판정 기준에 맞는지 판정하고 있어요. 맞는 글만 분석에 씁니다.",
     topics: "뜻이 비슷한 글끼리 묶어 하위 주제를 찾고, 이름·연도별 비중·인사이트를 만들고 있어요.",
@@ -55,6 +56,14 @@ function render(p) {
     box.innerHTML = `<p><strong>분석이 끝났습니다.</strong> ${fmt(p.elapsed_s)} 걸렸어요. 잠시 뒤 결과 화면으로 이동합니다.</p>` +
       `<a class="btn btn-primary" href="/analysis?run=${encodeURIComponent(p.run_id)}">결과 보기</a>`;
     if (!redirected) { redirected = true; setTimeout(() => (location.href = `/analysis?run=${encodeURIComponent(p.run_id)}`), 3000); }
+  } else if (LOW) {
+    box.hidden = false;
+    box.className = "result-box low";
+    $("#sub").textContent = "주제에 맞는 글이 너무 적어 에이전트가 분석을 멈췄어요. 오류가 아닙니다.";
+    box.innerHTML = `<p><strong>관련 글이 부족해 멈췄어요.</strong></p><p>${esc(p.error || "")}</p>` +
+      `<p class="note">이런 주제는 범위를 넓혀 보세요. 예: '기본소득과 취미생활' → '기본소득', '전기차 배터리 재활용' → '전기차'. ` +
+      `150건은 최근 5년 동안 해마다 30건쯤 되는 최소 규모예요.</p>` +
+      `<div class="row"><a class="btn btn-primary" href="/#start">다른 주제로 다시 시도</a></div>`;
   } else if (p.status === "failed") {
     box.hidden = false;
     box.className = "result-box bad";

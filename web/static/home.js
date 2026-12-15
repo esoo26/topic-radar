@@ -2,7 +2,7 @@
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const MODE = { precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" };
-const STAGE = { definition: "주제 정의", agent_collect: "수집 계획", check: "가디언 한도 점검", collect: "본수집", screen: "관련성 판정", topics: "하위 주제 찾기" };
+const STAGE = { definition: "주제 정의", agent_collect: "수집 계획", check: "규모·가디언 점검", collect: "본수집", screen: "관련성 판정", topics: "하위 주제 찾기" };
 let RUNS = [];
 // 공유용 링크 (/share): 저장된 분석 목록을 숨긴다. 시연용은 / (D-C08)
 const SHARE = location.pathname.replace(/\/+$/, "") === "/share";
@@ -20,6 +20,7 @@ async function loadRuns() {
   $("#run-cards").innerHTML = RUNS.map((r) => {
     const state = r.status === "done" ? `<span class="tag tag-ok">✓ 완료</span>`
       : r.status === "running" ? `<span class="tag tag-warn">실행 중 · ${esc(STAGE[r.current_stage] || r.current_stage || "")}</span>`
+      : r.status === "insufficient" ? `<span class="tag tag-code">글 부족으로 멈춤</span>`
       : `<span class="tag tag-bad">! 실패</span>`;
     const body = `<div class="rc-top">${state}<span class="tag tag-code">${esc(MODE[r.mode] || r.mode)}</span></div>` +
       `<div class="rc-topic">${esc(r.topic)}</div><div class="note">${esc((r.created || "").replace("T", " "))} · ${esc(r.run_id)}</div>` +
