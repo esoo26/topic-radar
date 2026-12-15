@@ -30,6 +30,11 @@ UMAP_PARAMS = dict(n_neighbors=15, n_components=5, min_dist=0.0, metric="cosine"
 # 최소 군집 크기는 문서 수에 비례 (D-B08): 전체의 1.5%, 최소 15. 2,000건이면 약 30 → 토픽 약 14개.
 # 어떤 주제를 넣든 '토픽 하나가 차지하는 몫의 하한'이 같아지게 한다.
 MIN_CLUSTER_SHARE, MIN_CLUSTER_FLOOR, MIN_SAMPLES = 0.015, 15, 5
+# 한 덩어리로 뭉친 결과 고치기 (D-B21): 가장 큰 하위 주제가 전체 문서의 40%를 넘으면,
+# 민감도 후보(최소 묶음 크기를 0.8~1.5배로 바꾼 것) 중 가장 큰 묶음이 40% 이하이고 미분류가 35% 이하이며
+# 하위 주제가 2개 이상인 설정을 고른다. 여럿이면 원래 크기에 가장 가까운 것, 같으면 미분류가 적은 것.
+MAX_LARGEST_SHARE, MAX_OUTLIER_SHARE = 0.40, 0.35
+CANDIDATE_FACTORS = [0.8, 0.9, 1.0, 1.1, 1.2, 1.35, 1.5]
 
 
 def min_cluster_size(n_docs):
@@ -154,17 +159,21 @@ def center_by_source(emb, doc_class):
     return out / np.linalg.norm(out, axis=1, keepdims=True)
 
 
-def build_model(n_docs):
+def build_model(n_docs, size=None, method="eom", reduced=False):
+    """size: 최소 묶음 크기(없으면 규칙대로), reduced=True면 이미 줄인 UMAP 좌표를 받아 UMAP을 건너뛴다(D-B21 다시 묶기)."""
     import hdbscan
     import umap
     from bertopic import BERTopic
+    from bertopic.dimensionality import BaseDimensionalityReduction
     from bertopic.vectorizers import ClassTfidfTransformer
     from sklearn.feature_extraction.text import CountVectorizer, ENGLISH_STOP_WORDS
 
     return BERTopic(
         embedding_model=None,  # 임베딩은 미리 계산한 것을 넣는다
-        umap_model=umap.UMAP(**UMAP_PARAMS, random_state=SEED),          # 384차원 → 5차원으로 줄이기
-        hdbscan_model=hdbscan.HDBSCAN(min_cluster_size=min_cluster_size(n_docs), min_samples=MIN_SAMPLES,
+        umap_model=(BaseDimensionalityReduction() if reduced
+                    else umap.UMAP(**UMAP_PARAMS, random_state=SEED)),   # 384차원 → 5차원으로 줄이기
+        hdbscan_model=hdbscan.HDBSCAN(min_cluster_size=size or min_cluster_size(n_docs), min_samples=MIN_SAMPLES,
+                                      cluster_selection_method=method,
                                       prediction_data=True),           # 빽빽한 곳 찾기, 나머지는 -1(미분류)
         vectorizer_model=CountVectorizer(stop_words=list(ENGLISH_STOP_WORDS) + GENRE_STOP,
                                          ngram_range=(1, 2), min_df=2),  # 단어·두 단어 묶음 세기
@@ -243,21 +252,51 @@ def borderline_diag(topics, doc_class, judgment):
     return out
 
 
-def sensitivity(model, doc_class, n_docs):
-    """최소 군집 크기를 고른 값의 0.8~1.2배로 바꿔 결과가 얼마나 흔들리는지 기록한다 (D-B08 보충).
-    UMAP 좌표를 다시 쓰므로 몇 초면 된다. 토픽 수가 크게 바뀌면 고른 값이 경계에 있다는 뜻."""
+def cluster_stats(z, doc_class, size, method="eom"):
+    """UMAP 좌표에서 최소 묶음 크기 size로 묶어 본 결과(토픽 수, 미분류, 가장 큰 묶음 비율)."""
     import hdbscan
 
+    lab = hdbscan.HDBSCAN(min_cluster_size=size, min_samples=MIN_SAMPLES, cluster_selection_method=method).fit_predict(z)
+    d = diagnostics(lab, doc_class)
+    largest = int(pd.Series(lab[lab >= 0]).value_counts().max()) if (lab >= 0).any() else 0
+    return {"min_cluster_size": size, "method": method, "n_topics": d["n_topics"], "outlier_share": d["outlier_share"],
+            "outlier_share_by_source": d["outlier_share_by_source"], "largest": largest,
+            "largest_share": round(largest / len(lab), 3)}
+
+
+def sensitivity(z, doc_class, n_docs):
+    """최소 군집 크기를 고른 값의 0.8~1.2배로 바꿔 결과가 얼마나 흔들리는지 기록한다 (D-B08 보충).
+    UMAP 좌표를 다시 쓰므로 몇 초면 된다. 토픽 수가 크게 바뀌면 고른 값이 경계에 있다는 뜻."""
     base = min_cluster_size(n_docs)
-    z = model.umap_model.embedding_
-    rows = []
-    for size in sorted({max(MIN_CLUSTER_FLOOR, round(base * f)) for f in [0.8, 0.9, 1.0, 1.1, 1.2]}):
-        lab = hdbscan.HDBSCAN(min_cluster_size=size, min_samples=MIN_SAMPLES).fit_predict(z)
-        d = diagnostics(lab, doc_class)
-        rows.append({"min_cluster_size": size, "n_topics": d["n_topics"], "outlier_share": d["outlier_share"],
-                     "outlier_share_by_source": d["outlier_share_by_source"],
-                     "largest": int(pd.Series(lab[lab >= 0]).value_counts().max()) if (lab >= 0).any() else 0})
-    return rows
+    return [cluster_stats(z, doc_class, size)
+            for size in sorted({max(MIN_CLUSTER_FLOOR, round(base * f)) for f in [0.8, 0.9, 1.0, 1.1, 1.2]})]
+
+
+def choose_clustering(z, doc_class, n_docs, first):
+    """D-B21: 가장 큰 묶음이 40%를 넘으면 후보 중 기준을 만족하는 설정을 고른다. (선택, 기록)을 돌려준다.
+    first = 처음 결과의 cluster_stats. 고를 것이 없으면 선택은 None."""
+    base = first["min_cluster_size"]
+    sizes = sorted({max(MIN_CLUSTER_FLOOR, round(base * f)) for f in CANDIDATE_FACTORS})
+    cands = [cluster_stats(z, doc_class, s) for s in sizes if s != base]
+    ok = lambda c: (c["n_topics"] >= MIN_TOPICS and c["largest_share"] <= MAX_LARGEST_SHARE
+                    and c["outlier_share"] <= MAX_OUTLIER_SHARE)
+    good = [c for c in cands if ok(c)]
+    if not good:   # 크기만 바꿔서 안 되면 더 잘게 나누는 방식(leaf)도 본다
+        leaf = [cluster_stats(z, doc_class, s, "leaf") for s in sizes]
+        cands += leaf
+        good = [c for c in leaf if ok(c)]
+    pick = min(good, key=lambda c: (abs(c["min_cluster_size"] - base), c["outlier_share"])) if good else None
+    rule = (f"가장 큰 하위 주제가 전체 문서의 {MAX_LARGEST_SHARE:.0%}를 넘으면, 후보 중 가장 큰 묶음 {MAX_LARGEST_SHARE:.0%} 이하·"
+            f"미분류 {MAX_OUTLIER_SHARE:.0%} 이하·하위 주제 {MIN_TOPICS}개 이상인 설정에서 원래 크기에 가장 가까운 것")
+    if pick:
+        reason = (f"최소 묶음 {base}에서 가장 큰 하위 주제가 문서의 {first['largest_share']:.0%}({first['largest']}건)로 "
+                  f"한 덩어리로 뭉쳤다. 기준을 만족하는 후보 중 원래 크기에 가장 가까운 최소 묶음 {pick['min_cluster_size']}"
+                  f"({pick['method']})로 다시 묶었다: 하위 주제 {pick['n_topics']}개, 가장 큰 묶음 {pick['largest_share']:.0%}, "
+                  f"미분류 {pick['outlier_share']:.0%}.")
+    else:
+        reason = (f"최소 묶음 {base}에서 가장 큰 하위 주제가 문서의 {first['largest_share']:.0%}로 뭉쳤지만 기준을 만족하는 "
+                  f"후보가 없어 처음 결과를 그대로 둔다. 결과 해석에 주의.")
+    return pick, {"rule": rule, "triggered": True, "initial": first, "candidates": cands, "chosen": pick, "reason": reason}
 
 
 def cmd_fit(corpus_path):
@@ -278,6 +317,22 @@ def cmd_fit(corpus_path):
                 raise TooFewTopics(df, n_topics=None, detail=str(e)) from e
             raise
         topics = np.asarray(topics)
+        z = model.umap_model.embedding_                    # 줄인 좌표(민감도·다시 묶기에 다시 씀)
+        size_used, method_used = min_cluster_size(len(df)), "eom"
+        first = cluster_stats(z, cls, size_used)
+        first.update({"n_topics": len(set(topics) - {-1}), "outlier_share": round(float((topics == -1).mean()), 3),
+                      "largest": int(pd.Series(topics[topics >= 0]).value_counts().max()) if (topics >= 0).any() else 0})
+        first["largest_share"] = round(first["largest"] / len(topics), 3)
+        choice = {"rule": "가장 큰 하위 주제 40% 이하 점검", "triggered": False, "initial": first}
+        if first["largest_share"] > MAX_LARGEST_SHARE:     # D-B21: 한 덩어리로 뭉침 → 후보 중에서 다시 고르기
+            pick, choice = choose_clustering(z, cls, len(df), first)
+            tr.log("토픽모델", "guard", {"최소 묶음": size_used, "가장 큰 묶음": first["largest_share"]},
+                   {"다시 묶기": bool(pick), "이유": choice["reason"]}, 0)
+            if pick:
+                size_used, method_used = pick["min_cluster_size"], pick["method"]
+                model = build_model(len(df), size=size_used, method=method_used, reduced=True)
+                topics, _ = model.fit_transform(df["text"].tolist(), embeddings=z)
+                topics = np.asarray(topics)
         n_found = len(set(topics) - {-1})
         if n_found < MIN_TOPICS:
             raise TooFewTopics(df, n_topics=n_found)
@@ -315,14 +370,18 @@ def cmd_fit(corpus_path):
     topic_coords(x, topics).to_csv(tr.dir / "coords.csv", index=False)
 
     tr.save("params", {"corpus": corpus_path, "embed_model": EMBED_MODEL, "center_by_source": True, "seed": SEED,
-                       "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": min_cluster_size(len(df)), "share": MIN_CLUSTER_SHARE,
-                                   "floor": MIN_CLUSTER_FLOOR, "min_samples": MIN_SAMPLES},
+                       "umap": UMAP_PARAMS, "hdbscan": {"min_cluster_size": size_used, "method": method_used, "rule_size": min_cluster_size(len(df)),
+                                   "share": MIN_CLUSTER_SHARE, "floor": MIN_CLUSTER_FLOOR, "min_samples": MIN_SAMPLES,
+                                   "chosen_by": "D-B21 다시 묶기" if size_used != min_cluster_size(len(df)) or method_used != "eom" else "규칙"},
                        "genre_stop_words": GENRE_STOP, "borderline_heavy": BORDERLINE_HEAVY})
-    diag["sensitivity"] = sensitivity(model, cls, len(df))
+    diag["sensitivity"] = sensitivity(z, cls, len(df))
+    diag["cluster_choice"] = choice
     tr.save("diagnostics", diag)
     tr.summary()
     print(f"  토픽 {diag['n_topics']}개, 미분류 {diag['outlier_share']:.1%} (출처별 {diag['outlier_share_by_source']}), "
           f"한 출처 쏠림 토픽 {diag['single_source_topic_share'] or 0:.0%}")
+    if choice["triggered"]:
+        print(f"  다시 묶기(D-B21): {choice['reason']}")
     print("  민감도(최소 군집 크기 → 토픽 수, 미분류): " + " / ".join(
         f"{r['min_cluster_size']}→{r['n_topics']}개 {r['outlier_share']:.0%}" for r in diag["sensitivity"]))
     print(f"  기록: runs/{tr.run_id}/")
