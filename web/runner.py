@@ -31,8 +31,13 @@ def is_case_topic(topic):
     return topic.replace(" ", "") in CASE_TOPICS
 
 
-def _python():
-    """화면 서버를 띄운 파이썬(프로젝트 .venv)으로 단계를 실행한다."""
+def _python(root):
+    """단계는 항상 프로젝트 .venv의 파이썬으로 실행한다. 화면 서버를 다른 파이썬(예: anaconda)으로 띄워도
+    분석 패키지(bertopic 등)가 있는 가상환경을 쓴다. .venv가 없을 때만 화면 서버의 파이썬을 쓴다."""
+    for rel in (".venv/bin/python", ".venv/Scripts/python.exe"):
+        p = Path(root) / rel
+        if p.exists():
+            return str(p)
     return sys.executable
 
 
@@ -44,7 +49,7 @@ def _env():
 
 def draft(root, topic):
     """초안과 경계 질문. 약 12초. 돌려주는 값: (정의ID, draft dict)."""
-    p = subprocess.run([_python(), "src/definition.py", "draft", topic], cwd=root, env=_env(),
+    p = subprocess.run([_python(root), "src/definition.py", "draft", topic], cwd=root, env=_env(),
                        capture_output=True, text=True, timeout=DRAFT_TIMEOUT_S)
     m = re.search(r"정의 ID:\s*(\S+)", p.stdout)
     if p.returncode != 0 or not m:
@@ -56,7 +61,7 @@ def draft(root, topic):
 
 
 def apply(root, def_id, answers):
-    p = subprocess.run([_python(), "src/definition.py", "apply", def_id, "--answers", json.dumps(answers)],
+    p = subprocess.run([_python(root), "src/definition.py", "apply", def_id, "--answers", json.dumps(answers)],
                        cwd=root, env=_env(), capture_output=True, text=True, timeout=60)
     if p.returncode != 0 or not (Path(root) / "runs" / def_id / "definition.json").exists():
         tail = (p.stderr or p.stdout).strip().splitlines()[-3:]
@@ -75,7 +80,7 @@ class Job:
         self.found = threading.Event()
 
     def start(self):
-        cmd = [_python(), "src/pipeline.py", "run", self.topic, "--approve", "rule"]
+        cmd = [_python(self.root), "src/pipeline.py", "run", self.topic, "--approve", "rule"]
         if self.def_id:
             cmd += ["--definition", self.def_id]
         self.proc = subprocess.Popen(cmd, cwd=self.root, env=_env(), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
