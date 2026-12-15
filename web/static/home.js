@@ -162,7 +162,7 @@ function renderMethod() {
   $("#m-stage").innerHTML = `<article class="m-card">` +
     `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3></div>` +
     (shots.length ? `<div class="m-split">${figureHtml(shots)}<div class="m-side">${legend}` +
-      `<div class="m-does"><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div>${chips}</div></div>`
+      doesHtml(s, sh) + `${chips}</div></div>`
       : `<div class="m-two"><div><p class="label">화면에서 보이는 것</p><p>${esc(s.screen || "")}</p></div><div><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div></div>`) +
     sec("screen", "화면 설명 (글)", shots.length && s.screen ? `<p class="m-plain">${esc(s.screen)}</p>` : "") +
     sec("concepts", `수업 개념 <span class="subtle">${(s.concepts || []).length}</span>`, concepts && `<ul class="m-list">${concepts}</ul>`) +
@@ -173,6 +173,8 @@ function renderMethod() {
     `</article>`;
   $$("#m-stage [data-shot]").forEach((b) => b.addEventListener("click", () => { M.shot = +b.dataset.shot; M.spot = null; renderMethod(); }));
   $$("#m-stage .m-legend li, #m-stage .m-box").forEach((x) => x.addEventListener("click", () => spot(+x.dataset.n)));
+  const back = $("#m-back");
+  if (back) back.addEventListener("click", () => { M.spot = null; renderMethod(); });
   const img = $("#m-stage .m-shot img");
   if (img) {   // 세로로 긴 캡처는 높이를 줄여 카드 안에 들어오게 (이미지는 2배 해상도)
     const fit = () => { img.parentElement.style.maxWidth = `${Math.min(img.naturalWidth / 2, (img.naturalWidth / img.naturalHeight) * 540)}px`; };
@@ -181,6 +183,18 @@ function renderMethod() {
   $("#m-count").textContent = `${M.i + 1} / ${M.steps.length}`;
   $("#m-prev").disabled = M.i === 0;
   $("#m-next").disabled = M.i === M.steps.length - 1;
+}
+// R-02 (PM_REQUESTS): 번호를 누르면 '뒤에서 하는 일' 자리에 그 번호만의 설명(method.json 단계의 marks, 열쇠 = 그림 파일 + 번호).
+// 맞는 설명이 없으면 단계 전체 설명(does) 그대로.
+function doesHtml(s, sh) {
+  const mk = sh && M.spot ? (sh.markers || []).find((x) => x.n === M.spot) : null;
+  const mark = mk ? (s.marks || []).find((x) => x.shot === sh.src && +x.n === mk.n) : null;
+  if (!mark) return `<div class="m-does"><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div>`;
+  const facts = (mark.facts || []).map((f) => `<tr><td>${esc(f.label)}</td><td class="num">${esc(f.value)}</td>` +
+    `<td class="subtle m-src">${esc(f.source || "")}</td></tr>`).join("");
+  return `<div class="m-does m-mark"><p class="label"><span class="m-n sm">${mk.n}</span>${esc(mk.label)}</p>` +
+    `<p>${esc(mark.body || "")}</p>${facts ? `<table class="data m-nums m-facts"><tbody>${facts}</tbody></table>` : ""}` +
+    `<button class="m-back" id="m-back">← 단계 전체 설명</button></div>`;
 }
 function spot(n) { M.spot = M.spot === n ? null : n; renderMethod(); }
 function go2(k) {
