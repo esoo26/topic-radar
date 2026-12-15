@@ -1,0 +1,68 @@
+{
+  "run_id": "20261215-233317-pipeline",
+  "topic": "독서",
+  "created": "2026-12-15T23:33:17",
+  "updated": "2026-12-15T23:36:33",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "runs/20261215-233242-definition/definition.json",
+  "stages": {
+    "definition": "20261215-233242-definition",
+    "agent_collect": "20261215-233327-agent-collect",
+    "collect": "20261215-233445-collect",
+    "screen": "20261215-233518-screen",
+    "topics": "20261215-233621-topics"
+  },
+  "stage_sec": {
+    "preflight": 9.7,
+    "definition": 0.0,
+    "agent_collect": 76.8,
+    "check": 1.2,
+    "collect": 33.2,
+    "screen": 51.7,
+    "topics": 23.3
+  },
+  "error": null,
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 46124,
+  "dirs": {
+    "agent-collect": "20261215-233327-agent-collect",
+    "collect": "20261215-233445-collect",
+    "screen": "20261215-233518-screen",
+    "topics-embed": "20261215-233610-topics-embed",
+    "topics": "20261215-233621-topics",
+    "topics-name": "20261215-233627-topics-name",
+    "topics-shares": "20261215-233629-topics-shares",
+    "insight": "20261215-233629-insight"
+  },
+  "approved_rounds": {
+    "news": "2",
+    "papers": "1"
+  },
+  "approval_reason": "뉴스 2회차 = 추정 관련 문서 115건으로 최대; 논문 1회차 = 정밀도 0.80(0.6 이상) 중 800건 추출 시 관련 약 640건으로 최대 (D-034·D-020)",
+  "expected": {
+    "news_est": 114,
+    "paper_est": 640,
+    "est": 754,
+    "hi": 895,
+    "min_docs": 150
+  },
+  "guardian": {
+    "뉴스 예상 건수": 344,
+    "예상 호출": 2,
+    "오늘 남은 호출": 408,
+    "상한": 120
+  },
+  "corpus_size": {
+    "n_docs": 1133,
+    "n_news": 341,
+    "n_paper": 792
+  }
+}

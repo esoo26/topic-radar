@@ -1,0 +1,50 @@
+{
+  "topic": "독서",
+  "topic_en": "Reading (독서): reading practices, reading behaviour, and reading education",
+  "core": "Documents about reading as a human activity: how people read books and other texts, why they read or do not read, and how reading is taught, promoted, measured, or changed over time. The central object is the act and habit of reading (print or digital text read for understanding or pleasure), together with the people, institutions, and policies that shape it.",
+  "include": [
+    "Studies or news on reading habits and reading rates of individuals or populations (e.g., national reading surveys, how many books adults read per year)",
+    "Reading education and literacy instruction for children or adults, including reading comprehension teaching and school reading programmes",
+    "Reading promotion campaigns, reading-culture policies, library reading programmes, and book-gifting or reading-club initiatives",
+    "Research on reading processes and effects: comprehension, reading speed, deep versus skimming reading, and effects of reading on empathy or wellbeing",
+    "Digital versus print reading: e-book and screen reading habits, smartphone or social-media effects on reading time and attention to text",
+    "Publishing-market news that is explicitly about readers' reading behaviour, such as sales trends driven by reader habits or bestseller reading trends"
+  ],
+  "exclude": [
+    "Book reviews, literary criticism, or author interviews that discuss a book's content without addressing how people read or reading habits",
+    "Reading as a method or data source only, such as a computational study that uses text corpora or a survey instrument that asks about reading as one item",
+    "Machine reading comprehension or NLP models that 'read' text, with no human reader in focus",
+    "Generic news about book prices, bookstore openings, or publishing contracts with no reading-behaviour angle",
+    "Papers on general literacy or language learning that do not concern reading activity (e.g., grammar acquisition, speaking skills)"
+  ],
+  "boundary": [
+    "INCLUDE documents about reading apps, e-readers, and reading platforms, even when they report no reader behaviour data.",
+    "INCLUDE documents whose title or excerpt names reading or reading habits as a main subject or main variable; EXCLUDE documents where reading appears only as one of several minor survey items or as a method.",
+    "INCLUDE reading education and literacy instruction that targets reading activity or reading comprehension for any age group."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "어떤 문서를 '독서'의 핵심으로 볼까요? 예: '성인 독서율 감소' 기사(사람의 독서 행위) vs '독서 앱 출시 소식'(도구 자체). 독서 앱 사용 실태를 다루는 기사는 어떻게 할까요?",
+      "option": "b",
+      "label": "독서 관련 제품·플랫폼까지 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "독서를 주제로 하는 문서와 독서를 도구·배경으로만 쓰는 문서를 어떻게 가를까요? 예: '독서 습관 설문으로 본 우울증 연구'(독서가 주요 변수) vs '텍스트 코퍼스를 읽는 AI 모델'(독서가 방법).",
+      "option": "a",
+      "label": "제목·요약에서 독서가 주된 대상이면 포함, 부차 변수면 제외",
+      "default": false
+    },
+    "q3": {
+      "question": "아동·청소년의 읽기 교육(문해력 수업, 읽기 지도법)을 독서 주제에 넣을까요? 예: '초등 저학년 읽기 유창성 수업 연구'.",
+      "option": "a",
+      "label": "포함 (읽기 행위를 기르는 교육은 독서의 일부)",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Reading (독서): reading practices, reading behaviour, and reading education.\nDocuments about reading as a human activity: how people read books and other texts, why they read or do not read, and how reading is taught, promoted, measured, or changed over time. The central object is the act and habit of reading (print or digital text read for understanding or pleasure), together with the people, institutions, and policies that shape it.\nINCLUDE documents about:\n- Studies or news on reading habits and reading rates of individuals or populations (e.g., national reading surveys, how many books adults read per year)\n- Reading education and literacy instruction for children or adults, including reading comprehension teaching and school reading programmes\n- Reading promotion campaigns, reading-culture policies, library reading programmes, and book-gifting or reading-club initiatives\n- Research on reading processes and effects: comprehension, reading speed, deep versus skimming reading, and effects of reading on empathy or wellbeing\n- Digital versus print reading: e-book and screen reading habits, smartphone or social-media effects on reading time and attention to text\n- Publishing-market news that is explicitly about readers' reading behaviour, such as sales trends driven by reader habits or bestseller reading trends\nEXCLUDE documents about:\n- Book reviews, literary criticism, or author interviews that discuss a book's content without addressing how people read or reading habits\n- Reading as a method or data source only, such as a computational study that uses text corpora or a survey instrument that asks about reading as one item\n- Machine reading comprehension or NLP models that 'read' text, with no human reader in focus\n- Generic news about book prices, bookstore openings, or publishing contracts with no reading-behaviour angle\n- Papers on general literacy or language learning that do not concern reading activity (e.g., grammar acquisition, speaking skills)\nBoundary decisions (set by the researcher):\n- INCLUDE documents about reading apps, e-readers, and reading platforms, even when they report no reader behaviour data.\n- INCLUDE documents whose title or excerpt names reading or reading habits as a main subject or main variable; EXCLUDE documents where reading appears only as one of several minor survey items or as a method.\n- INCLUDE reading education and literacy instruction that targets reading activity or reading comprehension for any age group.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "6a7d7b3143f4"
+}

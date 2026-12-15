@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "독서",
+  "definition_ref": "runs/20261215-233242-definition/definition.json",
+  "news_round": "2",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(\"reading habits\" OR \"reading habit\" OR \"reading rates\" OR \"reading survey\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading skills\" OR \"reading education\" OR \"reading programme\" OR \"reading campaign\" OR \"children's reading\" OR \"adult reading\" OR \"e-reader\" OR \"e-books\" OR \"reading culture\" OR \"how people read\" OR \"don't read books\" OR \"reading decline\" OR \"reading time\" OR \"illiteracy\" OR \"reading scores\") AND (reading OR readers OR books OR literacy) NOT \"Reading FC\" NOT \"Reading Football Club\"",
+    "news_tag": "",
+    "news_tag_query": "\"reading habits\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading campaign\" OR \"reading survey\" OR \"reading skills\" OR \"reading rates\" OR \"e-reader\" OR \"reading decline\"",
+    "paper_query": "(\"reading comprehension\" OR \"reading habits\" OR \"reading behavior\" OR \"reading behaviour\" OR \"reading skills\" OR \"reading instruction\" OR \"reading achievement\" OR \"reading engagement\" OR \"reading motivation\" OR \"reading for pleasure\" OR \"e-reader\" OR \"digital reading\" OR \"reading speed\" OR \"print reading\" OR \"reading literacy\" OR \"reading intervention\")",
+    "paper_title_query": "(\"reading\" OR \"readers\" OR \"reading comprehension\" OR \"reading habits\")"
+  }
+}

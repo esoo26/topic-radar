@@ -1,0 +1,1592 @@
+{
+  "topic": "독서",
+  "definition": "Topic: Reading (독서): reading practices, reading behaviour, and reading education.\nDocuments about reading as a human activity: how people read books and other texts, why they read or do not read, and how reading is taught, promoted, measured, or changed over time. The central object is the act and habit of reading (print or digital text read for understanding or pleasure), together with the people, institutions, and policies that shape it.\nINCLUDE documents about:\n- Studies or news on reading habits and reading rates of individuals or populations (e.g., national reading surveys, how many books adults read per year)\n- Reading education and literacy instruction for children or adults, including reading comprehension teaching and school reading programmes\n- Reading promotion campaigns, reading-culture policies, library reading programmes, and book-gifting or reading-club initiatives\n- Research on reading processes and effects: comprehension, reading speed, deep versus skimming reading, and effects of reading on empathy or wellbeing\n- Digital versus print reading: e-book and screen reading habits, smartphone or social-media effects on reading time and attention to text\n- Publishing-market news that is explicitly about readers' reading behaviour, such as sales trends driven by reader habits or bestseller reading trends\nEXCLUDE documents about:\n- Book reviews, literary criticism, or author interviews that discuss a book's content without addressing how people read or reading habits\n- Reading as a method or data source only, such as a computational study that uses text corpora or a survey instrument that asks about reading as one item\n- Machine reading comprehension or NLP models that 'read' text, with no human reader in focus\n- Generic news about book prices, bookstore openings, or publishing contracts with no reading-behaviour angle\n- Papers on general literacy or language learning that do not concern reading activity (e.g., grammar acquisition, speaking skills)\nBoundary decisions (set by the researcher):\n- INCLUDE documents about reading apps, e-readers, and reading platforms, even when they report no reader behaviour data.\n- INCLUDE documents whose title or excerpt names reading or reading habits as a main subject or main variable; EXCLUDE documents where reading appears only as one of several minor survey items or as a method.\n- INCLUDE reading education and literacy instruction that targets reading activity or reading comprehension for any age group.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261215-233242-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "football/reading",
+      "name": "Reading"
+    },
+    {
+      "id": "travel/reading",
+      "name": "Reading holidays"
+    },
+    {
+      "id": "weather/reading",
+      "name": "Reading"
+    },
+    {
+      "id": "uk-news/reading",
+      "name": "Reading"
+    },
+    {
+      "id": "football/reading-women",
+      "name": "Reading Women"
+    },
+    {
+      "id": "books/summer-reading-2009",
+      "name": "Summer reading 2009"
+    },
+    {
+      "id": "books/summer-reading-2017",
+      "name": "Summer reading 2017"
+    },
+    {
+      "id": "books/summer-reading-2010",
+      "name": "Summer reading 2010"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"reading habits\" OR \"reading habit\" OR \"reading rates\" OR \"reading survey\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading skills\" OR \"reading education\" OR \"reading programme\" OR \"reading campaign\" OR \"children's reading\" OR \"adult reading\" OR \"e-reader\" OR \"e-books\" OR \"reading culture\" OR \"how people read\" OR \"don't read books\" OR \"reading decline\" OR \"reading time\" OR \"illiteracy\" OR \"reading scores\") AND (reading OR readers OR books OR literacy)",
+        "news_tag": "",
+        "news_tag_query": "\"reading habits\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading campaign\" OR \"reading survey\" OR \"reading skills\"",
+        "paper_query": "(\"reading comprehension\" OR \"reading habits\" OR \"reading behavior\" OR \"reading behaviour\" OR \"reading skills\" OR \"reading instruction\" OR \"reading achievement\" OR \"reading engagement\" OR \"reading motivation\" OR \"reading for pleasure\" OR \"e-reader\" OR \"digital reading\" OR \"reading speed\" OR \"print reading\" OR \"reading literacy\" OR \"reading intervention\")",
+        "paper_title_query": "(\"reading\" OR \"readers\" OR \"reading comprehension\" OR \"reading habits\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 50,
+            "2023": 57,
+            "2024": 62,
+            "2025": 69,
+            "2026": 104
+          },
+          "sample": [
+            {
+              "id": "books/2026/sep/01/anita-brookner-by-hermione-lee-review-an-enigmatic-literary-great-given-her-due",
+              "title": "Anita Brookner by Hermione Lee review – an enigmatic literary great given her due",
+              "text": "This exhaustive biography of the Booker winner brings her properly out of the shadows for the first time",
+              "date": "2026-09-01"
+            },
+            {
+              "id": "music/2026/aug/29/dolly-parton-rotherham-visit-imagination-library-launch",
+              "title": "‘In walked this big bundle of energy’: the day Dolly Parton came to Rotherham",
+              "text": "Country star came to South Yorkshire town in 2007 for UK launch of the Imagination Library, her book donation scheme",
+              "date": "2026-08-29"
+            },
+            {
+              "id": "music/2026/aug/25/dolly-parton-obituary",
+              "title": "Dolly Parton obituary",
+              "text": "Glamorous and astute singer-songwriter whose bountiful talent had an appeal reaching far beyond her country roots",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "wellness/2026/aug/17/content-creators-finanaces-debt",
+              "title": "Would you tell strangers how much debt you have? The people sharing how much money they owe online",
+              "text": "In an era of transparency, people are detailing their financial struggles on the internet, breaking one of the last social taboos",
+              "date": "2026-08-17"
+            },
+            {
+              "id": "sport/2026/aug/15/espn-layoffs-nba-coverage-hot-takes",
+              "title": "As ESPN cuts familiar faces, its retreat from serious NBA coverage is complete",
+              "text": "As ESPN cuts expert voices and rewards viral argument, fans who want to understand basketball are building a smarter conversation elsewhere",
+              "date": "2026-08-15"
+            },
+            {
+              "id": "books/ng-interactive/2026/aug/08/i-hate-what-ai-is-doing-to-the-minds-and-happiness-of-the-young-katherine-rundell-on-the-view-from-the-classroom",
+              "title": "‘I hate what AI is doing to the minds and happiness of the young’: Katherine Rundell on the view from the classroom",
+              "text": "Education is at a crossroads, argues the author and academic. Should we embrace new technology in the name of efficiency, or is it time to fight back?",
+              "date": "2026-08-08"
+            },
+            {
+              "id": "commentisfree/2026/aug/05/anthropic-ai-destroying-books",
+              "title": "Why is Anthropic destroying books? | Kathryn James",
+              "text": "The AI company apparently found destructively scanning ‘all the books in the world’ easier than dealing with copyright in its quest for training data",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "australia-news/2026/aug/04/naplan-results-2026-reading-writing-australian-school-standards",
+              "title": "Naplan results 2026: reading and writing worsens in Australian schools as one in three students fail to meet benchmarks",
+              "text": "Education minister Jason Clare says the results showed ‘real challenges’ but numeracy scores were heartening",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "books/2026/aug/02/could-a-couch-to-5k-for-books-get-you-back-into-reading",
+              "title": "Could a couch-to-5k for books get you back into reading? ",
+              "text": "With smartphones stealing our attention, we’re picking up fewer books than ever. A novelist shares her eight-week scheme to get you back into the habit",
+              "date": "2026-08-02"
+            },
+            {
+              "id": "thefilter-us/2026/jul/18/best-screen-free-activities-summer",
+              "title": "Stuck inside? Our favorite puzzles, games and screen-free diversions keep the spirit of summer alive",
+              "text": "Don’t let wildfires and blistering temperatures ruin your fun. Our favorite screen-free activities keep you laughing, relaxing and even working out indoors",
+              "date": "2026-07-18"
+            },
+            {
+              "id": "books/2026/mar/05/stress-fun-teachers-parents-world-book-day",
+              "title": "Extra stress or a bit of fun? Teachers and parents discuss World Book Day",
+              "text": "As children dress up in UK and Ireland on Thursday, not everyone is on the same page over event’s pros and cons",
+              "date": "2026-03-05"
+            },
+            {
+              "id": "books/2026/mar/05/from-thermal-underwear-to-hairy-jam-world-book-day-titles-take-over-uk-book-chart",
+              "title": "From thermal underwear to ‘hairy’ jam: World Book Day titles take over UK book chart",
+              "text": "Jamie Smart’s Bunny vs Monkey: Total Chaos! was No 1 in the chart last week as the Top 10 was dominated by the charity’s discounted children’s reads ahead of annual event",
+              "date": "2026-03-05"
+            },
+            {
+              "id": "education/2026/mar/03/schools-england-dressing-up-world-book-day-mps-",
+              "title": "Schools in England sidelining dressing-up for World Book Day, MPs hear",
+              "text": "Literacy experts say move comes over cost concerns and fears costumes can detract from reading for pleasure",
+              "date": "2026-03-03"
+            },
+            {
+              "id": "education/ng-interactive/2026/mar/03/cheating-machine-or-powerful-assistant-the-ai-anxieties-of-a-trainee-teacher",
+              "title": "Teacher v chatbot: my journey into the classroom in the age of AI",
+              "text": "<strong>The long read:</strong> I was a newcomer, negotiating all of the usual classroom difficulties for the first time. Throwing AI into the mix felt like downing a coffee in the middle of a panic attack",
+              "date": "2026-03-03"
+            },
+            {
+              "id": "commentisfree/2026/feb/28/national-year-of-reading-books-joy-story-literature",
+              "title": "The National Year of Reading celebrates the ‘joy’ of books. But let’s not forget they can also be deeply troubling, too | Charlotte Higgins",
+              "text": "Encounters with great art can be absorbing, unsettling and even painful. How has this been tamed into ‘reading for pleasure’, asks Charlotte Higgins, the Guardian’s chief culture writer",
+              "date": "2026-02-28"
+            },
+            {
+              "id": "books/2026/feb/26/inclusive-books-for-children-awards-winners-supa-nova-chante-timothy",
+              "title": "‘These books are pushing boundaries’: winners of £30,000 Inclusive Books for Children awards announced",
+              "text": "Supa Nova by Chanté Timothy, a graphic novel about a young Black girl with a love for science, won the children’s fiction category and inaugural children’s choice prize",
+              "date": "2026-02-26"
+            },
+            {
+              "id": "books/2026/feb/24/america-says-goodbye-paperback",
+              "title": "‘We’re losing accessibility’: the US says goodbye to the mass-market paperback",
+              "text": "The so-called ‘pocket book’ sold in supermarkets is being phased out across the US, the latest sign of an ongoing shift in how people are choosing to read",
+              "date": "2026-02-24"
+            },
+            {
+              "id": "gnm-press-office/2026/feb/23/dirty-business-the-guardian-and-channel-4-partner-to-promote-new-factual-drama-exposing-britains-sewage-scandal",
+              "title": "Dirty Business: The Guardian and Channel 4 partner to promote new factual drama exposing Britain’s sewage scandal ",
+              "text": "The Guardian will use its full suite of formats including a Guardian-wide advertising takeover to drive audiences to watch Channel 4’s new series, Dirty Business.",
+              "date": "2026-02-23"
+            },
+            {
+              "id": "thefilter-us/2026/feb/22/best-laptop-backpacks-bags",
+              "title": "These are the nine best US laptop backpacks for hauling tech gear on the go – tested",
+              "text": "Your $1,000 laptop deserves a protective home on the road. A tech journalist and frequent traveler recommends his nine favorites",
+              "date": "2026-02-22"
+            },
+            {
+              "id": "education/2026/feb/22/teenage-boys-reading-books-research",
+              "title": "Only 10% of boys aged 14-16 read daily for pleasure, National Literacy Trust finds",
+              "text": "Exclusive: Report says British teenagers’ time for books is being crowded out by schoolwork, screens and sports",
+              "date": "2026-02-22"
+            },
+            {
+              "id": "lifeandstyle/2025/mar/09/i-keep-fantasising-about-living-in-total-solitude-in-a-forest",
+              "title": "I keep fantasising about living in total solitude in a forest",
+              "text": "Maybe your isolation vision reflects a need to escape from the weight of responsibility that life inevitably brings, suggests Philippa Perry",
+              "date": "2025-03-09"
+            },
+            {
+              "id": "books/2025/mar/09/melbourne-silent-book-clubs-feature",
+              "title": "Silence please: how book clubs without the chat help focus the mind",
+              "text": "A Silent Book Club is growing in popularity in Melbourne as an antidote to the social pressure of group discussions",
+              "date": "2025-03-08"
+            },
+            {
+              "id": "commentisfree/2025/mar/08/romantasy-fiction-books-women-men-heroes",
+              "title": "What do women really want from men? I delved into romantasy and found a good few clues | Max Fletcher",
+              "text": "In these novels, the heroes are – to borrow a term from the fandom – cinnamon rolls: soft-hearted, sweet and, yes, delicious, says writer Max Fletcher",
+              "date": "2025-03-08"
+            },
+            {
+              "id": "books/2025/mar/06/new-poll-finds-40-of-britons-have-not-read-a-book-in-the-past-year",
+              "title": "New poll finds 40% of Britons have not read a book in the past year",
+              "text": "The median British adult has read or listened to three books in the past 12 months with reading habits also split along gender, class and political divides",
+              "date": "2025-03-06"
+            },
+            {
+              "id": "wellness/2025/feb/26/health-insurance-claims-social-media",
+              "title": "My $30,000 health insurance claim was denied. Then I tweeted about it",
+              "text": "Public shaming works – but it’s also a sign of how broken the appeals process is in the US health insurance industry",
+              "date": "2025-02-26"
+            },
+            {
+              "id": "education/2025/feb/25/audiobooks-england-new-schools-curriculum-reading-national-literacy-trust-poll",
+              "title": "Ministers urged to add audiobooks to England’s new schools curriculum",
+              "text": "Charity calls for move after poll finds ‘crisis’ levels of reading for pleasure and rise in 8- to 18-year-olds enjoying audio",
+              "date": "2025-02-26"
+            },
+            {
+              "id": "books/2025/feb/12/australians-want-to-read-more-books-what-is-stopping-us",
+              "title": "50% of Australians want to read more – but don’t. So what is stopping us?",
+              "text": "New research from Monash University has found that readers and non-readers alike aspire to read more books but struggle with distractions, motivation and even browsing",
+              "date": "2025-02-11"
+            },
+            {
+              "id": "artanddesign/2025/feb/09/poet-and-artist-jay-bernard-i-think-our-problem-today-is-technical-illiteracy",
+              "title": "Poet and artist Jay Bernard: ‘I think our problem today is technical illiteracy’",
+              "text": "The award-winning poet and artist on exploring attitudes around Brexit, using AI in their work, and swapping London for Paris",
+              "date": "2025-02-09"
+            },
+            {
+              "id": "lifeandstyle/2025/jan/23/the-kindness-of-strangers-i-lost-my-kindle-and-the-person-who-found-it-loved-my-book-collection",
+              "title": "The kindness of strangers: I lost my Kindle – and the person who found it loved my book collection ",
+              "text": "We exchanged emails and arranged to meet. One friend quipped that if we got married it’d make a magnificent story",
+              "date": "2025-01-22"
+            },
+            {
+              "id": "lifeandstyle/2025/jan/20/floor-is-lava-holiday-homework-and-sensory-play-tips-for-surviving-the-final-stretch-of-the-school-holidays",
+              "title": "Floor is lava, holiday homework and sensory play: tips for surviving the final stretch of the school holidays",
+              "text": "Parents share how they’re getting through the summer break without relying on extra screen time",
+              "date": "2025-01-19"
+            }
+          ],
+          "precision": {
+            "k": 9,
+            "n": 30,
+            "p": 0.3,
+            "ci95": [
+              0.17,
+              0.48
+            ]
+          },
+          "est_relevant_total": 103,
+          "irrelevant_examples": [
+            {
+              "title": "Anita Brookner by Hermione Lee review – an enigmatic literary great given her due",
+              "why": "작가 전기 서평으로 독서 습관이나 독자 행동을 다루지 않는다."
+            },
+            {
+              "title": "‘In walked this big bundle of energy’: the day Dolly Parton came to Rotherham",
+              "why": "아동 도서 기증 프로그램 Imagination Library를 다루지만 독서 습관이나 독서 증진 효과가 주제인지 제목·발췌만으로는 불분명하다."
+            },
+            {
+              "title": "Dolly Parton obituary",
+              "why": "가수의 부고 기사로 독서나 독서 교육과 관련이 없다."
+            },
+            {
+              "title": "Would you tell strangers how much debt you have? The people sharing how much money they owe online",
+              "why": "온라인에서 부채를 공유하는 사람들에 관한 기사로 독서와 무관하다."
+            },
+            {
+              "title": "As ESPN cuts familiar faces, its retreat from serious NBA coverage is complete",
+              "why": "스포츠 방송 보도로 독서와 관련이 없다."
+            },
+            {
+              "title": "‘I hate what AI is doing to the minds and happiness of the young’: Katherine Rundell on the view from the classroom",
+              "why": "교육에서 AI가 아이들의 마음에 미치는 영향을 다루지만 독서 행위나 읽기 교육이 중심인지는 발췌만으로 불분명하다."
+            }
+          ],
+          "judgments": {
+            "books/2026/sep/01/anita-brookner-by-hermione-lee-review-an-enigmatic-literary-great-given-her-due": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "작가 전기 서평으로 독서 습관이나 독자 행동을 다루지 않는다."
+            },
+            "music/2026/aug/29/dolly-parton-rotherham-visit-imagination-library-launch": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "아동 도서 기증 프로그램 Imagination Library를 다루지만 독서 습관이나 독서 증진 효과가 주제인지 제목·발췌만으로는 불분명하다."
+            },
+            "music/2026/aug/25/dolly-parton-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "가수의 부고 기사로 독서나 독서 교육과 관련이 없다."
+            },
+            "wellness/2026/aug/17/content-creators-finanaces-debt": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "온라인에서 부채를 공유하는 사람들에 관한 기사로 독서와 무관하다."
+            },
+            "sport/2026/aug/15/espn-layoffs-nba-coverage-hot-takes": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "스포츠 방송 보도로 독서와 관련이 없다."
+            },
+            "books/ng-interactive/2026/aug/08/i-hate-what-ai-is-doing-to-the-minds-and-happiness-of-the-young-katherine-rundell-on-the-view-from-the-classroom": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "교육에서 AI가 아이들의 마음에 미치는 영향을 다루지만 독서 행위나 읽기 교육이 중심인지는 발췌만으로 불분명하다."
+            },
+            "commentisfree/2026/aug/05/anthropic-ai-destroying-books": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 기업의 책 스캔과 저작권 문제를 다루며 독자의 독서 행위와 무관하다."
+            },
+            "australia-news/2026/aug/04/naplan-results-2026-reading-writing-australian-school-standards": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "학교 읽기·쓰기 성취도 결과를 다루는 국가 학업 평가 기사로 읽기 교육 성과에 해당한다."
+            },
+            "books/2026/aug/02/could-a-couch-to-5k-for-books-get-you-back-into-reading": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "사람들이 책을 덜 읽게 된 현상과 독서 습관을 되찾는 방법을 다룬다."
+            },
+            "thefilter-us/2026/jul/18/best-screen-free-activities-summer": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "화면 없는 여가 활동 추천 기사로 독서 습관을 주제로 삼지 않는다."
+            },
+            "books/2026/mar/05/stress-fun-teachers-parents-world-book-day": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "세계 책의 날 행사에 대한 교사와 부모의 논쟁을 다루지만 독서 증진이 실질 주제인지 발췌로는 분명하지 않다."
+            },
+            "books/2026/mar/05/from-thermal-underwear-to-hairy-jam-world-book-day-titles-take-over-uk-book-chart": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "세계 책의 날 도서가 차트를 장악했다는 출판 시장 뉴스로 독자 행동과의 연결이 약하다."
+            },
+            "education/2026/mar/03/schools-england-dressing-up-world-book-day-mps-": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "학교의 독서 증진 행사와 즐거운 독서에 미치는 영향을 다루는 기사다."
+            },
+            "education/ng-interactive/2026/mar/03/cheating-machine-or-powerful-assistant-the-ai-anxieties-of-a-trainee-teacher": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "교생의 교실 경험과 AI 불안을 다루며 독서 교육이 주제가 아니다."
+            },
+            "commentisfree/2026/feb/28/national-year-of-reading-books-joy-story-literature": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "국가 독서의 해 캠페인과 즐거움을 위한 독서라는 독서 장려 정책을 다룬다."
+            },
+            "books/2026/feb/26/inclusive-books-for-children-awards-winners-supa-nova-chante-timothy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "아동 도서 시상 소식으로 독자의 독서 행위나 독서 교육과 직접 관련이 없다."
+            },
+            "books/2026/feb/24/america-says-goodbye-paperback": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "독자들이 읽는 방식이 바뀌고 있다는 점을 언급하지만 독서 행동 데이터보다 출판 형식 변화가 중심이다."
+            },
+            "gnm-press-office/2026/feb/23/dirty-business-the-guardian-and-channel-4-partner-to-promote-new-factual-drama-exposing-britains-sewage-scandal": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "TV 드라마 홍보 제휴 소식으로 독서와 무관하다."
+            },
+            "thefilter-us/2026/feb/22/best-laptop-backpacks-bags": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노트북 가방 추천 기사로 독서와 관련이 없다."
+            },
+            "education/2026/feb/22/teenage-boys-reading-books-research": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "청소년의 즐거움을 위한 독서 빈도를 조사한 보고서를 다룬다."
+            },
+            "lifeandstyle/2025/mar/09/i-keep-fantasising-about-living-in-total-solitude-in-a-forest": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "고독에 대한 상담 칼럼으로 독서와 관련이 없다."
+            },
+            "books/2025/mar/09/melbourne-silent-book-clubs-feature": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "조용히 책을 읽는 독서 모임의 성장을 다뤄 독서 습관과 독서 문화에 해당한다."
+            },
+            "commentisfree/2025/mar/08/romantasy-fiction-books-women-men-heroes": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "로맨타지 장르 독자층을 다루지만 독서 행위보다 작품 속 남성상 해석에 치우쳐 있다."
+            },
+            "books/2025/mar/06/new-poll-finds-40-of-britons-have-not-read-a-book-in-the-past-year": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "영국 성인의 연간 독서량과 독서 습관을 조사한 여론조사 기사다."
+            },
+            "wellness/2025/feb/26/health-insurance-claims-social-media": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "건강보험 청구와 소셜미디어 공개에 관한 기사로 독서와 무관하다."
+            },
+            "education/2025/feb/25/audiobooks-england-new-schools-curriculum-reading-national-literacy-trust-poll": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "즐거움을 위한 독서 위기 조사와 학교 교육과정에 오디오북을 넣자는 독서 교육 정책을 다룬다."
+            },
+            "books/2025/feb/12/australians-want-to-read-more-books-what-is-stopping-us": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "호주인의 독서 욕구와 독서를 방해하는 요인을 연구한 기사다."
+            },
+            "artanddesign/2025/feb/09/poet-and-artist-jay-bernard-i-think-our-problem-today-is-technical-illiteracy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "시인과 예술가의 인터뷰로 독서 습관이나 읽기 교육을 다루지 않는다."
+            },
+            "lifeandstyle/2025/jan/23/the-kindness-of-strangers-i-lost-my-kindle-and-the-person-who-found-it-loved-my-book-collection": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "전자책 리더기 분실이라는 개인 일화로 독서 행위 자체보다 우연한 만남이 중심이다."
+            },
+            "lifeandstyle/2025/jan/20/floor-is-lava-holiday-homework-and-sensory-play-tips-for-surviving-the-final-stretch-of-the-school-holidays": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "방학 중 아이를 돌보는 활동 팁으로 독서가 주제가 아니다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 2989,
+            "2023": 3382,
+            "2024": 3903,
+            "2025": 5297,
+            "2026": 6168
+          },
+          "abstract_rate": 0.944,
+          "sample": [
+            {
+              "id": "W4402194798",
+              "title": "Eye-Tracking in Formal Education. Understanding Map Reading Skills and Their Development",
+              "text": "Maps intricately weave into the fabric of our lives, extending beyond daily navigation to serve as cultural artifacts. Their historical and contemporary relevance transcends mere navigation, evolving into a medium through which human beings communicate and understand their environment. This evolution has encouraged various disciplines to examine maps, inspiring formal education to teach map reading skills and prompting cartographic research to focus on the dynamic relationship between maps and their users.",
+              "date": "2024"
+            },
+            {
+              "id": "W4390687212",
+              "title": "Implementation of the Bomb Snakes and Ladders Game Based on the ECOLA Learning Model to Improve Reading Skills in Elementary Schools",
+              "text": "In PISA in 2018, Indonesia was ranked 74th out of 80 countries. In the reading ability category, Indonesia obtained an average score of 371, which is below the OECD average score of 489. In fact, literacy is an initial ability that every individual must have to live life in the future. Schools are responsible for creating a reading culture for students. This is a challenge for teachers to help increase students' reading motivation. This classroom action research aims to improve the reading skills of grade 5 elementary school students by implementing the ECOLA learning model based on the bomb snakes and ladders game. This research is a type of classroom action research (PTK) using two cycles. The design used in the research is the Kemmis and Mc Spiral model. Taggart was developed by Stephen Kemmis and Robin Mc Taggart in 1988. In one cycle there are four components including planning, action, observation and reflection in a spiral that are interconnected with each other. The subjects of this research were 24 grade 5 elementary school students consisting of 15 boys and 9 girls. Based on research that has been conducted, the use of the ECOLA learning model based on the bomb snakes and ladders game media can improve students' ability in reading skills. This is proven by an increase in the percentage of completeness of student learning outcomes from cycle I and cycle II learning.",
+              "date": "2023"
+            },
+            {
+              "id": "W7167059229",
+              "title": "Reading Fluency Through Repeated Reading Techniques Among Grade 6 Learners in Biga Elementary School, Biga, Lobo, Batangas",
+              "text": "Reading is a fundamental skill that forms the foundation of all learning and is indispensable to academic success. It is not merely the ability to decode words on a page but also to comprehend, interpret, and analyze increasingly complex texts. Mastery of reading enables learners to access knowledge across all subject areas, making it a core priority in education systems around the world. In the Philippine context, the 1987 Constitution underscores the critical role of education in national development. This study examined the effectiveness of repeated reading techniques in improving the reading fluency of forty (40) Grade 6 learners from Biga Elementary School, Lobo, Batangas, during the 2025–2026 academic year. This study uses a quasi-experimental research design, specifically a pre-test and post-test, to examine the effectiveness of repeated reading techniques in improving the reading fluency of Grade 6 learners. This design involves measuring students’ reading fluency before and after the intervention without the inclusion of a control group. The purpose is to determine whether repeated reading leads to significant gains in fluency metrics such as reading rate, accuracy, and prosody. The findings revealed that Repeated Reading Techniques effectively improved the reading fluency of Grade 6 learners in terms of speed, accuracy, and prosody. In reading speed, learners at the Frustration Level decreased from 50% to 12.5%, while those at the Independent Level increased from 12.5% to 42.5%. In reading accuracy, the percentage of students at the Frustration Level dropped from 55% to 15%, while the Independent Level increased from 15% to 45%. For prosody, learners at the Developing Level decreased from 45% to 15%, while both the Proficient and Advanced Levels increased to 42.5%. The findings showed that repeated reading significantly enhanced students’ fluency, confidence, and comprehension, making it an effective strategy for improving reading performance among Grade 6 learners. The study concludes that Repeated Reading is an effective strategy to improve learners’ speed, accuracy, and expression, moving them from struggling readers to fluent, independent ones. The strategy helped learners develop better word recognition, faster reading speed, and more expressive reading.",
+              "date": "2026"
+            },
+            {
+              "id": "W4413414467",
+              "title": "Impact of the Flipped Learning Approach on Student’s Reading and Writing Skills in English Classrooms at Secondary Level",
+              "text": "The research examines the influence of flipped learning approach on English language skills among secondary-level students in Pakistan, with a particular focus on reading skills and writing skills. Although English being extensively in use as a second language in Pakistani secondary schools, students still struggle with basic language skills, presumably due to conventional teacher-led pedagogy. The study aims to evaluate the effectiveness of the flipped learning model, in which students learn teaching materials outside the classroom and engage in interactive, student-directed activities inside the classroom to improve their language skills. An experimental approach was employed, comparing the effectiveness of the flipped learning approach with traditional teaching methods in enhancing students’ reading and writing competencies. Data were collected through pre-tests and post-tests conducted on 114 randomly selected Grade- ninth students at a government girls' high school in Multan, Pakistan. The findings established that the flipped classroom significantly enhanced students’ reading and writing skills as compared to traditional methods. Moreover, learners reported greater curiosity and active participation in the learning process. The results revealed that while flipped learning had the potential to advance English language skills, it also required access to technology and teacher preparedness. This research contributed to the body of literature on innovative teaching methods in developing countries and offered practical recommendations for teachers, institutions, and policymakers to better support language learning through flipped education.",
+              "date": "2024"
+            },
+            {
+              "id": "W4390839600",
+              "title": "FACTORS THAT AFFECT EFL STUDENTS' DIFFICULTY IN READING COMPREHENSION",
+              "text": "This study aims to discover the internal factors that affect EFL students' difficulty in reading comprehension. The research participants in this study were five English as Foreign Language (EFL) students who could not achieve the grade standard in a Reading class at the English Language Education Program (ELEP) in a small town in Central Java. The Interviews were used as the instruments to collect the data. In the interview, 5 participants were asked about the internal factors that affected students' difficulties in reading comprehension. The thematic analysis revealed that students' difficulty in reading comprehension is affected by two primary internal factors. The first factor pertains to students' ability, encompassing their grammatical and vocabulary knowledge in English. The second factor encompasses students’ perceptions including feelings of interest, boredom, anxiety, sickness, and personal problems.",
+              "date": "2024"
+            },
+            {
+              "id": "W4403191051",
+              "title": "Implementing Cooperative Learning To Enhsnce Students’ Interest In Reading Skill",
+              "text": "The aim of this study was to investigate how the implementation of cooperative learning strategies, particularly Numbered Heads Together (NHT), can enhance students' interest in reading comprehension. Classroom Action Research was employed as the research design, with data collection tools consisting of questionnaires and observations. The study focused on students from class VIII A at MTS Nurul Islam Sekarbela. Both qualitative and quantitative approaches were used for data analysis. The research comprised two cycles of Classroom Action Research involving 27 students. The findings revealed an improvement from cycle I to cycle II. In cycle I, four students achieved a very high percentage score, while 20 students attained a high percentage score and three students scored in the medium category. The results of cycle II were higher than those of cycle I. Based on the data, the research was deemed successful as it met the success criteria of achieving a minimum interest level of 61% in the high percentage category for students' comprehension. Observations indicated an improvement in the classroom environment, with students demonstrating increased interest, attentiveness to the teacher, enjoyment, and greater participation in learning activities. This suggests that cooperative learning strategies can indeed enhance students' interest in reading comprehension.",
+              "date": "2024"
+            },
+            {
+              "id": "W7134167071",
+              "title": "Identifying Reading Difficulties and Designing School-Based Remediation Programs for Secondary Learners",
+              "text": "This study examined the reading difficulties of Grade 7 students in a public secondary school in Sorsogon, Philippines, and developed structured remedial reading activities aligned with identified gaps. The study aimed to determine specific oral reading miscues an d comprehension levels based on Philippine Informal Reading Inventory (Phil-IRI) results and to design targeted remediation activities. The main research question asked: What specific reading difficulties are manifested by Grade 7 students, and how can structured remedial activities be developed to address these gaps? A descriptive–developmental research design was employed. The population consisted of 407 Grade 7 students enrolled during School Year 2018–2019. Using purposive sampling, 306 students classified under frustration and instructional levels based on Phil-IRI pre-test results were included in the study. Eight English teachers participated in a focus group discussion to provide contextual data on instructional strategies. Data were collected using the Phil-IRI reading assessment tool, documentary analysis of reading records, and a researcher-developed interview guide. Quantitative data were analyzed using frequency counts, percentages, and rank, while qualitative responses were grouped and descriptively analyzed. Results revealed that 38% of the students were under frustration level and 62% were under instructional level. Among frustration-level students, mispronunciation was the most dominant oral reading miscue (99%). Among instructional-level students, repetition ranked highest (60%). In terms of comprehension, frustration-level students were limited primarily to literal comprehension, with minimal performance at inferential and higher-order levels. Instructional-level students demonstrated stronger literal and inferential skills but showed reduced performance in critical and application-level comprehension. Teacher strategies were largely general and motivational rather than diagnostic-based. The findings indicate that foundational decoding weaknesses constrained comprehension development, particularly among frustration-level learners. A structured Reading Remediation Program was therefore developed, emphasizing phonemic awareness, decoding accuracy, fluency training, and progressive comprehension enhancement. It is recommended that schools implement level-based remediation sessions and conduct periodic diagnostic assessments to monitor progress. Professional development for teachers in structured reading intervention is also advised. The study implies that systematic diagnostic assessment combined with targeted instructional design can strengthen reading proficiency at the early secondary level and support sustained literacy development. Keywords: Reading Difficulties, Oral Reading Miscues, Reading Comprehension Levels, Phil-IRI, Reading Remediation, Secondary Education, Diagnostic Assessment, Literacy Intervention",
+              "date": "2026"
+            },
+            {
+              "id": "W4408758850",
+              "title": "Students' Perceptions of the Use of Story Mapping in Reading Comprehension of Descriptive Text",
+              "text": "Story Mapping is a visual technique that helps students understand and organize information in descriptive text, improves reading comprehension, writing skills, and student engagement, but faces challenges such as variations in student abilities, time constraints, technological constraints, the crucial role of teachers, and the need for feedback and effective evaluation. The aim of this research is to determine students' perceptions of the use of story mapping in reading comprehension of descriptive text. The research used a qualitative approach to explore the perceptions of seventh grade students at SMP Negeri 1 Krembung Sidoarjo regarding the use of story maps in improving reading comprehension. The results of the research include: (1) Students' perceptions of the use of Story Mapping in reading comprehension of descriptive text are generally positive, because it helps visualize and organize information, although some students face challenges in its implementation; (2) The advantages of using Story Mapping for students' reading comprehension in the classroom include facilitating visual comprehension, increasing information retention, making it easier to organize information, helping in-depth analysis, and encouraging active student involvement; and (3) Difficulties in using Story Mapping for students' reading comprehension in the classroom including limited vocabulary, complexity of digital design, challenges in interpreting visualizations, incompatibility with individual learning styles, and difficulties in organizing information systematically.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400986370",
+              "title": "The effects of shared book reading on the emotional vocabulary development of preschool children",
+              "text": "Emotion vocabulary development is a skill that can be targeted in preschools using shared book reading. The purpose of this study was to examine the effects of a shared book reading intervention on the development of preschool children’s emotional vocabulary. Five typically developing 4-year-old children participated in the study. A single-case research design (SCRD) was employed; specifically, a multiple probe across behaviors. The primary dependent variable was the children’s ability to receptively identify emotion vocabulary depicted in Google images as well as provide correct responses to inference questions targeting emotion vocabulary. Results indicate that while all five children increased their ability to receptively identify emotion vocabulary and provide correct responses to questions targeting emotional vocabulary during instructional sessions, probe results were variable for both measures. Implications for research and practice are provided.",
+              "date": "2024"
+            },
+            {
+              "id": "W7153737548",
+              "title": "Evidence of content validity and internal consistency for a reading comprehension questionnaire administered to 10th-grade students",
+              "text": "Reading comprehension is a key competence for school learning and requires technically supported instruments for its assessment. The objective of the study was to determine the evidence of content validity and internal consistency of a reading comprehension questionnaire for students in the tenth year of higher basic education. A quantitative, instrumental and descriptive study was developed. The instrument consisted of 20 open questions organized into literal, inferential and critical levels, assessed through an analytical rubric. The validity of the content was established with five expert judges and the internal consistency was estimated in a pilot test with 30 students. In addition, the questionnaire was applied as a pre-test and post-test to 76 students. The results reported Aiken's V = 0.96, Cronbach's alpha = 0.906, and McDonald's omega = 0.911. It is concluded that the instrument presents favorable initial evidence to evaluate reading comprehension in the context studied.",
+              "date": "2026"
+            },
+            {
+              "id": "W4416322170",
+              "title": "Exploring science of reading policy through the lens of self-determination theory",
+              "text": "We believe that reading instruction should be guided by scientific research. The science of reading (SOR) outlines the knowledge and skills students need to learn to read. Currently, policymakers and educational leaders are specifying curricular materials and instructional approaches while outlawing others to mandate SOR instruction. In this paper, we argue that such SOR policies hinder students’ motivation and work, thereby undermining learning. Across the United States, policymakers are requiring SOR instructional programs and approaches that overemphasize whole-class direct instruction and underemphasize active student participation. As literacy scholars, educators, and parents, we examine this context through the lens of self-determination theory (SDT), a leading theory of human behavior. SDT demonstrates that motivation occurs on a continuum of autonomy and control. When people’s basic psychological needs—autonomy, competence, and belongingness—are met, they experience more autonomous types of motivation, which leads to enhanced performance. In this paper, we argue that current SOR policy implementation stridently compromises students’ feelings of autonomy, competence, and relatedness. We explore the implications of such controlled environments for students.",
+              "date": "2025"
+            },
+            {
+              "id": "W7203456746",
+              "title": "An LLM-Empowered Graph-Structured Collaborative Inference Framework for Logical Reading Comprehension",
+              "text": "In machine reading comprehension (MRC) tasks that involve complex logical reasoning, graph structures are often regarded as a more suitable representation paradigm than plain text sequences, owing to their explicit structured semantic environment and strong relational inference capabilities. Nevertheless, most existing graph-based MRC models commonly suffer from incomplete node representations and sparse connectivity during graph construction. Moreover, these models typically devote most of their capacity to refining node features while comparatively overlooking the rich relational information encoded in edges. Such limitations significantly curb the potential of graph structures to support deep relational understanding and complex reasoning tasks. In light of this, this study proposes aGraph-Structured Collaborative Inference (GSCI)framework for the task of logical reading comprehension, which consists of three key modules:LLM-empowered logic-oriented graph construction,dual-stream collaborative graph modeling, andstructure-aware answer prediction. Firstly, GSCI leverages an LLM to perform fine-grained semantic parsing, extracting abundant structured knowledge that constructs logic-oriented graph foundation for downstream inference. Secondly, a node–edge cooperative modeling mechanism is designed to jointly capture semantic information from nodes and relational signals from edges. Thirdly, the learned structured representations are integrated with textual representations to support candidate answer prediction. Finally, comprehensive experiments on two challenging logical reasoning benchmarks (ReClor and LogiQA) demonstrate that GSCI consistently outperforms existing baselines, providing strong empirical evidence of its effectiveness in logical reading comprehension tasks.",
+              "date": "2026"
+            },
+            {
+              "id": "W7166435203",
+              "title": "Within- and cross-language pathways from morphological awareness to reading comprehension in Chinese-English bilingual children",
+              "text": "Morphological awareness is a critical predictor of reading comprehension, yet its direct and indirect contributions within and across languages remain complex in bilingual children, particularly in typologically distinct language pairs. We examined pathways from morphological awareness to reading comprehension within and across first language (L1) Chinese and second language (L2) English in Chinese-English bilinguals. A cross-sectional sample of 467 Hong Kong students in Grade 2 (n = 150, age = 8.10 years), Grade 5 (n = 158, age = 11.19 years), and Grade 8 (n = 159, age = 13.79 years) completed measures of morphological awareness, vocabulary, word reading, and reading comprehension in both L1 and L2. Grade-specific structural equation models showed that L1 morphological awareness predicted L1 reading comprehension indirectly via vocabulary in Grade 2, but directly in Grades 5 and 8. L2 morphological awareness predicted L2 reading comprehension directly and indirectly via vocabulary and word reading in Grade 2, directly in Grade 5, and directly and indirectly via vocabulary in Grade 8. Across languages, L1 morphological awareness supported L2 reading comprehension through L2 morphological awareness, vocabulary, and word reading and L2 morphological awareness supported L1 reading comprehension through L1 morphological awareness and vocabulary in Grade 2. By Grade 5, there was an indirect pathway from L1 to L2 via L2 morphological awareness. In Grade 8, significant indirect effects emerged bidirectionally via morphological awareness in the other language. Findings reveal a dynamic role of morphological awareness in bilingual reading comprehension, highlighting the need for grade-tailored, language-general and language-specific morphological instruction in literacy support for bilingual children.",
+              "date": "2026"
+            },
+            {
+              "id": "W4396930631",
+              "title": "Impact of OrCam Learn on reading comprehension",
+              "text": "This study explored impact of using OrCam Learn on students' reading comprehension outcomes. In three school settings (1 independent mainstream; 1 independent dyslexia specialist; 1 state‐funded mainstream), 32 students' (aged 10:01–13:07) reading comprehension was tested using the York Assessment of Reading for Comprehension (primary/secondary) assessment battery. Reading comprehension outcomes for independent, self‐reading of passages were captured and scores standardised. Then reading comprehension outcomes for passages, where students read using OrCam Learn were captured. Statistically significant improvements in reading comprehension outcomes were found (t 32 = 4.92, p < 0.001). The mean improvement was 8.31 standard points (95% CI [4.87, 11.76]), with a high‐medium positive correlation (r = 0.33) and high‐medium effect size (d = 0.720). Use of OrCam Learn to support reading comprehension was found to be socially valid, with 84% of participants preferring using OrCam Learn over human support, and 94% of participants preferring using OrCam Learn to reading independently.",
+              "date": "2024"
+            },
+            {
+              "id": "W4205500950",
+              "title": "Mobile-assisted or paper-based? The influence of the reading medium on the reading comprehension of English as a foreign language",
+              "text": "The issues of whether mobile-assisted English as a foreign language (EFL) reading is effective have become increasingly important for EFL teachers and policy-makers. However, empirical studies investigating EFL students’ reading comprehension performance on mobile phones and students’ perceptions of these reading formats are lacking. The present research employed questionnaire surveys and semistructured interviews to investigate whether differences exist between mobile-assisted and paper-based EFL reading in terms of participants’ reading comprehension accuracy, reading speed, and reading strategy used (i.e. general, problem-solving or support strategies) and explore EFL learners’ perceptions of mobile-assisted EFL reading. A sample of 81 first-year college students participated in a quasiexperiment, 6 participants participated in a semistructured interview, and a sample of an additional 10 students participated in a pilot study. The analyses, including qualitative descriptions, mixed-design analysis of variance (ANOVA), paired-sample t-tests, and independent-sample t-tests, indicated that participants achieved superior reading comprehension accuracy when reading from printed paper compared to reading from mobile phones. Superior reading speed from paper was observed only when participants were instructed to read and complete the comprehension test the first time, while no difference in speed between the two reading media was observed the second time. Additionally, participants’ use of reading strategies during mobile-assisted EFL reading was not as effective as that during paper reading. Regarding participants’ preferences, most participants (79%) preferred reading from paper over mobile phones because hard copies provided a better reading experience and promoted active reading engagement. However, participants held positive attitudes toward mobile-assisted EFL learning and wanted to continue to read from mobile phones to assist their foreign language learning due to their convenient built-in functions and portability. The implications for the use of mobile devices to assist language pedagogical practice are discussed.",
+              "date": "2022"
+            },
+            {
+              "id": "W4375856433",
+              "title": "Mediation of self‐concept and moderation of teacher support between SES and reading achievement: Evidence from China and the United States",
+              "text": "BACKGROUND: Socioeconomic status (SES) is important in students' reading development. The mechanism of how they are linked, however, is underexplored. AIMS: This research aimed to explore whether reading self-concept mediates the link between SES and reading achievement and whether teacher support moderates the direct and indirect link between SES and reading achievement. SAMPLES: Using PISA 2018 database, we selected 17,346 15-year-olds from 537 schools in B-S-J-Z (China) and the United States (U.S.). METHODS: Multilevel linear models were calculated to explore the potential mediation of self-concept and the potential moderation of teacher support between SES and reading achievement. RESULTS: Results reveal that reading self-concept mediated the link between SES and reading achievement at student level both in China and the United States, and teacher support moderated the link between SES and reading self-concept both at student level and school level only in China, but not in the United States. CONCLUSION: Our research highlights the importance of self-concept and teacher support in improving students' reading achievement, especially for students of low SES, which has important theoretical significance and practical enlightenment for reading instruction.",
+              "date": "2023"
+            },
+            {
+              "id": "W4312867001",
+              "title": "Study and Comparison Reading Problems in children with High-Functioning Autism with Normal Matched Peers",
+              "text": "Background and Aim: Considering the importance of reading in academic skills in school and society, a major part of researches is dedicated to understanding the nature of reading disability. Methods: In this cross-sectional study, 15 children with high-functioning autism were compared with 15 normal peers in exceptional boys' schools in the city. Tehran to be compared. The evaluation test for Farsi reading was used for evaluation. Independent t-test was used to analyze the data. Results: The results showed that children with high-functioning autism have more pronunciation and omission errors compared to their normal counterparts (P<0.05). Total error and total reading time were also higher in children with autism (P<0.05). Conclusion: In general, the results of the research showed that considering the reading problems in high-functioning autistic children and the design of reading skills in educational assignments, these issues require attention and therapeutic interventions for these children",
+              "date": "2022"
+            },
+            {
+              "id": "W4416926245",
+              "title": "From Problems to Progress: Evaluating Dalton Plan-Based Instruction in Chinese College English Reading",
+              "text": "The Dalton Plan, an educational approach centered on student autonomy through assignment contracts and self-paced learning, offers a potential alternative to traditional teacher-center instruction. This study examines its application within the challenging context of Chinese College English (CE) reading courses, where students often struggle with academic reading comprehension and lack self-regulation skills. A quasi-experimental design was employed to evaluate the impact of Dalton Plan-based instruction on the reading performance and learner autonomy of 31 second-year medical students. Participants were divided into a control group (n=15) receiving conventional instruction and an experimental group (n=16) receiving Dalton Plan-based instruction, which emphasized independent reading assignments with tailored teacher guidance. A mixed-methods approach collected quantitative data (reading tests, Autonomous Learning Scale) and qualitative data (thematic analysis of student self-reports). Results indicated that Dalton Plan-based instruction significantly enhanced learner autonomy; however, its effect on reading test scores was not statistically significant. Thematic analysis of self-reports revealed a developmental trajectory from initial challenges—such as time management and vocabulary inadequacy—to later progress in reading interest, strategy use, and persistence. These findings not only provide pedagogical insights for innovating reading instruction in Chinese EFL (English as foreign language) contexts but also highlight the complex relationship between fostering autonomy and achieving measurable gains in reading proficiency.",
+              "date": "2025"
+            },
+            {
+              "id": "W7165197856",
+              "title": "Developing a GPT-Based Chatbot Using Advanced Prompt Engineering for English Proficiency Level-Differentiated Reading Questions",
+              "text": "This study explores the development of an AI-facilitated chatbot for generating English reading comprehension questions, employing ChatGPT, a large language model, to meet the increasing demand for AI-enhanced English language education. Incorporating Bloom’s Taxonomy and the Common European Framework of Reference for Languages (CEFR) as foundational frameworks, the chatbot is engineered to formulate English reading questions that resonate with the varied proficiency levels of L2 learners. The study utilizes an integrative approach by combining Chain of Thought (CoT) and Few-Shot techniques in advanced prompt engineering methods to generate initial prompts for ChatGPT. Through interactions with ChatGPT, these prompts were refined, guiding the development of the chatbot. The final chatbot demonstrated its capability to produce customized English reading questions. This innovation indicates a significant advance in personalized reading instruction and assessment. It also supports the motivation for personalized learning among English language learners. This study concludes with cautious considerations and directions for future research on AI-assisted language learning tools.",
+              "date": "2024"
+            },
+            {
+              "id": "W4286716410",
+              "title": "Reading comprehension precursors: Evidence of the simple view of reading in a transparent orthography",
+              "text": "The Simple View of Reading (SVR) proposes that reading comprehension depends on two general processes –language comprehension and word recognition– and that the contribution of these known processes to reading comprehension varies in time. Specifically, the contribution of word recognition decreases, and the contribution of language comprehension increases with student progress. The purpose of this study was to test the SVR in a large sample of 4,750 Dominican public-school students from second (n = 2,399) and fourth grade (2,351) and determine the contribution of phonological awareness within the SVR. The study found that word recognition and language comprehension explained 80% of the variance in reading comprehension regardless of grade. A quantile regression showed that, as reading comprehension progresses, language comprehension’s predictive power increases, and word recognition’s predictive power decreases. A structural equation model conducted on each grade separately showed that the contribution of word recognition toward reading comprehension remained stable between second and fourth grade. This means that, although the dynamism of the SVR components follows the same pattern reported in the literature, the students evaluated here might reach reading automaticity later than expected. Therefore, more attentional resources need to be allocated toward decoding. The study found that the contribution of phonological awareness toward word recognition increases from second to fourth grade, confirming that students are taking longer than expected to obtain reading automaticity and still going through an overt effortful decoding stage rather than a covert phonological recoding stage, making reading more effortful.",
+              "date": "2022"
+            },
+            {
+              "id": "W4417496561",
+              "title": "Examining the Role of Control Processes in Reading Comprehension in a Second Language",
+              "text": "This article examines how cognitive and linguistic mechanisms support second language (L2) reading comprehension, with a focus on executive functions such as working memory, inhibition, and attentional control. Drawing on recent empirical and theoretical contributions, it considers how bilingual experience shapes reading processes and outcomes. The review highlights two core characteristics of bilingual lexical access: reduced lexical entrenchment and interlingual co-activation. These factors impact word recognition in the L2 and vary depending on word frequency, age of acquisition, and orthographic similarity between languages. Cognates often facilitate reading, while interlingual homographs may create interference, depending on task context and semantic constraints. We also revisit the debated “bilingual advantage” in executive functions: Some studies support enhanced cognitive flexibility and working memory in bilinguals, particularly when language switching is frequent, while other researchers report no significant differences, suggesting that the bilingual advantage may depend on specific task demands and participant characteristics. Moreover, we underscore the role of metacognitive skills, such as comprehension monitoring and strategic reading, in supporting L2 reading. In several studies, oral language proficiency and reading fluency are consistently strong predictors of comprehension performance. In conclusion, this article calls for further longitudinal and neurocognitive studies to better understand how bilingualism shapes the cognitive architecture of reading and how individual and contextual factors mediate these effects.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400650626",
+              "title": "Grammatical understanding predicts reading comprehension in secondary-level students: insights from a Finnish national survey",
+              "text": "A lot of research into the relationship between explicit grammatical understanding and literacy development in L1 contexts has focused on writing. A lot less is known, however, about the interconnectedness of explicit grammatical understanding and reading. This study investigated the relationship between grammatical understanding and reading comprehension in Finnish 9th grade students. Using national assessment data (N = 6,044) and multilevel quantitative analyses, the study found that explicit grammatical understanding accounted for a significant portion of the variance in reading skills, even after controlling for various background factors such as school, family socioeconomic status, homework and book reading habits, attitudes towards studying L1, and writing ability. The findings suggest, without implying causality, that understanding language structure and making explicit metalinguistic observations are closely connected to reading comprehension. The study encourages further research on the benefits of explicit grammar teaching for reading comprehension using different study designs. Additionally, it highlights the need to investigate how grammar instruction can be linked to reading, as well as explore the effectiveness of such instruction in different educational and linguistic contexts.",
+              "date": "2024"
+            },
+            {
+              "id": "W4309178174",
+              "title": "Visual attention span as a predictor of reading fluency and reading comprehension in Arabic",
+              "text": "Introduction: Visual attention span is a measure of multielement parallel processing. Individuals with higher visual attention span are expected to allocate more attention to letters within strings, which boosts letter identification and translates into more efficient reading. Given the high visual complexity of the Arabic writing system, we expected visual attention span to be an important predictor of reading in the Arabic language. Methods: Native Arabic readers from Grade 4 and Grade 5 were recruited in Iraqi schools. We assessed the contribution of visual attention span to their reading fluency performance in tasks of fully vowelized word and pseudo-word reading, non-vowelized text reading, and written text comprehension. Their phonological awareness, IQ, and single letter processing speed were further evaluated. Results: Results showed that visual attention span was a significant unique predictor of all the reading measures. Visual attention span and phonological awareness accounted for a similar amount of variance in word and pseudo-word reading fluency. Visual attention span was a far higher predictor than phonological awareness for text reading fluency and the sole predictor of text comprehension. Discussion: The role of visual attention span to reading is discussed by reference to current word recognition models. Higher involvement of visual attention is expected in vowelized script to compensate for increased crowding in the presence of diacritics. Visual attention would thus contribute to sub-lexical orthographic parsing and favor orthography-to-phonology mapping, in particular for the pseudo-words that do not benefit from efficient lexical feedback. In non-vowelized script, higher visual attention would enhance the accurate and fast identification of root letters within words, thus resulting in faster word recognition.",
+              "date": "2022"
+            },
+            {
+              "id": "W4413948610",
+              "title": "Impact of Optimized Professional Development and Metacognitive Reading Strategies on EFL Students’ Reading Comprehension",
+              "text": "This study explores the efficacy of a professional development program to equip teachers with the skills necessary to implement metacognitive strategies to improve reading comprehension among English as a Foreign Language (EFL) students who struggle with vocabulary and syntax. The Researchers utilized purposive sampling to select 54 female students from Riyadh who were divided into an experimental group of 33 and a control group of 21. Metacognitive strategy instruction was provided to the experimental group, while the control group received traditional reading instruction with no metacognitive training. Both groups were assessed on their reading comprehension before and after the intervention. The results revealed that students taught metacognitive skills caught up with their more successful classmates regarding reading comprehension. These findings provide valuable insights into the capacity of metacognitive reading strategies to close the comprehension gap among underachieving EFL learners in the Arab context. Based on the findings, the research recommends incorporating these methods into English classes as an effective way to improve student's reading comprehension and overall performance in the classroom.",
+              "date": "2025"
+            },
+            {
+              "id": "W7151327456",
+              "title": "Reading for pleasure: socialisation and gender differences among young students in Portugal",
+              "text": "This article examines gender differences in book reading for pleasure among students in primary and secondary education in Portugal, based on a representative sample comprising over 20,000 pupils. Drawing on concepts of socialisation and reading practices, the study analyses how the main agencies of socialisation shape the differentiated relationships that boys and girls develop with reading. The research adopts a quantitative methodology, combining descriptive statistical analysis, odds ratio and cluster analysis to map the distribution of practices and associated dispositions. The findings show that gender differences emerge early and become more pronounced throughout compulsory schooling. However, these differences are significantly reduced and statistically insignificant among avid readers, suggesting the importance of intensive socialisation trajectories characterised by early, sustained, and multifaceted exposure to reading. The article thus contributes to an understanding of reading practices as the product of socially constructed dispositions, revealing the persistence of gendered cultural differences even within contexts marked by plural affiliations and multiple agencies of socialisation.",
+              "date": "2025"
+            },
+            {
+              "id": "W4281770419",
+              "title": "Creativity and its relationship with intelligence and reading skills in children: an exploratory study",
+              "text": "Creativity, intelligence, and reading skills such as phonological awareness and decoding in reading can be critical to academic success, especially during childhood. Thus, this study aimed to characterize creativity, intelligence, phonological awareness, and reading decoding and verify possible relationships between creativity and these skills. The sample consisted of 75 children divided between the 1st, 2nd, and 3rd grades of municipal public schools in the Brazilian context. The results indicated the gradual evolution of creativity, intelligence, phonological awareness, and reading decoding in children from the 1st to the 3rd year, especially for the performance of the 3rd year. Correlations between creativity with intelligence and reading skills were also evidenced for all three classes, with the 3rd year with stronger correlations, which are promising results for these relationships. The study of creativity is still a recent field for empirical investigations and deserves future investigations for a better understanding of these constructs in this population.",
+              "date": "2022"
+            },
+            {
+              "id": "W7236649818",
+              "title": "Interactive Reading Strategies and Learners’ Reading Comprehension in Milagros East District: Basis for Instructional and Supervisory Measures",
+              "text": "This study determined the extent of teachers’ implementation of interactive reading strategies, examined their ratings of learners’ reading comprehension skills, and identified instructional and supervisory priorities in three selected public elementary schools in Milagros East District, Masbate. Using a quantitative descriptive-correlational design, 30 teachers selected through simple random sampling completed a researcher-developed, expert-reviewed and pilot-tested questionnaire. Frequencies, percentages, weighted means, and Pearson’s product–moment correlation were used to analyze responses. Teachers rated activating prior knowledge and questioning and guided discussion as highly implemented (both 3.81), followed by summarizing and comprehension monitoring (3.57) and collaborative reading and peer interaction (3.50). Learners’ comprehension was rated demonstrated across evaluating and responding to texts (3.13), identifying main ideas and supporting details (3.09), interpreting and analyzing information (3.04), and making inferences and drawing conclusions (2.98). Implementation and perceived comprehension ratings were strongly positively associated (r = 0.9987, p < .001). Training and Learning Action Cell sessions (3.83), appropriate reading materials (3.80), and assessment-based progress monitoring (3.70) were the highest-rated support needs. The findings indicate aligned teacher perceptions of instructional implementation and comprehension, without establishing causal effects. Schools should prioritize structured peer reading, evidence-supported inference, professional learning, and regular monitoring. The small, three-school sample and reliance on teacher reports limit generalizability and independent verification of learner performance. The study contributes locally grounded evidence for instructional supervision and targeted literacy support.",
+              "date": "2026"
+            },
+            {
+              "id": "W7214180663",
+              "title": "Oral Reading Fluency as a Vocabulary Bridge to Secondary Comprehension",
+              "text": "This study traced the role of oral reading fluency in supporting vocabulary knowledge and reading comprehension among secondary learners in Cabagan, Isabela. Using a cross-sectional explanatory mediation design, data were collected from 120 Grade 9 and Grade 10 learners selected through a two-stage probability sampling procedure. Oral reading fluency was measured through words correct per minute, while vocabulary knowledge and reading comprehension were assessed using validated researcher-developed measures. Descriptive statistics, Pearson correlation, and bias-corrected bootstrap mediation with 10,000 resamples were applied. Results showed that oral reading fluency was positively associated with vocabulary knowledge and reading comprehension, while vocabulary demonstrated the strongest relationship with comprehension. Fluency significantly predicted vocabulary knowledge and comprehension, and vocabulary significantly predicted comprehension after controlling for fluency. The indirect effect of fluency on comprehension through vocabulary was significant, with vocabulary accounting for 52.03% of the total association between the two variables. The findings indicated that oral reading fluency supported comprehension partly by strengthening learners’ access to word meaning, although fluency retained an independent contribution to comprehension. The study concluded that secondary reading support should integrate fluent oral reading with explicit vocabulary development and meaning-focused comprehension activities. Such integration may provide a more responsive approach for learners who can read connected text but continue to experience difficulty constructing meaning from academic and literary materials.",
+              "date": "2026"
+            },
+            {
+              "id": "W7125578615",
+              "title": "Enhancing Reading Skills Through Peer Tutoring Strategy",
+              "text": "This study utilized the Peer Tutoring Strategy to enhance the reading skills of Grade 7 students who were identified as struggling readers. The intervention focused on addressing common reading miscues, such as mispronunciation, omission, substitution, and insertion, which often hinder comprehension and fluency. Through structured peer tutoring sessions, learners engaged in collaborative reading activities where higher-performing students guided their peers in decoding, pronunciation, and comprehension tasks. Findings revealed that peer tutoring significantly reduced the frequency of miscues and fostered greater confidence, active participation, and engagement among learners. The study highlights that peer tutoring is an effective, low-cost, and sustainable approach to improving reading skills, particularly for struggling readers in the classroom setting. Moreover, the post-intervention results indicated a noticeable decrease in specific reading miscues, particularly in mispronunciation, omission, substitution, and insertion errors. The structured peer tutoring activities allowed learners to receive immediate corrective feedback, which strengthened their word recognition and decoding skills. These findings affirm that targeted peer tutoring interventions are effective in addressing persistent reading miscues among struggling readers. It is recommended that schools integrate structured peer tutoring programs into their reading enhancement initiatives to support struggling readers and promote a culture of shared responsibility in literacy development.",
+              "date": "2026"
+            },
+            {
+              "id": "W7249703085",
+              "title": "On the impact of using mobile applications on reading comprehension achievement and attitude of engineering ESP students",
+              "text": "",
+              "date": "2024"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 24,
+            "n": 30,
+            "p": 0.8,
+            "ci95": [
+              0.63,
+              0.9
+            ]
+          },
+          "est_relevant_total": 17391,
+          "irrelevant_examples": [
+            {
+              "title": "Eye-Tracking in Formal Education. Understanding Map Reading Skills and Their Development",
+              "why": "지도(map) 읽기 기술 교육을 다루지만 문서의 독서(텍스트 읽기) 활동과는 거리가 있어 확신하기 어렵다."
+            },
+            {
+              "title": "Impact of the Flipped Learning Approach on Student’s Reading and Writing Skills in English Classrooms at Secondary Level",
+              "why": "플립드 러닝이 영어 읽기·쓰기 기술에 미치는 영향을 다루며 읽기가 주요 변수 중 하나이다."
+            },
+            {
+              "title": "An LLM-Empowered Graph-Structured Collaborative Inference Framework for Logical Reading Comprehension",
+              "why": "기계 독해(MRC) 모델 연구로 인간 독자가 초점이 아니다."
+            },
+            {
+              "title": "Developing a GPT-Based Chatbot Using Advanced Prompt Engineering for English Proficiency Level-Differentiated Reading Questions",
+              "why": "영어 읽기 이해 문항을 생성하는 GPT 챗봇 개발로, 학습자 읽기 교육 맥락이 있으나 주제 중심은 도구 개발이다."
+            },
+            {
+              "title": "Creativity and its relationship with intelligence and reading skills in children: an exploratory study",
+              "why": "창의성, 지능과 함께 읽기 해독 능력을 다루지만 읽기가 여러 변수 중 하나이다."
+            },
+            {
+              "title": "On the impact of using mobile applications on reading comprehension achievement and attitude of engineering ESP students",
+              "why": "초록이 없고 제목은 모바일 앱이 공학 ESP 학생의 읽기 이해에 미치는 영향을 다루어 읽기 교육으로 보이나 내용 확인이 어렵다."
+            }
+          ],
+          "judgments": {
+            "W4402194798": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "지도(map) 읽기 기술 교육을 다루지만 문서의 독서(텍스트 읽기) 활동과는 거리가 있어 확신하기 어렵다."
+            },
+            "W4390687212": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "초등학생의 읽기 능력 향상과 읽기 문화 조성을 위한 교수 학습 모델을 다룬다."
+            },
+            "W7167059229": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "초등학생의 읽기 유창성 향상을 위한 반복 읽기 기법의 효과를 다룬다."
+            },
+            "W4413414467": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "플립드 러닝이 영어 읽기·쓰기 기술에 미치는 영향을 다루며 읽기가 주요 변수 중 하나이다."
+            },
+            "W4390839600": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "EFL 학습자의 읽기 이해 어려움의 원인을 다룬다."
+            },
+            "W4403191051": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "협동학습이 읽기 이해 수업에서 학생의 읽기 흥미를 높이는지 다룬다."
+            },
+            "W7134167071": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "중학생의 읽기 곤란 진단과 교정 읽기 프로그램을 다룬다."
+            },
+            "W4408758850": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "스토리맵 기법을 활용한 읽기 이해 수업에 대한 학생 인식을 다룬다."
+            },
+            "W4400986370": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "공유 독서(shared book reading) 중재가 유아의 정서 어휘 발달에 미치는 효과를 다룬다."
+            },
+            "W7153737548": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "10학년 학생의 읽기 이해도 측정 설문의 타당도와 신뢰도를 다룬다."
+            },
+            "W4416322170": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "읽기 교수 정책(science of reading)이 학생의 동기와 학습에 미치는 영향을 다룬다."
+            },
+            "W7203456746": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기계 독해(MRC) 모델 연구로 인간 독자가 초점이 아니다."
+            },
+            "W7166435203": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "형태소 인식이 이중언어 아동의 읽기 이해에 이르는 경로를 다룬다."
+            },
+            "W4396930631": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "읽기 보조 기기 OrCam Learn이 학생의 읽기 이해에 미치는 영향을 다룬다."
+            },
+            "W4205500950": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "모바일과 종이 매체에서의 EFL 읽기 이해와 읽기 속도를 비교한다."
+            },
+            "W4375856433": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "SES와 읽기 성취의 관계를 읽기 자아개념과 교사 지원으로 설명한다."
+            },
+            "W4312867001": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "고기능 자폐 아동의 읽기 문제를 일반 또래와 비교한다."
+            },
+            "W4416926245": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "대학생 영어 읽기 수업에 Dalton Plan을 적용해 읽기 성취를 평가한다."
+            },
+            "W7165197856": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "영어 읽기 이해 문항을 생성하는 GPT 챗봇 개발로, 학습자 읽기 교육 맥락이 있으나 주제 중심은 도구 개발이다."
+            },
+            "W4286716410": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "단순 읽기 관점(SVR)으로 읽기 이해의 선행 요인을 초중학생 대상으로 검증한다."
+            },
+            "W4417496561": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "제2언어 읽기 이해에서 실행 기능의 역할을 검토한다."
+            },
+            "W4400650626": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "문법적 이해가 중학교 2학년 학생의 읽기 이해를 예측하는지 전국 자료로 분석한다."
+            },
+            "W4309178174": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "시각적 주의 폭이 아랍어 읽기 유창성과 이해를 예측하는지 다룬다."
+            },
+            "W4413948610": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "메타인지 읽기 전략 교수가 EFL 학생의 읽기 이해에 미치는 효과를 다룬다."
+            },
+            "W7151327456": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "포르투갈 학생의 즐거움을 위한 독서 실태와 성별 차이를 다룬다."
+            },
+            "W4281770419": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "창의성, 지능과 함께 읽기 해독 능력을 다루지만 읽기가 여러 변수 중 하나이다."
+            },
+            "W7236649818": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "초등학교 교사의 상호작용적 읽기 전략 수행과 학습자 읽기 이해를 다룬다."
+            },
+            "W7214180663": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "중등 학습자의 읽기 유창성이 어휘와 읽기 이해에 미치는 역할을 다룬다."
+            },
+            "W7125578615": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "또래 교수 전략으로 7학년 학생의 읽기 기술과 오독을 개선한다."
+            },
+            "W7249703085": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "초록이 없고 제목은 모바일 앱이 공학 ESP 학생의 읽기 이해에 미치는 영향을 다루어 읽기 교육으로 보이나 내용 확인이 어렵다."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"reading habits\" OR \"reading habit\" OR \"reading rates\" OR \"reading survey\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading skills\" OR \"reading education\" OR \"reading programme\" OR \"reading campaign\" OR \"children's reading\" OR \"adult reading\" OR \"e-reader\" OR \"e-books\" OR \"reading culture\" OR \"how people read\" OR \"don't read books\" OR \"reading decline\" OR \"reading time\" OR \"illiteracy\" OR \"reading scores\") AND (reading OR readers OR books OR literacy) NOT \"Reading FC\" NOT \"Reading Football Club\"",
+        "news_tag": "",
+        "news_tag_query": "\"reading habits\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading campaign\" OR \"reading survey\" OR \"reading skills\" OR \"reading rates\" OR \"e-reader\" OR \"reading decline\"",
+        "paper_query": "(\"reading comprehension\" OR \"reading habits\" OR \"reading behavior\" OR \"reading behaviour\" OR \"reading skills\" OR \"reading instruction\" OR \"reading achievement\" OR \"reading engagement\" OR \"reading motivation\" OR \"reading for pleasure\" OR \"e-reader\" OR \"digital reading\" OR \"reading speed\" OR \"print reading\" OR \"reading literacy\" OR \"reading intervention\")",
+        "paper_title_query": "(\"reading\" OR \"readers\" OR \"reading comprehension\" OR \"reading habits\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 50,
+            "2023": 57,
+            "2024": 63,
+            "2025": 70,
+            "2026": 104
+          },
+          "sample": [
+            {
+              "id": "thefilter/2026/sep/23/best-cheap-budget-phones-tested-uk",
+              "title": "We put ten cheap phones to the test – here are our favourite Samsungs, iPhones and Pixels for £500 or less",
+              "text": "A new smartphone needn’t cost a fortune. From Samsung, Google, Apple and more, these are the lower-cost models we rate most – and how to buy a refurbished handset",
+              "date": "2026-09-23"
+            },
+            {
+              "id": "education/2026/sep/19/european-education-powerhouses-rocked-falling-pisa-scores-global-study-france-germany-netherlands-finland",
+              "title": "European education powerhouses rocked by falling scores in global study ",
+              "text": "France and Germany among countries with low Pisa scores, which show how well 15-year-olds use school learning in life",
+              "date": "2026-09-19"
+            },
+            {
+              "id": "books/2026/sep/18/singapore-paid-reading-scheme",
+              "title": "Singapore is paying people to read books – can it fix the reading crisis?",
+              "text": "A government scheme is giving citizens cash for spending time with a good book. We ask behavioural scientists, along with The Anxious Generation author and psychologist Jonathan Haidt, whether it’ll help make the habit stick",
+              "date": "2026-09-18"
+            },
+            {
+              "id": "books/2026/sep/17/the-new-dark-ages-by-james-marriott-review-a-grandiose-but-superficial-defence-of-reading",
+              "title": "The New Dark Ages by James Marriott review – a grandiose but superficial defence of reading",
+              "text": "What is it that makes books so magical? The Times columnist somehow forgets to tell us in this lofty polemic",
+              "date": "2026-09-17"
+            },
+            {
+              "id": "world/2026/sep/16/singapore-pays-citizens-read-books",
+              "title": "Singapore pays people to pick up a book in battle against doomscrolling",
+              "text": "Affluent city-state hopes plan will improve critical thinking and imagination ‘in a world of extraordinary abundance of stimulation’",
+              "date": "2026-09-16"
+            },
+            {
+              "id": "commentisfree/2026/sep/11/school-library-australia-libraries-funding-naplan",
+              "title": "Why all our children deserve the sanctuary of a school library no matter where in Australia they live | Nova Weetman",
+              "text": "There is not even a legal requirement for a school to have a library, so their existence relies solely on the individual education system",
+              "date": "2026-09-10"
+            },
+            {
+              "id": "australia-news/2026/sep/08/australia-pisa-2025-test-score-results-national-decline-reading-maths",
+              "title": "Australia’s classroom disruption among worst in world, prompting calls for ‘digital detox’ ",
+              "text": "Public school students are the equivalent of two and a half years behind their independent peers, as global Pisa ranking report shows decline in reading and maths",
+              "date": "2026-09-08"
+            },
+            {
+              "id": "education/2026/sep/08/england-teenagers-outperform-peers-in-most-countries-in-maths-reading-and-science",
+              "title": "England’s teenagers outperform peers in most countries in maths, reading and science",
+              "text": "OECD test sees results dip in almost all member nations and warns of ‘digital distractions’ eroding academic skills",
+              "date": "2026-09-08"
+            },
+            {
+              "id": "books/ng-interactive/2026/sep/05/bold-brilliant-thrilling-leading-authors-on-the-novels-every-school-should-teach",
+              "title": "‘Bold, brilliant, thrilling’: leading authors on the novels every school should teach",
+              "text": "A new term, a new PM … time for a new English curriculum? We ask writers from Ben Okri to Samantha Harvey to pick books that will inspire a lifelong love of reading",
+              "date": "2026-09-05"
+            },
+            {
+              "id": "thefilter-us/2025/oct/23/best-e-readers-kindle-kobo",
+              "title": "The six best e-readers in the US, for every kind of book lover",
+              "text": "Whether you’re on a budget, looking for an easy way to read when you travel, or want one for kids, here are our picks for the best ebook readers",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "books/2026/jul/17/national-year-of-reading-should-extend-to-a-decade-inquiry-says",
+              "title": "National Year of Reading should extend to a decade, inquiry says ",
+              "text": "The education committee also proposed a National Reading Guarantee, ensuring all children have frequent opportunities to enjoy reading",
+              "date": "2026-07-16"
+            },
+            {
+              "id": "society/2026/jul/16/psychologist-candice-odgers-kids-tech-mental-health-social-media-bans",
+              "title": "The social media ban sceptic: are we getting it wrong on kids, tech and mental health?",
+              "text": "Psychologist Candice Odgers has studied adolescent mental health for 25 years. She fears the current debate around smartphones obscures some of the biggest issues facing teenagers – from the impact of Covid to the health of their adult caregivers",
+              "date": "2026-07-16"
+            },
+            {
+              "id": "culture/2026/jul/13/chatsworth-house-free-entry-derbyshire-libraries-scheme-access-britain-country-houses",
+              "title": "Chatsworth House pilots ‘community membership’ free entry scheme ",
+              "text": "Initiative with Derbyshire Libraries aims to boost access to cultural experiences and ‘champion reading for pleasure’",
+              "date": "2026-07-13"
+            },
+            {
+              "id": "books/2026/jul/07/patrice-lawrence-new-childrens-laureate-interview-orangeboy",
+              "title": "‘I presumed kids’ books were written by people who were white and dead’: new children’s laureate Patrice Lawrence",
+              "text": "The author of Orangeboy, Indigo Donut and Is That Your Mama? plans to use her two-year term to ensure children isolated from reading get involved",
+              "date": "2026-07-07"
+            },
+            {
+              "id": "books/2026/jul/07/patrice-lawrence-chosen-as-new-childrens-laureate",
+              "title": "Patrice Lawrence chosen as new children’s laureate",
+              "text": "Writer of YA novels Orangeboy and Needle takes over from Frank Cottrell-Boyce and plans to highlight how reading can foster connection in fragmented times",
+              "date": "2026-07-07"
+            },
+            {
+              "id": "books/2026/jun/26/teenage-boys-stuck-reading-primary-level-books-diary-wimpy-kid",
+              "title": "Teenage boys in UK ‘stuck’ reading primary-level books while girls’ tastes expand",
+              "text": "Jeff Kinney’s Diary of a Wimpy Kid series accounts for eight of the 10 most read books by 11- to 14-year-old boys, while girls the same age enjoy a wider range of authors and genres",
+              "date": "2026-06-26"
+            },
+            {
+              "id": "thefilter/2026/jun/25/best-toys-gifts-six-year-olds",
+              "title": "From go karts to Beyblades: the best toys and gifts for six-year-olds",
+              "text": "Whether it’s Aquabeads or micro scooters, board games or storybooks, these are the toys that won over our writer and her merry band of testers",
+              "date": "2026-06-25"
+            },
+            {
+              "id": "football/2026/jun/22/thomas-tuchel-brings-the-surge-to-make-england-genuine-world-cup-threat",
+              "title": "Thomas Tuchel brings The Surge to make England genuine World Cup threat",
+              "text": "The head coach wants his players to use their energy in the right spaces and is also getting the best out of an in-form Harry Kane",
+              "date": "2026-06-22"
+            },
+            {
+              "id": "books/2026/jun/17/booksmaxxing-how-reading-became-sexy",
+              "title": "Booksmaxxing: how reading became sexy",
+              "text": "‘Reading is having a moment,’ according to Tinder. But do its users actually appreciate books, or just talk about them to get dates?",
+              "date": "2026-06-17"
+            },
+            {
+              "id": "books/2026/jun/16/edinburgh-book-festival-to-set-authors-words-to-music",
+              "title": "From tents to trebles: Edinburgh book festival to set author’s words to music",
+              "text": "Works of Ali Smith, Kathleen Jamie and more to feature in celebration of literature’s interplay with other art forms, says director",
+              "date": "2026-06-16"
+            },
+            {
+              "id": "lifeandstyle/2024/jan/17/kids-reading-better-paper-vs-screen",
+              "title": "A groundbreaking study shows kids learn better on paper, not screens. Now what?",
+              "text": "For ‘deeper reading’ among children aged 10-12, paper trumps screens. What does it mean when schools are going digital?",
+              "date": "2024-01-17"
+            },
+            {
+              "id": "education/2024/jan/17/michael-morpurgo-backs-call-to-ensure-poorer-children-have-access-to-books",
+              "title": "Michael Morpurgo backs call to ensure poorer children have access to books",
+              "text": "Leading children’s author says deprived children in UK are missing out on lifetime of reading for pleasure",
+              "date": "2024-01-17"
+            },
+            {
+              "id": "australia-news/2024/jan/12/nearly-80-australian-students-say-they-didnt-fully-try-in-latest-pisa-tests",
+              "title": "Nearly 80% Australian students say they ‘didn’t fully try’ in latest Pisa tests",
+              "text": "Exclusive: OECD data on students’ motivation and sense of belonging at school calls into question validity of national rankings, experts say",
+              "date": "2024-01-11"
+            },
+            {
+              "id": "books/2024/jan/10/the-queens-reading-room-podcast-camilla-author-interview",
+              "title": "Queen Camilla’s books podcast: the case of the missing monarch",
+              "text": "The bizarre format in which questions are edited out make this series of author interviews feel like a right royal no-show",
+              "date": "2024-01-10"
+            },
+            {
+              "id": "lifeandstyle/2024/jan/09/i-was-freaking-out-about-our-babys-arrival-when-my-friend-reminded-me-youre-still-you-but-with-kids",
+              "title": "I was freaking out about our baby’s arrival when my friend reminded me, ‘You’re still you – but with kids’",
+              "text": "In this series, writers share the best advice they ever received and how it impacted their lives",
+              "date": "2024-01-08"
+            },
+            {
+              "id": "tv-and-radio/2024/jan/03/the-traitors-review-so-thrilling-it-will-make-you-gasp-and-yelp",
+              "title": "The Traitors review – so thrilling it will make you gasp and yelp",
+              "text": "The second series of Claudia Winkleman’s backstabbing smash hit is just as masterly as the first – and well and truly secures its place in the canon of genius reality TV",
+              "date": "2024-01-03"
+            },
+            {
+              "id": "lifeandstyle/2024/jan/01/100-tiny-changes-to-transform-your-life-from-the-one-minute-rule-to-pyjama-yoga",
+              "title": "100 tiny changes to transform your life: from the one-minute rule to pyjama yoga",
+              "text": "Want more health and happiness in the year ahead – without having to work too hard? Here are tried and tested tweaks that can lead to big improvements",
+              "date": "2024-01-01"
+            },
+            {
+              "id": "books/2023/dec/18/poem-of-the-week-clm-by-john-masefield",
+              "title": "Poem of the week: CLM by John Masefield",
+              "text": "The poet’s abiding grief for a mother he lost aged six arrives at large-hearted thoughts about women in general",
+              "date": "2023-12-18"
+            },
+            {
+              "id": "books/2023/dec/18/book-sales-data-reveals-australias-reading-habits-post-pandemic",
+              "title": "Book sales data reveals Australia’s reading habits post-pandemic",
+              "text": "Readers may be returning to normal after significant year-on-year growth since Covid hit, Nielsen BookScan says",
+              "date": "2023-12-18"
+            },
+            {
+              "id": "books/2023/dec/15/reading-print-improves-comprehension-far-more-than-looking-at-digital-text-say-researchers",
+              "title": "Reading print improves comprehension far more than looking at digital text, say researchers",
+              "text": "A study from the University of Valencia found that print reading could boost skills by six to eight times more than digital reading",
+              "date": "2023-12-15"
+            }
+          ],
+          "precision": {
+            "k": 10,
+            "n": 30,
+            "p": 0.33,
+            "ci95": [
+              0.19,
+              0.51
+            ]
+          },
+          "est_relevant_total": 115,
+          "irrelevant_examples": [
+            {
+              "title": "We put ten cheap phones to the test – here are our favourite Samsungs, iPhones and Pixels for £500 or less",
+              "why": "저가 스마트폰 추천 기사로 독서 행위와 무관하다."
+            },
+            {
+              "title": "European education powerhouses rocked by falling scores in global study ",
+              "why": "PISA 성적 하락을 다루지만 제목·발췌에 읽기 능력이 주된 주제인지 명확하지 않다."
+            },
+            {
+              "title": "The New Dark Ages by James Marriott review – a grandiose but superficial defence of reading",
+              "why": "독서의 가치를 옹호하는 책 리뷰로, 독서 습관이나 행동에 대한 논의인지는 발췌만으로 불분명하다."
+            },
+            {
+              "title": "Why all our children deserve the sanctuary of a school library no matter where in Australia they live | Nova Weetman",
+              "why": "학교 도서관의 존재와 자금 문제를 다루지만 독서 활동·교육과의 직접 연결은 발췌에서 불명확하다."
+            },
+            {
+              "title": "Australia’s classroom disruption among worst in world, prompting calls for ‘digital detox’ ",
+              "why": "PISA 읽기 점수 하락을 언급하나 독서 행위보다 학교 혼란과 디지털 디톡스가 중심으로 보인다."
+            },
+            {
+              "title": "England’s teenagers outperform peers in most countries in maths, reading and science",
+              "why": "읽기 성적과 디지털 방해 요인을 언급하지만 수학·과학과 함께 다뤄져 독서가 주된 주제인지 불확실하다."
+            }
+          ],
+          "judgments": {
+            "thefilter/2026/sep/23/best-cheap-budget-phones-tested-uk": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저가 스마트폰 추천 기사로 독서 행위와 무관하다."
+            },
+            "education/2026/sep/19/european-education-powerhouses-rocked-falling-pisa-scores-global-study-france-germany-netherlands-finland": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "PISA 성적 하락을 다루지만 제목·발췌에 읽기 능력이 주된 주제인지 명확하지 않다."
+            },
+            "books/2026/sep/18/singapore-paid-reading-scheme": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "싱가포르의 독서 장려 지원금 정책과 독서 습관 형성을 다룬다."
+            },
+            "books/2026/sep/17/the-new-dark-ages-by-james-marriott-review-a-grandiose-but-superficial-defence-of-reading": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "독서의 가치를 옹호하는 책 리뷰로, 독서 습관이나 행동에 대한 논의인지는 발췌만으로 불분명하다."
+            },
+            "world/2026/sep/16/singapore-pays-citizens-read-books": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "시민에게 책 읽기를 장려하는 정부 정책을 다룬다."
+            },
+            "commentisfree/2026/sep/11/school-library-australia-libraries-funding-naplan": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "학교 도서관의 존재와 자금 문제를 다루지만 독서 활동·교육과의 직접 연결은 발췌에서 불명확하다."
+            },
+            "australia-news/2026/sep/08/australia-pisa-2025-test-score-results-national-decline-reading-maths": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "PISA 읽기 점수 하락을 언급하나 독서 행위보다 학교 혼란과 디지털 디톡스가 중심으로 보인다."
+            },
+            "education/2026/sep/08/england-teenagers-outperform-peers-in-most-countries-in-maths-reading-and-science": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "읽기 성적과 디지털 방해 요인을 언급하지만 수학·과학과 함께 다뤄져 독서가 주된 주제인지 불확실하다."
+            },
+            "books/ng-interactive/2026/sep/05/bold-brilliant-thrilling-leading-authors-on-the-novels-every-school-should-teach": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "학교 교육용 소설 추천으로 독서 교육과 연관되나 교육 현장의 읽기 활동보다 작품 추천에 가깝다."
+            },
+            "thefilter-us/2025/oct/23/best-e-readers-kindle-kobo": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "전자책 리더기 추천으로 e-reader 등 독서 플랫폼 기기에 해당한다."
+            },
+            "books/2026/jul/17/national-year-of-reading-should-extend-to-a-decade-inquiry-says": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "국가 독서의 해 연장과 아동 독서 보장 정책을 다룬다."
+            },
+            "society/2026/jul/16/psychologist-candice-odgers-kids-tech-mental-health-social-media-bans": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "청소년 정신건강과 소셜미디어 규제를 다루며 독서 행위는 등장하지 않는다."
+            },
+            "culture/2026/jul/13/chatsworth-house-free-entry-derbyshire-libraries-scheme-access-britain-country-houses": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "도서관 연계 무료 입장 제도로 '독서 장려'를 내세우지만 주된 내용은 문화시설 접근성이다."
+            },
+            "books/2026/jul/07/patrice-lawrence-new-childrens-laureate-interview-orangeboy": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "아동 독서 소외 해소를 임기 계획으로 언급하나 작가 인터뷰 중심으로 독서 행위가 주제인지 불분명하다."
+            },
+            "books/2026/jul/07/patrice-lawrence-chosen-as-new-childrens-laureate": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "독서가 연결을 키운다는 목표를 밝히지만 아동 문학 상의 임명 소식이 중심이다."
+            },
+            "books/2026/jun/26/teenage-boys-stuck-reading-primary-level-books-diary-wimpy-kid": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "10대 남녀의 실제 읽는 책과 독서 취향 차이를 조사 기반으로 다룬다."
+            },
+            "thefilter/2026/jun/25/best-toys-gifts-six-year-olds": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "6세 아동용 장난감과 선물 추천 기사로 독서와 무관하다."
+            },
+            "football/2026/jun/22/thomas-tuchel-brings-the-surge-to-make-england-genuine-world-cup-threat": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "축구 감독 전술 기사로 독서와 관련이 없다."
+            },
+            "books/2026/jun/17/booksmaxxing-how-reading-became-sexy": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "사람들이 독서를 사회적으로 인식하고 소비하는 방식, 즉 독서 문화와 습관을 다룬다."
+            },
+            "books/2026/jun/16/edinburgh-book-festival-to-set-authors-words-to-music": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "문학 축제에서 작품을 음악으로 옮기는 행사로 독서 행위와 직접 관련이 없다."
+            },
+            "lifeandstyle/2024/jan/17/kids-reading-better-paper-vs-screen": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "종이와 화면에서의 심층 읽기 이해 차이를 다룬 연구다."
+            },
+            "education/2024/jan/17/michael-morpurgo-backs-call-to-ensure-poorer-children-have-access-to-books": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "빈곤 아동의 책 접근과 평생의 즐거운 독서를 다룬다."
+            },
+            "australia-news/2024/jan/12/nearly-80-australian-students-say-they-didnt-fully-try-in-latest-pisa-tests": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "PISA 시험 참여 태도와 소속감을 다루며 독서 행위가 중심이 아니다."
+            },
+            "books/2024/jan/10/the-queens-reading-room-podcast-camilla-author-interview": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "왕실 팟캐스트의 작가 인터뷰 평으로 독서 습관을 다루지 않는다."
+            },
+            "lifeandstyle/2024/jan/09/i-was-freaking-out-about-our-babys-arrival-when-my-friend-reminded-me-youre-still-you-but-with-kids": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "육아 조언 칼럼으로 독서와 무관하다."
+            },
+            "tv-and-radio/2024/jan/03/the-traitors-review-so-thrilling-it-will-make-you-gasp-and-yelp": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "TV 리얼리티 프로그램 리뷰로 독서와 관련이 없다."
+            },
+            "lifeandstyle/2024/jan/01/100-tiny-changes-to-transform-your-life-from-the-one-minute-rule-to-pyjama-yoga": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "일반 생활 습관 팁 기사로 독서 주제가 드러나지 않는다."
+            },
+            "books/2023/dec/18/poem-of-the-week-clm-by-john-masefield": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "시 한 편에 대한 해설로 독서 행위나 습관을 다루지 않는다."
+            },
+            "books/2023/dec/18/book-sales-data-reveals-australias-reading-habits-post-pandemic": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "판매 데이터로 호주인의 독서 습관 변화를 보여준다."
+            },
+            "books/2023/dec/15/reading-print-improves-comprehension-far-more-than-looking-at-digital-text-say-researchers": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "종이 대 디지털 텍스트 읽기가 이해력에 미치는 영향을 다룬 연구다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 2989,
+            "2023": 3382,
+            "2024": 3903,
+            "2025": 5297,
+            "2026": 6168
+          },
+          "abstract_rate": 0.944,
+          "sample": [
+            {
+              "id": "W7213345087",
+              "title": "Adaptive Qur’anic Learning in Addressing Heterogeneity in Students’ Qur’anic Reading Abilities: A Case Study at SMK Insan Madani Depok",
+              "text": "The ability to read the Qur’an is a fundamental competence in Islamic education. However, Qur’anic reading instruction in secondary education faces challenges arising from differences in students’ initial abilities and learning needs. This study aims to analyze students’ Qur’anic reading difficulties, teachers’ instructional practices and adaptive strategies, supporting and inhibiting factors, and formulate a conceptual framework for adaptive Qur’anic learning at SMK Insan Madani Depok. A qualitative case study design was employed. Participants included one school leader, two Qur’anic/BTQ teachers, one homeroom teacher, and eight students selected purposively to represent different reading abilities. Data were collected through semi-structured interviews, classroom observations, and document analysis. Analysis was conducted concurrently through organization, coding, categorization, thematic analysis, and interpretation, with source and methodological triangulation strengthening trustworthiness. Findings reveal heterogeneous abilities and multidimensional difficulties involving fluency, makhraj, vowel length, tajwid, and Arabic-letter recognition. Teachers use assessment, instructional adjustment, demonstration, practice, correction, repetition, grouping, and individual and peer support. The study proposes a conceptual adaptive framework linking these processes as a continuous instructional cycle.",
+              "date": "2026"
+            },
+            {
+              "id": "W4417494781",
+              "title": "Linguodidactic Principles Of Developing Semantic Reading Skills In Foreign Language Teaching",
+              "text": "This article explores the linguodidactic principles essential for developing semantic reading skills in foreign language teaching. Semantic reading is viewed as an active cognitive process in which learners construct meaning through linguistic knowledge, prior experience, and psychological mechanisms. Using a multilayered methodology grounded in Pavlov’s two-signal theory, Kintsch’s comprehension model, and CEFR guidelines, the study identifies key principles such as authenticity, graduality, cognitive activation, and integrativeness. Findings show that effective semantic reading requires balanced bottom-up and top-down processing, purposeful strategy instruction, and the selection of meaningful, level-appropriate texts. The study concludes that semantic reading enhances not only comprehension but also critical thinking, emphasizing the need for further research on digital tools that support deeper semantic processing.",
+              "date": "2025"
+            },
+            {
+              "id": "W4415647341",
+              "title": "The Influence of Cognitive Strategies in Student’s Reading Comprehension at Yayasan Perguruan Keluarga",
+              "text": "This research aims to determine the effect of cognitive strategies on students' reading ability. Cognitive strategies are learning approaches that involve mental processes such as remembering, understanding, and applying the information learned. This study uses a quantitative method with a quasi-experimental design. The subjects of this study were senior high school Yayasan Perguruan Keluarga, students who were divided into an experimental group and a control group whose population consisted of two classes, each class containing 30 students, so that the population was 60 students. The instruments used included a reading ability test and an observation sheet for the application of cognitive strategies by providing 20 multiple-choice questions. Pre-tests and post-tests were conducted on the experimental and control class groups. And the data results were calculated using SPSS 26.00. The results of the data analysis showed that there was a significant difference between the group that used cognitive strategies and the group that did not use them. Students who were taught with cognitive strategies showed better reading abilities, especially in terms of reading comprehension and reading speed. These findings indicate that cognitive strategies have a positive effect on improving students' reading abilities, so it is recommended to be applied in the language learning process",
+              "date": "2025"
+            },
+            {
+              "id": "W4378716161",
+              "title": "The Relationship between Reading Difficulties and Reading Strategies among ESL Learners in Malaysia",
+              "text": "This study is done to explore the perception of learners on their use of learning strategies. It is aimed at answering the following questions; a)what do learners perceive as their reading difficulties?, b) what global strategies do learners use when reading texts in English; c)what problem-solving strategies do learners use to overcome difficulties when reading texts in English?d)what support strategies do learners use to overcome difficulties when reading texts in English?; e) is there a relationship between perception of reading difficulties and online reading strategies? Data was elicited via an online survey questionnaire from 225 ESL undergraduates in a public university who have completed an academic reading course. The instrument used is rooted from Abeeleh and Al-Sobh (2021) on reading comprehension problems and also Amer et al (2010) on readers' perceived use of online reading strategies. The findings indicate a significant relationship between students' reading difficulties and reading strategies. The data strongly suggest that students feel stressed and have high levels of anxiety when it comes to reading texts in English. The data also revealed that ESL students may be active learners, making efforts to comprehend what they are reading and doing their best to apply problem-solving and support strategies to increase their comprehension. Unfortunately, they struggle to apply the appropriate support strategies to help with their understanding. Clearly, ESL learners still lack an awareness of the effective use of reading strategies to overcome their reading difficulties. The pedagogical implications would suggest an enhancement of reading strategies and a practical use of reading support strategies in ESL reading classrooms to motivate and increase comprehension levels.",
+              "date": "2023"
+            },
+            {
+              "id": "W7202267203",
+              "title": "Digital reading didactics in primary education: insights into differentiated digital reading instruction",
+              "text": "Reading texts on a screen has become a routine part of everyday life. While teaching reading in primary school, this calls for practical didactic approaches combining differentiation, digitalization and cross-curricular content. This study examines how digital differentiated cross-curricular reading materials (EFADIL) are implemented in Grade 3 classrooms in Austria. A mixed- methods design integrates teacher interviews (N = 34), classroom observations (N = 33), and student questionnaires (N = 605). The findings reveal tensions between perceived advantages, disadvantages, and enacted classroom practices. The materials provided a motivating learning environment and enabled differentiation and independent work. Simultaneously, they might lead to superficial and rapid task processing, along with variations in the use of the interactive digital features (e.g., glossary word function). Tasks requiring language production were often perceived to be more cognitively demanding. The study reveals instructional guidance, the teachers' role, and dimensions of instructional quality to be key factors in ensuring that digital differentiated materials support effective and inclusive reading instruction.",
+              "date": "2026"
+            },
+            {
+              "id": "W7167939121",
+              "title": "USING STORYBOARDS TO BRIDGE READING AND WRITING: AN ACTION RESEARCH STUDY OF LEARNER AUTONOMY AND STRATEGY DEVELOPMENT IN FOREIGN LANGUAGE EDUCATION",
+              "text": "This study aims to investigate how students transfer the vocabulary knowledge acquired through various vocabulary learning strategies in a reading course into newly constructed texts using a storyboard-based digital tool. The study was conducted with 45 students enrolled in the 12-week “Reading Skills I” course within the German Language Teaching program. Adopting an action research design, the study further examines the development of learner autonomy through stages such as planning, drafting, revising, editing, sharing, and evaluation, which are closely associated with process-oriented writing pedagogy and self-regulated learning approaches. Data were collected through semi-structured pre- and post-interviews, researcher observation notes, student-generated products, and video recordings. The data were analyzed holistically using qualitative content analysis. During the implementation process, students were first required to produce original texts using target vocabulary learned in the course. Subsequently, these texts were transformed into storyboard-based visual narratives and presented to a different group outside their own classroom, enabling an authentic reading comprehension experience. This process not only facilitated the integration of reading and writing skills but also significantly contributed to the development of students’ autonomous learning practices by promoting independent learning and increasing their awareness of their own learning processes. Furthermore, students expressed predominantly positive attitudes toward this application and highlighted the benefits it provided in terms of language development, motivation, and perceived utility. The findings suggest that these applications can serve as a student-centered pedagogical approach. Furthermore, the findings suggest that, despite the natural emphasis on independent learning, learner autonomy can also be effectively developed through collaboration with peers. In light of these findings, future research using different methods to examine the causal effects of the application on language development is recommended.",
+              "date": "2026"
+            },
+            {
+              "id": "W7124151903",
+              "title": "THE CORRELATION BETWEEN STUDENTS' LEARNING MOTIVATION AND THEIR ABILITY IN READING COMPREHENSION",
+              "text": "This research investigated the correlation between students' learning motivation and their ability in reading comprehension at eighth grade of MTsN 4 Kerinci. The study employed a quantitative method with correlational technique involving 22 students selected through purposive sampling from a population of 62 students. Data collection utilized questionnaires assessed by Likert scale rating to measure students' learning motivation and multiple choice reading tests measured by H. Douglas Brown's rubric to assess reading comprehension ability. The findings revealed a positive correlation between the two variables with rxy value of 0.721 which was greater than rtable at 5 percent significance level of 0.423, indicating that 52.19 percent of reading ability was influenced by learning motivation. Statistical analysis using SPSS 23.00 showed that t-count value of 12.146 exceeded t-table value of 1.713 with significance level of 0.625 which was less than 0.05, confirming that the alternative hypothesis was accepted. The study concluded that there was a significant positive correlation between students' learning motivation and their reading comprehension ability, suggesting that higher motivation contributes to better reading performance among eighth grade students at MTsN 4 Kerinci.",
+              "date": "2026"
+            },
+            {
+              "id": "W7130964967",
+              "title": "Socioeconomic Moderation of Neural and Language Pathways Linking Polygenic Risk to Reading",
+              "text": "Socioeconomic Moderation of Neural and Language Pathways Linking Polygenic Risk to Reading Introduction Reading skill is a critical predictor of academic achievement, occupational success, mental health, and life satisfaction (American Psychiatric Association, 2013; Novita, 2016; Yıldırım et al., 2025). At the lower end of the distribution, 4-20% of individuals experience significant reading difficulties and are diagnosed with dyslexia (American Psychiatric Association, 2013; Fletcher et al., 2019; Wagner et al., 2020). While reading is moderately to highly heritable (up to 66%) (Andreola et al., 2021; Little et al., 2017; Verhoef et al., 2021), molecular studies account for only a fraction of this variance, revealing a “missing heritability” gap (Landi & Perdue, 2019). Contemporary frameworks (Pennington, 2006) propose that reading reflects the cumulative effects of many genetic variants of small effect, as well as their interaction with environmental contexts, including socioeconomic status (SES) (Mascheretti et al., 2018). In addition to environmental influences, individual linguistic profiles, particularly oral language skills such as phonological awareness and vocabulary, play a foundational role in reading development and may shape how genetic risk manifests behaviorally. Polygenic risk scores (PRS) now allow estimation of genome-wide propensity for complex traits such as reading (Lewis & Vassos, 2020; National Human Genome Research Institute, n.d.). However, although PRSs capture aggregate genetic liability, little is known about the neurobiological pathways through which this liability influences reading, or how socioeconomic context and linguistic skills may amplify or attenuate these pathways. Moreover, because genetic influences on reading overlap with related traits such as intelligence and educational attainment (Axelrud et al., 2023; Carrión-Castillo et al., 2023; Remon et al., 2025), isolating reading-specific pathways requires accounting for shared genetic liability indexed by IQ and Educational Attainment PRSs. Integrating reading-specific genetic propensity, while accounting for shared genetic influences with intelligence and educational attainment, together with brain structure, linguistic skill profiles, and environmental context, is critical for clarifying the mechanisms through which individual differences in reading emerge. Aims • Determine whether polygenic propensity for word reading predicts reading ability. • Identify associations between polygenic propensity and reading that are mediated by neuroanatomical structure and oral language skills. • Determine whether socioeconomic status (SES; indexed by parental education) moderates these genetic and neurocognitive pathways to reading. • Control for the variance in word-reading polygenic risk scores (WR-PRS) explained by genetic predisposition for general cognitive skills (i.e., educational attainment and IQ PRSs). References American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Mental Disorders [Unpublished manuscript]. Andreola, C., Mascheretti, S., Belotti, R., Ogliari, A., Marino, C., Battaglia, M., & Scaini, S. (2021). The heritability of reading and reading-related neurocognitive components: A multi-level meta-analysis. Neuroscience & Biobehavioral Reviews, 121, 175–200. https://doi.org/10.1016/j.neubiorev.2020.11.016 Axelrud, L. K., Hoffmann, M. S., Vosberg, D. E., Santoro, M., Pan, P. M., Gadelha, A., Belangero, S. I., Miguel, E. C., Shin, J., Thapar, A., Smoller, J. W., Pausova, Z., Rohde, L. A., Keller, M. C., Paus, T., & Salum, G. A. (2023). Disentangling the influences of parental genetics on offspring’s cognition, education, and psychopathology via genetic and phenotypic pathways. Journal of Child Psychology and Psychiatry, 64(3), 408–416. https://doi.org/10.1111/jcpp.13708 Carrión‐Castillo, A., Carreiras, M., & Lallier, M. (2026). Gene‐Environment Interplay in Reading Performance. Developmental Science, 29(1), e70109. https://doi.org/10.1111/desc.70109 Carrión-Castillo, A., Paz-Alonso, P. M., & Carreiras, M. (2023). Brain structure, phenotypic and genetic correlates of reading performance. Nature Human Behaviour, 7(7), 1120–1134. https://doi.org/10.1038/s41562-023-01583-z Fletcher, J. M., Lyon, G. R., Fuchs, L. S., & Barnes, M. A. (2019). Learning disabilities: From identification to intervention, 2nd ed (pp. xiv, 418). The Guilford Press. Landi, N., & Perdue, M. (2019). Neuroimaging genetics studies of specific reading disability and developmental language disorder: A review. Language and Linguistics Compass, 13(9), e12349. https://doi.org/10.1111/lnc3.12349 Lewis, C. M., & Vassos, E. (2020). Polygenic risk scores: From research tools to clinical instruments. Genome Medicine, 12(1), 44. https://doi.org/10.1186/s13073-020-00742-5 Little, C. W., Haughbrook, R., & Hart, S. A. (2017). Cross-study differences in the etiology of reading comprehension: A meta-analytical review of twin studies. Behavior Genetics, 47(1), 52–76. https://doi.org/10.1007/s10519-016-9810-6 Mascheretti, S., Andreola, C., Scaini, S., & Sulpizio, S. (2018). Beyond genes: A systematic review of environmental risk factors in specific reading disorder. Research in Developmental Disabilities, 82, 147–152. https://doi.org/10.1016/j.ridd.2018.03.005 National Human Genome Research Institute. (n.d.). Polygenic Risk Scores. Retrieved October 1, 2025, from https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores Novita, S. (2016). Secondary symptoms of dyslexia: A comparison of self-esteem and anxiety profiles of children with and without dyslexia. European Journal of Special Needs Education, 31(2), 279–288. https://doi.org/10.1080/08856257.2015.1125694 Pennington, B. F. (2006). From single to multiple deficit models of developmental disorders. Cognition, 101(2), 385–413. https://doi.org/10.1016/j.cognition.2006.04.008 Remon, A., Mascheretti, S., Voronin, I., Feng, B., Ouellet-Morin, I., Brendgen, M., Vitaro, F., Robaey, P., Andlauer, T. F. M., Boivin, M., & Dionne, G. (2025). Mediational effects of reading-related intermediate phenotypes from polygenic scores to reading skills. Npj Science of Learning, 10(1), 56. https://doi.org/10.1038/s41539-025-00346-x Verhoef, E., Shapland, C. Y., Fisher, S. E., Dale, P. S., & St Pourcain, B. (2021). The developmental origins of genetic factors influencing language and literacy: Associations with early-childhood vocabulary. Journal of Child Psychology and Psychiatry, 62(6), 728–738. https://doi.org/10.1111/jcpp.13327 Wagner, R. K., Zirps, F. A., Edwards, A. A., Wood, S. G., Joyner, R. E., Becker, B. J., Liu, G., & Beal, B. (2020). The Prevalence of Dyslexia: A New Approach to Its Estimation. Journal of Learning Disabilities, 53(5), 354–365. https://doi.org/10.1177/0022219420920377 Yıldırım, M., Dilekçi, Ü., Aksoy, Ş., & Mohammed Abdullah Alkhulayfi, A. (2025). Investigating the impact of well-being literacy on psychological adjustment problems, life satisfaction, and psychological well-being in Turkish undergraduate students: The mediating role of optimism. BMC Psychology, 13, 1291. https://doi.org/10.1186/s40359-025-03618-8",
+              "date": "2026"
+            },
+            {
+              "id": "W4323646249",
+              "title": "The Role of Text To Speech Assistive Technology to Improve Reading Ability in E-Learning for ADHD Students",
+              "text": "This study aims to determine the role of text to speech assistive technology on the reading ability of ADHD students in learning using e-learning. The ability of ADHD students who have impulsive and hyperactive behavior shows that students who are diagnosed will have difficulty focusing on one thing as a result of coordination functions and emotional responses that affect learning abilities, especially in reading. To improve reading skills, the use of assistive text to speech technology is needed by students during e-learning. The purpose of this study was to determine the role of text to speech assistive technology to improve the reading ability of ADHD students in reading spelling of words, with a clear voice and straightforward word emphasis. The method used in this study is Single Subject Research (SSR) using the ABA technique. Instruments to determine the level of reading ability of ADHD students are observation and documentation. The results showed that the role of text to speech assistive technology to improve reading skills in e-learning for ADHD students made progress in spelling words and with clear vowels and straightforward word emphasis. It can be concluded that the role of text to speech assistive technology to improve reading skills in e-learning for ADHD students is highly recommended to be applied in every e-learning lesson. It can be concluded that the role of text to speech assistive technology to improve reading skills in e-learning for ADHD students is highly recommended to be applied in every e-learning lesson.",
+              "date": "2022"
+            },
+            {
+              "id": "W4407387260",
+              "title": "The Effectiveness Of The School Literacy Movement (GLS) Program In Increasing Students' Interest In Reading In Subjects PAI Di SMA Negeri 2 Rujukan Lubuklinggau",
+              "text": "The background to this research is that the School Literacy Movement (GLS) is a program that aims to increase reading interest and reading skills as well as writing skills. Its implementation at SMA Negeri 2 Lubuklinggau has reached the development stage. The problem in this research is the lack of interest in reading and the lack of awareness among students about how important reading is, especially in PAI subjects. This type of research is descriptive qualitative research. The subjects of this research were the deputy principal for curriculum, PAI teachers, school literacy ambassadors, and 11 students as samples taken from each class. Data collection techniques were carried out by means of observation, interviews and documentation. The results of this research show that the effectiveness of the GLS program is very influential in increasing students' reading interest in PAI subjects. With the 15 minute reading habit program and writing activities, students increase awareness of how important reading is. However, some students also expect explanations from the teacher to strengthen what the students have read. Students' interest in reading is also aroused by encouragement from technology which increases students' curiosity. The effectiveness of this program also has a positive effect on students' ethics and manners, by reading they become aware of Islamic teachings about ethics and manners so that they can immediately apply them in their daily lives. In this case, literacy ambassadors also play an active role in providing education to students about the importance of reading.",
+              "date": "2025"
+            },
+            {
+              "id": "W4386057749",
+              "title": "Nonparametric cognitive diagnosis of profiles of English reading skills: Focusing on a High-school exam",
+              "text": "This research applies a non-parametric cognitive diagnosis (NPCD) approach to a small data set from an English reading comprehension test in a unit school, aiming to explore meaningful diagnostic information. Using the Hamming distance method for classification, the response patterns of 49 examinees are analyzed to determine their current mastery or nonmastery status on a set of reading skills. The study uncovers key findings, with skill 2 (find detail) exhibiting the highest mastery rate (71.42%) and skill 4 (infer) the lowest (30.61%), emphasizing the significance of inference-making for overall reading comprehension. Disparities in skill mastery rates between students with higher and lower exam scores present challenges for implementing effective personalized learning approaches within the same classroom setting. Interestingly, students with the same total exam score display diverse reading skill patterns, underscoring the need for tailored learning content based on individual profiles. To enable data-based self-monitoring and instructional decision-making, the study proposes the implementation of an online score report with a QR code. Nonparametric cognitive diagnosis of profiles of English reading skills can contribute to the development of communicative reading comprehension ability while preventing a “teaching to the test” approach.",
+              "date": "2023"
+            },
+            {
+              "id": "W7124676572",
+              "title": "METACOGNITIVE AWARENESS AND STRATEGIES IN DEVELOPING READING COMPREHENSION IN A FOREIGN LANGUAGE",
+              "text": "Metacognition is vital in foreign language teaching because it allows the reader to consciously manage, evaluate and control their cognitive processes. Metacognitive awareness and the use of metacognitive strategies are closely related to effective reading comprehension and represent key aspects of successful reading. By being aware of their own ways of thinking and learning and by applying metacognitive knowledge to reading activities, students can truly learn and become strategic readers. This article explores metacognitive awareness and the application of metacognitive strategies in relation to reading comprehension, and aims to support and enhance this essential skill by proposing an intervention program. The main goal of the study was to verify the effects of the intervention program concerning the processes of both extensive and intensive reading plus strategy use. The data from an experiment conducted with 100 secondary school EFL learners at B1 level showed an overall improvement in reading comprehension performance within the experimental group. The intervention program had a considerable impact (statistically significant) on improving the performance of students in extensive reading. In intensive reading, no significant improvement was noted in students after completing the intervention. Based on the study’s outcomes, we further conclude that students have increased awareness of their metacognitive strategies related to planning, monitoring, and self-evaluation. The students’ statements indicate their active use of various strategies when working with texts. Our research findings point to several pedagogical implications, particularly the need for the continuous development of metacognitive strategies for improving reading comprehension and reading literacy. We suggest using the intervention program, self-reflective unfinished sentences, and flashcards as possible tools to raise learners’ metacognitive awareness during reading comprehension.",
+              "date": "2025"
+            },
+            {
+              "id": "W4402567395",
+              "title": "Pedagogical translation for reading comprehension in mixed HL‐L2 secondary classrooms",
+              "text": "This exploratory, mixed methods study proposes that pedagogical translation be implemented for biliteracy acquisition in mixed heritage language (HL)‐second language (L2) secondary Spanish classrooms. It investigates the mediation of pedagogical translation for reading comprehension in two mixed HL‐L2 secondary Spanish classrooms at a suburban high school in the southwestern United States. The research question, How does pedagogical translation influence reading comprehension in a mixed HL‐L2 secondary Spanish classroom is addressed in this work. Findings indicated that through a pedagogical translation activity, heritage language learners (HLLs) and second language learners (L2Ls) demonstrated metalinguistic awareness and vocabulary learning, which are indicators of reading comprehension. Differing HLL and L2L learning approaches during the activities are discussed, followed by pedagogical and research implications.",
+              "date": "2024"
+            },
+            {
+              "id": "W7202264815",
+              "title": "Enhancing EFL Students’ Reading Comprehension through ChatGPT-Assisted Instruction: A Quasi-Experimental Study",
+              "text": "The use of ChatGPT in English language learning has created opportunities for providing interactive and individualized instructional support. However, empirical evidence regarding its effectiveness in improving the reading comprehension of junior high school EFL students in Indonesia remains limited. This study aimed to examine the effectiveness of ChatGPT-assisted instruction in improving the reading comprehension of eighth-grade students at SMPN 1 Paiton. A quantitative approach with a quasi-experimental design was employed. The participants consisted of 54 eighth-grade students, with 28 students in the experimental group and 26 students in the control group. Data were collected through pre-tests and post-tests consisting of 20 multiple-choice reading comprehension items. The data were analyzed using descriptive statistics, the Shapiro–Wilk normality test, Levene’s homogeneity test, paired sample t-tests, an independent sample t-test, and N-Gain analysis. The results showed that the experimental group improved from a pre-test mean of 50.96 to a post-test mean of 85.77, while the control group improved from 49.46 to 72.14. The paired sample t-test showed significant improvement within both groups (p < 0.05). The experimental group also achieved a higher N-Gain score of 72.71, categorized as high, compared with 46.37, categorized as medium, in the control group. However, the independent sample t-test yielded p = 0.117, indicating that the post-test difference between the groups was not statistically significant at the 0.05 level. These findings suggest that ChatGPT-assisted instruction was associated with greater descriptive improvement in reading comprehension, although further research with larger samples and longer interventions is needed.",
+              "date": "2026"
+            },
+            {
+              "id": "W4311492934",
+              "title": "Reading habits of Croatian adult library users during COVID-19 lockdown in 2020",
+              "text": "Introduction. COVID-19 outbreak in 2020 and consequent lockdown caused a number of changes in the everyday activities and lives of people globally. This paper looks into the change of reading habits of adult library users in Croatia. Method. The online survey was administered through social media and mailing lists of Croatian public libraries, but part of the sample was obtained through snowball technique. The research was carried out in the period of February 15th to March 1st, 2021 resulting with the sample of 1.463 adult library users. Analysis. The results were analysed by the SPSS statistical package utilising descriptive and inferential statistical methods (Chi-square, Spearman's rank-order correlation coefficient). Results. Results show that almost 50.0% of the sample experienced the change of reading habits (particularly reading books) during the 2020 lockdown and every third respondent believed that they started spending more time reading in 2020. The younger the respondents, the more likely they were to have their reading habits affected by the 2020 lockdown. Conclusions. The prolonged state of a pandemic requires continuous study of reading habits that keep changing and evolving. Sex and age differences detected in the sample should be taken into account by those who create reading policies or offer services that promote reading.",
+              "date": "2022"
+            },
+            {
+              "id": "W7171658486",
+              "title": "Management Practices on Reading Programs in Key Stage 1 of Tublay District: A Qualitative Descriptive Study",
+              "text": "This qualitative descriptive study focused on the management practices on reading programs in Key Stage 1 of the Tublay District for the management problems of reading fluency, the management difficulties on reading problems, and the intervention research finds. To guide this study, a conceptual setup which perceived the reading program management as the interaction of structural condition, learner related needs, monitoring and monitoring supports that affects the quality and continuity of school based reading intervention was used. There were fifteen Key Stage 1 teachers from public elementary schools in Tublay District which were purposely selected for the study. A researcher made a questionnaire that was administered using Google Forms and face to face distribution, and thematic analysis were used to analyze data. The study showed three significant findings. Firstly, Structural and Resource Constraints in Program Management consisted of time constraint, work load, number of children in class, and lack of instructional materials that lead to unable to adapt to the children with different needs. Second, Learner Participation and Instructional Management Difficulties involved low engagement, boredom, weak confidence, poor comprehension, and inconsistent participation during reading intervention. Third, Gaps in Monitoring, Coordination, and Program Continuity included weak progress tracking, limited parental and stakeholder support, insufficient teacher training, and difficulty sustaining policy based implementation. The study further showed that reading problems were shaped by learner centered difficulties, intervention delivery concerns, and resource and support gaps. Based on these findings, Project BASA READY: Building Appropriate Support and Action for Reading Advancement in Young Learners was developed as an intervention to strengthen reading program management through structured support, systematic monitoring, appropriate materials, teacher capacity building, and stronger school home community partnership.",
+              "date": "2026"
+            },
+            {
+              "id": "W4405860232",
+              "title": "Using smart strategy to improve the tenth graders’ reading comprehension achievement in an ESP class",
+              "text": "This study aims to find out how well SMART Strategy improves the tenth graders' reading comprehension achievement in ESP at Cendekia Vocational High School Madiun. The subjects of this study consisted of 30 students of tenth graders majoring in Multimedia. In conducting this research, researchers used Classroom Action Research. The researcher used the SMART (Self-Monitoring Approach Reading and Thinking) strategy in teaching ESP texts. This research was conducted by following the steps of action research: planning, action, observation, and reflection. This research was conducted in three cycles. Each cycle consists of two meetings. Data obtained through tests, observation sheets, field notes and documentation. The results of this study indicate that there is an increase in students' ability to understand reading ESP texts by using the SMART strategy. Most students get good grades in the second cycle. The minimum passing criteria for English subject is 75. The students' average score on the pre-test was 57.17. The average score of students in post-test I was 67, the average score of students in post-test II was 78.67. Then the average value of post-test 3 increased 87.33 this shows that in cycle I there were 40% of students who achieved KKM and increased in cycle II to 77% of students who achieved KKM and in cycle III reached 100%. Its means the research has reached the criteria of success 100% where 30 students passed the reading comprehension test. Therefore, it can be concluded that the SMART strategy was able to improve the reading comprehension",
+              "date": "2023"
+            },
+            {
+              "id": "W4386230143",
+              "title": "THE EFFECT OF CHORAL READING STRATEGY ON TEACHING STUDENTS READING COMPREHENSION",
+              "text": "This study aims to determine the reading comprehension of SMP BEREA Tondano eighth-grade students who use the choral reading approach, as well as the reading comprehension of SMP BEREA Tondano second-grade students who do not use the choral reading technique. Those who are taught using a choral reading technique have superior reading comprehension than those who are taught using a non-choral reading strategy. The research method is experimental, with one experimental and control class using the pre-test and post-test procedure. The population for this study is 20 students from the second class of SMP BEREA Tondano in the year 2020. The findings of this study suggest that students who employ the choral reading approach get higher reading comprehension scores than those who do not. Keywords : Choral reading, experiment, reading, comprehension, EFL",
+              "date": "2022"
+            },
+            {
+              "id": "W4404693369",
+              "title": "Autonomy influences the subjective experience of mental effort during a reading comprehension task.",
+              "text": "The sense of autonomy (i.e., having the choice to pursue one’s interests and values) tends to facilitate intrinsic motivation and hedonically pleasant states, though its impact on subjective experiences of mental effort is less clear. In two studies, we examined how autonomy influences subjective mental effort and related mental states during a reading comprehension task. Participants read six passages under a condition of high or low autonomy. In Study 1 ( N = 297), participants chose three reading passages that interested them (i.e., high autonomy condition) and were randomly assigned three reading passages that did not interest them (i.e., low autonomy condition). In Study 2 ( N = 437), participants read chosen and assigned passages, but not explicitly based on interest. The autonomy conditions in both studies were manipulated within-subjects and presented in a counterbalanced order. After reading each passage, participants self-reported their subjective mental states and answered three reading comprehension questions. We hypothesized that participants would experience greater positive valence and less mental fatigue when reading passages chosen with high (vs. low) autonomy, but theoretical perspectives suggested that subjective experiences of mental effort could be enhanced or reduced by autonomy. Results from both studies revealed that when reading passages under high autonomy, participants experienced lower feelings of mental effort, lower mental fatigue, and higher positive valence compared to low autonomy. Our findings suggest that the presence of autonomy reduces aversive subjective experiences associated with mental effort during reading. (PsycInfo Database Record (c) 2025 APA, all rights reserved)",
+              "date": "2025"
+            },
+            {
+              "id": "W4400428511",
+              "title": "“Thank god for tags”—fanfiction as a reading paradigm",
+              "text": "While starting as an analogue practice in fanzines, fanfiction in its current form, that is, almost exclusively online, is closely entangled with the technology it is embedded in, both Web 2.0 features and specific website infrastructure. This is nowhere better exemplified than on the platform Archive of Our Own (AO3), which hosts over 13 million stories in thousands of fandoms. AO3 is one of the most popular online repositories for fanfiction and growing exponentially, precisely because of how it deals with this slew of data: its system of extensive hyperlinked labelling. Based on empirical participant data from an online survey and semi-structured interviews, I argue that tags offer distinct affordances and affect user behaviour in such a way that new reading practices arise. Tags create a literacy paradigm interwoven with virtuality, relying on links and networks, and featuring a unique set of characteristics that differentiate reading on AO3 from other digital reading platforms, as well as from print fiction. These include “informed” reading, whereby site users know what they can expect from works, “rhizomatic” reading by navigating across the platform along the metadata, even to unfamiliar fandoms, and reading in multiple, which is facilitated by the site’s searchability.",
+              "date": "2024"
+            },
+            {
+              "id": "W4403144389",
+              "title": "A Historical Review of How Text Comprehension Theories Reflect Korean Reading Curriculum",
+              "text": "This paper analyzes the aspects in which reading comprehension theories have been reflected in previous reading curricula and reveals their characteristics, significance, and limitations. By analyzing the characteristics of text-centered theory, reader-centered theory, and socio-culture-centered theory, differences such as the location of meaning and method of understanding meaning were extracted and used as an analysis tool. As a result, the following results were obtained. First, from the first reading curriculum to the 2022 reading curriculum, text-centered theories have been gradually weakened, and readercentered theories and socio-cultural theories have been gradually strengthened. Second, text-centered theory has become established as the foundational theory for activities to understand the main content and summarize activities. Third, reader-centered theory was combined with activities such as prediction and inference. Fourth, the context emphasized in the socio-cultural theory centered on situational context and socio-cultural context, but socio-cultural context was treated as a more difficult educational content than situational context. The turning point that led to changes in the reading curriculum is believed to be the 7th curriculum and the 2007 revised curriculum, and the reading curriculum content has gradually become more specific and specialized through reflection of related theories.",
+              "date": "2024"
+            },
+            {
+              "id": "W7203884444",
+              "title": "Exploring Teachers' Perceptions and Practices of Teaching Reading Comprehension in Selected ESL Rural Ghanaian Junior High Schools",
+              "text": "Reading comprehension in Ghanaian Junior High Schools remains a major concern despite long-standing reforms. This study examined teachers’ perceptions and classroom practices in rural schools and explored how these shape comprehension instruction. Schumann’s (1978) Acculturation Model guided the study and positioned comprehension as a social process influenced by learners’ cultural and linguistic alignment with English. A qualitative approach using a narrative research design was employed. Fourteen English language teachers from rural schools in the Nkwanta North District were purposively selected. Data came from interviews, observations, and documents, and was analyzed thematically. Findings revealed two main perceptions emerged. Many teachers viewed comprehension as a mechanical and exam-driven task. Others framed it as a meaning-making act linked to students’ social worlds. Classroom practices reflected these positions. Most lessons focused on literal recall and teacher-led routines. A few teachers used dialogue and familiar cultural examples to support deeper reading. Contextual pressures such as scarce materials, rigid syllabi, and examination demands shaped these choices and limited pedagogic flexibility. The study concludes that comprehension improves when teachers act as cultural mediators who connect learners’ lived realities with English texts. It calls for teacher development that supports culturally grounded and interactive reading practices in rural Ghana. Keywords : Reading Comprehension; Teachers’ Perception; Reading Instruction",
+              "date": "2026"
+            },
+            {
+              "id": "W4403080054",
+              "title": "The Effect of Team Word-Webbing Toward Students’ Reading Comprehension at Tenth Grade of MAN Koto Baru, Dharmasraya",
+              "text": "This study investigates the effect of the Team Word-Webbing technique on reading comprehension among tenth-grade students at MAN Koto Baru, Dharmasraya. Reading comprehension is critical for language acquisition and academic success, as it encompasses the ability to extract and interpret meaning from text. Despite its importance, many students struggle with reading comprehension due to various factors including limited vocabulary and insufficient engagement. To address these issues, the study employed a quantitative experimental design, using a quasi-experimental approach with an experimental group and a control group. The research involved a pre-test and post-test assessment to measure reading comprehension levels before and after the implementation of the Team Word-Webbing technique. The experimental group was taught using this technique, which involves organizing ideas visually to enhance understanding, while the control group received traditional instruction. The sample consisted of two classes selected through purposive sampling, with data analyzed using t-tests to compare outcomes. Results indicated that the Team Word-Webbing technique significantly improved reading comprehension compared to conventional methods. The experimental group demonstrated higher post-test scores, with statistical analysis revealing a significant difference (p < 0.05). This suggests that Team Word-Webbing enhances students' ability to understand and retain reading material by facilitating better organization of ideas and active engagement. In conclusion, the study supports the effectiveness of Team Word-Webbing as an instructional strategy to improve reading comprehension. This technique not only aids in comprehension but also promotes active learning and student interaction, making it a valuable tool for educators aiming to enhance reading skills in the classroom.",
+              "date": "2024"
+            },
+            {
+              "id": "W4408733031",
+              "title": "Implications of Teaching Character Analysis in Reading for Continuation Writing in Senior High based on STEAL Character Analysis Method",
+              "text": "In recent years, the continuation writing has emerged as a new question type in the college entrance examination for English. This task requires students to analyze and comprehend the provided text, and then creatively extend the narrative, ensuring that the continuation is closely aligned with the original content. This approach emphasizes the assessment of both students' input and output capabilities. Typically, continuation writing utilizes narrative texts, where the actions and behaviors of characters play a crucial role in shaping the plot and conveying the theme. Consequently, the teaching and learning of character analysis in continuation writing has become a significant challenge for educators and students alike, representing a key point in mastering the analysis and understanding of this writing task. This article explores the pathways and methodologies for character analysis in reading instruction for continuation writing, based on the STEAL Character Analysis Method.",
+              "date": "2025"
+            },
+            {
+              "id": "W4399577909",
+              "title": "Parental involvement influences the relationship between children’s L2 Chinese reading motivation and reading performance: a longitudinal person-centred moderation analysis",
+              "text": "Despite acknowledging the importance of parental factors and children’s reading motivation in early childhood reading development, the scholarly focus has been primarily on traditional variable-centered approaches and has neglected their heterogeneity. This longitudinal study tracked 317 Hong Kong L2 Chinese first-graders and their parents, using a person-centered approach to analyze parental involvement patterns in children’s L2 reading. It also explored how these patterns influence the relationships between children’s motivation and their L2 reading performance. Latent profile analysis results revealed three distinct groups of L2 Chinese parents’ reading involvement with their children: ambivalent, balanced, and enthusiastic parents. Wald chi-square analysis showed that students with enthusiastic parents exhibited the strongest reading motivation, compared with the other two groups. Mixture regression results indicated that reading motivation had a significantly stronger impact on the reading performance of students with parents in the balanced parents’ group than it did on the performance of students with parents in the enthusiastic parents’ group, whereas no such predictive relationship existed with the ambivalent parents’ group. This study highlights the significance of parental involvement in children’s reading and elucidates the complex relationship between motivation and reading performance.",
+              "date": "2024"
+            },
+            {
+              "id": "W4366689334",
+              "title": "Investigating the Effects and Social Validity of an Informational Text Structure Intervention for Reading and Writing in Grades Four and Five",
+              "text": "The purpose of this study was to investigate the effects and social validity of Read STOP Write, a text structure intervention for reading and writing, in grades four and five. In a cluster randomized trial, 11 teachers in three elementary schools were randomly assigned to deliver Read STOP Write or RARE Reading & Writing, an alternative treatment focused on question answering. In total, 160 students received Read STOP Write, and 191 students received RARE Reading & Writing. Data included pretest and posttest measures of students’ informational text structure identification, reading comprehension, and writing quality, and interviews to understand teachers’ perceptions of the social validity of the interventions. Student measures were analyzed using three-level hierarchical linear modeling. Teacher interviews were analyzed qualitatively using typological analysis. Results indicated that students who received Read STOP Write outperformed students who received RARE Reading & Writing on a researcher-developed measure of informational writing quality with promising effects on measures of informational text structure identification and reading comprehension skills but no effects on standardized measures of general reading comprehension or writing quality. Teacher interviews revealed that teachers perceived the goals, procedures, and effects of both interventions as socially valid. Implications for research and practice are discussed.",
+              "date": "2023"
+            },
+            {
+              "id": "W4403500574",
+              "title": "Critical Reading Self-Efficacy Perceptions of Turkish Language Teacher Candidates",
+              "text": "Critical reading is a reading method that requires questioning the text and doubting what we read. In order to perform critical reading, we must first have critical thinking skills. Critical thinking skills are among the 21st century skills that individuals must acquire. In this century, where data sources are diversified, having critical reading skills is important in terms of deriving accurate and deep meanings from what we read. The aim of this study is to determine the general critical reading self-efficacy perceptions of Turkish teacher candidates studying in a Turkish language teaching program at a state university in Turkey and to reveal whether this perception changes according to the variables of gender and whether or not they have taken a critical reading course. The study was designed in a quantitative research model. The research was conducted with the correlational survey method. The population of the study consists of all Turkish teacher candidates studying in the program in question, and the sample consists of a total of 52 Turkish teacher candidates, 26 female and 26 male, who are in the 3rd year of their undergraduate and selected with the purposeful sampling method. The fact that both the reading education course and the critical reading course are given in the 3rd year in the Turkish language teaching program has been effective in determining the sample. The critical reading self-efficacy perception scale was used in the collection of data. Independent t-test was used in the analysis of the data, which was found to be normally distributed as a result of the normality distribution test. As a result of the analyses, it was concluded that the general critical reading self-efficacy perceptions of the Turkish teacher candidates were high. In addition, it was seen that the variables of gender and whether or not they took a critical reading course did not have a significant effect on the general critical reading self-efficacy perceptions of the Turkish teacher candidates.",
+              "date": "2024"
+            },
+            {
+              "id": "W4408976162",
+              "title": "Understanding and Addressing Reading Comprehension Challenges: Magnitude, Causes and Solutions",
+              "text": "Reading comprehension is a critical skill that forms the foundation for academic success and lifelong learning. However, many students face difficulties in understanding written texts, which negatively impacts their academic performance and overall literacy development. In Ethiopian secondary schools, poor reading comprehension has become a major concern, yet limited research has investigated the underlying causes and potential solutions within the local context. This study examines the extent and causes of students' reading comprehension difficulties and proposes actionable interventions. Employing a mixed-method research design, the study utilized a stratified random sampling technique to ensure the representation of diverse student subgroups. A total of 105 participants were selected from a population of 145. Data were gathered using a structured questionnaire with closed-ended questions, providing quantitative insights into the severity and nature of the problem. The findings reveal that students' reading comprehension challenges stem from inadequate teaching strategies, a lack of reading materials, and low motivation. The study identifies a significant gap in the existing literature regarding localized solutions to reading comprehension difficulties in Ethiopian secondary schools. Based on the findings, targeted recommendations are proposed, including the adoption of interactive teaching methodologies, enhanced access to reading resources, and teacher training programs aimed at improving pedagogical skills. This research contributes to the body of knowledge on reading comprehension and offers practical strategies for educators, policymakers, and other stakeholders to enhance student's literacy skills and overall academic performance",
+              "date": "2025"
+            },
+            {
+              "id": "W4385813897",
+              "title": "Effects of speech intelligibility and work modality on scientific reading productivity in open-plan offices",
+              "text": "",
+              "date": "2023"
+            },
+            {
+              "id": "W4367593451",
+              "title": "Study of the Coping Process and Influencing Factors of a Case Undergraduate Reading Report Activities",
+              "text": "Normal reading can cultivate students' reading habits and self-study ability. For the university undergraduates, the course task is relatively heavy, so the reading report activity has become an effective way to exercise the undergraduates' independent learning ability and research ability. However, few studies were found on college students' reading reports in undergraduate classes. This study adopts qualitative research paradigm, the main research object for three undergraduates of a university, using the method of interview, observation and physical collection, found that the undergraduate reading report response process is divided into: serious but passive understanding and preparation — class weak participation and less feedback — after class positive reflection and negative processing doubt three stages. The positive factors affecting the response process include the practicality of the course and the willingness to learn well; the negative factors include less feedback, less communication, and less attraction of reporting content. From the perspective of symbol interaction theory, this study suggests some strategies: creating the situation of equal dialogue, strengthening classroom feedback and guiding the writing of reading report content.",
+              "date": "2023"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 24,
+            "n": 30,
+            "p": 0.8,
+            "ci95": [
+              0.63,
+              0.9
+            ]
+          },
+          "est_relevant_total": 17391,
+          "irrelevant_examples": [
+            {
+              "title": "Adaptive Qur’anic Learning in Addressing Heterogeneity in Students’ Qur’anic Reading Abilities: A Case Study at SMK Insan Madani Depok",
+              "why": "꾸란 읽기(독해 능력) 교육을 다루지만 문서가 읽기 능력의 교육적 측면인지, 종교 교육 전반인지 발췌만으로는 불분명하다."
+            },
+            {
+              "title": "USING STORYBOARDS TO BRIDGE READING AND WRITING: AN ACTION RESEARCH STUDY OF LEARNER AUTONOMY AND STRATEGY DEVELOPMENT IN FOREIGN LANGUAGE EDUCATION",
+              "why": "읽기 과정 수업에서 어휘 전이와 쓰기 연계를 다루나, 독서 자체보다 쓰기·자율성이 주된 주제로 보인다."
+            },
+            {
+              "title": "Socioeconomic Moderation of Neural and Language Pathways Linking Polygenic Risk to Reading",
+              "why": "읽기 능력의 유전적 위험과 사회경제적 조절 효과를 다루나, 읽기 교육·행동보다 발달 신경과학 관점이 중심으로 보인다."
+            },
+            {
+              "title": "“Thank god for tags”—fanfiction as a reading paradigm",
+              "why": "팬픽션을 독서 패러다임으로 다루나, 플랫폼 태그 체계와 기술 중심 분석이라 독자 행동 초점이 불분명하다."
+            },
+            {
+              "title": "Implications of Teaching Character Analysis in Reading for Continuation Writing in Senior High based on STEAL Character Analysis Method",
+              "why": "읽기 텍스트에서 인물 분석을 가르쳐 이어쓰기로 연결하는 내용으로, 읽기 지도인지 쓰기 지도인지 불분명하다."
+            },
+            {
+              "title": "Effects of speech intelligibility and work modality on scientific reading productivity in open-plan offices",
+              "why": "개방형 사무실에서 과학 독서 생산성을 다루나 초록이 비어 있어 독서 행위 초점을 확인할 수 없다."
+            }
+          ],
+          "judgments": {
+            "W7213345087": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "꾸란 읽기(독해 능력) 교육을 다루지만 문서가 읽기 능력의 교육적 측면인지, 종교 교육 전반인지 발췌만으로는 불분명하다."
+            },
+            "W4417494781": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "외국어 교육에서 의미 읽기(semantic reading) 기술 개발 원리를 다뤄 읽기 교육에 해당한다."
+            },
+            "W4415647341": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "인지 전략이 학생의 읽기 능력(독해)에 미치는 효과를 측정하는 읽기 교육 연구이다."
+            },
+            "W4378716161": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "ESL 학습자의 읽기 어려움과 읽기 전략 사용을 다루는 읽기 행동·교육 연구이다."
+            },
+            "W7202267203": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "디지털 읽기 교수법과 초등 읽기 수업 실행을 다루는 읽기 교육 연구이다."
+            },
+            "W7167939121": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "읽기 과정 수업에서 어휘 전이와 쓰기 연계를 다루나, 독서 자체보다 쓰기·자율성이 주된 주제로 보인다."
+            },
+            "W7124151903": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "학습 동기와 읽기 이해력의 상관을 다루는 읽기 능력 연구이다."
+            },
+            "W7130964967": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "읽기 능력의 유전적 위험과 사회경제적 조절 효과를 다루나, 읽기 교육·행동보다 발달 신경과학 관점이 중심으로 보인다."
+            },
+            "W4323646249": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "텍스트 음성 변환 보조기술이 ADHD 학생의 읽기 능력에 미치는 영향을 다루는 읽기 교육 연구이다."
+            },
+            "W4407387260": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "학교 문해 운동이 학생의 독서 흥미를 높이는지 다루는 독서 장려 프로그램 연구이다."
+            },
+            "W4386057749": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "영어 읽기 기술 숙달 프로파일을 진단하는 읽기 이해 연구로 읽기 능력 측정에 해당한다."
+            },
+            "W7124676572": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "메타인지 전략을 통한 외국어 읽기 이해 발달을 다루는 읽기 교육 연구이다."
+            },
+            "W4402567395": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "중등 교실에서 번역 활용이 읽기 이해에 미치는 영향을 다루는 읽기 교육 연구이다."
+            },
+            "W7202264815": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "ChatGPT 보조 수업이 EFL 학생의 읽기 이해를 향상시키는지 다루는 읽기 교육 연구이다."
+            },
+            "W4311492934": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "COVID-19 봉쇄 기간 성인 도서관 이용자의 독서 습관 변화를 다룬다."
+            },
+            "W7171658486": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "초등 1학년 단계의 읽기 프로그램 운영 관리를 다루는 읽기 교육 연구이다."
+            },
+            "W4405860232": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "SMART 전략이 고등학생의 읽기 이해 성취를 높이는지 다루는 읽기 교육 연구이다."
+            },
+            "W4386230143": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "합창 읽기 전략이 중학생의 독해력에 미치는 효과를 다룬다."
+            },
+            "W4404693369": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "자율성이 읽기 이해 과제 중 정신적 노력 경험에 미치는 영향을 다루는 읽기 과정 연구이다."
+            },
+            "W4400428511": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "팬픽션을 독서 패러다임으로 다루나, 플랫폼 태그 체계와 기술 중심 분석이라 독자 행동 초점이 불분명하다."
+            },
+            "W4403144389": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "독해 이론이 국어 읽기 교육과정에 어떻게 반영되었는지 다루는 읽기 교육 연구이다."
+            },
+            "W7203884444": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "교사의 읽기 이해 지도 인식과 실천을 다루는 읽기 교육 연구이다."
+            },
+            "W4403080054": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "팀 단어 웹 기법이 학생의 읽기 이해에 미치는 효과를 다루는 읽기 교육 연구이다."
+            },
+            "W4408733031": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "읽기 텍스트에서 인물 분석을 가르쳐 이어쓰기로 연결하는 내용으로, 읽기 지도인지 쓰기 지도인지 불분명하다."
+            },
+            "W4399577909": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "부모 참여와 아동의 L2 중국어 읽기 동기 및 읽기 성취 관계를 다루는 읽기 연구이다."
+            },
+            "W4366689334": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "정보 텍스트 구조 중재가 학생의 읽기 이해에 미치는 효과를 다루는 읽기 교육 연구이다."
+            },
+            "W4403500574": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "예비 교사의 비판적 읽기 자기효능감을 측정하는 읽기 교육 연구이다."
+            },
+            "W4408976162": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "중등학생의 읽기 이해 어려움의 원인과 해결책을 다루는 읽기 교육 연구이다."
+            },
+            "W4385813897": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "개방형 사무실에서 과학 독서 생산성을 다루나 초록이 비어 있어 독서 행위 초점을 확인할 수 없다."
+            },
+            "W4367593451": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "대학생의 독서 보고 활동과 독서 습관 형성을 다루는 독서 행동 연구이다."
+            }
+          }
+        }
+      },
+      "errors": [
+        "news_tag 'books/books' is not one of the candidate tags; ignored."
+      ]
+    }
+  ],
+  "loop_sec": 76.8
+}

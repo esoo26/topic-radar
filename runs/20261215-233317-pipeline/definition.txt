@@ -1,0 +1,21 @@
+Topic: Reading (독서): reading practices, reading behaviour, and reading education.
+Documents about reading as a human activity: how people read books and other texts, why they read or do not read, and how reading is taught, promoted, measured, or changed over time. The central object is the act and habit of reading (print or digital text read for understanding or pleasure), together with the people, institutions, and policies that shape it.
+INCLUDE documents about:
+- Studies or news on reading habits and reading rates of individuals or populations (e.g., national reading surveys, how many books adults read per year)
+- Reading education and literacy instruction for children or adults, including reading comprehension teaching and school reading programmes
+- Reading promotion campaigns, reading-culture policies, library reading programmes, and book-gifting or reading-club initiatives
+- Research on reading processes and effects: comprehension, reading speed, deep versus skimming reading, and effects of reading on empathy or wellbeing
+- Digital versus print reading: e-book and screen reading habits, smartphone or social-media effects on reading time and attention to text
+- Publishing-market news that is explicitly about readers' reading behaviour, such as sales trends driven by reader habits or bestseller reading trends
+EXCLUDE documents about:
+- Book reviews, literary criticism, or author interviews that discuss a book's content without addressing how people read or reading habits
+- Reading as a method or data source only, such as a computational study that uses text corpora or a survey instrument that asks about reading as one item
+- Machine reading comprehension or NLP models that 'read' text, with no human reader in focus
+- Generic news about book prices, bookstore openings, or publishing contracts with no reading-behaviour angle
+- Papers on general literacy or language learning that do not concern reading activity (e.g., grammar acquisition, speaking skills)
+Boundary decisions (set by the researcher):
+- INCLUDE documents about reading apps, e-readers, and reading platforms, even when they report no reader behaviour data.
+- INCLUDE documents whose title or excerpt names reading or reading habits as a main subject or main variable; EXCLUDE documents where reading appears only as one of several minor survey items or as a method.
+- INCLUDE reading education and literacy instruction that targets reading activity or reading comprehension for any age group.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

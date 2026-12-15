@@ -1,0 +1,112 @@
+{
+  "approval_run": "20261215-233327-agent-collect",
+  "queries": {
+    "news_query": "(\"reading habits\" OR \"reading habit\" OR \"reading rates\" OR \"reading survey\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading skills\" OR \"reading education\" OR \"reading programme\" OR \"reading campaign\" OR \"children's reading\" OR \"adult reading\" OR \"e-reader\" OR \"e-books\" OR \"reading culture\" OR \"how people read\" OR \"don't read books\" OR \"reading decline\" OR \"reading time\" OR \"illiteracy\" OR \"reading scores\") AND (reading OR readers OR books OR literacy) NOT \"Reading FC\" NOT \"Reading Football Club\"",
+    "news_tag": "",
+    "news_tag_query": "\"reading habits\" OR \"reading for pleasure\" OR \"reading comprehension\" OR \"reading campaign\" OR \"reading survey\" OR \"reading skills\" OR \"reading rates\" OR \"e-reader\" OR \"reading decline\"",
+    "paper_query": "(\"reading comprehension\" OR \"reading habits\" OR \"reading behavior\" OR \"reading behaviour\" OR \"reading skills\" OR \"reading instruction\" OR \"reading achievement\" OR \"reading engagement\" OR \"reading motivation\" OR \"reading for pleasure\" OR \"e-reader\" OR \"digital reading\" OR \"reading speed\" OR \"print reading\" OR \"reading literacy\" OR \"reading intervention\")",
+    "paper_title_query": "(\"reading\" OR \"readers\" OR \"reading comprehension\" OR \"reading habits\")"
+  },
+  "news": {
+    "raw": 344,
+    "roundup": 3,
+    "dedup": 341,
+    "by_year": {
+      "2022": 49,
+      "2023": 57,
+      "2024": 63,
+      "2025": 69,
+      "2026": 103
+    },
+    "matched_by": {
+      "news_full": 341,
+      "news_tag": 0,
+      "both": 0
+    }
+  },
+  "papers": {
+    "sampled": 800,
+    "non_english": 8,
+    "kept": 792,
+    "seed": 42,
+    "by_year": {
+      "2022": 104,
+      "2023": 113,
+      "2024": 131,
+      "2025": 211,
+      "2026": 233
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 344,
+        "total": 344,
+        "drawn": 344,
+        "calls": 10,
+        "by_year": {
+          "2022": {
+            "total": 50,
+            "allocated": 50,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 50,
+            "rate": 1.0
+          },
+          "2023": {
+            "total": 57,
+            "allocated": 57,
+            "pages": 2,
+            "pages_drawn": [
+              1,
+              2
+            ],
+            "kept": 57,
+            "rate": 1.0
+          },
+          "2024": {
+            "total": 63,
+            "allocated": 63,
+            "pages": 2,
+            "pages_drawn": [
+              1,
+              2
+            ],
+            "kept": 63,
+            "rate": 1.0
+          },
+          "2025": {
+            "total": 70,
+            "allocated": 70,
+            "pages": 2,
+            "pages_drawn": [
+              1,
+              2
+            ],
+            "kept": 70,
+            "rate": 1.0
+          },
+          "2026": {
+            "total": 104,
+            "allocated": 104,
+            "pages": 3,
+            "pages_drawn": [
+              1,
+              2,
+              3
+            ],
+            "kept": 104,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  }
+}

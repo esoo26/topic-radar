@@ -1,0 +1,10 @@
+{
+  "docs": 959,
+  "dim": 384,
+  "max_tokens": 256,
+  "truncated_share": {
+    "news": 0.132,
+    "paper": 0.598
+  },
+  "file": "data/20261215-233518-screen/embeddings-all-MiniLM-L6-v2.npy"
+}

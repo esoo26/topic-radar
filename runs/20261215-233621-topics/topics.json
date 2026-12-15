@@ -1,0 +1,73 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 2,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "독해력 향상을 위한 읽기 교육",
+    "keywords": [
+      "reading",
+      "students",
+      "comprehension",
+      "reading comprehension",
+      "learning",
+      "skills",
+      "data",
+      "english",
+      "school",
+      "literacy"
+    ],
+    "size": 942,
+    "representative_doc_ids": [
+      "81bbaea6697d31ed6639b5afb91ce9a41b678791b22fa2feb3ab1103d3048ff9",
+      "W4404580422",
+      "W7224087766",
+      "W7143399711",
+      "W7221254199",
+      "W7216034668"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.203,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "AI 활용 읽기 교육",
+    "keywords": [
+      "intelligence",
+      "ai",
+      "artificial",
+      "artificial intelligence",
+      "automated",
+      "assisted",
+      "intelligence ai",
+      "speaking skills",
+      "chatgpt",
+      "personalized"
+    ],
+    "size": 15,
+    "representative_doc_ids": [
+      "W7214061696",
+      "W4400961158",
+      "W7140111217",
+      "W7220104654",
+      "W7133232586",
+      "W7167330589"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.4,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]

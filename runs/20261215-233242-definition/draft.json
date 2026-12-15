@@ -1,0 +1,81 @@
+{
+  "topic": "독서",
+  "topic_en": "Reading (독서): reading practices, reading behaviour, and reading education",
+  "core": "Documents about reading as a human activity: how people read books and other texts, why they read or do not read, and how reading is taught, promoted, measured, or changed over time. The central object is the act and habit of reading (print or digital text read for understanding or pleasure), together with the people, institutions, and policies that shape it.",
+  "include": [
+    "Studies or news on reading habits and reading rates of individuals or populations (e.g., national reading surveys, how many books adults read per year)",
+    "Reading education and literacy instruction for children or adults, including reading comprehension teaching and school reading programmes",
+    "Reading promotion campaigns, reading-culture policies, library reading programmes, and book-gifting or reading-club initiatives",
+    "Research on reading processes and effects: comprehension, reading speed, deep versus skimming reading, and effects of reading on empathy or wellbeing",
+    "Digital versus print reading: e-book and screen reading habits, smartphone or social-media effects on reading time and attention to text",
+    "Publishing-market news that is explicitly about readers' reading behaviour, such as sales trends driven by reader habits or bestseller reading trends"
+  ],
+  "exclude": [
+    "Book reviews, literary criticism, or author interviews that discuss a book's content without addressing how people read or reading habits",
+    "Reading as a method or data source only, such as a computational study that uses text corpora or a survey instrument that asks about reading as one item",
+    "Machine reading comprehension or NLP models that 'read' text, with no human reader in focus",
+    "Generic news about book prices, bookstore openings, or publishing contracts with no reading-behaviour angle",
+    "Papers on general literacy or language learning that do not concern reading activity (e.g., grammar acquisition, speaking skills)"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "어떤 문서를 '독서'의 핵심으로 볼까요? 예: '성인 독서율 감소' 기사(사람의 독서 행위) vs '독서 앱 출시 소식'(도구 자체). 독서 앱 사용 실태를 다루는 기사는 어떻게 할까요?",
+      "why": "독서 행위 자체를 중심에 둘지, 독서를 둘러싼 제품·도구·시장까지 넓힐지에 따라 앱, 전자책, 출판 관련 문서가 대거 포함되거나 제외됩니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "독서 행위·습관 중심 (앱·제품 소식은 제외, 사용 실태만 포함)",
+          "clause": "INCLUDE documents that study or report how people read (habits, time spent, comprehension); EXCLUDE product launches, app features, and market news about reading apps or e-readers unless they report reader behaviour."
+        },
+        {
+          "id": "b",
+          "label": "독서 관련 제품·플랫폼까지 포함",
+          "clause": "INCLUDE documents about reading apps, e-readers, and reading platforms, even when they report no reader behaviour data."
+        },
+        {
+          "id": "c",
+          "label": "독서 행위 연구만 엄격히 포함 (교육·정책 문서 제외)",
+          "clause": "INCLUDE only empirical studies of reading behaviour or processes; EXCLUDE reading education, promotion campaigns, and policy documents."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "독서를 주제로 하는 문서와 독서를 도구·배경으로만 쓰는 문서를 어떻게 가를까요? 예: '독서 습관 설문으로 본 우울증 연구'(독서가 주요 변수) vs '텍스트 코퍼스를 읽는 AI 모델'(독서가 방법).",
+      "why": "사회과학·의학 논문 중 독서를 여러 변수 중 하나로만 측정한 것이 많아, 이를 포함할지에 따라 문서 수가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "제목·요약에서 독서가 주된 대상이면 포함, 부차 변수면 제외",
+          "clause": "INCLUDE documents whose title or excerpt names reading or reading habits as a main subject or main variable; EXCLUDE documents where reading appears only as one of several minor survey items or as a method."
+        },
+        {
+          "id": "b",
+          "label": "독서가 요약에 한 번이라도 나오면 포함",
+          "clause": "INCLUDE any document whose title or excerpt mentions reading or reading habits as a measured factor, even if it is secondary."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "아동·청소년의 읽기 교육(문해력 수업, 읽기 지도법)을 독서 주제에 넣을까요? 예: '초등 저학년 읽기 유창성 수업 연구'.",
+      "why": "교육학 문서는 많은 비중을 차지하므로, 포함 여부에 따라 전체 결과가 크게 바뀝니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함 (읽기 행위를 기르는 교육은 독서의 일부)",
+          "clause": "INCLUDE reading education and literacy instruction that targets reading activity or reading comprehension for any age group."
+        },
+        {
+          "id": "b",
+          "label": "제외 (성인 독서 행동과 읽기 문화에 한정)",
+          "clause": "EXCLUDE reading education and classroom literacy instruction unless the document also addresses leisure reading habits or reading culture."
+        }
+      ]
+    }
+  ]
+}
