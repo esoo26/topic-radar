@@ -1,0 +1,505 @@
+{
+  "subject": "독서",
+  "topics": {
+    "0": {
+      "name": "읽기 장애 아동의 해독과 음운 능력",
+      "verified": true,
+      "problems": [],
+      "description": "읽기 장애가 있는 아동의 음운 인식, 해독, 시지각 및 형태소 인식 등 기초 읽기 능력을 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W4313397712",
+        "W7160399539",
+        "W4294605510"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4283581076",
+        "W7221522003",
+        "W4405825104",
+        "W7238647397",
+        "W4361233599",
+        "W7108209395",
+        "W7220473180",
+        "W4405999882",
+        "W4386647247",
+        "339938e345d7ccf3c655b36b5ccebcdfca57e10859f4360637de8710cff31f34",
+        "W4411786482",
+        "W4413614295"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "1": {
+      "name": "읽기 이해 교수 전략 실험 효과",
+      "verified": true,
+      "problems": [],
+      "description": "여러 교수 전략(질문, 확장 읽기 등)이 학생의 읽기 이해력 향상에 미치는 효과를 사전·사후 실험으로 검증한 연구들이다.",
+      "evidence_doc_ids": [
+        "W4387066093",
+        "W7221254199",
+        "W4408758687"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4380759879",
+        "W7160330544",
+        "W4311121236",
+        "W4402388602",
+        "W7153580503",
+        "W7216320604",
+        "W4399245735",
+        "W4414561922",
+        "W4402068406",
+        "W7161857885",
+        "W7222270477",
+        "W4387616361"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "2": {
+      "name": "읽기 동기와 습관의 관계",
+      "verified": true,
+      "problems": [],
+      "description": "읽기 동기, 불안, 독서 습관이 학업 성취와 읽기 이해에 어떤 관련이 있는지 분석한 연구들이다.",
+      "evidence_doc_ids": [
+        "W4389117015",
+        "W4316362754",
+        "W7124151903"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7117553325",
+        "W7155610696",
+        "W7165759082",
+        "W7140226961",
+        "W7216594086",
+        "W7125382166",
+        "W7202047213",
+        "W4414029268",
+        "W7165791215",
+        "W7127372137",
+        "W4414029243",
+        "W4389521488"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "3": {
+      "name": "디지털 환경과 독서 습관",
+      "verified": true,
+      "problems": [],
+      "description": "디지털 기기, 소셜 미디어, 인터넷 사용이 학생과 독자의 독서 흥미와 습관에 미치는 영향을 다룬다.",
+      "evidence_doc_ids": [
+        "W7162163883",
+        "W7221208198",
+        "W7168846134"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7217738318",
+        "W7161281371",
+        "W7239889955",
+        "W7125596135",
+        "W7163010293",
+        "W4407257874",
+        "W7168249682",
+        "W4401928280",
+        "W7166083886",
+        "W4401470446",
+        "W7215774601",
+        "W4285187254"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "4": {
+      "name": "영어 읽기 수업 설계와 교육과정",
+      "verified": true,
+      "problems": [],
+      "description": "교육과정 핵심 역량에 기반한 영어 읽기 수업 설계, 문화 교육, 활동 중심 지도법을 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W4283370685",
+        "W7223944418",
+        "W4412550576"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4308268009",
+        "W7216386139",
+        "W4413092414",
+        "W4401183826",
+        "W4408732714",
+        "W4411653541",
+        "W4395027496",
+        "W7169093539",
+        "W7166810478",
+        "W7222448477",
+        "W7164997465",
+        "W7240563687"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "5": {
+      "name": "영국 아동 독서 즐거움 감소",
+      "verified": true,
+      "problems": [],
+      "description": "영국을 중심으로 아동과 청소년의 여가 독서 즐거움 감소, 국가 조사 결과, 독서 정책을 다룬 뉴스들이다.",
+      "evidence_doc_ids": [
+        "689d05c8dbd6d5285478a5546c8516024744402218e564bf1f23969ca47ae2e1",
+        "c99564267f4d4123a8f1577d9b139e12b3b73eca6677c2daa81fb7f16116b580",
+        "0cd808e7529ea7053538985762342f55e264ffa106db632c3e789032196c6c6e"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "76d4334ef5f0aa37104967d66811f5b27565a98ae853829524d7fbd2a5922640",
+        "763fbf8d0568482c879bfb0b842ccc595947e7e7802c86a877d0403173fa06ad",
+        "61f08a96ce83bd27b9b252598651f01f6a458a45824de76805d0629d598d8565",
+        "34db08017a8dc50c43a5078038f8f4ac2b0fe047177dacfe3f167dd8faf976cc",
+        "c093db4a2c475fb40c214505d6483ce56130e1674288bb3dddfc882bfb14bdc6",
+        "fd5ed8d2c08c7fdf7052ddf1849575ab78b144f74c04d358fc4afe8654201ed4",
+        "20409e93bdbeb22a86a907a07f8221d194936795956db9d66a5ec9ad21cc1c2d",
+        "6c93e7803d82cc391bbea3ab8e005bffedb3b3935677ad12c4fdbcd34351294c",
+        "6c0d6e82ede19292d3e8c4f31932edd869d6ea1ab1e584082260d82e793ec7d3",
+        "fa6d21c4711210937eb94db09d204b7bdf60fd445b1e95a0b6cf574a7093810c",
+        "0d84276621b0411c22cef9d7e7837fbf15627a0cfa33e5d9ba78310c743c0584",
+        "399da6720f16ec6391e379cd92433aecab3d07294330f04cf36894532915556d"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "6": {
+      "name": "비판적 사고와 질문 기반 읽기",
+      "verified": true,
+      "problems": [],
+      "description": "교사의 발문, 블룸 분류학, 비판적 읽기 활동을 통해 고차원 사고력을 기르는 읽기 수업을 다룬다.",
+      "evidence_doc_ids": [
+        "W4412773948",
+        "W7172249355",
+        "W7163036855"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4406647614",
+        "W4414090649",
+        "W7214062118",
+        "W4394614746",
+        "W7216460929",
+        "W7208805862",
+        "W4410546868",
+        "W7158947746",
+        "W7250241808",
+        "W4404973017",
+        "W4414777720",
+        "W7221653973"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "7": {
+      "name": "읽기 학습 매체와 교구 활용",
+      "verified": true,
+      "problems": [],
+      "description": "플래시카드, 빅북, 멀티미디어 등 학습 매체를 활용해 초기 읽기와 읽기 기능을 높이는 연구들이다.",
+      "evidence_doc_ids": [
+        "W4403829293",
+        "W4409757925",
+        "W7249915232"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7249915232",
+        "W4406386091",
+        "W7216782649",
+        "W4298623681",
+        "W7218067709",
+        "W7215959138",
+        "W7215806909",
+        "W7216264083",
+        "W4387650890",
+        "W4403200478",
+        "W4400297076",
+        "W7215712745"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "8": {
+      "name": "아랍어와 꾸란 읽기 교육",
+      "verified": true,
+      "problems": [],
+      "description": "꾸란과 아랍어 읽기 능력을 높이기 위한 교수법, 매체, 이슬람 교육기관의 읽기 지도를 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W7218119883",
+        "W4386166449",
+        "W7160054378"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4414994378",
+        "W7163876076",
+        "W7166643215",
+        "W4393857893",
+        "W4405015044",
+        "W7223673165",
+        "W7216357944",
+        "W7117545976",
+        "W7224985302",
+        "W7217510837",
+        "W4411591878",
+        "W4404296927"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "9": {
+      "name": "필리핀 초등 읽기 중재 프로그램",
+      "verified": true,
+      "problems": [],
+      "description": "학교 단위 읽기 프로그램과 중재의 실행 방식 및 학습자 읽기 수행 효과를 필리핀 사례 중심으로 다룬다.",
+      "evidence_doc_ids": [
+        "W7167677609",
+        "W7225299047",
+        "W7164733484"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4214876624",
+        "W7218646686",
+        "W7213594464",
+        "W4411066828",
+        "W4280558910",
+        "W7140304256",
+        "W7162939437",
+        "W7160936241",
+        "W7233992952",
+        "W4400094952",
+        "W4311045038",
+        "W7160083206"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "10": {
+      "name": "작가 추천과 독서 즐거움 기사",
+      "verified": true,
+      "problems": [],
+      "description": "작가와 독자가 좋아하는 책을 소개하고 독서의 즐거움과 독서 문화를 이야기하는 신문 기사들이다.",
+      "evidence_doc_ids": [
+        "44bd363f3f5f30593dd664efd2574603e3a44e76e02c6980d8e022abb8646e3a",
+        "81a5148203b78b61d0c3d72c8b0c7004ee670f6bb6d8d840aae2d61d842671f9",
+        "1dd19ef43976309baa3c57533a800d15ff261008f6e1b904d1b3347dbb67d3ac"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "6fff6031be24fdff80e144c81c8fac9e134e33829fd28ccfe269726c8bd28f30",
+        "8c0cface0c3f343cb543f3a49d3a2cce417f124e08a6861cf5d78aad5b6cd7e8",
+        "81a5148203b78b61d0c3d72c8b0c7004ee670f6bb6d8d840aae2d61d842671f9",
+        "aef64676b3a5eff7145d65349cb2b4642af62a72b0084c3a45f993b7195394a0",
+        "1dd19ef43976309baa3c57533a800d15ff261008f6e1b904d1b3347dbb67d3ac",
+        "7d1ace06c6a0b0dac64da527ec89824e5e15fc9000ad48f9d4fee524b91cf182",
+        "ed2b0f756d8a420918e652f4777ed11c55d02828eb5ca30e35e03c097ce38bab",
+        "6737706d2acfc676d9526f254662c3d7bd359acd2be324c3c7ff471b87e62a49",
+        "946399a992c53a4786b0d69b7561a4befbd93ae9ee6eafeffe969ebd04e8fe7e",
+        "f5ca1250508f2f0b3f0491471b366d682b014452d0693b71ff84190ae08ee442",
+        "b1b3fd260c9f77507a95801987f796006bf0c7c3fff1bbe5b0026dc0b4f8964c",
+        "9b0fca10dc3d6aab1133a40a6a47030c62fd7c05fdf227daeed6f8800c6b144a"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "11": {
+      "name": "메타인지 읽기 전략 지도",
+      "verified": true,
+      "problems": [],
+      "description": "메타인지 읽기 전략을 가르쳐 읽기 이해와 전략 사용을 높이는 효과를 검증한 연구들이다.",
+      "evidence_doc_ids": [
+        "W4391451736",
+        "W4413948610",
+        "W7220288362"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4327854678",
+        "W7170042347",
+        "W4399248645",
+        "W4385234877",
+        "W4403682384",
+        "W7236881550",
+        "W7242504153",
+        "W7128484850",
+        "W7166545120",
+        "W4200330564",
+        "W4413611606",
+        "W4411095868"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "12": {
+      "name": "스토리텔링과 이야기 읽기",
+      "verified": true,
+      "problems": [],
+      "description": "이야기 말하기, 디지털 스토리텔링, 서사 텍스트를 활용해 읽기 이해와 흥미를 높이는 연구들이다.",
+      "evidence_doc_ids": [
+        "W7225403514",
+        "W4405675387",
+        "W7218211202"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4389108603",
+        "W4387654986",
+        "W7241947280",
+        "W4412888029",
+        "W4392832800",
+        "W7217400338",
+        "W4400321048",
+        "W7212378969",
+        "W7219265865",
+        "W4415479276",
+        "W7216215276",
+        "W7204793615"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "13": {
+      "name": "협동 학습 기반 읽기 기법",
+      "verified": true,
+      "problems": [],
+      "description": "CIRC, SQ3R, PQRST 등 협동 학습과 단계적 읽기 기법으로 읽기 이해를 높이는 연구들이다.",
+      "evidence_doc_ids": [
+        "W4412965623",
+        "W4380047667",
+        "W7240009856"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7216215511",
+        "W4296007959",
+        "W7166560132",
+        "W4312730464",
+        "W7202042340",
+        "W4411253420",
+        "W4213292470",
+        "W4412068318",
+        "W4403190940",
+        "W7164203394",
+        "W4413202746",
+        "W4402830314"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "14": {
+      "name": "가정과 사회 배경의 읽기 영향",
+      "verified": true,
+      "problems": [],
+      "description": "부모 참여, 가정 독서 환경, 사회경제적 배경이 아동과 학생의 읽기 능력과 성취에 미치는 영향을 다룬다.",
+      "evidence_doc_ids": [
+        "W4402101571",
+        "W4415786370",
+        "W7112930379"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4404860532",
+        "W7164755606",
+        "W4390239022",
+        "W7143479393",
+        "W7172521268",
+        "W7172425879",
+        "W4403658049",
+        "W4361806284",
+        "W4407390646",
+        "W7166355659",
+        "W4390166565",
+        "W4391440307"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "15": {
+      "name": "디지털 시대 독서 방식 변화",
+      "verified": true,
+      "problems": [],
+      "description": "주석 달기, 북톡, 생성형 AI 등 디지털과 새로운 매체가 독자의 읽기 경험과 출판에 미치는 변화를 다룬다.",
+      "evidence_doc_ids": [
+        "94727f34ef25795f81b1177051b87604a15cd6a52f78cc806f2123cd296291d9",
+        "W4411151417",
+        "W7218433655"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7133540358",
+        "W4408271474",
+        "1004aad83c86e90044c36f6b1fe92b77ebff60fcc0bd3a6200b9c9a85ca27d55",
+        "W4220680683",
+        "W7162397679",
+        "W4416120860",
+        "da1be0f99a94554d870e277f3713911cb6d1ce643e53ee83ac48ea17ca25e9e7",
+        "W4407494264",
+        "W4282045019",
+        "W4310798440",
+        "W7217075585",
+        "W4417359082"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "16": {
+      "name": "독서 습관 되찾기 실천법",
+      "verified": true,
+      "problems": [],
+      "description": "스마트폰 등 산만함 속에서 다시 책 읽는 습관을 들이는 방법과 독서 목표 경험을 다룬 기사들이다.",
+      "evidence_doc_ids": [
+        "de8a21f9f946f2fcdd9791e89e1af3a8cef5de5aaa27d532c9ebbbccd707cf77",
+        "44f247be038fe5856d06832d23ee8ae4c175851325b4e08a2bf09fe66e689288",
+        "81bbaea6697d31ed6639b5afb91ce9a41b678791b22fa2feb3ab1103d3048ff9"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "0569f79aa333ffe5ea85518fa4ada8c7698470f87e9c2f2be712fb6ed7dfada8",
+        "e1679f7d8d9fd9844c6652b97a1ee36fbf2c34f14b155dd600b1a845ecd932d7",
+        "1765c2847bec3a401ce0594c316da689d8f6c2ff372ec8d804e4c07a910fe649",
+        "2a2549aaa309b22fcfc9750b2e1a56dc268a3e4e4797246623fd41e6dcc125d2",
+        "2441530b030d111ca7514cb4861048480a3da89eff0359acc79aa02a2f24cf0d",
+        "a1ed301e47a79ddcd15ce060453757d34cfe5026e1afb300505e5a1531a64a27",
+        "08283819a8b0f456b5ec6ef023617420887832f2a47632a7d43c4165c122c9ef",
+        "73c64fb093400892e77f03299e1f135a5c99950ff45bef08ae8b120071b0e8dc",
+        "4ca12879efcc7175eb319faa2a81705db684e9cf9e1612968188487546bd212b",
+        "d3ec0c7cef53d1341d023cae1607416e72230dfd467bf1936e97441e338d9af7"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    },
+    "17": {
+      "name": "어린이 문학상과 아동 작가 소식",
+      "verified": true,
+      "problems": [],
+      "description": "어린이 부커상, 어린이 문학 담당관(laureate) 등 아동 문학상과 작가 활동을 다룬 뉴스들이다.",
+      "evidence_doc_ids": [
+        "782310c0358b66579157ad35ba854ed27ab58b16f62b9ec01130c86dd8df0214",
+        "165114cf8c8582bc2219f1ccee15e9f2cd6ca9883977310841797f153f96e100",
+        "07b495570b3abb801a9d5508ed545262b636b793897a7a5a603e878eeda74046"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "d8b20dd5c76192adbaac078caf5ec4260b665cb6b28841a31169cae0dc022187",
+        "72357721248cdfa65a23a7f7a5f197f361fd88c2f8e3dd29b3d8db0305b75fc3",
+        "0a36c3522422e52e63929a8f8385e76e432754f5ff250c24642b6172f30218b0",
+        "191333daa783efb088cf5b23cf0fad4428b00863c02e506c83ba0afff838e700",
+        "3a86013342ddeecf8ae950d4506be33a92d0b064e17d32064ac7b4ec716966b9",
+        "01637b08a0b07bbc59b1eb127d811b3c1a5d4cae31485e8b3d6b0da684dd5377",
+        "ef091fbed28e2fc91bc80827037d0e77079af84ddf6d38e3750ad73bd6062d01",
+        "fe74a474ce738d373072cfb2f70cbc934b25b3e9da9796f4be540d6a04297ec7",
+        "84583ddfbf90208693a63116094f0916dfc0915b3de7b5c056656b56c3ca867a",
+        "82b6e067cc0c0af9d985d3ed0f303b51c4736bee10250db077de176822976236"
+      ],
+      "name_source": "llm-retry",
+      "first_try": ""
+    }
+  }
+}

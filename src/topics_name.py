@@ -151,16 +151,12 @@ def name_topics(subject, topic_list, doc_topics, df, tracer=None):
     targets = [t for t in topic_list if t["topic"] >= 0]
     docs = df.set_index("doc_id")[["document_class", "title", "text"]].to_dict("index")
     samples = sample_ids(targets, doc_topics)
-    res = None
-    for attempt in (1, 2):      # 형식 검사가 두 번 실패해도 멈추지 않게 한 번 더 새로 요청한다 (D-B22)
-        try:
-            res = ask_json(SYSTEM, build_input(subject, targets, docs, samples), SCHEMA, TopicNames, "record_topic_names",
-                           "토픽별 이름과 근거를 기록한다.", tracer=tracer, step="토픽 이름" if attempt == 1 else "토픽 이름 새로 요청")
-            break
-        except ValueError as e:
-            if tracer:
-                tracer.log("토픽 이름", "guard", f"요청 {attempt}", {"형식 실패": str(e)[:200]}, 0)
-    if res is None:             # 그래도 실패 → 모든 하위 주제에 키워드 이름 (실행은 계속)
+    try:
+        res = ask_json(SYSTEM, build_input(subject, targets, docs, samples), SCHEMA, TopicNames, "record_topic_names",
+                       "토픽별 이름과 근거를 기록한다.", tracer=tracer, step="토픽 이름")
+    except ValueError as e:     # 형식 검사 2회 실패 → 모든 토픽을 '이름 누락'으로 두고 아래 '다시 짓기'로 넘어간다 (D-B22)
+        if tracer:              # (같은 요청을 반복하는 것보다 문제를 알려 주는 다시 짓기가 독서 실행에서 효과 있었음)
+            tracer.log("토픽 이름", "guard", "첫 요청", {"형식 실패": str(e)[:200]}, 0)
         res = TopicNames(names=[])
     checked = check(targets, res, samples)
     for c in checked.values():
@@ -227,7 +223,7 @@ def main(run_dir, subject):
         c = checked[t["topic"]]
         flag = "" if c["verified"] else f"  ← 미검증: {', '.join(c['problems'])}"
         if c.get("name_source") == "llm-retry":
-            flag += f"  (다시 지음, 처음: {c.get('first_try', '')})"
+            flag += f"  (다시 지음, 처음: {c.get('first_try') or '형식 실패'})"
         elif c.get("name_source") == "keywords":
             flag += f"  (키워드 이름, 문제: {', '.join(c.get('problems_before_fallback', []))})"
         mixed = "" if c.get("coherent", True) else " (혼합)"

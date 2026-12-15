@@ -1,0 +1,553 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 258,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.233,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "읽기 장애 아동의 해독과 음운 능력",
+    "keywords": [
+      "children",
+      "decoding",
+      "dyslexia",
+      "phonological",
+      "awareness",
+      "visual",
+      "processing",
+      "morphological",
+      "morphological awareness",
+      "measures"
+    ],
+    "size": 109,
+    "representative_doc_ids": [
+      "W4313397712",
+      "W7160399539",
+      "W4309194889",
+      "W4410340214",
+      "W4387456028",
+      "W4294605510"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.257,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 1,
+    "name": "읽기 이해 교수 전략 실험 효과",
+    "keywords": [
+      "class",
+      "strategy",
+      "experimental",
+      "control",
+      "posttest",
+      "pretest",
+      "students reading",
+      "score",
+      "reading comprehension",
+      "control class"
+    ],
+    "size": 63,
+    "representative_doc_ids": [
+      "W4387066093",
+      "W7221254199",
+      "W4408758687",
+      "W4288061244",
+      "W4392518312",
+      "W4385893401"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.016,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 2,
+    "name": "읽기 동기와 습관의 관계",
+    "keywords": [
+      "motivation",
+      "anxiety",
+      "reading motivation",
+      "habits",
+      "reading habits",
+      "item",
+      "items",
+      "er",
+      "correlation",
+      "academic"
+    ],
+    "size": 58,
+    "representative_doc_ids": [
+      "W4389117015",
+      "W4316362754",
+      "W7124151903",
+      "W4412182018",
+      "W7217200479",
+      "W4412779947"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.241,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 3,
+    "name": "디지털 환경과 독서 습관",
+    "keywords": [
+      "digital",
+      "habits",
+      "reading habits",
+      "digital reading",
+      "media",
+      "social media",
+      "social",
+      "gamification",
+      "literacy",
+      "ict"
+    ],
+    "size": 57,
+    "representative_doc_ids": [
+      "W7162163883",
+      "W7221208198",
+      "W7217225370",
+      "W7168846134",
+      "W7217031921",
+      "W7154998602"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.07,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 4,
+    "name": "영어 읽기 수업 설계와 교육과정",
+    "keywords": [
+      "teaching",
+      "english",
+      "language",
+      "english reading",
+      "cultural",
+      "school english",
+      "russian",
+      "reading teaching",
+      "activities",
+      "core"
+    ],
+    "size": 48,
+    "representative_doc_ids": [
+      "W4283370685",
+      "W7223944418",
+      "W4412550576",
+      "W7251570144",
+      "W7218540248",
+      "W4411260877"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.333,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 5,
+    "name": "영국 아동 독서 즐거움 감소",
+    "keywords": [
+      "national",
+      "pleasure",
+      "children",
+      "year",
+      "report",
+      "uk",
+      "reading pleasure",
+      "boys",
+      "year reading",
+      "national literacy"
+    ],
+    "size": 45,
+    "representative_doc_ids": [
+      "689d05c8dbd6d5285478a5546c8516024744402218e564bf1f23969ca47ae2e1",
+      "95a9a2b29afec4a5761abc97eef745d9c15e6b0554d62223dafd7862b24bc7c9",
+      "c18a9a5aeafa7247cd1da8035a5543a19babc1a065b66dde79a2a0a1a5012054",
+      "c99564267f4d4123a8f1577d9b139e12b3b73eca6677c2daa81fb7f16116b580",
+      "0cd808e7529ea7053538985762342f55e264ffa106db632c3e789032196c6c6e",
+      "44022c8e7e8f04fc78706c76367278b41782d79d6278941cf8236d3970fbb78f"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.178,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 6,
+    "name": "비판적 사고와 질문 기반 읽기",
+    "keywords": [
+      "thinking",
+      "critical",
+      "critical reading",
+      "critical thinking",
+      "questions",
+      "questioning",
+      "group discussion",
+      "teachers",
+      "small group",
+      "thinking skills"
+    ],
+    "size": 39,
+    "representative_doc_ids": [
+      "W4412773948",
+      "W7172249355",
+      "W7163036855",
+      "W4402461676",
+      "W7165476342",
+      "W4409957153"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.128,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 7,
+    "name": "읽기 학습 매체와 교구 활용",
+    "keywords": [
+      "media",
+      "cycle",
+      "learning outcomes",
+      "learning",
+      "ii",
+      "category",
+      "reading skills",
+      "multimedia",
+      "cycle ii",
+      "page"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "W4403829293",
+      "W4409757925",
+      "W7216216979",
+      "W4225295994",
+      "W7221309837",
+      "W7168287440"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.139,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 8,
+    "name": "아랍어와 꾸란 읽기 교육",
+    "keywords": [
+      "arabic",
+      "islamic",
+      "arabic reading",
+      "mts",
+      "principle",
+      "reading skills",
+      "religious",
+      "early childhood",
+      "audiovisual",
+      "boarding"
+    ],
+    "size": 31,
+    "representative_doc_ids": [
+      "W7218119883",
+      "W4386166449",
+      "W7160054378",
+      "W4313042028",
+      "W7164831374",
+      "W7219958520"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.355,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 9,
+    "name": "필리핀 초등 읽기 중재 프로그램",
+    "keywords": [
+      "reading performance",
+      "learners",
+      "philiri",
+      "performance",
+      "programs",
+      "intervention",
+      "reading programs",
+      "program",
+      "instructional",
+      "implementation"
+    ],
+    "size": 31,
+    "representative_doc_ids": [
+      "W7167677609",
+      "W7225299047",
+      "W7164733484",
+      "W7125942532",
+      "W7172293465",
+      "W4412848497"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.032,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 10,
+    "name": "작가 추천과 독서 즐거움 기사",
+    "keywords": [
+      "writers",
+      "book",
+      "favourite",
+      "best",
+      "novel",
+      "house",
+      "novels",
+      "list",
+      "books",
+      "guardian"
+    ],
+    "size": 29,
+    "representative_doc_ids": [
+      "44bd363f3f5f30593dd664efd2574603e3a44e76e02c6980d8e022abb8646e3a",
+      "4ab81d96602cc74e6390c8873dae812558776a4aa58afa7c0b112b7f1a479626",
+      "6fbdcc156f50aa56bc5bcd999a0df00f1273d5927513a887fc316d6f5ce25a8f",
+      "635e8c1298a6c6e98e2a4e40406f9f3dd4062e4d01ca9f3b20dc8e986f456da3",
+      "895dcbb27c48625068580e0276945a83423dc70ae1962568d6d2c7a87cc4962c",
+      "570323a0b82e6c6da3d65dc6527c91e0b1d5024f1b4f17afd8c5bece85c42e79"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.828,
+    "borderline_heavy": true,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 11,
+    "name": "메타인지 읽기 전략 지도",
+    "keywords": [
+      "metacognitive",
+      "metacognitive reading",
+      "strategy instruction",
+      "strategies",
+      "reading strategies",
+      "strategy",
+      "reading strategy",
+      "metacognitive strategies",
+      "metacognitive strategy",
+      "metacognitive awareness"
+    ],
+    "size": 28,
+    "representative_doc_ids": [
+      "W4391451736",
+      "W4413948610",
+      "W7220288362",
+      "W4396874187",
+      "W4407365740",
+      "W7160327616"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 12,
+    "name": "스토리텔링과 이야기 읽기",
+    "keywords": [
+      "storytelling",
+      "narrative",
+      "narrative texts",
+      "vocabulary",
+      "story",
+      "narrative text",
+      "fiction books",
+      "snowball",
+      "short stories",
+      "stories"
+    ],
+    "size": 26,
+    "representative_doc_ids": [
+      "W7225403514",
+      "W4405675387",
+      "W7218211202",
+      "W4401819950",
+      "W7220563903",
+      "W7247402053"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 13,
+    "name": "협동 학습 기반 읽기 기법",
+    "keywords": [
+      "circ",
+      "reading composition",
+      "cooperative integrated",
+      "integrated reading",
+      "sq3r",
+      "composition",
+      "technique",
+      "composition circ",
+      "cooperative",
+      "cycle"
+    ],
+    "size": 26,
+    "representative_doc_ids": [
+      "W4412965623",
+      "W4380047667",
+      "W7215855833",
+      "W4386797173",
+      "W7217515305",
+      "W7240009856"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 14,
+    "name": "가정과 사회 배경의 읽기 영향",
+    "keywords": [
+      "parental",
+      "involvement",
+      "parental involvement",
+      "homework",
+      "home",
+      "literacy",
+      "pisa",
+      "socioeconomic",
+      "involvement reading",
+      "learners"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "W4225680457",
+      "W4411534024",
+      "W4415786370",
+      "W4402101571",
+      "W4414562144",
+      "W7112930379"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.08,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 15,
+    "name": "디지털 시대 독서 방식 변화",
+    "keywords": [
+      "literary",
+      "images",
+      "digital",
+      "readers",
+      "coherence",
+      "text",
+      "reader",
+      "innovative",
+      "publishing",
+      "way"
+    ],
+    "size": 18,
+    "representative_doc_ids": [
+      "94727f34ef25795f81b1177051b87604a15cd6a52f78cc806f2123cd296291d9",
+      "W4413287169",
+      "W4411151417",
+      "W4414920351",
+      "W7218433655",
+      "W4383821921"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.444,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 16,
+    "name": "독서 습관 되찾기 실천법",
+    "keywords": [
+      "read",
+      "habit",
+      "like",
+      "ive",
+      "pleasure",
+      "books",
+      "id",
+      "joy",
+      "pages",
+      "podcasts"
+    ],
+    "size": 16,
+    "representative_doc_ids": [
+      "de8a21f9f946f2fcdd9791e89e1af3a8cef5de5aaa27d532c9ebbbccd707cf77",
+      "44f247be038fe5856d06832d23ee8ae4c175851325b4e08a2bf09fe66e689288",
+      "1e94e8738dfe2992152085c771ca52fb68c3d82f92d096dde8f34b1e9c968826",
+      "d16199b7d9b366e4ad97cac38c9207432e2616f7660cb2e70d81c13aaedc4731",
+      "bb6bb056eb2143566a89fc91251e5a68f1c864d07c97a8ffa2ceae000219d5c6",
+      "81bbaea6697d31ed6639b5afb91ce9a41b678791b22fa2feb3ab1103d3048ff9"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.062,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 17,
+    "name": "어린이 문학상과 아동 작가 소식",
+    "keywords": [
+      "booker",
+      "prize",
+      "childrens",
+      "laureate",
+      "childrens laureate",
+      "booker prize",
+      "cottrellboyce",
+      "black",
+      "frank cottrellboyce",
+      "frank"
+    ],
+    "size": 16,
+    "representative_doc_ids": [
+      "782310c0358b66579157ad35ba854ed27ab58b16f62b9ec01130c86dd8df0214",
+      "165114cf8c8582bc2219f1ccee15e9f2cd6ca9883977310841797f153f96e100",
+      "26665c5656ef31085b57db3201da53de6e1c5bda8b10bdec31bd67e759942e36",
+      "07b495570b3abb801a9d5508ed545262b636b793897a7a5a603e878eeda74046",
+      "21c159e671e5a1406352d0ff890d50593b9bbfe2ef2c4396e5b52f4ebce17479",
+      "0867757c6a2ea0848ddd5fa6c2d6f163340bda53c33cf5bfbf1a59b6ed346a13"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.562,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  }
+]
