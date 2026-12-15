@@ -396,3 +396,14 @@ table.data th.c, table.data td.c { text-align: center; }
 .m-chips .label { width: 100%; }
 .m-chip { font-size: 13px; padding: 4px 10px; border-radius: 9999px; background: var(--control); color: var(--ink); }
 .m-plain { font-size: 15px; line-height: 1.65; margin: 10px 0 4px; }
+
+/* 주제 검색 상자: 입력 + 돋보기 (12/16) */
+.search-box { padding: 10px 10px 10px 22px; border-radius: 9999px; }
+.search-row { display: flex; align-items: center; gap: 10px; }
+.search-row input { flex: 1; border-bottom: 0; padding: 8px 4px; }
+.search-btn { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.search-btn:hover { background: var(--violet); }
+.search-btn:disabled { opacity: 0.5; cursor: wait; }
+.search-box .err:empty { display: none; }
+.search-box .err { margin: 6px 4px 0; }
+.src-detail-2 { margin-top: 4px; }

@@ -41,17 +41,16 @@
       <h2 id="start-title">어떤 주제를 들여다볼까요?</h2>
       <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 5~10분 걸립니다.</p>
       <form class="search-box" id="start-form" autocomplete="off">
-        <input id="topic" name="topic" placeholder="예: 기후변화" aria-label="분석할 주제" maxlength="60">
-        <div class="search-opts">
-          <span class="chip static">기간 최근 5년</span>
-          <span class="chip static" title="The Guardian Open Platform: 기사 제목·요약·본문">언론 가디언(영국 일간지) 기사</span>
-          <span class="chip static" title="OpenAlex: 공개 학술 데이터베이스, 초록 있는 영어 논문">학계 OpenAlex 논문 초록</span>
-          <span class="spacer"></span>
-          <button class="btn btn-primary" type="submit">다음</button>
+        <div class="search-row">
+          <input id="topic" name="topic" placeholder="예: 기후변화" aria-label="분석할 주제" maxlength="60">
+          <button class="search-btn" type="submit" aria-label="검색" title="검색">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </button>
         </div>
         <p class="err" id="topic-err" role="alert"></p>
       </form>
-      <p class="note src-detail"><strong>출처</strong> 언론은 영국 일간지 가디언(The Guardian)의 공개 API에서 기사 제목·요약·본문을, 학계는 공개 학술 데이터베이스 OpenAlex에서 초록이 있는 영어 논문을 가져옵니다. 실시간 분석은 검색 결과에서 기사 1,500건과 논문 800건을 무작위로 뽑아(연도별 비율 유지) 그중 주제에 맞는 글만 씁니다.</p>
+      <p class="note src-detail"><strong>기간</strong> 최근 5년 (2022년 ~ 2026년)</p>
+      <p class="note src-detail src-detail-2"><strong>출처</strong> 언론은 영국 일간지 가디언(The Guardian)의 공개 API에서 기사 제목·요약·본문을, 학계는 공개 학술 데이터베이스 OpenAlex에서 초록이 있는 영어 논문을 가져옵니다. 실시간 분석은 검색 결과에서 기사 1,500건과 논문 800건을 무작위로 뽑아(연도별 비율 유지) 그중 주제에 맞는 글만 씁니다.</p>
       <div class="start-result" id="start-result" hidden></div>
 
       <div id="saved">
