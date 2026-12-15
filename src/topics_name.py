@@ -10,6 +10,7 @@
 - 결과: 같은 실행 폴더의 topics.json의 name·name_verified를 채우고, 자세한 내용은 names.json에 남긴다.
 """
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -25,6 +26,9 @@ SNIPPET_WORDS = 60
 N_SAMPLE_TITLES = 12
 SEED = 42
 MAX_NAME_CHARS = 30
+# 이름에 쓸 수 있는 문자 (#25): 한글, 영문, 숫자, 공백, 기본 기호. 한자·가나 등이 섞이면 다시 짓는다.
+ALLOWED_NAME = re.compile(r"[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z0-9 ·\-–()/,&'’:.+%]")
+N_FALLBACK_KEYWORDS = 3
 
 SYSTEM = """You name the subtopics that a topic model found in a collection of news articles and research abstracts.
 All documents were collected for the user's subject, so do not repeat the subject in the names.
@@ -111,6 +115,9 @@ def check(topics, result, samples):
             problems.append("빈 이름")
         if len(name) > MAX_NAME_CHARS:
             problems.append(f"이름이 {MAX_NAME_CHARS}자 초과")
+        odd = sorted({ch for ch in name if not ALLOWED_NAME.match(ch)})
+        if odd:
+            problems.append(f"허용되지 않은 문자 {''.join(odd)}")
         if name in seen:
             problems.append(f"토픽 {seen[name]}와 이름 중복")
         seen.setdefault(name, t["topic"])
@@ -126,18 +133,58 @@ def check(topics, result, samples):
     return out
 
 
+def keyword_name(t, used):
+    """다시 지어도 실패하면 코드가 키워드로 이름을 만든다 (#25). 겹치면 키워드를 하나씩 더한다."""
+    kws = [k for k in t["keywords"] if all(ALLOWED_NAME.match(ch) for ch in k)]
+    n = N_FALLBACK_KEYWORDS
+    name = " · ".join(kws[:n]) or f"하위 주제 {t['topic']}"
+    while name in used and n < len(kws):
+        n += 1
+        name = " · ".join(kws[:n])
+    return name if name not in used else f"{name} ({t['topic']})"
+
+
 def name_topics(subject, topic_list, doc_topics, df, tracer=None):
     """파이프라인에서 부르는 함수. topic_list(topics.json 내용)의 name·name_verified를 채워 돌려준다.
-    doc_topics: doc_topics.csv 내용(doc_id, topic)."""
+    doc_topics: doc_topics.csv 내용(doc_id, topic).
+    검사 실패 토픽은 문제를 알려 주고 한 번 다시 짓게 하고(LLM 1회 더), 그래도 실패하면 키워드 이름 (#25)."""
     targets = [t for t in topic_list if t["topic"] >= 0]
     docs = df.set_index("doc_id")[["document_class", "title", "text"]].to_dict("index")
     samples = sample_ids(targets, doc_topics)
     res = ask_json(SYSTEM, build_input(subject, targets, docs, samples), SCHEMA, TopicNames, "record_topic_names",
                    "토픽별 이름과 근거를 기록한다.", tracer=tracer, step="토픽 이름")
     checked = check(targets, res, samples)
+    for c in checked.values():
+        c["name_source"] = "llm"
+    failing = [t for t in targets if not checked[t["topic"]]["verified"]]
+    if failing:
+        ok_names = {c["name"]: k for k, c in checked.items() if c["verified"]}
+        feedback = "\n".join(f"topic {t['topic']}: previous name '{checked[t['topic']]['name']}' had problems: "
+                              f"{'; '.join(checked[t['topic']]['problems'])}" for t in failing)
+        user = (build_input(subject, failing, docs, samples)
+                + f"\n\n<problems>\n{feedback}\n</problems>\nWrite new names only for these topics. Use Korean (Hangul), "
+                  f"English letters and digits only. Names already used by other topics: {', '.join(ok_names) or 'none'}.")
+        try:
+            res2 = ask_json(SYSTEM, user, SCHEMA, TopicNames, "record_topic_names", "다시 지은 토픽 이름과 근거를 기록한다.",
+                            tracer=tracer, step="토픽 이름 다시")
+            merged = TopicNames(names=[n for n in res.names if n.topic not in {t["topic"] for t in failing}] + res2.names)
+            again = check(targets, merged, samples)
+            for t in failing:
+                checked[t["topic"]] = {**again[t["topic"]], "name_source": "llm-retry",
+                                       "first_try": checked[t["topic"]]["name"]}
+        except ValueError:
+            pass
+        used = {c["name"] for c in checked.values() if c["verified"]}
+        for t in failing:
+            c = checked[t["topic"]]
+            if not c["verified"]:
+                name = keyword_name(t, used)
+                used.add(name)
+                checked[t["topic"]] = {**c, "name": name, "verified": True, "name_source": "keywords",
+                                       "problems_before_fallback": c["problems"], "problems": []}
     for t in targets:
         c = checked[t["topic"]]
-        t["name"], t["name_verified"] = c["name"], c["verified"]
+        t["name"], t["name_verified"], t["name_source"] = c["name"], c["verified"], c["name_source"]
     return topic_list, checked
 
 
@@ -170,6 +217,10 @@ def main(run_dir, subject):
             continue
         c = checked[t["topic"]]
         flag = "" if c["verified"] else f"  ← 미검증: {', '.join(c['problems'])}"
+        if c.get("name_source") == "llm-retry":
+            flag += f"  (다시 지음, 처음: {c.get('first_try', '')})"
+        elif c.get("name_source") == "keywords":
+            flag += f"  (키워드 이름, 문제: {', '.join(c.get('problems_before_fallback', []))})"
         mixed = "" if c.get("coherent", True) else " (혼합)"
         print(f"  {t['topic']:>3} ({t['size']:>3}건) {c['name']}{mixed}{flag}")
 

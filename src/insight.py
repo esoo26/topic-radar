@@ -51,6 +51,7 @@ EXCERPT_WORDS = 45
 SEED = 7
 MAX_HEAD, MAX_DETAIL = 90, 140   # 글자 수 상한(지시는 80자·120자, 여유 10~20자)
 KINDS = ["겹침", "변화의 장소", "사건과 지속"]
+METHOD_NUMS = {"0.05", "95%"}   # 사실 문장에 적힌 방법 기준(q<0.05, 95% 구간). 문장에 옮겨 써도 숫자 오류가 아니다 (#25)
 
 WRITER = """You write the "AI insights" for the summary page of a dashboard about the user's subject.
 The dashboard finds subtopics in news articles (The Guardian) and research papers (OpenAlex). Its tabs already show
@@ -195,20 +196,21 @@ def build_facts(run_dir):
     lines, vals2, tops = [], [str(len(both_up)) + "개", str(len(both_down)) + "개"], []
     for c in ("news", "paper"):
         other = "paper" if c == "news" else "news"
-        g = tr[(tr["document_class"] == c) & (tr["q"] < Q_MAX) & (tr["z"] > 0)].sort_values("z", ascending=False)
-        picked = []
-        for r in g.itertuples():
-            n0 = int(totals.get((c, r.first_year), 0)); n1 = int(totals.get((c, r.last_year), 0))
-            if heavy(r.topic) or min(n0, n1) < SMALL_TOTAL or (r.share_last - r.share_first) * r.z <= 0:
-                continue
-            on = int(n_src.get((int(r.topic), other), 0))
-            v = [pct(r.share_first), pct(r.share_last), str(r.first_year), str(r.last_year), f"{on}건"]
-            picked.append(f"'{name(r.topic)}'({r.first_year}년 {v[0]} → {r.last_year}년 {v[1]}, 같은 하위 주제의 {src_ko(other)} 문서는 전체 {v[4]})")
-            vals2 += v
-            tops.append(int(r.topic))
-            if len(picked) == 2:
-                break
-        lines.append(f"{src_ko(c)}에서 유의하게 늘어난 하위 주제: " + ("; ".join(picked) if picked else "없음"))
+        for direction, word in ((1, "늘어난"), (-1, "줄어든")):      # 감소도 함께 (#25: 증가만 적으면 '추세 없음'으로 오해)
+            g = tr[(tr["document_class"] == c) & (tr["q"] < Q_MAX) & (tr["z"] * direction > 0)].sort_values("z", ascending=direction < 0)
+            picked = []
+            for r in g.itertuples():
+                n0 = int(totals.get((c, r.first_year), 0)); n1 = int(totals.get((c, r.last_year), 0))
+                if heavy(r.topic) or min(n0, n1) < SMALL_TOTAL or (r.share_last - r.share_first) * r.z <= 0:
+                    continue
+                on = int(n_src.get((int(r.topic), other), 0))
+                v = [pct(r.share_first), pct(r.share_last), str(r.first_year), str(r.last_year), f"{on}건"]
+                picked.append(f"'{name(r.topic)}'({r.first_year}년 {v[0]} → {r.last_year}년 {v[1]}, 같은 하위 주제의 {src_ko(other)} 문서는 전체 {v[4]})")
+                vals2 += v
+                tops.append(int(r.topic))
+                if len(picked) == 2:
+                    break
+            lines.append(f"{src_ko(c)}에서 유의하게 {word} 하위 주제: " + ("; ".join(picked) if picked else "없음"))
     both_txt = ", ".join(f"'{name(t)}'" for t in both_up) or "없음"
     facts.append({"id": "P2", "kind": "변화의 장소", "topics": tops,
                   "statement": f"두 출처 모두에서 유의하게 늘어난 하위 주제 {vals2[0]}({both_txt}), 함께 줄어든 하위 주제 {vals2[1]}. "
@@ -280,7 +282,7 @@ def numbers_in(text):
 
 def check_numbers(ins, by_id, name_nums):
     cited = [by_id[i] for i in ins.fact_ids if i in by_id]
-    allowed = {a.replace(",", "") for f in cited for a in f["allowed"]} | name_nums
+    allowed = {a.replace(",", "") for f in cited for a in f["allowed"]} | name_nums | METHOD_NUMS
     allowed |= {a[2:] for a in allowed if a.startswith("n=")}
     allowed |= {a[:-1] for a in allowed if a[-1:] in ("개", "건")}      # '20개'를 문장에서 '20'으로 뽑아도 맞게
     nums = numbers_in(ins.headline + " " + " ".join(ins.details))
@@ -290,9 +292,9 @@ def check_numbers(ins, by_id, name_nums):
 
 
 # ---------------- 기본 문장 (LLM 실패 시) ----------------
-FALLBACK_HEAD = {"겹침": "뉴스와 논문이 함께 다루는 하위 주제는 많지 않다.",
-                 "변화의 장소": "늘어난 하위 주제가 뉴스와 논문에서 서로 다르다.",
-                 "사건과 지속": "한 해에 몰렸다 줄어든 하위 주제와 꾸준히 커진 하위 주제가 나뉜다."}
+FALLBACK_HEAD = {"겹침": "뉴스와 논문이 하위 주제를 공유하는 정도 (코드 정리)",
+                 "변화의 장소": "출처별로 유의하게 늘거나 준 하위 주제 (코드 정리)",
+                 "사건과 지속": "한 해에 몰린 하위 주제와 해마다 커진 하위 주제 (코드 정리)"}   # 패턴 유무를 단정하지 않는다
 
 
 def fallback(facts, topics):
@@ -300,7 +302,8 @@ def fallback(facts, topics):
     out = []
     for f in facts:
         parts = [p.strip() for p in f["statement"].split(". ") if p.strip()]
-        out.append(Ins(kind=f["kind"], headline=FALLBACK_HEAD[f["kind"]], details=parts[:3], fact_ids=[f["id"]]))
+        found = [p for p in parts[1:] if not p.rstrip(". ").endswith("없음")]      # '…: 없음' 줄보다 실제 결과를 먼저
+        out.append(Ins(kind=f["kind"], headline=FALLBACK_HEAD[f["kind"]], details=(parts[:1] + found)[:3], fact_ids=[f["id"]]))
     return out
 
 
@@ -434,6 +437,21 @@ def write_insights(run_dir, subject, tracer=None):
                             "written_by": origin,
                             "kind": ins.kind, "topics": t_ids, "fact_ids": ins.fact_ids, "unmatched": unmatched,
                             "problems": problems})
+        # 숫자 대조 실패 → 그 인사이트만 코드 기본 문장으로 (#25: 사람 검토가 없는 현장 실행에서 틀린 숫자를 내보내지 않게)
+        fb = {i.kind: i for i in fallback(facts, topics)}
+        for k, r in enumerate(results):
+            if r["verified"] or r["kind"] not in fb:
+                continue
+            ins = fb[r["kind"]]
+            cited, nums, unmatched, problems = check_numbers(ins, by_id, name_nums)
+            results[k] = {"text": ins.headline, "details": ins.details, "numbers": nums,
+                          "verified": not unmatched and not problems, "written_by": "code-fallback",
+                          "kind": ins.kind, "topics": sorted({t for f in cited for t in f["topics"]}), "fact_ids": ins.fact_ids,
+                          "unmatched": unmatched, "problems": problems,
+                          "replaced": {"reason": "숫자 대조 실패", "text": r["text"], "details": r["details"],
+                                       "unmatched": r["unmatched"], "problems": r["problems"]}}
+            if tracer:
+                tracer.log("인사이트 교체", "guard", r["kind"], {"이유": "숫자 대조 실패", "틀린 숫자": r["unmatched"]}, 0)
         interpretation_check(results, topics, docs, doc_topics, by_id, tracer)
     (run_dir / "insights.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     (run_dir / "insight_facts.json").write_text(json.dumps({"facts": facts, "excluded": excluded}, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -468,7 +486,8 @@ def show(results, run_dir):
     for r in results:
         num = "숫자✓" if r["verified"] else f"숫자✗({', '.join(r['unmatched'] + r['problems'])})"
         hr = " · 사람 검토 승인" if r.get("human_review", {}).get("status") == "approved" else ""
-        print(f"  [{r['kind']}] {r['text']}")
+        rep = f"  ← 숫자 대조 실패로 코드 문장으로 바꿈(원래: {r['replaced']['text'][:40]}…, 틀린 숫자 {r['replaced']['unmatched']})" if r.get("replaced") else ""
+        print(f"  [{r['kind']}] {r['text']}{rep}")
         for d in r.get("details", []):
             print(f"       · {d}")
         print(f"       {num} · 해석 {mark.get(r['interpretation'], r['interpretation'])}{hr}: {r['interpretation_reason']}")
