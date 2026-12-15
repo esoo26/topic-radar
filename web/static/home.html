@@ -30,31 +30,35 @@
       </div>
     </section>
     <section class="spec-band" aria-label="기본 정보">
-      <div><strong>2개 출처</strong><span>가디언 뉴스 + OpenAlex 논문</span></div>
-      <div><strong>2022–2026</strong><span>연 단위 흐름</span></div>
-      <div><strong>사람 승인</strong><span>판정 기준과 검색 조건은 사람이 고른다</span></div>
+      <div><strong>2개 출처</strong><span>가디언(영국 일간지) 기사 + OpenAlex 학술 논문</span></div>
+      <div><strong>최근 5년</strong><span>연 단위 흐름</span></div>
+      <div><strong>경계는 사람이</strong><span>판정 기준의 애매한 경계는 사람이 정하고, 나머지는 에이전트가</span></div>
       <div><strong>숫자는 코드</strong><span>AI는 이름과 설명만 쓴다</span></div>
     </section>
 
     <!-- 2페이지: 검색어 입력 -->
     <section class="start" id="start" aria-labelledby="start-title">
       <h2 id="start-title">어떤 주제를 들여다볼까요?</h2>
-      <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 10분 안팎이 걸립니다.</p>
+      <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 5~10분 걸립니다.</p>
       <form class="search-box" id="start-form" autocomplete="off">
         <input id="topic" name="topic" placeholder="예: 기후변화" aria-label="분석할 주제" maxlength="60">
         <div class="search-opts">
-          <span class="chip static">기간 2022–2026</span>
-          <span class="chip static">출처 뉴스·논문</span>
+          <span class="chip static">기간 최근 5년</span>
+          <span class="chip static" title="The Guardian Open Platform: 기사 제목·요약·본문">언론 가디언(영국 일간지) 기사</span>
+          <span class="chip static" title="OpenAlex: 공개 학술 데이터베이스, 초록 있는 영어 논문">학계 OpenAlex 논문 초록</span>
           <span class="spacer"></span>
           <button class="btn btn-primary" type="submit">다음</button>
         </div>
         <p class="err" id="topic-err" role="alert"></p>
       </form>
+      <p class="note src-detail"><strong>출처</strong> 언론은 영국 일간지 가디언(The Guardian)의 공개 API에서 기사 제목·요약·본문을, 학계는 공개 학술 데이터베이스 OpenAlex에서 초록이 있는 영어 논문을 가져옵니다. 실시간 분석은 검색 결과에서 기사 1,500건과 논문 800건을 무작위로 뽑아(연도별 비율 유지) 그중 주제에 맞는 글만 씁니다.</p>
       <div class="start-result" id="start-result" hidden></div>
 
-      <h3 class="list-title">저장된 분석</h3>
-      <p class="note">이미 돌린 분석은 바로 열어 볼 수 있습니다.</p>
-      <div class="run-cards" id="run-cards"><p class="empty">불러오는 중…</p></div>
+      <div id="saved">
+        <h3 class="list-title">저장된 분석</h3>
+        <p class="note">이미 돌린 분석은 바로 열어 볼 수 있습니다.</p>
+        <div class="run-cards" id="run-cards"><p class="empty">불러오는 중…</p></div>
+      </div>
     </section>
 
     <!-- 4페이지: 분석 방법 (12/15에 채움) -->

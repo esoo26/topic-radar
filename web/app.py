@@ -128,6 +128,11 @@ def home():
     return app.send_static_file("home.html")          # 1·2·4페이지 (첫 화면 → 검색어 입력 → 분석 방법)
 
 
+@app.get("/share")
+def home_share():
+    return app.send_static_file("home.html")          # 공유용: 같은 화면에서 저장된 분석 목록만 숨김 (home.js, D-C08)
+
+
 @app.get("/analysis")
 def analysis():
     return app.send_static_file("analysis.html")      # 3페이지 (분석 결과), ?run=<실행 묶음 ID>

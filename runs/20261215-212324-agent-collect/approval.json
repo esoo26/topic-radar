@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "기후 변화",
+  "definition_ref": "runs/20261215-212258-definition/definition.json",
+  "news_round": "2",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate breakdown\" OR \"Paris Agreement\" OR \"greenhouse gas emissions\" OR \"carbon emissions\" OR \"net zero\" OR \"climate policy\" OR \"climate science\") AND NOT \"climate of fear\"",
+    "news_tag": "environment/climate-change-scepticism",
+    "news_tag_query": "\"global warming\" OR \"greenhouse gas\" OR \"carbon emissions\" OR \"net zero\" OR \"Paris Agreement\" OR \"climate policy\"",
+    "paper_query": "(\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"greenhouse gas emissions\" OR \"Paris Agreement\" OR \"carbon emissions\" OR \"net zero emissions\" OR \"climate mitigation\" OR \"climate adaptation\")",
+    "paper_title_query": "(\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"greenhouse gas\" OR \"Paris Agreement\" OR \"climate mitigation\" OR \"climate adaptation\" OR \"climate policy\")"
+  }
+}

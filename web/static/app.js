@@ -83,8 +83,6 @@ function renderCond() {
   $$(".src-row[data-src-for]").forEach((r) => {
     const t = tabSrc(r.dataset.srcFor);
     r.querySelectorAll("input[data-src]").forEach((i) => (i.checked = t[i.dataset.src]));
-    const b = t.news && t.paper, one = t.news ? "news" : "paper";
-    r.querySelector(".src-note").textContent = b ? "언론과 학계를 합친 결과 (기본). 체크를 풀면 한쪽 출처만 봅니다." : `${SRC[one].name}(${SRC[one].full})만 본 결과입니다.`;
   });
   $("#md-btn").href = api("/api/report.md", `src=${srcParam()}`);
   $("#md-btn").title = both ? "언론+학계 합친 결과로 내려받기" : `${SRC[V().sources[0]].name}만 본 결과로 내려받기`;
@@ -136,7 +134,13 @@ function pickEvidence(ids, k = 3) {
 }
 function renderInsights() {
   const ins = S.R.insights;
-  $("#insight-notes").innerHTML = (S.R.insight_notes || []).map((n) => `<li>${esc(n)}</li>`).join("");
+  // 아래 안내: 한 줄에 한 문장 (사용자 결정), 맨 끝에 사람 검토 여부
+  const notes = (S.R.insight_notes || []).flatMap((n) => n.split(/(?<=[.。])\s+(?=\S)/)).map((x) => x.trim()).filter(Boolean);
+  if (ins && ins.length) {
+    const ok = ins.filter((i) => (i.human_review || {}).status === "approved").length;
+    notes.push(ok === ins.length ? "사람이 검토를 마친 인사이트입니다." : ok ? `인사이트 ${ins.length}개 중 ${ins.length - ok}개는 아직 사람이 검토하지 않았습니다.` : "아직 사람이 검토하지 않은 인사이트입니다.");
+  }
+  $("#insight-notes").innerHTML = notes.map((n) => `<li>${esc(n)}</li>`).join("");
   if (!ins) { $("#insights").innerHTML = `<p class="empty">아직 없습니다. 토픽 결과에 인사이트(insights.json)가 생기면 여기에 나옵니다.</p>`; return; }
   $("#insights").innerHTML = ins.map((i) => {
     const hr = i.human_review || {};
@@ -150,7 +154,7 @@ function renderInsights() {
     });
     const details = (i.details || []).map((x) => `<li>${esc(x)}</li>`);
     if (i.interpretation_reason && i.interpretation && i.interpretation !== "supported") details.push(`<li class="subtle">해석 확인: ${esc(i.interpretation_reason)}</li>`);
-    details.push(`<li class="subtle">${hr.status === "approved" ? `사람 검토 완료${hr.note ? ` — ${esc(hr.note)}` : ""}` : "사람 검토 전"}</li>`);
+    if (hr.status === "approved" && hr.note) details.push(`<li class="subtle">사람 검토 메모: ${esc(hr.note)}</li>`);
     return `<div class="insight ai-surface">${tags ? `<div class="i-head">${tags}</div>` : ""}<p class="i-title">${esc(i.text)}</p>` +
       `<details><summary>자세히</summary><ul>${details.join("")}</ul>` +
       (ev.length ? `<div class="ev"><span class="subtle">대표 근거 글</span><ul>${ev.join("")}</ul></div>` : "") +
@@ -198,7 +202,7 @@ function renderList() {
 }
 // 원끼리 겹치지 않게 밀어내기: 가까운 하위 주제는 가까이 두되, 원이 서로 닿지 않을 만큼만 옮긴다.
 // 지도 위치는 원래 대략적인 거리만 의미가 있어(이 지도 설명 참고) 조금 옮겨도 해석이 바뀌지 않는다.
-function relax(nodes, W, H, pad, gap = 26) {   // 간격은 이름이 들어갈 여유까지
+function relax(nodes, W, H, pad, gap = 20) {   // 간격은 이름이 들어갈 여유까지
   for (let it = 0; it < 400; it++) {
     let moved = false;
     for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
@@ -218,22 +222,32 @@ function drawMap() {
   const v = V();
   const box = $("#map");
   box.innerHTML = "";
-  const W = Math.max(340, box.clientWidth), pad = 16, rMax = v.rows.length > 14 ? 44 : 56;
-  let H = 580;
+  const W = Math.max(340, box.clientWidth), pad = 16;
+  let H = 600;
   const maxN = Math.max(...v.rows.map((r) => r.n), 1);
-  const rad = (n) => Math.max(6, rMax * Math.sqrt(n / maxN));   // 원 넓이 ∝ 문서 수
+  // 원 크기: 원 넓이 합이 지도 넓이의 약 24%가 되게 (하위 주제 수와 화면 폭에 맞춰 키움, 넓이 ∝ 문서 수)
+  const rMax = Math.max(30, Math.min(84, Math.sqrt((0.24 * W * H) / (Math.PI * v.rows.reduce((a, r) => a + r.n / maxN, 0)))));
+  const rad = (n) => Math.max(9, rMax * Math.sqrt(n / maxN));
   const C = new Map(S.R.coords.map((c) => [c.topic, c]));
   const groups = sizeGroups(v.rows);
-  let nodes;
+  let nodes, clustered = false;
   if (C.size) {
-    const xs = [...C.values()].map((c) => c.x), ys = [...C.values()].map((c) => c.y);
-    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-    const ix = pad + rMax + 40, iy = pad + rMax;
-    nodes = v.rows.filter((r) => C.has(r.topic)).map((r) => { const c = C.get(r.topic);
-      return { r: rad(r.n), row: r, x: ix + ((c.x - x0) / (x1 - x0 || 1)) * (W - 2 * ix), y: iy + ((y1 - c.y) / (y1 - y0 || 1)) * (H - 2 * iy) }; });
-    relax(nodes, W, H, pad);
-    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 가까울수록 글의 내용이 비슷합니다 — 가로·세로 축 자체에는 의미가 없습니다." +
-      (v.rows.some((r) => r.borderline_heavy) ? " 흐린 점선 원 = 경계 위주(관련성 판정이 '경계'인 문서가 많아 해석 주의)." : "");
+    // 위치: 좌표를 그대로 늘이면 멀리 떨어진 하위 주제 하나 때문에 나머지가 한쪽에 몰린다 →
+    // 선형 위치와 순위 위치를 반씩 섞어 고르게 편다 (순서·이웃 관계는 유지, 거리는 대략적).
+    const pts = v.rows.filter((r) => C.has(r.topic)).map((r) => ({ row: r, c: C.get(r.topic) }));
+    const spread = (key) => {
+      const vals = pts.map((p) => p.c[key]), lo = Math.min(...vals), hi = Math.max(...vals);
+      const order = pts.map((p, i) => i).sort((a, b) => vals[a] - vals[b]), rank = new Array(pts.length);
+      order.forEach((k, i) => (rank[k] = pts.length > 1 ? i / (pts.length - 1) : 0.5));
+      return vals.map((x, i) => 0.5 * ((x - lo) / (hi - lo || 1)) + 0.5 * rank[i]);
+    };
+    const ux = spread("x"), uy = spread("y");
+    const ix = pad + rMax * 0.8, iy = pad + rMax * 0.7;
+    nodes = pts.map((p, i) => ({ r: rad(p.row.n), row: p.row, x: ix + ux[i] * (W - 2 * ix), y: iy + (1 - uy[i]) * (H - 2 * iy) }));
+    relax(nodes, W, H, pad, 20);
+    clustered = true;
+    $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 가까울수록 글의 내용이 비슷합니다 — 가로·세로 축 자체에는 의미가 없습니다. 옅은 바탕 = 지도에서 가까이 모인 주제군." +
+      (v.rows.some((r) => r.borderline_heavy) ? " 점선 원 = 경계 위주(관련성 판정이 '경계'인 문서가 많아 해석 주의)." : "");
   } else {
     // 좌표가 아직 없으면(토픽 결과에 coords.csv 없음) 크기 순으로 줄지어 놓는다 — 거리에는 의미 없음
     nodes = []; let x = pad, y = pad + rMax, lineH = 0;
@@ -242,15 +256,30 @@ function drawMap() {
     $("#map-note").textContent = "원 크기 = 문서 수(넓이 비례). 이 결과에는 지도 좌표(coords.csv)가 없어 크기 순으로만 늘어놓았습니다 — 위치에는 의미가 없습니다.";
   }
   const svg = el("svg", { width: W, height: H, role: "img", "aria-label": "하위 주제 지도" }, box);
-  svg.addEventListener("click", (e) => { if (e.target === svg && S.mapSel !== null) { S.mapSel = null; renderMap(); } });   // 빈 곳을 누르면 선택 해제
+  svg.addEventListener("click", (e) => { if ((e.target === svg || e.target.dataset.bg) && S.mapSel !== null) { S.mapSel = null; renderMap(); } });   // 빈 곳을 누르면 선택 해제
+  // 주제군 바탕: 원 가장자리끼리 46px 안이면 같은 무리(단일 연결). 2개 이상 모인 무리만 흐린 바탕을 깐다.
+  if (clustered) {
+    const parent = nodes.map((_, i) => i), find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+    nodes.forEach((a, i) => nodes.forEach((b, j) => { if (j > i && Math.hypot(a.x - b.x, a.y - b.y) - a.r - b.r < 46) parent[find(i)] = find(j); }));
+    const fam = {}; nodes.forEach((n, i) => (fam[find(i)] = fam[find(i)] || []).push(n));
+    const defs = el("defs", {}, svg), f = el("filter", { id: "blob", x: "-20%", y: "-20%", width: "140%", height: "140%" }, defs);
+    el("feGaussianBlur", { stdDeviation: 14 }, f);
+    Object.values(fam).filter((m) => m.length > 1).forEach((m) => {
+      const g = el("g", { filter: "url(#blob)", opacity: 0.55 }, svg);
+      m.forEach((n) => el("circle", { cx: n.x, cy: n.y, r: n.r + 30, fill: "#ece7ff", "data-bg": 1 }, g));
+    });
+  }
   const tip = tipBox(box);
   nodes.sort((a, b) => b.r - a.r);   // 큰 원을 먼저 그려 작은 원이 위에 오게
   for (const nd of nodes) {
-    const r = nd.row, on = r.topic === S.mapSel;
+    const r = nd.row, on = r.topic === S.mapSel, lit = on || S.sizes[groups[r.topic]];   // 체크한 크기 그룹 = 옅은 보라, 아니면 회색
     const g = el("g", { style: "cursor:pointer" }, svg);
-    el("circle", { cx: nd.x, cy: nd.y, r: nd.r, fill: on ? "var(--violet)" : "var(--lavender)", "fill-opacity": on ? 0.95 : (r.borderline_heavy ? 0.4 : 0.8),
+    el("circle", { cx: nd.x, cy: nd.y, r: nd.r, fill: on ? "var(--violet)" : lit ? "var(--lavender)" : "#e2e2e8",
+      "fill-opacity": on ? 0.95 : lit ? (r.borderline_heavy ? 0.5 : 0.92) : 0.45,
       stroke: on ? "var(--ink)" : r.borderline_heavy ? "var(--warn-fg)" : "var(--surface)", "stroke-width": on || r.borderline_heavy ? 1.8 : 1.5,
       "stroke-dasharray": r.borderline_heavy ? "4 3" : "none" }, g);
+    if (nd.r >= 20) el("text", { x: nd.x, y: nd.y + 4, "text-anchor": "middle", "font-size": nd.r >= 40 ? 13 : 11, "pointer-events": "none",
+      fill: on ? "#fff" : lit ? "var(--ink-muted)" : "var(--ink-subtle)", "font-variant-numeric": "tabular-nums" }, g).textContent = r.n;
     g.addEventListener("click", () => selectTopic(r.topic));
     g.addEventListener("mouseenter", () => { tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)} · 최근 5년 ${r.change.label}`; tip.style.left = nd.x + "px"; tip.style.top = nd.y - nd.r + "px"; tip.hidden = false; });
     g.addEventListener("mouseleave", () => (tip.hidden = true));
@@ -284,14 +313,9 @@ function drawMap() {
   }
   if (hidden) $("#map-note").textContent += ` 자리가 없어 이름 ${hidden}개를 숨겼습니다 — 원에 마우스를 올리면 보입니다.`;
 }
-const EXPLAIN = () => `<div class="explain"><div class="side-head"><h3>이 지도는 어떻게 만들었나요?</h3><button class="x-btn" id="explain-x" aria-label="닫기">✕</button></div>
-  <ol>
-    <li><strong>글을 숫자로</strong> 관련성 판정을 통과한 글마다 뉴스는 제목·요약문·본문 앞부분을, 논문은 제목·초록을 문장 임베딩 모델(all-MiniLM-L6-v2)에 넣어 384개 숫자로 바꿉니다. 뜻이 비슷한 글은 숫자도 비슷합니다.</li>
-    <li><strong>출처 차이 덜기</strong> 뉴스와 논문은 문체가 달라, 출처마다 평균을 빼서 문체 때문에 갈리는 것을 줄입니다.</li>
-    <li><strong>하위 주제 찾기</strong> BERTopic으로 384차원을 UMAP으로 5차원까지 줄인 뒤, HDBSCAN으로 글이 빽빽하게 모인 무리를 찾습니다. 무리 하나가 하위 주제 하나이고, 어느 무리에도 들지 않은 글은 미분류입니다.</li>
-    <li><strong>2차원 지도</strong> 하위 주제마다 속한 글들의 평균(중심)을 구하고, 중심들을 주성분 분석(PCA)으로 가장 넓게 퍼지는 두 방향에 펼쳤습니다. 가까운 원 = 내용이 비슷한 하위 주제입니다.</li>
-    <li><strong>읽을 때 주의</strong> 가로·세로 축 자체에는 의미가 없고, 384차원을 2차원으로 줄이며 정보가 일부 사라져 거리는 대략적입니다. 원이 겹치지 않게 위치를 조금 옮겼습니다. 원 넓이는 문서 수에 비례합니다.</li>
-  </ol>
+const EXPLAIN = () => `<div class="explain"><div class="side-head"><h3>토픽 모델링을 통해 추출한 주제들 간의 관계를 직관적으로 파악할 수 있는 2차원 지도</h3><button class="x-btn" id="explain-x" aria-label="닫기">✕</button></div>
+  <p>지도 위의 각 점은 하나의 토픽을 나타내며, 토픽 간의 거리는 주제의 의미적 유사성을 반영한다. 서로 가까이 위치한 토픽일수록 유사한 내용을 다루고 있으며, 멀리 떨어져 있을수록 상대적으로 이질적인 내용을 다룬다. 이를 통해 개별 토픽의 내용을 넘어, 어떤 주제들이 서로 밀접하게 연결되어 있고 어떠한 주제군을 형성하는지, 나아가 전체 담론이 어떠한 구조를 이루고 있는지를 한눈에 파악할 수 있다.</p>
+  <p>가로축과 세로축은 고차원의 의미 공간을 2차원으로 축소하는 과정에서 생성된 좌표축으로, 각 축 자체는 특정한 의미를 갖지 않는다. 따라서 지도의 절대적인 위치나 방향보다는 토픽 간의 상대적인 거리와 군집을 중심으로 해석해야 한다.</p>
   <div class="row"><button class="btn btn-secondary btn-sm" id="explain-close">닫기</button><button class="btn btn-sm btn-ghost" id="explain-never">다시 보지 않기</button></div></div>`;
 function renderSide() {
   const side = $("#map-side");

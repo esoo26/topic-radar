@@ -1,0 +1,583 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 378,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.291,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "기후 교육과 청년 행동주의",
+    "keywords": [
+      "students",
+      "environmental",
+      "education",
+      "climate",
+      "climate change",
+      "learning",
+      "action",
+      "change",
+      "health",
+      "crisis"
+    ],
+    "size": 228,
+    "representative_doc_ids": [
+      "f3981c376df1bcb32beb51a093b0b241853f9583d550aa61a1c0e3695d906670",
+      "d103a254c40ed89a09c41c0c150a229741d356b7ec8faf1618b431f3d6774b41",
+      "W4402157237",
+      "W4404039047",
+      "W4403032471",
+      "W4386462967"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.215,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "순배출 제로 에너지 정책",
+    "keywords": [
+      "zero",
+      "net zero",
+      "energy",
+      "net",
+      "bills",
+      "green",
+      "gas",
+      "north sea",
+      "uks",
+      "labour"
+    ],
+    "size": 105,
+    "representative_doc_ids": [
+      "96abbd620de663bb79645d169fcf9cbbcdeabe4c5ebee2b0067899c659a1ffc4",
+      "3769ec0dd0f04ec91a75a70ffc61bb158a26433a88fa291e6d36d63ca06c3509",
+      "259b3d13e333982c59187fa1c4d6c92b25f9ebfd5549773b65087bef009945bf",
+      "8a708c6e8535d1e4cef418398c30e403eaef526673e45ecc52d4a6010e846b76",
+      "dfccfc57c58977dbd9091934e52c22dcda288090b4b51c2626291617e0710918",
+      "e922687e2689e0841c05cd9415f2cc88e7901d861aa8c0c68281385e443a57f9"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.486,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "폭염과 극한 기온",
+    "keywords": [
+      "heat",
+      "temperatures",
+      "heatwave",
+      "record",
+      "extreme heat",
+      "hot",
+      "extreme",
+      "health",
+      "weather",
+      "temperature"
+    ],
+    "size": 91,
+    "representative_doc_ids": [
+      "0c656cf89f0ed7084e822a8a45a35900deea5154adc02d52d91b4e5e65931b90",
+      "a8172177ec2b966f162b5317f3b1a7a1d6131cd9fc56051196531fcec32cf035",
+      "c58f1a2cbdb71cec465f22ba7248f91707de8948c17fcd14ffb96e97be0405f5",
+      "75869fbc82ac60ecb0ca2df35ecb8f9f9bc21c946e8958970b00f59c3ccd73d5",
+      "3eb6b581084f6992e43cceae1bfeb25288fb11d6c71c828ac0baabefac5ab9f3",
+      "W7240544090"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.363,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "온실가스 배출 저감 기술",
+    "keywords": [
+      "ghg",
+      "emissions",
+      "waste",
+      "greenhouse",
+      "greenhouse gas",
+      "dairy",
+      "gas",
+      "carbon",
+      "ghg emissions",
+      "production"
+    ],
+    "size": 89,
+    "representative_doc_ids": [
+      "b72f28ffca5e171038b8dba87c199b163b2baa6cd8829159b708616fa8a84bdb",
+      "W4412363348",
+      "W4392000571",
+      "W4413565473",
+      "W4408108665",
+      "W7165392532"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.247,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "기후 변화에 따른 종 분포 변화",
+    "keywords": [
+      "species",
+      "distribution",
+      "habitat",
+      "suitable",
+      "conservation",
+      "biodiversity",
+      "future",
+      "et al",
+      "assessed",
+      "dengue"
+    ],
+    "size": 77,
+    "representative_doc_ids": [
+      "a530bb722250e840a596acf2bf91ee34f7f6c84fa1b07e86b99631de257aa54b",
+      "W7215372097",
+      "W4413121528",
+      "W4396927759",
+      "W4413088154",
+      "W4401915421"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.195,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "기후 변화에 따른 수문 변화",
+    "keywords": [
+      "water",
+      "precipitation",
+      "river",
+      "basin",
+      "hydrological",
+      "flood",
+      "model",
+      "rainfall",
+      "events",
+      "future"
+    ],
+    "size": 76,
+    "representative_doc_ids": [
+      "4638d5da9f1f919348dc3614096dfbbbf459375eed2e4f25e15961294062dfd3",
+      "W4404065989",
+      "W7168340578",
+      "W4398202697",
+      "W4386607945",
+      "W7131245340"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.132,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "해양 열파와 산호 백화",
+    "keywords": [
+      "marine",
+      "coral",
+      "coastal",
+      "reef",
+      "fish",
+      "ocean",
+      "bleaching",
+      "sea",
+      "reefs",
+      "fishing"
+    ],
+    "size": 66,
+    "representative_doc_ids": [
+      "35c9d07eab555929798dd32ade4ab44d893f51bf742855fc9144c981cdffbc78",
+      "aedd3251fbcafcf33a2961879144f88441cab6889de0b094363174326e9300ab",
+      "c55ecb0e520145d1afa1b356a04be9e6205e7d3eadc21ac34b291297b6067757",
+      "W4322489992",
+      "W4210449701",
+      "W4353079879"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.273,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 7,
+    "name": "농가의 기후 적응 전략",
+    "keywords": [
+      "farmers",
+      "adaptation",
+      "farming",
+      "adaptation strategies",
+      "agricultural",
+      "strategies",
+      "livestock",
+      "rural",
+      "households",
+      "change adaptation"
+    ],
+    "size": 62,
+    "representative_doc_ids": [
+      "W4313583361",
+      "W4414594242",
+      "W4412395267",
+      "W4293282316",
+      "W4399997882",
+      "W4284899019"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.065,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "기후 재난과 산불·허리케인 피해",
+    "keywords": [
+      "wildfires",
+      "hurricane",
+      "fires",
+      "wildfire",
+      "insurance",
+      "storm",
+      "people",
+      "hit",
+      "disaster",
+      "floods"
+    ],
+    "size": 54,
+    "representative_doc_ids": [
+      "e3db1c57e6cee1b7684a1114e6dc904964b32b35df7d3c892a48dcc4ae2dbe3e",
+      "312dbcb3de6476b2fd0604f44933a8368de5044bb32f7bb96f445dfdc51d36f7",
+      "622274eeae0c22246829eab23d499e077f15d80ee4542ba91ec9276c6eecf58c",
+      "aaf42e82f9a2c3474af7b2138f429b155c5ccd952192b211c1aefb91c9befb3a",
+      "1942a069c02709d0b2095316655d380dc7fd025c3c72f4fdb349fa218042190d",
+      "0fee41edf2f6e1ba90c73d236daacf324729c64db998de0dbbf977ade8d4b875"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.556,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "전기차와 저탄소 교통",
+    "keywords": [
+      "electric",
+      "cars",
+      "car",
+      "vehicles",
+      "sales",
+      "vehicle",
+      "electric vehicles",
+      "petrol",
+      "sold",
+      "rail"
+    ],
+    "size": 44,
+    "representative_doc_ids": [
+      "0962e11bd572f41e4932df39c4e46fd19e09817ea714055ff1e10eb80abdc23b",
+      "60a2e087ba793c5b26aeea8961cf92d271f8d415c3ecd6a35133b6d18cf36bb3",
+      "88a74c9957e4c571002ab8e7b63ff5f39b24abd26d6f13c3be99c060cdb0e929",
+      "a0456a3ee469807b150df749b2d7bc82535cf3be598d7379a4bd73e9eb3eabeb",
+      "2886c9d232686fcaade6bd12ed7fea957d45acae5037ba20c2c54145d3f6c3f0",
+      "W4412686285"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.477,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "유엔 기후 총회와 국제 협상",
+    "keywords": [
+      "summit",
+      "climate summit",
+      "cop27",
+      "talks",
+      "countries",
+      "ipcc",
+      "draft",
+      "cop",
+      "cop28",
+      "world"
+    ],
+    "size": 43,
+    "representative_doc_ids": [
+      "9afb1927b1fc984d55ee257740602e5748b11ad40cf8f7a92ed5b432c06098fa",
+      "d703da7b0ae38d274bfe83485b66c1fd6d5eb174cb6845c673b8c11e47c63c0a",
+      "f59756db1a2164ec926a600bbe08d3273f2bb1c1ab84de002e9e5585d86e5dfe",
+      "3e6c18f9dda6fbe6796c5b7f71acf821c729a0a3acbc0eba8001299f5591e68c",
+      "fe73817068d946ff3e848f384009f35e143deac6da32e6caa216403ebd034446",
+      "6799e79bb50dd76e06cc51fe8896381ed5f0db5d755235ad6df4b58a7516885b"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.047,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "호주 석탄·가스와 에너지 정책",
+    "keywords": [
+      "nuclear",
+      "coal",
+      "australias",
+      "australia",
+      "queensland",
+      "albanese",
+      "government",
+      "safeguard",
+      "labor",
+      "australian"
+    ],
+    "size": 41,
+    "representative_doc_ids": [
+      "818ea3582b77174d8f7631ed0e0557bfeb1b2e54fd82c0fcf09b70ddb7d18ccc",
+      "39785fee8023e8931665be3c2dade3385111f4f7730d847b8a8f20b9b1c99703",
+      "407973d9a4f92efede7bf8d6066bf43d528e77e56abb65daff45fd4e0381982e",
+      "2f3c3c4a8df9077b122cec2f36d4eb85d7c9829c6a5dac9d49ee50ea67743056",
+      "752b05a159ca5f2416d7c47c5a0c959ec352fa8b645536a4f17aa8adca65645a",
+      "792215e0a94b7ffcb8229b40a69dfedf9ec3a5f8c6801d11dfc7455c22c597b2"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.488,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "기후 변화와 식량 생산",
+    "keywords": [
+      "food",
+      "production",
+      "crop",
+      "productivity",
+      "food security",
+      "wheat",
+      "agricultural",
+      "eggs",
+      "agriculture",
+      "prices"
+    ],
+    "size": 41,
+    "representative_doc_ids": [
+      "0b86356a1c1e9cd1b3d289e00d15f1b4be76cbbba99ec7208b7d77903ea59979",
+      "W4306353433",
+      "W4408087578",
+      "W7225717254",
+      "W4308898350",
+      "W4386897435"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.049,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "기후 적응형 도시와 문화유산",
+    "keywords": [
+      "cultural",
+      "tourism",
+      "heritage",
+      "urban",
+      "geosites",
+      "adaptation",
+      "communities",
+      "perspectives",
+      "preferences",
+      "landscapes"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "51784c73ac3fb55526a4935391a40581581f2d87a7c0ee7bd9dc464712299091",
+      "W4415406739",
+      "W7127622569",
+      "W4410531214",
+      "W4407078941",
+      "W4290052581"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.081,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "화석연료 기업과 금융기관 책임",
+    "keywords": [
+      "banks",
+      "oil",
+      "companies",
+      "firms",
+      "oil gas",
+      "disclosures",
+      "fossil fuel",
+      "fossil",
+      "fuel",
+      "company"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "38ff0d99b349ef7c5e761f80e7a85ec958493715f8bf1cf059fb35e11e8c24c6",
+      "7a242c6b0449083a6f99da21dbb14b8cc715220b6e9e2fc7523d7fa46b75980b",
+      "9a934b94c61e4efc664e7e24223eec267b68c0c3bc464c82cbec5a37d7dd43b5",
+      "a86fde9510d9cfb007575fe578cd5e984a37b6ecb3796060ee25f84ab3fcc9ac",
+      "W4386414853",
+      "W7215124307"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.135,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 15,
+    "name": "산림 탄소흡수와 수목 적응",
+    "keywords": [
+      "forest",
+      "forests",
+      "pine",
+      "trees",
+      "tree",
+      "wood",
+      "forest ecosystems",
+      "treatments",
+      "carbon",
+      "plantation"
+    ],
+    "size": 34,
+    "representative_doc_ids": [
+      "da9a1f462e7310030e49678baf24764ec17c781f918e634f3ceee1c09a73cc2a",
+      "0d0d491017a2b6df58b69e31ee42daa9f70f521b77c00ca2563c0123a04dd65a",
+      "db1370a2f95337de34a415fd3c94fadc2daac5b1a833422069b0948f9f992d4f",
+      "W4410453459",
+      "W7207649632",
+      "W4281774217"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.412,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 16,
+    "name": "극지방 빙하와 해빙 변화",
+    "keywords": [
+      "ice",
+      "greenland",
+      "sea",
+      "permafrost",
+      "sea ice",
+      "glacial",
+      "arctic",
+      "stations",
+      "glaciers",
+      "glacier"
+    ],
+    "size": 29,
+    "representative_doc_ids": [
+      "eedf73f46b2b311df9bc1e622ffa95de99a7a68f0465db885c47573c1498b8e1",
+      "74cde97c5b52d4588be1389647390e1f7c55921de3456c259b3dce038cdeba56",
+      "90105eba8883fe119ca3d7f1a9ec0122bb233cb5d055a716f5d54618713b5c9d",
+      "1a47592aa094005ef2f55b8c7aa64e730b5b1ce473dc2a0ddd8a0cb9114a3c5e",
+      "W7117299559",
+      "W7110997279"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.276,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 17,
+    "name": "아마존 산림 파괴와 축산",
+    "keywords": [
+      "amazon",
+      "brazil",
+      "deforestation",
+      "rainforest",
+      "rio",
+      "rock",
+      "degraded",
+      "indigenous",
+      "rainforests",
+      "beef"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "0a908f7b8524fb906a1f9954a6aee686641dcf54f73687512a14b94799ec0aff",
+      "e52fdb0e1c2f19f08c208d42fee0c15b547f676d9d432e1e2481df063002bea0",
+      "5b88eb64ed0c35438150fcc1bd716ecd1929de5df3615cb2699369b2feee7bbf",
+      "9afc4b7d12f9c11bd23f97a436113bb9b929ae953a3fb719aee0f6a7358a471f",
+      "6d035a8a9e0b8c9993c5610fb63c162a5736102f82a1f96c030b57990fe3a112",
+      "72eb082cd501a71e74d81189c70b5d6cf4288cc2823e0412249245dd976697a0"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.64,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 18,
+    "name": "AI와 데이터 기반 기후 분석",
+    "keywords": [
+      "ai",
+      "datasets",
+      "machine learning",
+      "machine",
+      "artificial intelligence",
+      "learning",
+      "digital",
+      "artificial",
+      "intelligence",
+      "data"
+    ],
+    "size": 24,
+    "representative_doc_ids": [
+      "d823639ea708fb33323dfaa913811798d454acd716a13c4536251ce0db58dc37",
+      "3b5f3ca433c2fb17ab06cf4910edc705c54752d1f2143aa68f4d0e8a166be9a8",
+      "W7140585162",
+      "W7215441483",
+      "W4401514553",
+      "W4409355873"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.375,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]

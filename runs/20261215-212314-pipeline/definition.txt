@@ -1,0 +1,21 @@
+Topic: Climate change.
+Documents about long-term changes in Earth's climate system, their human or natural causes (chiefly greenhouse gas emissions), their observed or projected impacts, and the mitigation or adaptation responses to them.
+INCLUDE documents about:
+- Climate science on warming, greenhouse gas concentrations, temperature or sea-level trends, and climate projections or models
+- Impacts of climate change on weather extremes, ecosystems, agriculture, water supply, health, or coastal areas
+- Climate policy and diplomacy, such as the Paris Agreement, UN climate conferences (COP), carbon taxes, or emissions trading schemes
+- Mitigation efforts: decarbonisation of energy, electric vehicles or renewables framed as responses to global warming, emission reduction targets by countries or companies
+- Adaptation efforts: sea walls, drought-resistant crops, heat action plans, or relocation planned in response to climate change
+- Public opinion, media coverage, or communication about climate change, including climate misinformation and climate activism
+EXCLUDE documents about:
+- Routine weather forecasts or single-event weather reports that do not mention climate change or long-term trends
+- Air pollution, smog, or plastic pollution studies that do not address greenhouse gases or warming
+- General energy market, oil price, or utility business news with no climate or emissions framing
+- Papers that merely use climate data (e.g., rainfall records) as a background variable for an unrelated question and do not discuss climate change itself
+- Ecology or biodiversity studies that mention climate only in passing in the introduction
+Boundary decisions (set by the researcher):
+- INCLUDE documents on any aspect of climate change (science, impacts, policy, or response), even if only one of these is the main focus.
+- INCLUDE documents that substantively discuss climate change even if another topic is the main theme; EXCLUDE documents that mention climate change only in passing.
+- INCLUDE environmental documents only when they explicitly address greenhouse gas emissions, global warming, or climate change; EXCLUDE pollution or plastic-waste documents that do not mention warming or emissions.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

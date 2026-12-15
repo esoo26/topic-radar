@@ -51,12 +51,6 @@
     <!-- 요약 -->
     <section class="panel" data-panel="summary" role="tabpanel">
       <p class="question">이 주제에서 무엇이 크고 무엇이 커지고 있나? AI는 무엇을 읽어 냈나?</p>
-      <div class="src-row" data-src-for="summary" role="group" aria-label="출처">
-        <span class="subtle">출처</span>
-        <label class="toggle"><input type="checkbox" data-src="news" checked>언론 <span class="subtle">가디언 뉴스</span></label>
-        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계 <span class="subtle">OpenAlex 논문</span></label>
-        <span class="src-note"></span>
-      </div>
       <div class="kpis" id="kpis"></div>
       <div class="block">
         <div class="block-head"><h3>AI 인사이트</h3></div>
@@ -70,9 +64,8 @@
       <p class="question">이 주제 안에 어떤 하위 주제가 있고, 서로 얼마나 가까운가? 원이나 행을 누르면 설명과 실제 글이 나옵니다.</p>
       <div class="src-row" data-src-for="map" role="group" aria-label="출처">
         <span class="subtle">출처</span>
-        <label class="toggle"><input type="checkbox" data-src="news" checked>언론 <span class="subtle">가디언 뉴스</span></label>
-        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계 <span class="subtle">OpenAlex 논문</span></label>
-        <span class="src-note"></span>
+        <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
+        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
       </div>
       <div class="row-between map-controls">
         <div class="seg" role="group" aria-label="보기">
@@ -84,7 +77,7 @@
           <label class="toggle"><input type="checkbox" data-size="mid">중간 <span class="subtle">40%</span></label>
           <label class="toggle"><input type="checkbox" data-size="small">작은 하위 주제 <span class="subtle">하위 30%</span></label>
         </div>
-        <button class="btn btn-secondary btn-sm" id="explain-btn">이 지도는 어떻게 만들었나요?</button>
+        <button class="btn btn-secondary btn-sm" id="explain-btn">이 지도 읽는 법</button>
       </div>
       <div class="map-layout" id="map-layout">
         <div class="map-main">
@@ -104,9 +97,8 @@
       <p class="question">고른 하위 주제의 비중이 해마다 어떻게 변했나?</p>
       <div class="src-row" data-src-for="trend" role="group" aria-label="출처">
         <span class="subtle">출처</span>
-        <label class="toggle"><input type="checkbox" data-src="news" checked>언론 <span class="subtle">가디언 뉴스</span></label>
-        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계 <span class="subtle">OpenAlex 논문</span></label>
-        <span class="src-note"></span>
+        <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
+        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
       </div>
       <div class="chip-row" id="trend-chips"></div>
       <p class="note" style="margin-top:0">하위 주제는 최대 4개까지 골라 비교할 수 있어요.</p>

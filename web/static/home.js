@@ -4,8 +4,12 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const MODE = { precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" };
 const STAGE = { definition: "주제 정의", agent_collect: "수집 계획", check: "가디언 한도 점검", collect: "본수집", screen: "관련성 판정", topics: "하위 주제 찾기" };
 let RUNS = [];
+// 공유용 링크 (/share): 저장된 분석 목록을 숨긴다. 시연용은 / (D-C08)
+const SHARE = location.pathname.replace(/\/+$/, "") === "/share";
+if (SHARE) document.addEventListener("DOMContentLoaded", () => { const s = document.getElementById("saved"); if (s) s.remove(); });
 
 async function loadRuns() {
+  if (SHARE || !$("#run-cards")) return;   // 공유용에는 목록이 없다
   try {
     const r = await fetch("/api/runs");
     RUNS = (await r.json()).runs.filter((x) => !x.dry_run);
@@ -66,7 +70,7 @@ async function onStart(e) {
     return;
   }
   clearInterval(wait); btn.disabled = false;
-  const done = RUNS.find((r) => r.status === "done" && r.has_result && r.topic.replace(/\s/g, "") === topic.replace(/\s/g, ""));
+  const done = null;   // 경계 질문 화면에는 저장된 결과 버튼을 두지 않는다 (사용자 결정 12/15)
   if (DRAFT.case) {
     box.innerHTML = `<p><strong>${esc(topic)}</strong>은 사례 주제라 사람이 다듬은 판정 기준을 씁니다 (경계 질문 없음).</p>` +
       (done ? `<p class="muted">이미 분석한 결과가 있습니다. 새로 실행하면 가디언 호출을 약 150회 씁니다.</p>` : "") +

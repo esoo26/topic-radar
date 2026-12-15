@@ -1,0 +1,76 @@
+{
+  "topic": "기후 변화",
+  "topic_en": "Climate change",
+  "core": "Documents about long-term changes in Earth's climate system, their human or natural causes (chiefly greenhouse gas emissions), their observed or projected impacts, and the mitigation or adaptation responses to them.",
+  "include": [
+    "Climate science on warming, greenhouse gas concentrations, temperature or sea-level trends, and climate projections or models",
+    "Impacts of climate change on weather extremes, ecosystems, agriculture, water supply, health, or coastal areas",
+    "Climate policy and diplomacy, such as the Paris Agreement, UN climate conferences (COP), carbon taxes, or emissions trading schemes",
+    "Mitigation efforts: decarbonisation of energy, electric vehicles or renewables framed as responses to global warming, emission reduction targets by countries or companies",
+    "Adaptation efforts: sea walls, drought-resistant crops, heat action plans, or relocation planned in response to climate change",
+    "Public opinion, media coverage, or communication about climate change, including climate misinformation and climate activism"
+  ],
+  "exclude": [
+    "Routine weather forecasts or single-event weather reports that do not mention climate change or long-term trends",
+    "Air pollution, smog, or plastic pollution studies that do not address greenhouse gases or warming",
+    "General energy market, oil price, or utility business news with no climate or emissions framing",
+    "Papers that merely use climate data (e.g., rainfall records) as a background variable for an unrelated question and do not discuss climate change itself",
+    "Ecology or biodiversity studies that mention climate only in passing in the introduction"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기후 변화의 '원인'과 '영향'만 다루는 문서도 포함할까요, 아니면 '온실가스 감축 정책'이 중심인 문서만 포함할까요? 예: '북극 해빙 감소 연구'(과학)와 '탄소세 도입 논쟁'(정책)은 둘 다 기후 변화 문서인가요?",
+      "why": "과학·영향 문서와 정책 문서 중 어디까지 핵심으로 보는지에 따라 많은 문서의 라벨이 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "과학·영향·정책·대응 모두 포함",
+          "clause": "INCLUDE documents on any aspect of climate change (science, impacts, policy, or response), even if only one of these is the main focus."
+        },
+        {
+          "id": "b",
+          "label": "정책·대응 중심 문서만 포함",
+          "clause": "INCLUDE only documents whose main subject is climate policy, emissions reduction, or adaptation responses; EXCLUDE pure climate science or impact studies without a policy or response angle."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "기후 변화를 '배경'이나 '수단'으로만 쓴 문서는 어떻게 할까요? 예: '기후 위기를 이유로 한 전기차 마케팅 전략' 기사는 기후 변화가 주제인가요, 아니면 마케팅이 주제인가요?",
+      "why": "기후 변화가 제목이나 요약의 핵심 프레임일 때만 포함할지, 언급만 있어도 포함할지에 따라 경계 문서 수가 크게 달라집니다.",
+      "recommended": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "기후 변화가 제목·요약의 핵심 프레임일 때만 포함",
+          "clause": "INCLUDE a document only if climate change or global warming is the central framing in its title or excerpt; EXCLUDE documents where climate change is mentioned only as a passing reason or background."
+        },
+        {
+          "id": "b",
+          "label": "기후 변화를 실질적으로 다루면 포함 (단순 언급 제외)",
+          "clause": "INCLUDE documents that substantively discuss climate change even if another topic is the main theme; EXCLUDE documents that mention climate change only in passing."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "기후 변화와 함께 다뤄지지만 다른 환경 문제가 중심인 문서는 포함할까요? 예: '미세플라스틱 오염 대책' 기사나 '대기 오염(미세먼지)과 석탄 발전 감축' 기사.",
+      "why": "환경 문제 전반을 다루는 문서가 많아, 기후 변화를 독립 주제로 볼지 넓은 환경 주제의 일부로 볼지에 따라 결과가 크게 갈립니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "온실가스·온난화와 연결되면 포함",
+          "clause": "INCLUDE environmental documents only when they explicitly address greenhouse gas emissions, global warming, or climate change; EXCLUDE pollution or plastic-waste documents that do not mention warming or emissions."
+        },
+        {
+          "id": "b",
+          "label": "모든 환경 문제 문서 포함",
+          "clause": "INCLUDE all environmental protection documents, including air pollution, plastic pollution, and biodiversity, even when climate change is not mentioned."
+        }
+      ]
+    }
+  ]
+}
