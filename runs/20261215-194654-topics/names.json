@@ -1,0 +1,626 @@
+{
+  "subject": "기후변화",
+  "topics": {
+    "0": {
+      "name": "기후정책과 정당 정치 공방",
+      "verified": true,
+      "problems": [],
+      "description": "호주와 영국을 중심으로 기후·에너지 정책을 둘러싼 정부, 야당, 정당 간 대립과 선거 쟁점을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "4eba77e29eb791445056d250648196b86d5331e869028557a09ea8168ab38182",
+        "2bda656205809c08960f21699dc2b589401378cd24c72bfd6f18f30222357287",
+        "a2936e517204d4983dea2f2b945ccd94868773a1e41ee2b78824f96b08f21d12"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "8ee30cad615e4cb5e8b8d983b463a7c8b52116059b99206ad70c4940016cbcf8",
+        "3b4032c012990f5ff71fcdd641ead8cf50b774c29988984fe349e3032a696d03",
+        "e6d714e3cec7b01c55919b8ce3f0d00d89d1699c4b851e38543cb9a66091b0f5",
+        "2946817fb1a19ef7e72b8ff48a67512670d6ce7aac1ad684dc9d6e3d3492687f",
+        "4f469880435e1abdefb0def51ff599044c9169e4fee9c37921f60c10fc97ed48",
+        "40e342df3da41a462e83f754757dcc87cad81b6ce058f014b02e557aea062d59",
+        "7781a6cb6350efdf8a40c0a276216a9cf6532b5613a2445cbec4adedc254270b",
+        "3026c6dedd9288c22540bb41cec641daf778cfb604a2875e4d6d5afdad613455",
+        "824d658981fb1b3871dc3493590c3d76ba2a7224dbb5011cee35dcad0f640587",
+        "8f73357c71f0d0c16cd8dbc101dc1167e5f2c9d2392f82d987a59a4dc2f0c697",
+        "6b820d9ad46a1613c36a2236328a54b867b0ac68fe3547a6e6b5c7921d150da0",
+        "333bbb52102ecef3f7c0e96fdd5ef7127451797c5899b7eec7173b0d0322fd30"
+      ],
+      "name_source": "llm"
+    },
+    "1": {
+      "name": "기후변화와 식량안보 농업",
+      "verified": true,
+      "problems": [],
+      "description": "기후변화가 농업 생산성과 식량안보에 미치는 영향과 농민의 적응 전략을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "W4412395267",
+        "W4408087578",
+        "W4399997882"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4410956770",
+        "W4414173523",
+        "W7216557501",
+        "W4402277405",
+        "W4211028450",
+        "W4393339639",
+        "W4417085244",
+        "W7130345604",
+        "W4387772165",
+        "dd6df7cc83ece70e64fb694df3b28ae8ca45f54379f58b9012de4b8ed14b705a",
+        "W7250733132",
+        "W4405866901"
+      ],
+      "name_source": "llm"
+    },
+    "2": {
+      "name": "중국 탄소배출과 경제성장",
+      "verified": true,
+      "problems": [],
+      "description": "중국을 중심으로 경제성장, 금융, 공간 계량 분석을 통해 탄소배출 효율과 요인을 검토한 문서들이다.",
+      "evidence_doc_ids": [
+        "W4411661392",
+        "W4291669852",
+        "W4413401984"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4399383205",
+        "54bb2eaf7f60fd8451410e2d1209c38e2bd93b7d6944cd3de31cdd320964a36f",
+        "W4409466486",
+        "W4312081293",
+        "W4403266683",
+        "W7129093875",
+        "W4399596507",
+        "W4366691590",
+        "W4393394438",
+        "W7134127154",
+        "W7131349076",
+        "W4414088437"
+      ],
+      "name_source": "llm"
+    },
+    "3": {
+      "name": "기후변화로 인한 극심한 폭염",
+      "verified": true,
+      "problems": [],
+      "description": "기후변화에 따른 폭염 기록 경신, 열 관련 사망과 작업장·주거 대응을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "da7c10a66206e00a4084523eeb6a6d9f83823b82f3021b896151c19097a33861",
+        "249d5de0bd7d0475655b29c0c62b53b7b17ff7fb5168f23aadfe5f6f5834f7c2",
+        "011d20e461cddce9a28435bcdf74d945daf8aa8c4120ddc1b70b39fbb0d37147"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "53f9684b87687c98a06456eb9640af6c76ad534f308b09a9ae72b295038f8236",
+        "3e77c7c08942102b89e4a4f68e622a258ac45940c43dbec29eecb7e378f164e8",
+        "65c578fb9cf27561b46a039326935d9d523abf03539f6e314e8c6eb49e96ed0a",
+        "6e78cfc7d2e9fd97fbb8b3543a576f7d7eb75dca66a9bcc95230b37a27c74415",
+        "1b519a371441388884e12c96863a4cfcf1b2198edbffc4a196f0cf99d8f94c04",
+        "b828a0da4e5fa8b09f3fb090213815c66c320b774718fbb00897c2f7ff6494e5",
+        "W4406714886",
+        "079e5524a42e8f764089c376c44f47d2f85660cac6d5391140d1e376ef38bee3",
+        "ec59fc160d220af2a11f9605b8ea104549fb707910cae2a9fb1b0e745643a7b5",
+        "f729be2b37f929f6ec46ec9252a9214a0f7b490a6bfa8274069e2ed0030b459f",
+        "W7225854548",
+        "W7225239354"
+      ],
+      "name_source": "llm"
+    },
+    "4": {
+      "name": "화석연료 기업의 이익과 책임",
+      "verified": true,
+      "problems": [],
+      "description": "석유·가스 기업의 이익 배분, 기후 공시, 그린워싱 등 기업의 기후 책임 문제를 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "9a24c5e13ea8b977506b6386ba7bf7a21d2310e11defdcd3918115c07f4e942b",
+        "50ff87989579519a385fa80b9f2caa0c984d7280597fd354101b8953e2bebebb",
+        "W7214124982"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "8972bcb73e97023634e94e321526f9523ca2c25c31495ca837d4e1f3df5df7da",
+        "W4409292650",
+        "88695f7c44b786ecca17435beef77c8bae45733dc6bc95aeb1ceaf677f8649ae",
+        "a27760d66e7329c45ca65dd9fa68aaaff4b421a68bbc17007322defd2dcdd6bd",
+        "44e60c1a823b072246b6314423fa25d2a04396bb5d73ed01099cec09cce755e1",
+        "W4281689198",
+        "c505fe11bad0c894ddd09ef490a1c2f8d7a6917d0840a77916a9708296354757",
+        "a82c07b3eb922605fe619825b1e1d182689306ff4afee7111498c88323f61b8d",
+        "W4413250356",
+        "W4385738133",
+        "3a2573288c52204b9c7d36cd56c82f5095576780577414da2287e89011c2d61e",
+        "b4ad347962a05949600234217525fd6102a4936a3349c5a5a9be576d6d7287f8"
+      ],
+      "name_source": "llm"
+    },
+    "5": {
+      "name": "축산과 식품 온실가스 배출",
+      "verified": true,
+      "problems": [],
+      "description": "육류·유제품 생산, 폐기물, 바이오매스 등에서 나오는 온실가스 배출과 저감 방안을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "b6d0e28259923baca0eee3ebe26045785d62238eae06d14352fdafe886cf928c",
+        "954930e524a99711663bc954aee46b62c0e10cdedb1947244bdcc9eb59d792d5",
+        "W4408108665"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4405249411",
+        "cf52976e39b13a684c751a156a693b8ec93db726e3239fde183e62ae5f54b9a5",
+        "8378731326ce3ecfaafe9f112c8b5f080ce87f443482fb800e0895ba929f2424",
+        "5e3b56d6e1a9529c7f474acafc5bd5e11959d2d25a2d9aac4db884e1a1e4097c",
+        "W4401518938",
+        "W4414158253",
+        "W7154529774",
+        "44648ea76aad4080203f4dcc61e6fd72c665e7d97aff37a30e4ba994aac14780",
+        "W4225473660",
+        "5d9be13bd01c6c2c23ea5dfddf8094e6ef3433daf420d957a9e3ba1538f535e1",
+        "16dd008950c9e06fcccf510e47597a27a9aeb1a6becbf9f8f0a16feb79295430",
+        "W4379054318"
+      ],
+      "name_source": "llm"
+    },
+    "6": {
+      "name": "기후변화에 따른 종 분포 변화",
+      "verified": true,
+      "problems": [],
+      "description": "기후변화가 식물·동물 종의 서식지 분포와 보전 지역에 미치는 영향을 모델링한 문서들이다.",
+      "evidence_doc_ids": [
+        "e47e78e21edcd9c466fe3edce601d3d3227b3fe69005637ddc8aa2117711289c",
+        "W4410556063",
+        "W4413055430"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4409517141",
+        "W4415719723",
+        "92f1dd3d62d713c362f55f9abf4433611ef39779abe0cd0ec8c264d63f75b8a3",
+        "W4281774217",
+        "2e4d896c8beb02418ac667412281cdd5180dfee45ee538baf5304d8f2aab38fc",
+        "W4392157952",
+        "W4380049007",
+        "fe12acf3860ec58445793f8c9c816345685fe9b3577a969f4adc1a761b4d9102",
+        "W4413121528",
+        "W4416286936",
+        "W4396927759",
+        "e356800241552ad501dcea4519503aa774292e78dec51bb0889dfdd26ede1622"
+      ],
+      "name_source": "llm"
+    },
+    "7": {
+      "name": "기후위기로 인한 홍수와 폭우",
+      "verified": true,
+      "problems": [],
+      "description": "극한 강우와 홍수, 열대성 폭풍 등 기후위기로 심화된 집중호우 피해를 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "a0b8c58ca9ba4da1be56a1ccd6ddc2bcc335a77a232df76911f0dc366a610d99",
+        "228fe7001e7cf9de83ad9c8c6ed95f7128130af8c8a1d41bbb1dc51db04e3115",
+        "9b6e0377c3af84ef884251ba388343dca4729a34d1f5fb3c96fb95abd802bf56"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "f0ec8c2966ab3fdbae5310daf8ec46ef403ef603c10b6b54d3888286bacddd73",
+        "cfb47c44a4b84ab6a6b5e97615ca01536a73906d20f030b3e093dd79eb527daa",
+        "a9f25c93fc179221895668d1f0e3fe9b909234b571a2360fef9ad1c69a5bb1c3",
+        "201ab2529915a6963e672af615cbccd6673b2c75c13dc1b7f8a6dddd6e06b6e8",
+        "55353755c377acc2e967e5ef74f5b017fbcb91fede7b055ad7d0486d4d51d833",
+        "4a9a50550ec5f2886107dafd84ebfc4d503df457e80f302218bb511d66054bd9",
+        "57f7ef12d218edcf47adbd0ca079a78bbfc99a7b72585b183b3a8715f6e36fdd",
+        "9b6e0377c3af84ef884251ba388343dca4729a34d1f5fb3c96fb95abd802bf56",
+        "609162b233245727facf34f392111c5b129701ec7ed167e6dff91302d40271fd",
+        "1bd2d12f88ffeb4602d90720d31098e3e72e52f73e3fc500abf6d4fd9fc48392",
+        "W4393226752",
+        "9e89117da484ceba5b40186f5641082fab42b34cfec6393c2908a6628b95b8de"
+      ],
+      "name_source": "llm"
+    },
+    "8": {
+      "name": "기후변화 교육과 기후불안",
+      "verified": true,
+      "problems": [],
+      "description": "학생과 교사의 기후변화 지식, 감정, 불안과 교육 효과를 조사한 문서들이다.",
+      "evidence_doc_ids": [
+        "6dbcccadd775d5171f0d8a5510022431a82783d698792b72b865abea4f06ef12",
+        "W4396676598",
+        "W4213228396"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7242097937",
+        "W7217726365",
+        "W7134137788",
+        "W7113767482",
+        "W4416310193",
+        "W4405294310",
+        "W7239844168",
+        "W4386811374",
+        "b2b1fd8eb3f410fa76d4c3559529ce11f2f414f3820c8d657f053a3893bc48d7",
+        "W4411140456",
+        "W7221454330",
+        "W4403354433"
+      ],
+      "name_source": "llm"
+    },
+    "9": {
+      "name": "기후·생물다양성 국제협상",
+      "verified": true,
+      "problems": [],
+      "description": "COP 기후총회와 COP15 생물다양성 협약 등 국제 협상의 쟁점과 기금 문제를 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "059cea46f55ac78f8c190ad27a3052c3b2b78899115efbb5b607dc80114b18cf",
+        "a6f830691d5028753d07d03ae10382cca5ce6df0ea3c55273f3467aacbeb31b4",
+        "6db9bb4da69fcd20b5aa51698324087e9e2b28b8f1d9f6aa3616211c56d46037"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "104cdcb3000408dbefd3de19e71f459fca7561ce792abcc355b54ed415ab7517",
+        "956c6cede00f60cfb1418da9be550e32814b84ce7d023033427ea624e8bf1ae7",
+        "2e23f5231df2f30576ec0bc69c393cfa38a609bb7e67743618e0fcdb589e3ba8",
+        "0a68cfcc4a0a833a22e56222bc7b84bda3945557b207392829b9e375afa955b7",
+        "c4b2ade83a3ae90b22514d1c0d35cd2351c04e86f66c8275d36a9c9bfda4011d",
+        "769ff597a06f338dddc2f9a48d868cd1fb16fd9fc18a75a38e43166c179e14d5",
+        "31bbf6306786bdce56a2fc1000ee3e70ce20b77359c2095c8fc73b195e63a1f2",
+        "b2c01bade0b7bd9fc6819192efcce5e30b4ff840ec31a0bee2dc1a2eb2b70c7b",
+        "f700cb9c73a74dcda30f693e044418a37b7361225bc4ee793463eb93907d62a9",
+        "ac9aa157022ac459f9597ff3dfbbf7f14e854f5d78872420542863368a5921f7",
+        "eeef144d0d5910a9c70ab92f8371f7e24489a58f101fe123b017b22290ef17f3",
+        "ab9e2e4ce6eb517eb6cd8dc8b060eab8accc34d96c4c4987ba0022c752e3255b"
+      ],
+      "name_source": "llm"
+    },
+    "10": {
+      "name": "재생에너지 확대와 전력망",
+      "verified": true,
+      "problems": [],
+      "description": "태양광·풍력 등 재생에너지 확대, 전력망 연계, 배터리와 에너지 전환 비용을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "423e7a9a05d41d20bcf98377ae3f26f41b02cd22b8f7f55d61407252c96c7d47",
+        "d10ccbef631177a9b3690bb2e70a63ed26567906a581d6e9dcc5f4c77ecdad59",
+        "W7217056418"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7106485228",
+        "7aa1c715f517dac577be16a6b1bd8b307d429fbf706a24ff5b90b4b2f7e3f23b",
+        "33f511d16b88c7bb24f0abce530c406bb41cd0ffb07082beb8fc6290dc0a5e88",
+        "W4416394166",
+        "W4223931690",
+        "W7165006761",
+        "68117eaad2eeccd6c94f810c12f2045fff8976ca993c4f252cb441c9a957523e",
+        "4223990e2f050b20af52f19ff32967dbbff6265674c11cb809c7813dedec532e",
+        "259487ed32120fbdf1c66fb4d8f5b90a059f1d7341dc5cd6c6b5b3f6fb14f2a3",
+        "9be4ff2cab2af6dfc5f5c13ecd0a07e010c36fc511c24fee43e638b20f2b0551",
+        "e3fb04b615e44ede4938f3f44997ff9369f72e715b95dd7d6d7559b6731d0865",
+        "c759781694ff212de0d6c62a1bdba5a0077b691b8fccf071332090ab68041a4a"
+      ],
+      "name_source": "llm"
+    },
+    "11": {
+      "name": "기후변화에 따른 강수와 유역 수문",
+      "verified": true,
+      "problems": [],
+      "description": "강수 변동, 하천 유량, 식생 변화 등 유역 단위의 수문학적 영향을 분석한 문서들이다.",
+      "evidence_doc_ids": [
+        "W4404065989",
+        "W4396738316",
+        "W4401889370"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4402620882",
+        "W4379386426",
+        "W4386843059",
+        "W4386607945",
+        "W7135062062",
+        "W7171845436",
+        "W7225629096",
+        "W4391708040",
+        "W4388138530",
+        "W4388295467",
+        "W4404540404",
+        "W4402516717"
+      ],
+      "name_source": "llm"
+    },
+    "12": {
+      "name": "기후변화에 따른 해양·어업 생태",
+      "verified": true,
+      "problems": [],
+      "description": "해양 열파, 산호 백화, 어류 개체군 변화 등 바다와 연안 생태계의 기후 영향을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "e565e943479ec521d28c1767d5a2daeab3f9e6d8d795fce86b4956c1a043e169",
+        "9a4f4a3a0247550f740b76b6dceafa0b47bd6c357fe4960807088820289573a0",
+        "W4386292231"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4210449701",
+        "W4386471509",
+        "1684d02e0d1b232ac7da2f42d5facfeee879c0f65d3a7a79d8d846be2dcc59b8",
+        "ed7861094d82791b67ac6d766e82e74a99049e46e78c67e7fa67621fab963234",
+        "W4413742338",
+        "W7162118562",
+        "a8d360bcc1beba72cebf2de78765749576b6db57d578855cfcaee5c812eb56d4",
+        "W4412907403",
+        "W4415748642",
+        "d77299c296478d7f13e7f08e05d4257bc47a922b7a5dadbb5ca8ee2492b46811",
+        "1b0027cc4ac426d28e005940e7acc8f78b7c242c3a9427315666af53ea9db1ab",
+        "b50c3f5a82810cc1ab2b31113a095316e833dacc3874ef76f3ffb03c6013d360"
+      ],
+      "name_source": "llm"
+    },
+    "13": {
+      "name": "기후위기를 다룬 문화·예술·소통",
+      "verified": true,
+      "problems": [],
+      "description": "연극, 소설, 시, 미술 등 예술 작품과 언어·소통을 통해 기후위기를 표현하고 전달하는 문서들이다.",
+      "evidence_doc_ids": [
+        "d3fc48999cd41ae121ada1063d3cd8209758cb6e11f0f64ceb12f99ddd0cac32",
+        "W7167468531",
+        "W4402275924"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "ca7269e1f8b93a37a8e14430b6d4dfb41df59d087b74cb0dfdd5b7be16d3f602",
+        "W4323853798",
+        "W7127652079",
+        "W7216484385",
+        "29d0db900514ef602a99194d243f71ddf3e9ac10663c062730bfd011ddf27f5c",
+        "W4411917324",
+        "W4414841262",
+        "342664750cde174a11288749c6c6660dfc249fd03ce2fbe1df1e0255815c7bc4",
+        "W4415461911",
+        "0072885dbaa682b3d92aee1dceffd37b230a43f66f7e39e9665219750fe2f22c",
+        "fe33e25235feb861fcd04e9bf339559e5a9520e0d79c51370faf769eb3292e96",
+        "69c21186ffc3d84b6968cc9f093fe0d1994c8f7704088767be1bfa6888d93a75"
+      ],
+      "name_source": "llm"
+    },
+    "14": {
+      "name": "전기차와 저탄소 수송",
+      "verified": true,
+      "problems": [],
+      "description": "전기차 판매 목표, 트럭·선박의 탈탄소화, 차량 배출 저감을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "4eb262aaee8351294ee4e8004c0310d0a723dbc8891c239ee77ec32fb9eea544",
+        "38acdc6202e089cb32cbb34a6de5bb574c13ba999facc2cf67efb52040acebe6",
+        "W4388128200"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7233646648",
+        "5bccd9d1fd4dd7605c4eff2a6d61601aebd4f532d7a4678b7b6070137c521756",
+        "W4280536460",
+        "2777e0dbab11cf62c6e121296e12761b672299cf401178d5bc81629e2587eb0f",
+        "4ea8f051150654797d8f4b30af4c47aa462d8893046cdd88d74a359bea390dc6",
+        "73cf81769d14b1e8285baa081bfb0eceb68845394a824410e7f97c5a995725b9",
+        "W4412686285",
+        "W7141155127",
+        "cdbc46e96e0e557f3bc5728b16d367c4cec6675036d3389fe9ab90681bb69cb4",
+        "6cf8914c9f1f1342f9e12dba5eef0d4476a2cdf038a49c5d88feaace452ae851",
+        "f2e3fc16cd503b947b2678f15af5616fe5db6aa8c45f02f0c779b048849091b8",
+        "abb70e547834c328337a66321fbd5d24f5cadcb54c499fac4f0f215a4213420a"
+      ],
+      "name_source": "llm"
+    },
+    "15": {
+      "name": "해빙 감소와 엘니뇨 등 기후 변동",
+      "verified": true,
+      "problems": [],
+      "description": "북극·남극 해빙 감소, 해수면 온도 상승, 엘니뇨 같은 대규모 기후 변동을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "2724775532f9cdb993641e5d7011ce800eaf6b952a9495758e590ceedf025386",
+        "ce345cf4ecc3a5d6549646f7da304a2ed290331631afb18cbe24546fd46735eb",
+        "W4400497136"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4281912216",
+        "W4220660847",
+        "W4318693407",
+        "W4310124293",
+        "03938f938912fef9e22a793c179546d2fada13f9336b35b1cb412275d9f9eab4",
+        "4c4f1537b7f68148fd406ffca0ee1756dda8662bae6d2a64d5c80c54ba4cb1f2",
+        "W4282913218",
+        "W4223487750",
+        "ef42332eb0d3469a4a041e7bdb3447e598f09784130938e29e08bf435765ac40",
+        "ef210ec87da7660c975ed672213faf054a3b75f1105060d6d784dc726c1f9388",
+        "0543a19e9694eba5d481ddcbd1f4ee63ad6ac242a513405ca668e7e5af1c3daf",
+        "W4410240140"
+      ],
+      "name_source": "llm"
+    },
+    "16": {
+      "name": "트럼프·바이든 미국 기후정책",
+      "verified": true,
+      "problems": [],
+      "description": "미국 트럼프와 바이든 행정부의 석유 시추, 환경규제, 기후법 등 연방 기후정책을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "755f73e26281c879759bec8875cc74ec8e3c37c3253d716a3ce9ec0929b6d3ee",
+        "a2616699b6e7be46b7ccf073868ca77f9ade51b369493a52edfa114d5060e9f4",
+        "6951eaf0ec9fd01c8c313ff2cc55067b4a07f50f31c36c8252a3f26fd21ea4bd"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "6d574afa181d2c31dbb2b5551438ab1a152f7a88b096a3ec78b6f4e29d211707",
+        "4dda1d627fd005a50e8de2581428e19336a60f963ecc67f23efadf0e9899ddfb",
+        "6c553337d9308ae1f669bc555b78952a0a7dc0e032b08fb55203ee7f27c7c806",
+        "df334e6d7fd8519f7835781f5b06078bef9a537a98c9922c9678935837d27f6c",
+        "f4404c5c8626a25e3d640640a6ab5f66f29dd2d781e629f947e2846158967916",
+        "08d581245cd540a7bdca0504ae7f9264423ec9fa79c87b47c50e5b2c661714a3",
+        "5bc0eb58b19283f91a05d0d2cc62014f04594be905dca2ba4e71326777b7dba3",
+        "410a78958b8d6dc24f234b6fee8649b427e1761128ffed7e578c82568fc4638b",
+        "597301efa9d80fe9987d29222f6c7d598afbcc14cb2ee60338ef68adcb5d3820",
+        "f38fad7f915cc3427019a8cb3bf95edacf740d4640001a933010ba48e83248cb",
+        "0c9256edc806dddede9a633ecd26f62bca0cd7911bec379a3a722d9d82eace1b",
+        "f69d7261e7111bae009c7c950f511a2e58c9a2ebef753981b3f3a1345951c6c1"
+      ],
+      "name_source": "llm"
+    },
+    "17": {
+      "name": "기후소송과 환경법 제도",
+      "verified": true,
+      "problems": [],
+      "description": "기후 소송, 환경법과 국제법, 국가별 기후 정책 법제도를 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "8dfc56fcdd39569c8f3817a629f7da3615dd9c3451b18ee8c06ef0e5cd59dc4d",
+        "W4413797301",
+        "W7128632543"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7220056621",
+        "W7163715911",
+        "W4404549205",
+        "W7203769687",
+        "3cd5c3b104abf3dd2945f5c6e8bd25bb93b3fce3b6610a907fa436f0d6f4db0d",
+        "W4308148815",
+        "W4410021976",
+        "W7171954417",
+        "W4405097492",
+        "W4416456045",
+        "beede1d09664344344019d86708c92bc0884bc3daddf25591abe1fc1888c5f1d",
+        "1caf6a4da53c523b133494b9577a574c0a408c7fe102c7e00b6da2aa12f9b328"
+      ],
+      "name_source": "llm"
+    },
+    "18": {
+      "name": "산불과 연기 피해",
+      "verified": true,
+      "problems": [],
+      "description": "기후변화로 심화된 대형 산불과 연기 확산, 소방 대응의 어려움을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "354c1293d0cd7988ddb46795abdbd1a563bd6e82b72a9791d084b8a6be46c2c1",
+        "c6ee2c7d8b58e771077a0b349b8e9235809be78defe99eb8add1dd77edf3993a",
+        "601fbcd97971b09bcfde45be24964926be599ae662af9487213dbc27fca3e39f"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "f3928cd4b2d60d97517bf85695fe8a86c8790a4625abe7bc83ca665ffdce8bc6",
+        "2414927c932ff8341c505b46c0a1ce3eab096fb6a373796e12707521e0d50944",
+        "0e16408656d50e8dea7c32370c9c3b393530a6816b57c3b162b3f3668220b9ec",
+        "65b98536f278dd77a5003cabe23b2266d10f20bd6bc955b0cb70d097788c6e3e",
+        "cbfffbbd4e96b36f421e9312757d43809b4dd52c0bc2bd3b595ce7ef889b8eb5",
+        "eb4f512e90686e1ca547dfbd57c374f50827d174b22602718043b27f18572c0a",
+        "4bb2a96a9fa4d93e84b97dae8c17c22e6ae7f3e4c2aad7f03e598d8447f858d5",
+        "81993362502b4033373175a07bfc926450d5fedd080a2d9caefd6505143408d4",
+        "4f3a870e5560dc95ad5fc186fc4d25d3c51577b4be60757b10239344805740c0",
+        "73d2e9ff9ae3a30522ba0fa7358c18b6ca01bf78ba12ef656c8c7bd0b3d43f27",
+        "e668adc24a564715dd60c176e8f864ca4a975e894b753e86ea2f343b6af7f395",
+        "f8dbaa5a34aec098d4dae5dda714b0f29ba377d34d1594a08bdc95e657847b9e"
+      ],
+      "name_source": "llm"
+    },
+    "19": {
+      "name": "AI·데이터센터의 탄소배출 예측",
+      "verified": true,
+      "problems": [],
+      "description": "AI 데이터센터와 건설 부문의 탄소배출을 예측·최적화하는 모델과 전력 부문 영향을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "4c94c8fb0f0228b033eebe21137e5c2b56c8c338a6a6b747d0bcd5e15248de15",
+        "W4408780405",
+        "W4386894731"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4386894731",
+        "W4416324719",
+        "96b93c41e1f06ba12711d297eec589d5e3e93985913e2ce604811d4c0b55f28c",
+        "W7166888073",
+        "W7225146426",
+        "W4416816964",
+        "W4409355873",
+        "6161beeffbc3b74777429079d6c66b87fa1c44006294d95845759e510706c600",
+        "W7169723322",
+        "W4405474903",
+        "W7240043571",
+        "W4405282385"
+      ],
+      "name_source": "llm"
+    },
+    "20": {
+      "name": "기후변화와 물 공급·호수 수질",
+      "verified": true,
+      "problems": [],
+      "description": "가뭄, 저수지, 호수 수질, 물순환 변화 등 수자원 관리와 물 공급 문제를 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "ad0753db3b65e10d691db79da0ca86e2d8c9161fa5ebeaa58001867408265e85",
+        "693933ff1848ade387b24d6be0e0e57faf64086b385dc69162b7d4c3538d1471",
+        "W7162936104"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "03e5ce922ed8fa741f66ea0b1c6dab98953d4863549026d49e6aacc508220bbc",
+        "W4386459892",
+        "bc32e1f2da2b5e5ccca61cc732caf4e2710c7807c3b716c4e734d794cf2d676f",
+        "b13c8e73bd7089039c4e589f4f4be27557c92a8cc861cd900e8e2ad2a3fd9f76",
+        "W4285389596",
+        "a3aa7287b2ffe30fed7f8dd1fa0b9f406717d0e8d7ee9c11e2e5130286316be8",
+        "W4413165031",
+        "W4394808515",
+        "270f8a863abf25c636a192971ff6cba3130e8fd8b370c67655bbb77a3486460c",
+        "39e12e824d472d0134b08dd7dcbc8e3ac477571b6c5f95a9f1a5291b5048efd0",
+        "W4221119160",
+        "W4400964696"
+      ],
+      "name_source": "llm"
+    },
+    "21": {
+      "name": "기후적응과 취약계층·문화유산",
+      "verified": true,
+      "problems": [],
+      "description": "문화유산, 관광, 맹그로브 보전 등 지역사회와 취약계층의 기후 적응 계획을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "W4283368628",
+        "W4415406739",
+        "W4407078941"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4307628855",
+        "W4404237874",
+        "W4212774380",
+        "W7166874280",
+        "W7118915116",
+        "W4406869091",
+        "W4389827860",
+        "W7167409055",
+        "W4388819261",
+        "W4400875625",
+        "W4414485227",
+        "W4324134930"
+      ],
+      "name_source": "llm"
+    },
+    "22": {
+      "name": "기후활동가 시위와 탄압",
+      "verified": true,
+      "problems": [],
+      "description": "기후 활동가의 시위, 체포와 징역, 반시위법 등 기후운동과 이에 대한 국가의 대응을 다룬 문서들이다.",
+      "evidence_doc_ids": [
+        "4c860996f2c4916a037453937aa45923f21056c907a0c7f8a624f8ef97632629",
+        "dd9d9c97c99895d65491f335e8a63e42d592313266e0c84625a4962ec6d23c71",
+        "2bcade0e1caa026e7986e6291e3fe5e7b9a745020236a67872f87310dd5e1256"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "614707c711ca2136c49dc57a89006cb35297e46614e23d0a551d0b9941c29028",
+        "36ac9028347a29ab09658adc64c4a3c428a00770deba83298a897949849e45f4",
+        "0fdbdfa0f6fa0aca66a3f84f7270f1f72b223adc2be71e330a6c145d2fea6b66",
+        "6aa66085a0d2863db37757768a57bcbb75b67d846021fec3f70141dcd238d0e9",
+        "b0d89e67a34e0cb84f51f7e3a8d12eed42052c083831027d750a020587d16fec",
+        "f8d659864fdb3dd8347be74c9da73abcb3911d7e8b8db79cf05d34c4958cb55d",
+        "W4408977879",
+        "W4378714479",
+        "e93c56eec9361b86edef334369c870b944e2c6bfefd2a1a058ae544d90e2dc71",
+        "dc0ab6c8b15be9be9492f65a7fbccdd070cc6be0140b65eb050d084dbfd3783e",
+        "2132316d2c78ac494945e49fb3bfc564b0b4be2930c1bf9b51933abe0f9e666c",
+        "W7168028810"
+      ],
+      "name_source": "llm"
+    }
+  }
+}
