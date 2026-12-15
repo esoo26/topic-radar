@@ -4,14 +4,16 @@
   python src/pipeline.py run "기후변화"                       # 실시간 모드(기본): 주제 정의(질문 답하기)부터 상한 적용
   python src/pipeline.py run "기후변화" --definition <정의ID>  # 이미 확정한 판정 기준으로
   python src/pipeline.py run "AI와 노동" --mode full          # 상한 없이 (사례 주제는 relevance.AI_LABOUR_DEFINITION)
-  python src/pipeline.py run "기후변화" --dry-run             # API 호출 없이 흐름만 시험
+  python src/pipeline.py run "기후변화" --dry-run             # 사전 점검 + 흐름만 시험 (데모 전 확인용, 가디언 1회)
+  python src/pipeline.py run "기후변화" --definition <정의ID> --approve rule   # 웹과 같은 무인 실행 (D-034)
   python src/pipeline.py register "AI와 노동" --agent-collect ID --collect ID --screen ID --topics ID   # 이미 돌린 단계 묶기
   python src/pipeline.py list                                                        # 실행 묶음 목록
 
 단계 (Agentic Workflow: 순서는 코드가 정하고, 단계 안의 판단만 LLM이 한다 — D-004)
   0 주제 정의  src/definition.py fast (A, #20): LLM 초안 + 경계 질문 → 사람이 답 → 판정 기준 확정 (Human-in-the-loop)
               --definition <정의ID>가 있으면 그것을 쓰고, 사례 주제 'AI와 노동'은 relevance.AI_LABOUR_DEFINITION
-  1 수집 계획  src/agent_collect.py (ReAct 루프) → 사람이 출처별 회차 승인 (Human-in-the-loop)
+  ─ 사전 점검  가상환경·패키지·키·판정 기준·임베딩 모델·가디언 남은 호출 (API를 쓰기 전에, 실패하면 멈춤)
+  1 수집 계획  src/agent_collect.py (ReAct 루프) → 출처별 회차 선택: 터미널(ask) 또는 판단 기준으로 자동(rule, D-034)
   ─ 점검     승인된 검색식의 예상 가디언 호출 수 vs 오늘 남은 호출 수 (실행 가드레일, 공유 한도 하루 500회)
   2 본수집    src/collect.py
   3 판정     src/screen.py (실시간 모드는 판정할 문서 수에 상한: 무작위 추출, 시드 고정)
@@ -39,7 +41,7 @@ import tracing                     # noqa: E402
 from tracing import ROOT, Tracer, redact   # noqa: E402
 
 STAGES = ["definition", "agent_collect", "collect", "screen", "topics"]
-STAGE_NAMES = {"definition": "주제 정의", "agent_collect": "수집 계획", "check": "가디언 한도 점검",
+STAGE_NAMES = {"preflight": "사전 점검", "definition": "주제 정의", "agent_collect": "수집 계획", "check": "가디언 한도 점검",
                "collect": "본수집", "screen": "관련성 판정", "topics": "하위 주제 찾기"}
 # 실시간 모드 기본값 (D-032: 10분 이내 목표). 12/14 밤 통합 실행에서 시간을 재고 다시 정한다.
 LIVE = {"react_rounds": 2, "news": 1500, "papers": 800}     # ReAct 수정 1회(D-033) = 최대 2회차
@@ -127,6 +129,79 @@ def run_stage(m, tr, key, fn):
     return out
 
 
+# ---------- 사전 점검 (preflight): API를 쓰기 전에 실행 환경을 확인한다 (실행 가드레일) ----------
+# 12/14 첫 시도는 .venv를 켜지 않아 langdetect가 없었는데, 가디언을 9회 쓴 뒤에야 알았다. 그래서 시작 직후 먼저 본다.
+PACKAGES = ["langdetect", "anthropic", "requests", "pydantic", "dotenv", "pandas", "numpy",
+            "bertopic", "sentence_transformers", "umap", "hdbscan"]
+KEYS = ["GUARDIAN_API_KEY", "OPENALEX_API_KEY", "ANTHROPIC_API_KEY", "LLM_MODEL"]
+EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+LOOP_GUARDIAN = 40          # 수집 계획(ReAct 2회차)에서 쓰는 가디언 호출 어림값 (12/14 실행: 33회)
+
+
+class PreflightError(RuntimeError):
+    pass
+
+
+def preflight(definition_ref, max_guardian_calls, check_guardian=True):
+    """하나라도 실패하면 멈추고 고치는 방법을 알려 준다. 가디언 점검(호출 1회)만 네트워크를 쓴다."""
+    import importlib
+    problems, ok = [], {}
+    venv = ROOT / ".venv"
+    if str(venv) not in sys.prefix:
+        problems.append(f"프로젝트 가상환경이 아닌 파이썬으로 실행 중이에요 ({sys.prefix}).\n"
+                        f"    → cd {ROOT} && source .venv/bin/activate 후 다시 실행하세요.")
+    ok["파이썬"] = sys.prefix
+    missing = []
+    for name in PACKAGES:
+        try:
+            importlib.import_module(name)
+        except Exception as e:      # 설치 안 됨 또는 불러오다 실패
+            missing.append(f"{name} ({type(e).__name__})")
+    if missing:
+        problems.append("패키지를 불러오지 못했어요: " + ", ".join(missing) + "\n    → pip install -r requirements.txt")
+    ok["패키지"] = f"{len(PACKAGES) - len(missing)}/{len(PACKAGES)}"
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(ROOT / ".env")
+    except Exception:
+        pass
+    no_keys = [k for k in KEYS if not os.getenv(k)]
+    if no_keys:
+        problems.append("`.env`에 값이 없어요: " + ", ".join(no_keys))
+    ok["키"] = f"{len(KEYS) - len(no_keys)}/{len(KEYS)}"   # 값은 기록하지 않는다
+    if definition_ref:
+        if not (Path(definition_ref).suffix == ".json" and Path(definition_ref).exists()) and \
+           not (ROOT / "runs" / definition_ref / "definition.json").exists():
+            problems.append(f"판정 기준이 없어요: runs/{definition_ref}/definition.json")
+        ok["판정 기준"] = definition_ref
+    try:
+        from huggingface_hub import try_to_load_from_cache
+        cached = try_to_load_from_cache(EMBED_MODEL, "config.json")
+        if not isinstance(cached, str):
+            problems.append(f"임베딩 모델이 이 컴퓨터에 없어요(실행 중 내려받으면 느림).\n    → python -c \"from sentence_transformers "
+                            f"import SentenceTransformer; SentenceTransformer('{EMBED_MODEL}')\" 로 한 번 받아 두세요.")
+        ok["임베딩 모델"] = "있음" if isinstance(cached, str) else "없음"
+    except Exception as e:
+        problems.append(f"임베딩 모델 확인 실패: {type(e).__name__}")
+    if check_guardian and not problems:        # 앞이 다 통과했을 때만 가디언을 부른다 (호출 1회)
+        need = LOOP_GUARDIAN + max_guardian_calls
+        try:
+            from tools import _guardian_get, guardian_params
+            _, left = _guardian_get({**guardian_params("test"), "page-size": 1})
+            ok["가디언 남은 호출"] = left
+            if 0 <= left < need:
+                problems.append(f"오늘 남은 가디언 호출이 {left}회라 이번 실행 최대치(약 {need}회)보다 적어요. "
+                                f"--max-guardian-calls를 낮추거나 내일 실행하세요 (하루 500회 공유).")
+        except Exception as e:
+            problems.append(f"가디언 접속 실패: {redact(str(e))[:200]}")
+    for k, v in ok.items():
+        print(f"  {k}: {v}")
+    if problems:
+        raise PreflightError("사전 점검에서 멈췄어요 (API는 아직 쓰지 않았어요):\n  - " + "\n  - ".join(problems))
+    print("  사전 점검 통과")
+    return ok
+
+
 # ---------- 0 주제 정의 ----------
 
 def is_case_topic(topic):
@@ -181,26 +256,52 @@ def inject(caps, approve):
             news = random.Random(SEED).sample(news, caps["news"])
         return news, papers
     screen.load = capped_load
-    # 승인 방식: ask = 터미널에서 사람이 입력 / auto = 마지막 회차(시험용) / "1 2" = 미리 정한 답
+    # 승인 방식: ask = 터미널에서 사람이 입력 / rule(=auto) = 판단 기준으로 자동 선택(D-034, 웹 실행 기본) / "1 2" = 미리 정한 답
     if approve != "ask":
         def answer(prompt=""):
-            if approve == "auto":
-                print(prompt + "(자동 승인: 마지막 회차 — 시험용)")
-                return _auto_choice(last_created("agent-collect"), str(caps["react_rounds"]))
+            if approve in ("rule", "auto"):
+                n, p, why = choose_rounds(last_created("agent-collect"), caps["papers"])
+                APPROVAL["reason"] = why
+                print(prompt + f"{n} {p}  (자동 선택: {why})")
+                return f"{n} {p}"
             print(prompt + approve + "  (미리 정한 답)")
+            APPROVAL["reason"] = "미리 정한 답"
             return approve
         agent_collect.input = answer         # agent_collect 안의 input()만 바꾼다
     return agent_collect, collect, screen
 
 
-def _auto_choice(run_id, fallback):
-    """자동 승인: 기록된 마지막 회차를 두 출처 모두 고른다 (시험용, 실제 시연에서는 사람이 고른다)."""
-    try:
-        h = json.loads((ROOT / "runs" / run_id / "agent_collect.json").read_text(encoding="utf-8"))["history"]
-        r = str(h[-1]["round"])
-        return f"{r} {r}"
-    except Exception:   # agent_collect.json은 승인 직전에 저장된다. 못 읽으면 최대 회차로
-        return f"{fallback} {fallback}"
+APPROVAL = {"reason": None}
+MIN_PAPER_PRECISION = 0.6     # D-020
+
+
+def choose_rounds(ac_run_id, paper_cap):
+    """검색 조건 회차 자동 선택 (D-034, 판단 기준 D-020).
+    뉴스: 전부 모아 판정하므로 추정 관련 문서 수(전체 검색 + 태그 검색)가 가장 큰 회차.
+    논문: 무작위 추출 후 판정하므로 정밀도 0.6 이상인 회차 중 '추출 수 × 정밀도'(남을 관련 논문)가 가장 큰 회차,
+          0.6 이상이 없으면 정밀도가 가장 높은 회차."""
+    hist = json.loads((ROOT / "runs" / ac_run_id / "agent_collect.json").read_text(encoding="utf-8"))["history"]
+    news = []
+    for o in hist:
+        src = o["sources"]
+        est = sum((src.get(k) or {}).get("est_relevant_total") or 0 for k in ("news_full", "news_tag"))
+        news.append((est, o["round"]))
+    n_est, n_round = max(news, key=lambda x: (x[0], -x[1]))          # 같으면 앞 회차
+    papers = []
+    for o in hist:
+        r = o["sources"].get("papers") or {}
+        p = (r.get("precision") or {}).get("p") or 0
+        total = sum((r.get("by_year") or {}).values())
+        papers.append((p, min(total, paper_cap) * p, o["round"]))
+    good = [x for x in papers if x[0] >= MIN_PAPER_PRECISION]
+    if good:
+        p, keep, p_round = max(good, key=lambda x: (x[1], -x[2]))
+        p_why = f"논문 {p_round}회차 = 정밀도 {p:.2f}(0.6 이상) 중 {paper_cap:,}건 추출 시 관련 약 {keep:.0f}건으로 최대"
+    else:
+        p, keep, p_round = max(papers, key=lambda x: (x[0], -x[2]))
+        p_why = f"논문 {p_round}회차 = 정밀도 0.6 이상인 회차가 없어 정밀도 최대({p:.2f})"
+    why = f"뉴스 {n_round}회차 = 추정 관련 문서 {n_est:,}건으로 최대; {p_why} (D-034·D-020)"
+    return n_round, p_round, why
 
 
 # ---------- 점검: 가디언 호출 수 ----------
@@ -239,6 +340,7 @@ def cmd_run(a):
     print(f"실행 묶음: {tr.run_id} · 주제: {a.topic} · 모드: {a.mode} · 상한 {caps}"
           + (" · 시험(dry-run)" if a.dry_run else ""))
     try:
+        run_stage(m, tr, "preflight", lambda: preflight(a.definition, a.max_guardian_calls, check_guardian=not a.no_guardian_check))
         if a.dry_run:
             return dry_run(m, tr, a)
         def_id, def_text = run_stage(m, tr, "definition", lambda: get_definition(a.topic, a.definition, a.approve))
@@ -257,7 +359,10 @@ def cmd_run(a):
         ap = json.loads((ROOT / "runs" / ac / "approval.json").read_text(encoding="utf-8"))
         if not ap.get("approved"):
             raise RuntimeError("검색 조건이 승인되지 않아 멈춥니다.")
-        m.set(approved_rounds={"news": ap["news_round"], "papers": ap["paper_round"]})
+        m.set(approved_rounds={"news": ap["news_round"], "papers": ap["paper_round"]},
+              approval_reason=APPROVAL["reason"] or "사람이 터미널에서 선택")
+        tr.log("검색 조건 승인", "pipeline", a.approve, {"뉴스 회차": ap["news_round"], "논문 회차": ap["paper_round"],
+                                                     "이유": m.data["approval_reason"]}, 0)
 
         m.set(guardian=run_stage(m, tr, "check", lambda: guardian_check(ac, a.max_guardian_calls)))
 
@@ -292,13 +397,13 @@ def cmd_run(a):
         m.set(status="failed", error=msg)
         tr.summary()
         print(f"\n실패: {msg}\n기록: runs/{tr.run_id}/manifest.json")
-        if not isinstance(e, (KeyboardInterrupt, SystemExit)):
+        if not isinstance(e, (KeyboardInterrupt, SystemExit, PreflightError)):
             traceback.print_exc()
         sys.exit(1)
 
 
 def dry_run(m, tr, a):
-    """API를 부르지 않고 단계 흐름만 시험한다: 단계마다 잠깐 기다린 뒤 이미 있는 실행 ID를 적는다 (화면 시험용)."""
+    """단계 흐름만 시험한다(사전 점검은 실제로 함, 가디언 1회): 단계마다 잠깐 기다린 뒤 이미 있는 실행 ID를 적는다 (데모 전 확인·화면 시험용)."""
     pre = {"agent_collect": "20261212-185647-agent-collect", "collect": "20261212-194856-collect",
            "screen": "20261213-163109-screen", "topics": "20261214-100333-topics"}
     m.set(definition="(시험)")
@@ -374,7 +479,9 @@ def main():
     r.add_argument("topic")
     r.add_argument("--mode", choices=["live", "full"], default="live", help="live = 실시간 상한 적용(기본), full = 상한 없음")
     r.add_argument("--definition", help="주제 정의 단계(#20)에서 확정한 정의ID (없으면 이번에 질문에 답해 정함)")
-    r.add_argument("--approve", default="ask", help='사람 승인: ask(터미널에서 답, 기본) / auto(추천 보기·마지막 회차, 시험용) / "1 2"(검색 조건 회차를 미리 정함)')
+    r.add_argument("--approve", default="ask", help='검색 조건 회차 승인: ask(터미널, 기본) / rule(판단 기준으로 자동, D-034, 웹 기본) / "1 2"(미리 정함). '
+                                                     '주제 정의는 ask면 터미널 질문, 아니면 추천 보기')
+    r.add_argument("--no-guardian-check", action="store_true", help="사전 점검에서 가디언 남은 호출 확인(호출 1회)을 건너뜀")
     r.add_argument("--news-cap", type=int, help="판정할 뉴스 상한 (0 = 상한 없음)")
     r.add_argument("--paper-cap", type=int, help="무작위로 뽑을 논문 수")
     r.add_argument("--rounds", type=int, help="ReAct 최대 회차")
