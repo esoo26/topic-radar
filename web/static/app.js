@@ -281,7 +281,16 @@ function drawMap() {
     if (nd.r >= 20) el("text", { x: nd.x, y: nd.y + 4, "text-anchor": "middle", "font-size": nd.r >= 40 ? 13 : 11, "pointer-events": "none",
       fill: on ? "#fff" : lit ? "var(--ink-muted)" : "var(--ink-subtle)", "font-variant-numeric": "tabular-nums" }, g).textContent = r.n;
     g.addEventListener("click", () => selectTopic(r.topic));
-    g.addEventListener("mouseenter", () => { tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)} · 최근 5년 ${r.change.label}`; tip.style.left = nd.x + "px"; tip.style.top = nd.y - nd.r + "px"; tip.hidden = false; });
+    g.addEventListener("mouseenter", () => {
+      tip.textContent = `${r.name} · ${r.n}건 · ${pct(r.share)} · 최근 5년 ${r.change.label}`;
+      tip.hidden = false;
+      // 지도 틀 밖으로 잘리지 않게: 위쪽 원은 원 아래에, 좌우 끝에서는 안쪽으로 밀어 넣는다
+      const below = nd.y - nd.r - tip.offsetHeight - 12 < 0;
+      tip.style.transform = below ? "translate(-50%, 10px)" : "translate(-50%, calc(-100% - 10px))";
+      tip.style.top = (below ? nd.y + nd.r : nd.y - nd.r) + "px";
+      const half = tip.offsetWidth / 2 + 6;
+      tip.style.left = Math.min(Math.max(nd.x, half), W - half) + "px";
+    });
     g.addEventListener("mouseleave", () => (tip.hidden = true));
   }
   // 이름: 고른 크기 그룹과 선택한 하위 주제만. 원 아래·위·오른쪽·왼쪽 중 다른 이름과 겹치지 않는 자리에.
