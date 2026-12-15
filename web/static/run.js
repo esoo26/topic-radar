@@ -24,7 +24,7 @@ function render(p) {
       `<span class="st-sec num">${s.sec != null ? fmt(s.sec) : s.state === "running" ? "진행 중" : ""}</span></li>`;
   }).join("");
   const acts = p.activity || [];
-  const last = acts[acts.length - 1];
+  const lastAct = acts[acts.length - 1];
   const caps = p.caps || {};
   const DOING = {
     preflight: "실행 전에 파이썬 환경·패키지·키·오늘 남은 가디언 호출 수를 확인하고 있어요.",
@@ -37,7 +37,7 @@ function render(p) {
   };
   const running = p.stages.find((s) => s.state === "running");
   $("#now").innerHTML = p.status !== "running" ? (p.status === "done" ? "모든 단계를 마쳤습니다." : "멈췄습니다.")
-    : `${esc(running ? DOING[running.key] || running.name : "준비 중")}` + (last ? `<span class="now-last">방금 한 일: ${esc(last.say || last.step)}</span>` : "");
+    : `${esc(running ? DOING[running.key] || running.name : "준비 중")}` + (lastAct ? `<span class="now-last">방금 한 일: ${esc(lastAct.say || lastAct.step)}</span>` : "");
   $("#activity").innerHTML = acts.slice().reverse().map((a) =>
     `<li title="${esc(`${a.step} · ${a.tool}${a.input ? " — " + a.input : ""}`)}"><span class="num subtle">${esc((a.time || "").slice(11, 19))}</span> ${esc(a.say || a.step)}` +
     `${a.sec ? ` <span class="subtle num">${a.sec}초</span>` : ""}</li>`).join("") ||
