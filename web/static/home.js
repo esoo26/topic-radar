@@ -15,7 +15,7 @@ async function loadRuns() {
     const r = await fetch("/api/runs");
     RUNS = (await r.json()).runs.filter((x) => !x.dry_run);
   } catch (e) {
-    $("#run-cards").innerHTML = `<p class="err">목록을 불러오지 못했습니다: ${esc(e.message)}</p>`;
+    $("#run-cards").innerHTML = `<p class="err">목록을 불러오지 못했어요: ${esc(e.message)}</p>`;
     return;
   }
   $("#run-cards").innerHTML = RUNS.map((r) => {
@@ -28,7 +28,7 @@ async function loadRuns() {
       (r.status === "failed" && r.error ? `<div class="note err">${esc(r.error)}</div>` : "");
     if (r.status === "running") return `<a class="run-card" href="/run?run=${encodeURIComponent(r.run_id)}">${body}</a>`;
     return r.has_result ? `<a class="run-card" href="/analysis?run=${encodeURIComponent(r.run_id)}">${body}</a>` : `<div class="run-card off">${body}</div>`;
-  }).join("") || `<p class="empty">아직 저장된 분석이 없습니다.</p>`;
+  }).join("") || `<p class="empty">아직 저장된 분석이 없어요.</p>`;
 }
 
 // 2페이지 → 실행 (#23, D-034): 주제 → 경계 질문 3개(추천 보기 미리 선택) → 분석 시작 → 실행 중 화면
@@ -59,7 +59,7 @@ async function onStart(e) {
     `<ol class="flow">` +
     `<li class="on"><strong>판정 기준과 경계 질문</strong><span>지금 · 약 15초</span></li>` +
     `<li><strong>질문에 답하기</strong><span>추천 답이 미리 골라져 있어 그대로 시작해도 돼요</span></li>` +
-    `<li><strong>자동 분석</strong><span>검색어 다듬기 → 기사·논문 모으기 → 하나씩 판정 → 하위 주제 찾기 · 약 5~10분, 사람이 할 일 없음</span></li>` +
+    `<li><strong>자동 분석</strong><span>검색어 다듬기 → 기사·논문 모으기 → 하나씩 판정 → 하위 주제 찾기 · 5분 안팎, 사람이 할 일 없음</span></li>` +
     `<li><strong>결과 보기</strong><span>하위 주제와 최근 5년 흐름</span></li>` +
     `</ol></div>`;
   box.innerHTML = waitHtml();
@@ -74,20 +74,20 @@ async function onStart(e) {
   clearInterval(wait); btn.disabled = false;
   const done = null;   // 경계 질문 화면에는 저장된 결과 버튼을 두지 않는다 (사용자 결정 12/15)
   if (DRAFT.case) {
-    box.innerHTML = `<p><strong>${esc(topic)}</strong>은 사례 주제라 사람이 다듬은 판정 기준을 씁니다 (경계 질문 없음).</p>` +
-      (done ? `<p class="muted">이미 분석한 결과가 있습니다. 새로 실행하면 가디언 호출을 약 150회 씁니다.</p>` : "") +
+    box.innerHTML = `<p><strong>${esc(topic)}</strong>은 사례 주제라 사람이 다듬은 판정 기준을 써요 (경계 질문 없음).</p>` +
+      (done ? `<p class="muted">이미 분석한 결과가 있어요. 새로 실행하면 가디언 호출을 약 65회 써요.</p>` : "") +
       `<div class="row">${done ? `<a class="btn btn-primary" href="/analysis?run=${encodeURIComponent(done.run_id)}">저장된 결과 보기</a>` : ""}` +
       `<button class="btn ${done ? "btn-secondary" : "btn-primary"}" type="button" id="go">새로 분석 시작</button></div><p class="err" id="go-err"></p>`;
   } else {
     box.innerHTML = `<p class="label-sm">에이전트가 세운 판정 기준 <span class="tag tag-ai">AI 초안</span></p><p class="core">${esc(DRAFT.core || "")}</p>` +
-      `<p class="muted">경계가 애매한 부분을 정해 주세요. 추천 보기가 미리 골라져 있어 그대로 '분석 시작'을 눌러도 됩니다.</p>` +
+      `<p class="muted">경계가 애매한 부분을 정해 주세요. 추천 보기가 미리 골라져 있어 그대로 '분석 시작'을 눌러도 돼요.</p>` +
       DRAFT.questions.map((q) => `<fieldset class="q"><legend>${esc(q.question)}</legend>` +
         (q.why ? `<p class="note">${esc(q.why)}</p>` : "") +
         q.options.map((o) => `<label class="opt"><input type="radio" name="${esc(q.id)}" value="${esc(o.id)}" ${o.id === q.recommended ? "checked" : ""}>` +
           `<span>${esc(o.label)}${o.id === q.recommended ? ` <span class="tag tag-code">추천</span>` : ""}</span></label>`).join("") + `</fieldset>`).join("") +
       `<div class="row"><button class="btn btn-primary" type="button" id="go">분석 시작</button>` +
       (done ? `<a class="btn btn-secondary" href="/analysis?run=${encodeURIComponent(done.run_id)}">저장된 결과 보기</a>` : "") + `</div>` +
-      `<p class="note">시작하면 검색 조건은 판단 기준으로 자동 선택되고, 끝날 때까지 사람이 할 일은 없습니다 (약 5~10분).</p><p class="err" id="go-err"></p>`;
+      `<p class="note">시작하면 검색 조건은 판단 기준으로 자동 선택되고, 끝날 때까지 사람이 할 일은 없어요 (5분 안팎).</p><p class="err" id="go-err"></p>`;
   }
   $("#go").addEventListener("click", go);
 }
@@ -123,7 +123,7 @@ async function loadMethod() {
     M.steps = (j.steps || []).slice().sort((a, b) => a.step - b.step);
     if (rs.ok) M.shots = (await rs.json()).steps || {};
   } catch (e) {
-    $("#m-stage").innerHTML = `<p class="err">분석 방법을 불러오지 못했습니다: ${esc(e.message)}</p>`;
+    $("#m-stage").innerHTML = `<p class="err">분석 방법을 불러오지 못했어요: ${esc(e.message)}</p>`;
     return;
   }
   const m = location.hash.match(/^#method-(\d+)$/);
@@ -143,7 +143,7 @@ function figureHtml(shots) {
 }
 function renderMethod() {
   const s = M.steps[M.i];
-  if (!s) { $("#m-stage").innerHTML = `<p class="empty">아직 내용이 없습니다.</p>`; return; }
+  if (!s) { $("#m-stage").innerHTML = `<p class="empty">아직 내용이 없어요.</p>`; return; }
   $("#m-nav").innerHTML = M.steps.map((x, k) => `<button class="m-pill ${k === M.i ? "on" : ""}" data-k="${k}" aria-current="${k === M.i}">` +
     `<span class="num">${String(x.step).padStart(2, "0")}</span>${esc(x.title)}</button>`).join("");
   $$("#m-nav .m-pill").forEach((b) => b.addEventListener("click", () => go2(+b.dataset.k)));

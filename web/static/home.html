@@ -18,28 +18,27 @@
   </header>
 
   <main class="frame">
-    <!-- 1페이지: 첫 화면 (세부 디자인은 나중에) -->
+    <!-- 1페이지: 첫 화면 (문구: #12 PM 코멘트 A안, 시각 디자인은 12/16 오전) -->
     <section class="hero" aria-labelledby="hero-title">
       <p class="eyebrow">뉴스와 논문으로 읽는 주제의 지형</p>
-      <h2 id="hero-title">주제 안의 <span class="hl">하위 주제</span>를 찾고<br>그 흐름을 보여 주는 AI 에이전트</h2>
-      <p class="lead">주제를 하나 넣으면 에이전트가 검색 조건을 세우고, 뉴스와 논문을 모아 관련 있는 글만 고른 뒤,
-        그 안에 어떤 하위 주제가 있고 해마다 어떻게 커지고 줄었는지 보여 줍니다.</p>
+      <h2 id="hero-title">내가 관심 있는 주제,<br>사람들은 <span class="hl">무엇을 이야기해 왔을까요?</span></h2>
+      <p class="lead">키워드 하나로 주제 속 새로운 관심사를 발견하고, 시간에 따른 변화의 흐름을 살펴보세요.</p>
       <div class="row">
         <a class="btn btn-primary" href="#start">분석 시작하기</a>
         <a class="btn btn-secondary" href="#method">분석 방법 보기</a>
       </div>
     </section>
-    <section class="spec-band" aria-label="기본 정보">
-      <div><strong>2개 출처</strong><span>가디언(영국 일간지) 기사 + OpenAlex 학술 논문</span></div>
-      <div><strong>최근 5년</strong><span>연 단위 흐름</span></div>
-      <div><strong>경계는 사람이</strong><span>판정 기준의 애매한 경계는 사람이 정하고, 나머지는 에이전트가</span></div>
-      <div><strong>숫자는 코드</strong><span>AI는 이름과 설명만 쓴다</span></div>
+    <section class="spec-band" aria-label="보게 될 것">
+      <div><strong>하위 주제 지도</strong><span>주제 안에 어떤 갈래가 있고, 서로 얼마나 가까운지</span></div>
+      <div><strong>시간에 따른 변화</strong><span>최근 5년 동안 커지고 줄어든 관심사</span></div>
+      <div><strong>언론과 학계 비교</strong><span>뉴스와 논문이 각각 어디에 주목하는지</span></div>
+      <div><strong>실제 글로 확인</strong><span>하위 주제마다 대표 기사와 논문을 바로 열어 보기</span></div>
     </section>
 
     <!-- 2페이지: 검색어 입력 -->
     <section class="start" id="start" aria-labelledby="start-title">
       <h2 id="start-title">어떤 주제를 들여다볼까요?</h2>
-      <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾습니다. 5~10분 걸립니다.</p>
+      <p class="muted">주제를 넣으면 에이전트가 판정 기준을 세우고, 뉴스와 논문을 모아 하위 주제와 그 흐름을 찾아요. 5분 안팎 걸려요.</p>
       <form class="search-box" id="start-form" autocomplete="off">
         <div class="search-row">
           <input id="topic" name="topic" placeholder="예: 기후변화" aria-label="분석할 주제" maxlength="60">
@@ -50,12 +49,12 @@
         <p class="err" id="topic-err" role="alert"></p>
       </form>
       <p class="note src-detail"><strong>기간</strong> 최근 5년 (2022년 ~ 2026년)</p>
-      <p class="note src-detail src-detail-2"><strong>출처</strong> 언론은 영국 일간지 가디언(The Guardian)의 공개 API에서 기사 제목·요약·본문을, 학계는 공개 학술 데이터베이스 OpenAlex에서 초록이 있는 영어 논문을 가져옵니다. 실시간 분석은 검색 결과에서 기사 1,500건과 논문 800건을 무작위로 뽑아(연도별 비율 유지) 그중 주제에 맞는 글만 씁니다.</p>
+      <p class="note src-detail src-detail-2"><strong>출처</strong> 언론은 영국 일간지 가디언(The Guardian)의 공개 API에서 기사 제목·요약·본문을, 학계는 공개 학술 데이터베이스 OpenAlex에서 초록이 있는 영어 논문을 가져와요. 실시간 분석은 검색 결과에서 기사 1,500건과 논문 800건을 무작위로 뽑아(연도별 비율 유지) 그중 주제에 맞는 글만 써요.</p>
       <div class="start-result" id="start-result" hidden></div>
 
       <div id="saved">
         <h3 class="list-title">저장된 분석</h3>
-        <p class="note">이미 돌린 분석은 바로 열어 볼 수 있습니다.</p>
+        <p class="note">이미 돌린 분석은 바로 열어 볼 수 있어요.</p>
         <div class="run-cards" id="run-cards"><p class="empty">불러오는 중…</p></div>
       </div>
     </section>
@@ -63,7 +62,7 @@
     <!-- 4페이지: 분석 방법 (12/15에 채움) -->
     <section class="method" id="method" aria-labelledby="method-title">
       <h2 id="method-title">분석 방법</h2>
-      <p class="muted">단계마다 화면에서 보이는 것과 뒤에서 하는 일, 그리고 쓰인 수업 개념·대표 코드·판단 기준을 설명합니다.</p>
+      <p class="muted">단계마다 화면에서 보이는 것과 뒤에서 하는 일, 그리고 쓰인 수업 개념·대표 코드·판단 기준을 설명해요.</p>
       <nav class="m-nav" id="m-nav" aria-label="분석 단계"></nav>
       <div class="m-stage" id="m-stage"><p class="empty">불러오는 중…</p></div>
       <div class="m-foot">
@@ -74,7 +73,6 @@
       <p class="note m-hint">← → 단계 넘기기 · 1~4 화면의 그 부분만 밝게(Esc로 해제) · Tab 같은 단계의 다음 화면 · E 자세한 내용 모두 펼치기</p>
     </section>
 
-    <footer>디자인: docs/DESIGN.md (getdesign.md 제3자 분석 기반 시각 언어, 로고·브랜드 미사용).</footer>
   </main>
   <script src="home.js"></script>
 </body>
