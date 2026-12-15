@@ -11,6 +11,7 @@
   CORPUS=data/<판정ID>/corpus.jsonl (비우면 토픽 결과의 params.json에 적힌 말뭉치)   TOPIC_LABEL="AI와 노동"
 """
 import json
+import re
 import os
 from datetime import date, datetime
 from pathlib import Path
@@ -200,6 +201,46 @@ def _trace_lines(d, limit=40):
     return out
 
 
+def plain(step, tool, label):
+    """실행 기록 한 줄을 사람이 읽는 말로 (D-C07, 사용자 요청: '실제로 하는 일' 표현). 모르는 줄은 기록 이름 그대로."""
+    step = step or ""
+    if label == "pipeline" and step != "검색 조건 승인":
+        return f"'{step}' 단계를 마침"
+    m = re.match(r"(\d+)회차 (생각|행동)", step)
+    if m:
+        n, kind = int(m.group(1)), m.group(2)
+        if kind == "생각":
+            return ("에이전트가 주제를 보고 어떤 검색어로 찾을지 처음 정함" if n == 0
+                    else f"앞의 결과를 보고 검색어 조합을 고침 — 너무 넓으면 좁히고, 빠진 표현은 넣음 ({n + 1}번째 시도 준비)")
+        if n == 0:
+            return "가디언에 이 주제 전용 분류(태그)가 있는지 찾음"
+        src = {"guardian": "기사", "openalex": "논문"}.get(tool, "기사·논문")
+        return (f"처음 정한 검색어로 연도별 {src} 수를 셈 (본문은 아직 받지 않음)" if n == 1
+                else f"고친 검색어로 {src} 수를 다시 셈 ({n}번째 시도)")
+    if label == "agent-collect" and step.startswith("관련성 판정"):
+        return "검색 결과 일부를 뽑아 읽고, 주제에 맞는 글의 비율을 확인함"
+    if step.startswith("관련성 판정"):
+        b = step.split()[-1]
+        kind = "기사" if b.startswith("n") else "논문" if b.startswith("p") else "글"
+        obj = {"기사": "기사를", "논문": "논문을"}.get(kind, "글을")
+        return f"모은 {obj} 하나씩 읽고 판정 기준에 맞는지 판정함 — 맞는 글만 분석에 씀 ({kind} {int(b.split('-')[-1]) if b.split('-')[-1].isdigit() else b}번째 묶음)"
+    table = {
+        "수집": "고른 검색어로 기사와 논문을 실제로 받음",
+        "임베딩": "글마다 뜻을 숫자(임베딩)로 바꿈",
+        "토픽모델": "뜻이 비슷한 글끼리 묶어 하위 주제를 찾음",
+        "토픽 이름": "하위 주제마다 이름과 설명을 붙임",
+        "기간 비교": "하위 주제의 연도별 비중과 변화를 계산함",
+        "인사이트 문장": "계산한 숫자를 바탕으로 인사이트 문장을 씀",
+        "해석 확인": "인사이트가 실제 글 내용과 맞는지 확인함",
+        "숫자 대조·해석 확인": "인사이트의 숫자가 계산 결과와 같은지 대조함",
+        "검색 조건 승인": "정해 둔 기준으로 가장 나은 검색 결과를 고름",
+    }
+    for k, v in table.items():
+        if step.startswith(k):
+            return v
+    return step
+
+
 @app.get("/api/progress")
 def progress():
     m = manifest(request.args.get("run"))
@@ -216,9 +257,9 @@ def progress():
         stages.append({"key": key, "name": name, "state": st, "sec": sec.get(key)})
     # 지금 하는 일: 단계들이 만든 기록 폴더의 trace를 시각 순으로 합쳐 마지막 몇 줄
     acts = []
-    for label, d in (m.get("dirs") or {}).items():
+    for label, d in [("pipeline", m["run_id"]), *(m.get("dirs") or {}).items()]:
         for r in _trace_lines(d):
-            acts.append({"time": r.get("time"), "step": r.get("step"), "tool": r.get("tool"),
+            acts.append({"time": r.get("time"), "step": r.get("step"), "tool": r.get("tool"), "say": plain(r.get("step"), r.get("tool"), label),
                          "input": r.get("input") if isinstance(r.get("input"), str) else json.dumps(r.get("input"), ensure_ascii=False)[:160],
                          "sec": round((r.get("ms") or 0) / 1000, 1)})
     acts.sort(key=lambda x: x["time"] or "")

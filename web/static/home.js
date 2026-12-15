@@ -45,7 +45,19 @@ async function onStart(e) {
   const box = $("#start-result");
   box.hidden = false;
   const t0 = Date.now();
-  const wait = setInterval(() => (box.innerHTML = `<p class="muted"><span class="spinner"></span> 에이전트가 '${esc(topic)}'의 판정 기준 초안과 경계 질문을 만드는 중… ${Math.round((Date.now() - t0) / 1000)}초 (보통 15초 안팎)</p>`), 250);
+  const waitHtml = () => `<div class="wait">` +
+    `<p class="wait-head"><span class="spinner"></span> 에이전트가 '${esc(topic)}'를 어디까지 볼지 정하고 있어요 <span class="num subtle">${Math.round((Date.now() - t0) / 1000)}초 · 보통 15초 안팎</span></p>` +
+    `<p class="muted">주제에 딱 맞는 글과 확실히 아닌 글은 쉽게 나뉘지만, 그 사이에 애매한 글이 있어요. ` +
+    `예를 들어 '기후변화'를 분석한다면, 기후 소송이나 에너지 요금 기사를 넣을지는 보는 사람의 목적에 따라 달라요. ` +
+    `에이전트가 판정 기준 초안을 쓰고, 이런 경계를 정하는 질문 3개를 만들고 있어요.</p>` +
+    `<ol class="flow">` +
+    `<li class="on"><strong>판정 기준과 경계 질문</strong><span>지금 · 약 15초</span></li>` +
+    `<li><strong>질문에 답하기</strong><span>추천 답이 미리 골라져 있어 그대로 시작해도 돼요</span></li>` +
+    `<li><strong>자동 분석</strong><span>검색어 다듬기 → 기사·논문 모으기 → 하나씩 판정 → 하위 주제 찾기 · 약 5~10분, 사람이 할 일 없음</span></li>` +
+    `<li><strong>결과 보기</strong><span>하위 주제와 최근 5년 흐름</span></li>` +
+    `</ol></div>`;
+  box.innerHTML = waitHtml();
+  const wait = setInterval(() => { const h = box.querySelector(".wait-head .num"); if (h) h.textContent = `${Math.round((Date.now() - t0) / 1000)}초 · 보통 15초 안팎`; }, 250);
   try {
     DRAFT = await postJSON("/api/definition/draft", { topic });
   } catch (err) {

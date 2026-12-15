@@ -10,7 +10,11 @@
   출처 구성이 바뀐 해에 실제 관심 변화 없이도 비중이 오르내릴 수 있다 → 화면에 표시.
 - 95% 구간: 윌슨 (D-B11과 같은 방법). 두 비중의 차이: 뉴컴 방법 10 (윌슨 구간 결합).
 - 표본 작은 칸 (D-B10): 그 해 전체 문서 30건 미만 또는 하위 주제 문서 5건 미만 → small.
-- 변화(처음→마지막): 전체 문서 30건 이상인 해 중 처음과 마지막 (D-B11).
+- 변화(처음→마지막): 전체 문서 30건 이상인 해 중 처음과 마지막 (D-B11). 보고서·툴팁용 숫자로만 남긴다.
+- 최근 5년 변화 태그 (D-C07, 사용자 결정): 전체 문서 30건 이상인 해들로 추세 검정(코크란-아미티지,
+  연도에 대한 비중의 가중 최소제곱 기울기, 귀무가설 아래 분산) → 하위 주제 여러 개를 함께 보므로 BH 보정
+  q < 0.05면 [증가]/[감소], 아니면 [일정]. [일정]은 '뚜렷한 증감이 확인되지 않음'이지 '변화 없음의 증거'가 아니다.
+  처음·끝 두 해만 비교하면 가운데 해를 버려 검정력이 낮아 대부분이 '불확실'로 나왔다(12/15 기후변화 실행).
 """
 import csv
 import json
@@ -88,6 +92,37 @@ def newcombe(a, b):
     return round(d, 4), round(lo, 4), round(hi, 4)
 
 
+def trend_test(counts, totals):
+    """코크란-아미티지 추세 검정. counts·totals = 연도별 (하위 주제 문서 수, 전체 문서 수). (기울기/년, z, p)."""
+    ys = sorted(totals)
+    N = sum(totals[y] for y in ys)
+    if N == 0 or len(ys) < 3:
+        return 0.0, 0.0, 1.0
+    p = sum(counts.get(y, 0) for y in ys) / N
+    ybar = sum(y * totals[y] for y in ys) / N
+    sxx = sum(totals[y] * (y - ybar) ** 2 for y in ys)
+    if sxx == 0 or p in (0, 1):
+        return 0.0, 0.0, 1.0
+    b = sum((y - ybar) * (counts.get(y, 0) - totals[y] * p) for y in ys) / sxx
+    z = b / math.sqrt(p * (1 - p) / sxx)
+    return b, z, math.erfc(abs(z) / math.sqrt(2))
+
+
+def bh(ps):
+    """벤야미니-호흐베르크 q값."""
+    m = len(ps)
+    order = sorted(range(m), key=lambda i: ps[i])
+    q, prev = [1.0] * m, 1.0
+    for rank in range(m, 0, -1):
+        i = order[rank - 1]
+        prev = min(prev, ps[i] * m / rank)
+        q[i] = prev
+    return q
+
+
+TREND_Q = 0.05
+
+
 def cell(n, total):
     p, lo, hi = wilson(n, total)
     return {"n": n, "total": total, "share": round(p, 4), "lo": round(lo, 4), "hi": round(hi, 4),
@@ -125,22 +160,31 @@ def build(data, srcs):
         t = meta.get(k, {"name": f"하위 주제 {k}", "keywords": [], "representative_doc_ids": [], "name_verified": False})
         a, b = next(c for c in series[k] if c["year"] == last), next(c for c in series[k] if c["year"] == first)
         d, lo, hi = newcombe(a, b)
+        slope, z, pv = trend_test({y: n_of.get((k, y), 0) for y in ok_years}, {y: year_total[y] for y in ok_years})
         rows.append({"topic": k, "name": t["name"], "name_verified": t.get("name_verified", False),
                      "keywords": t.get("keywords", []), "description": data["descriptions"].get(k),
                      "representative_doc_ids": t.get("representative_doc_ids", []),
                      "n": overall[k]["n"], "share": overall[k]["share"], "lo": overall[k]["lo"], "hi": overall[k]["hi"],
                      "change": {"from_year": first, "to_year": last, "from": b["share"], "to": a["share"],
-                                "diff": d, "lo": lo, "hi": hi, "clear": lo > 0 or hi < 0},
+                                "diff": d, "lo": lo, "hi": hi, "clear": lo > 0 or hi < 0,
+                                "slope": round(slope, 5), "z": round(z, 3), "p": pv},
                      "single_source": _single_source(data, k),
                      "borderline_share": t.get("borderline_share"), "borderline_heavy": bool(t.get("borderline_heavy"))})
+    qs = bh([r["change"]["p"] for r in rows])
+    for r, q in zip(rows, qs):
+        c = r["change"]
+        c["q"] = round(q, 4)
+        c["label"] = ("증가" if c["z"] > 0 else "감소") if q < TREND_Q else "일정"
+        c["p"] = round(c["p"], 4)
     rows.sort(key=lambda r: -r["n"])
 
     out = overall.get(OUTLIER, cell(0, grand))
     biggest = rows[0] if rows else None
-    rising = max(rows, key=lambda r: r["change"]["diff"]) if rows else None
+    ups = [r for r in rows if r["change"]["label"] == "증가"]
+    rising = max(ups, key=lambda r: r["change"]["z"]) if ups else None
     return {
         "sources": srcs, "years": years, "year_total": year_total, "by_src_year": by_src_year,
-        "window": {"from": first, "to": last},
+        "window": {"from": first, "to": last, "years": ok_years},
         "rows": rows, "series": {str(k): v for k, v in series.items()},
         "outlier": out,
         "kpis": {"docs": grand, "topics": len(rows), "outlier_share": out["share"],

@@ -133,9 +133,10 @@ select.chip { padding: 0 12px; }
 .cchip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; padding: 2px 10px; border-radius: 9999px; border: 1px solid var(--hairline); font-variant-numeric: tabular-nums; }
 
 /* 지도 */
-.map-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); border: 1px solid var(--hairline); border-radius: 12px; background: var(--surface); }
+.map-layout { display: grid; grid-template-columns: minmax(0, 1fr); border: 1px solid var(--hairline); border-radius: 12px; background: var(--surface); overflow: hidden; }
+.map-layout.with-side { grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr); }
 .map-layout .side { border-left: 1px solid var(--hairline); padding: 18px 20px; }
-@media (max-width: 900px) { .map-layout { grid-template-columns: minmax(0, 1fr); } .map-layout .side { border-left: 0; border-top: 1px solid var(--hairline); } }
+@media (max-width: 900px) { .map-layout, .map-layout.with-side { grid-template-columns: minmax(0, 1fr); } .map-layout .side { border-left: 0; border-top: 1px solid var(--hairline); } }
 .side h3 { font-size: 18px; font-weight: 500; margin: 0 0 6px; }
 .kw { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
 .kw span { font-size: 12px; padding: 2px 8px; border-radius: 4px; background: var(--canvas); border: 1px solid var(--hairline); }
@@ -292,3 +293,37 @@ button:disabled { opacity: 0.6; cursor: wait; }
 .result-box pre { white-space: pre-wrap; font-size: 13px; background: var(--canvas); padding: 10px 12px; border-radius: 8px; }
 .result-box .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .result-box details summary { cursor: pointer; font-size: 14px; color: var(--ink-muted); }
+.now-last { display: block; font-size: 13px; color: var(--ink-muted); margin-top: 6px; }
+.wait-head { font-size: 16px; font-weight: 500; margin: 0 0 8px; }
+.wait-head .num { font-weight: 400; margin-left: 6px; }
+.flow { list-style: none; margin: 16px 0 0; padding: 0; counter-reset: f; }
+.flow li { counter-increment: f; display: grid; grid-template-columns: 28px 1fr; column-gap: 10px; padding: 8px 0; color: var(--ink-muted); }
+.flow li::before { content: counter(f); grid-row: span 2; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--hairline); display: flex; align-items: center; justify-content: center; font-size: 12px; }
+.flow li.on { color: var(--ink); }
+.flow li.on::before { background: var(--violet); border-color: var(--violet); color: #fff; }
+.flow li strong { font-weight: 500; }
+.flow li span { font-size: 13px; color: var(--ink-subtle); }
+
+/* 지도 탭 (D-C07) */
+.map-controls { gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.label-row { margin: 0; }
+.map-main { min-width: 0; }
+.map-main #topic-list { padding: 4px 8px 8px; }
+.side { animation: slidein 0.18s ease-out; }
+@keyframes slidein { from { opacity: 0; transform: translateX(12px); } to { opacity: 1; transform: none; } }
+.side-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.x-btn { border: 0; background: var(--control); color: var(--ink-muted); width: 28px; height: 28px; border-radius: 50%; cursor: pointer; flex: none; font-size: 13px; }
+.x-btn:hover { color: var(--ink); }
+.explain ol { padding-left: 18px; margin: 8px 0 14px; font-size: 14px; line-height: 1.6; color: var(--ink-muted); }
+.explain li { margin-bottom: 8px; }
+.explain li strong { display: block; color: var(--ink); font-weight: 500; }
+.explain .row { display: flex; gap: 8px; }
+.btn-ghost { background: none; color: var(--ink-muted); }
+.btn-ghost:hover { color: var(--ink); }
+table.data tr.sel td { background: #f3f0ff; }
+table.data th.c, table.data td.c { text-align: center; }
+.chg-up { background: #e6f4ea; color: #0b6b2b; }
+.chg-down { background: #fdecea; color: #a1261b; }
+.chg-flat { background: var(--control); color: var(--ink-muted); }
+.map-layout.with-side .side { max-height: 560px; overflow-y: auto; }
+[hidden] { display: none !important; }

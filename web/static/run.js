@@ -24,16 +24,27 @@ function render(p) {
       `<span class="st-sec num">${s.sec != null ? fmt(s.sec) : s.state === "running" ? "진행 중" : ""}</span></li>`;
   }).join("");
   const acts = p.activity || [];
-  const now = acts[acts.length - 1];
-  $("#now").textContent = p.status !== "running" ? (p.status === "done" ? "모든 단계를 마쳤습니다." : "멈췄습니다.")
-    : now ? `${now.step} · ${now.tool}${now.input ? " — " + now.input : ""}` : (p.stages.find((s) => s.state === "running") || {}).name || "준비 중";
+  const last = acts[acts.length - 1];
+  const caps = p.caps || {};
+  const DOING = {
+    preflight: "실행 전에 파이썬 환경·패키지·키·오늘 남은 가디언 호출 수를 확인하고 있어요.",
+    definition: "판정 기준을 정리하고 있어요.",
+    agent_collect: "에이전트가 어떤 검색어로 찾을지 정하고, 몇 건이 나오는지 세어 보고, 일부를 읽어 보며 검색어를 다듬고 있어요.",
+    check: "본수집에 필요한 가디언 호출 수를 계산해 오늘 남은 수와 비교하고 있어요.",
+    collect: `고른 검색어로 기사${caps.news ? ` ${caps.news.toLocaleString()}건` : ""}과 논문${caps.papers ? ` ${caps.papers.toLocaleString()}건` : ""}을 받고 있어요.`,
+    screen: "받은 글을 하나씩 읽고 판정 기준에 맞는지 판정하고 있어요. 맞는 글만 분석에 씁니다.",
+    topics: "뜻이 비슷한 글끼리 묶어 하위 주제를 찾고, 이름·연도별 비중·인사이트를 만들고 있어요.",
+  };
+  const running = p.stages.find((s) => s.state === "running");
+  $("#now").innerHTML = p.status !== "running" ? (p.status === "done" ? "모든 단계를 마쳤습니다." : "멈췄습니다.")
+    : `${esc(running ? DOING[running.key] || running.name : "준비 중")}` + (last ? `<span class="now-last">방금 한 일: ${esc(last.say || last.step)}</span>` : "");
   $("#activity").innerHTML = acts.slice().reverse().map((a) =>
-    `<li><span class="num subtle">${esc((a.time || "").slice(11, 19))}</span> <strong>${esc(a.step)}</strong> <span class="tool-pill">${esc(a.tool)}</span>` +
-    `<span class="act-in">${esc(a.input || "")}</span>${a.sec ? ` <span class="subtle num">${a.sec}초</span>` : ""}</li>`).join("") ||
+    `<li title="${esc(`${a.step} · ${a.tool}${a.input ? " — " + a.input : ""}`)}"><span class="num subtle">${esc((a.time || "").slice(11, 19))}</span> ${esc(a.say || a.step)}` +
+    `${a.sec ? ` <span class="subtle num">${a.sec}초</span>` : ""}</li>`).join("") ||
     `<li class="subtle">아직 기록이 없습니다.</li>`;
   if (p.approval_reason) {
     $("#reason").hidden = false;
-    $("#reason").innerHTML = `<p class="label">검색 조건 자동 선택 (판단 기준 D-034)</p><p>${esc(p.approval_reason)}</p>` +
+    $("#reason").innerHTML = `<p class="label">어떤 검색 결과를 쓸지 자동으로 고른 이유 (판단 기준 D-034)</p><p>${esc(p.approval_reason)}</p>` +
       (p.guardian ? `<p class="subtle">본수집 가디언 예상 ${esc(p.guardian["예상 호출"])}회 · 오늘 남은 ${esc(p.guardian["오늘 남은 호출"])}회</p>` : "");
   }
   const box = $("#result");

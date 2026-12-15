@@ -21,7 +21,7 @@ def markdown(data, v, topic_label, source_label, fake=False):
     if fake:
         L += ["> 주의: 화면 개발용 가짜 데이터로 만든 보고서입니다.", ""]
     L += [f"- 출처: {srcs}",
-          f"- 기간: {v['years'][0]}–{v['years'][-1]} (연 단위)",
+          f"- 기간: 기본값 최근 5년 ({v['years'][0]}–{v['years'][-1]}, 연 단위)",
           f"- 결과 폴더: `{source_label}`",
           f"- 내보낸 시각: {datetime.now():%Y-%m-%d %H:%M}", "",
           "## 요약", "",
@@ -30,31 +30,30 @@ def markdown(data, v, topic_label, source_label, fake=False):
         L.append(f"- 가장 큰 하위 주제: {k['biggest']['name']} ({k['biggest']['n']}건, {pct(k['biggest']['share'])})")
     if k["rising"]:
         r = k["rising"]
-        L.append(f"- 가장 많이 늘어난 하위 주제: {r['name']} ({r['from_year']} {pct(r['from'])} → {r['to_year']} {pct(r['to'])}, "
-                 f"{pp(r['diff'])}{'' if r['clear'] else ', 95% 구간이 0을 포함해 불확실'})")
+        L.append(f"- 최근 5년 가장 뚜렷하게 늘어난 하위 주제: {r['name']} ({r['from_year']} {pct(r['from'])} → {r['to_year']} {pct(r['to'])})")
     L += ["", "## 하위 주제", "",
-          f"| 하위 주제 | 문서 수 | 비중 | 변화 {w['from']}→{w['to']} |", "|---|---:|---:|---:|"]
+          "| 하위 주제 | 문서 수 | 비중 | 최근 5년 변화 |", "|---|---:|---:|:---:|"]
     for r in v["rows"]:
         c = r["change"]
-        L.append(f"| {r['name']} | {r['n']} | {pct(r['share'])} | {pp(c['diff'])}{'' if c['clear'] else ' (불확실)'} |")
+        L.append(f"| {r['name']} | {r['n']} | {pct(r['share'])} | {c['label']} |")
     years = v["years"]
     L += ["", "## 연도별 비중", "", "| 하위 주제 | " + " | ".join(map(str, years)) + " |", "|---|" + "---:|" * len(years)]
     for r in v["rows"]:
         cells = v["series"][str(r["topic"])]
         L.append(f"| {r['name']} | " + " | ".join(pct(c["share"]) + ("*" if c["small"] else "") for c in cells) + " |")
     L.append("| (연도별 전체 문서 수) | " + " | ".join(str(v["year_total"][y]) for y in years) + " |")
-    L += ["", "\\* 표본 작음: 그 해 전체 문서 30건 미만 또는 하위 주제 문서 5건 미만 (D-B10)."]
+    L += ["", "\\* 표본 작음: 그 해 전체 문서 30건 미만 또는 하위 주제 문서 5건 미만 (D-B10).",
+          "최근 5년 변화: 연도별 비중의 추세 검정(코크란-아미티지, 하위 주제 여러 개라 BH 보정 q < 0.05)이 뚜렷하면 증가·감소, "
+          "아니면 일정(뚜렷한 증감이 확인되지 않음)."]
     if data.get("insights"):
-        L += ["", "## AI 인사이트 (LLM 작성, 숫자는 코드가 대조)", ""]
+        L += ["", "## AI 인사이트", ""]
         for i in data["insights"]:
-            flags = ["숫자 대조 통과" if i.get("verified") else "숫자 불일치"]
-            if i.get("interpretation") in ("partial", "unsupported"):
-                flags.append({"partial": "해석 일부만 확인", "unsupported": "해석 확인 안 됨"}[i["interpretation"]])
             hr = i.get("human_review") or {}
-            flags.append("사람 검토 완료" if hr.get("status") == "approved" else "사람 검토 전")
             L.append(f"### {(i.get('kind') + ': ') if i.get('kind') else ''}{i['text']}")
-            L.append(f"_{' · '.join(flags)}_")
+            if not i.get("verified"):
+                L.append("_숫자 불일치_")
             L += [f"- {x}" for x in i.get("details", [])]
+            L.append("- " + ("사람 검토 완료" if hr.get("status") == "approved" else "사람 검토 전"))
             if i.get("interpretation_reason") and i.get("interpretation") != "supported":
                 L.append(f"- (해석 확인) {i['interpretation_reason']}")
             L.append("")
