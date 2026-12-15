@@ -1,0 +1,593 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 368,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.484,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "",
+    "keywords": [
+      "jobs",
+      "people",
+      "uk",
+      "government",
+      "tech",
+      "young",
+      "new",
+      "technology",
+      "years",
+      "young people"
+    ],
+    "size": 281,
+    "representative_doc_ids": [
+      "8a5b35c644a6579684a0f29914ca8c366619af8e986662bbd6dcfbfba154ed67",
+      "4ff2ab5bbb018535b3535b72dcdb6cc448503079e9c97eb1d7cd77fbc2a05cc3",
+      "c921e5a3357873ad79dd37c735a21b7db910e8767badb4b6ed967ed7f30be0b0",
+      "2131a49f420c8850d6a5556c97df26191692115fb267fca620f377ab96f55b19",
+      "5698e809e332002405fc076ee586e4a75d31cff7fb9af3579d71e221e271a714",
+      "W7151427374"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.463,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 1,
+    "name": "",
+    "keywords": [
+      "employment",
+      "labor",
+      "economic",
+      "productivity",
+      "automation",
+      "unemployment",
+      "market",
+      "labor market",
+      "impact",
+      "displacement"
+    ],
+    "size": 178,
+    "representative_doc_ids": [
+      "W7215500078",
+      "W7134951171",
+      "W7220234639",
+      "W4402936359",
+      "W7128161287",
+      "W4406035988"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.191,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 2,
+    "name": "",
+    "keywords": [
+      "employee",
+      "insecurity",
+      "employees",
+      "organizational",
+      "job",
+      "performance",
+      "perceived",
+      "psychological",
+      "job crafting",
+      "crafting"
+    ],
+    "size": 129,
+    "representative_doc_ids": [
+      "W7165375904",
+      "W7165691312",
+      "W7134121628",
+      "W7163377443",
+      "W7213548893",
+      "W7237349028"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.171,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 3,
+    "name": "",
+    "keywords": [
+      "film",
+      "image",
+      "art",
+      "creative",
+      "images",
+      "actor",
+      "films",
+      "fashion",
+      "actors",
+      "cinema"
+    ],
+    "size": 122,
+    "representative_doc_ids": [
+      "faa9d03f8b4079a71350255e3ba9077a5dedd83a296e4369b66f6816ff0ca2ff",
+      "e502214714a3f365714960fe54b283ca50bb652c8c8f8052fbfa594ac0d0de0b",
+      "bd2cbc7fe8a5d8fa25d567835bff1af6090be192c308db0a0b074f6e70530e8c",
+      "350e8d1e1251972b478b9eb9f960dbc8b40f55dcf5f7bb871adea3756a3ab03d",
+      "41a0f772447991ae2cb1646380bbd03bc58946a82d3e71c657bc7b7b286ee0e9",
+      "W4387058523"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.541,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 4,
+    "name": "",
+    "keywords": [
+      "music",
+      "copyright",
+      "artists",
+      "creative",
+      "musicians",
+      "australian",
+      "authors",
+      "books",
+      "book",
+      "companies"
+    ],
+    "size": 99,
+    "representative_doc_ids": [
+      "2655e9894ab829cdc8e0d9ab643feacdc18f8ea3a2abc26b3f7fdad9426bbf27",
+      "95c13e0d79bfa93749c9b6e9a8be8c9346076b168e4f2e955fb837977a7978f0",
+      "749affd7678cf62988fb0ca02cf864ad40410d9da1a1cf7b45bd6cbdafc0b4d1",
+      "12e4c176c71a72a884e0c96652647e2b4d3fd773062660a3d34e3330264f4973",
+      "913b30761dec63e5d8db1bedd1856bb730aa527df7377735a866e43a1c9b2622",
+      "W7165614087"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.505,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 5,
+    "name": "",
+    "keywords": [
+      "legal",
+      "law",
+      "rights",
+      "algorithmic",
+      "automated",
+      "protection",
+      "eu",
+      "labor",
+      "employment",
+      "systems"
+    ],
+    "size": 94,
+    "representative_doc_ids": [
+      "425c0a219db108eebe4545f2f7386cd67d842a0b5fd32c097b70444924525384",
+      "W7213270943",
+      "W4360621106",
+      "W4367291702",
+      "W7216671128",
+      "W4362583688"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.128,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 6,
+    "name": "",
+    "keywords": [
+      "cut",
+      "cuts",
+      "company",
+      "meta",
+      "chief",
+      "staff",
+      "chief executive",
+      "banking",
+      "jobs",
+      "executive"
+    ],
+    "size": 90,
+    "representative_doc_ids": [
+      "1db13b1120ad891aa484573ec8f7d3c314df39caca55390610d388bae0e89405",
+      "6355544c8350657c3ddbcd5b90c9a0264241c44c6b93d066e058eb5e3d6885ae",
+      "0de7c34ff297169e406ef0ff7dc2f609d6c1026849e93b7261f7f7ec9dc58b26",
+      "907f507df39b514d3790693bdf8f1741c66d6a374afed2f0a1acd45044ab0b45",
+      "b4d83cd131e8f5ed50e218956807620794ee908c0558d9de0d33a01e4cbc04d7",
+      "89c41a2541faf603a0df36952feaee6245ed042c4fb351599e978ad84907532c"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.422,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 7,
+    "name": "",
+    "keywords": [
+      "healthcare",
+      "care",
+      "health",
+      "clinical",
+      "patients",
+      "patient",
+      "medical",
+      "social work",
+      "hospital",
+      "attitudes"
+    ],
+    "size": 86,
+    "representative_doc_ids": [
+      "13a96d2478b2e82f6d7fc961213dbea6ca987c95f83e80032485d3e31f760e1d",
+      "360d23cf46dbb1aab7c5880d5d6af45fd2e4ed3f0438485524c815ccaae9dbc4",
+      "W7155591974",
+      "W4414379925",
+      "W7171703998",
+      "W7168390406"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.733,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 8,
+    "name": "",
+    "keywords": [
+      "resume",
+      "matching",
+      "job",
+      "recommendation",
+      "recruitment",
+      "language",
+      "nlp",
+      "career",
+      "postings",
+      "candidate"
+    ],
+    "size": 73,
+    "representative_doc_ids": [
+      "W7160559878",
+      "W7119768033",
+      "W7154829172",
+      "W7159881248",
+      "W7164414906",
+      "W7154997809"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.808,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 9,
+    "name": "",
+    "keywords": [
+      "education",
+      "skills",
+      "employability",
+      "students",
+      "readiness",
+      "competencies",
+      "learning",
+      "workforce readiness",
+      "educational",
+      "digital"
+    ],
+    "size": 64,
+    "representative_doc_ids": [
+      "W7162258887",
+      "W7240086586",
+      "W7117985569",
+      "W7171555550",
+      "W7220372222",
+      "W7215205878"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.859,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 10,
+    "name": "",
+    "keywords": [
+      "writers",
+      "strike",
+      "hollywood",
+      "actors",
+      "studios",
+      "television",
+      "sagaftra",
+      "guild",
+      "union",
+      "wga"
+    ],
+    "size": 60,
+    "representative_doc_ids": [
+      "4e7832a2669ef2a2baed29c070c4191629cb932c2a6b3cbf4d5d2d0ce586b9d4",
+      "4486b76862857ce59a2ef7a14fa7c195a7360253bec58d3852c71681065582da",
+      "4f4856865baba76c1e4c09a5742e4dba6347315bb6901c209f56a190fb69ceb6",
+      "56d0265060a6e71198ead6696807b561d0daacabf5ffd1321dc127446b45bb94",
+      "9805ad1c9392aeae004a531f8355d06552a654cd5f5d4df7ba8987cd31d6b437",
+      "b2e034d4c8d20df982d97e07272c46ea93c859a26ee8444ebc45645e4a36fd9e"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.65,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 11,
+    "name": "",
+    "keywords": [
+      "gig",
+      "algorithmic",
+      "platform",
+      "algorithmic management",
+      "gig workers",
+      "gig economy",
+      "management",
+      "workers",
+      "platform workers",
+      "economy"
+    ],
+    "size": 58,
+    "representative_doc_ids": [
+      "W7165755328",
+      "W7240943715",
+      "W7204471563",
+      "W4385952947",
+      "W7167258666",
+      "W4402899711"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.362,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 12,
+    "name": "",
+    "keywords": [
+      "robots",
+      "robot",
+      "cars",
+      "food",
+      "autonomous",
+      "vehicles",
+      "humanoid",
+      "selfdriving",
+      "packages",
+      "amazon"
+    ],
+    "size": 50,
+    "representative_doc_ids": [
+      "c9d1ce55962200523d6760240f76e9ef5c403aa4d90ff7f6d0a67d354d37ed86",
+      "cad08126fc2fbec87bf7da650965b5a59424866c650cffb535c0b80a0f915267",
+      "033bf8c6a6daae5124dfb0bcb5d07387505fc2a5a3894aab97f6439646510d8c",
+      "f560926a51d7c817747a423bc3c8c145ac250f9fb0bbe8b70ae898a6c10c2167",
+      "d322d849c22b868be0017bf4daa881288eef23fe983ce9096a6627860f261740",
+      "cb4e0e9bfcf254b31498d3f7a4069fd621d919dc217a3a2e99e047f4b0e172a5"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.8,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 13,
+    "name": "",
+    "keywords": [
+      "surveillance",
+      "drivers",
+      "monitoring",
+      "couriers",
+      "cameras",
+      "staff",
+      "amazon",
+      "facial",
+      "uber",
+      "monitored"
+    ],
+    "size": 48,
+    "representative_doc_ids": [
+      "64c462c87525720e0c4e9dec4b82b637ae3de92e0a143cbda7af77b2e089ad88",
+      "5dd239d0fda831d0defed66d418b9fe82f10421c8206b988b37536664c2f2861",
+      "6ecc456a82eb9de4a87a1fa4ec311748710be0d5c713061615679f50072edfe1",
+      "0b74f933348eba0f6f083e7f0bca3141725ac6a384efc08471500f93a0423d46",
+      "73ec51c43bf30f9cab148ad0fd866c83745e0956a8cd981f01c551b1cdc74a2a",
+      "91121a70a7eb7f952bb4a5eabf38c64a74922b7ebc759ebc2db5a07cf5d7469b"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.521,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 14,
+    "name": "",
+    "keywords": [
+      "hr",
+      "hrm",
+      "human resource",
+      "management",
+      "resource",
+      "resource management",
+      "workforce",
+      "analytics",
+      "employee",
+      "workforce management"
+    ],
+    "size": 45,
+    "representative_doc_ids": [
+      "W7215908947",
+      "W7128910145",
+      "W4406103423",
+      "W7128910449",
+      "W7216629939",
+      "W4408303886"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.422,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 15,
+    "name": "",
+    "keywords": [
+      "teachers",
+      "students",
+      "school",
+      "exams",
+      "education",
+      "university",
+      "teacher",
+      "curriculum",
+      "epistemic",
+      "schools"
+    ],
+    "size": 43,
+    "representative_doc_ids": [
+      "f2af0f1ec135f4afe33d547a87ff0e5d36023954b940d40c25089475d33e0b59",
+      "d02b7f246361224cb6e0c946d417dc60fa08f11fc16e3eda72b102bbf6c4d7af",
+      "becd0460b0bd15ae3432e29d68798aebb3bc22e7f6b54e55fb69b339271f7cf7",
+      "062f08284c31e40c70609cd927ea96b17ca39935d447b48bc8a0a9a2137ddb45",
+      "W7204361827",
+      "W7212395381"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.791,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 16,
+    "name": "",
+    "keywords": [
+      "construction",
+      "safety",
+      "attrition",
+      "machine learning",
+      "machine",
+      "random forest",
+      "retention",
+      "forest",
+      "learning",
+      "shap"
+    ],
+    "size": 40,
+    "representative_doc_ids": [
+      "W4404490029",
+      "W7214580992",
+      "W7161386549",
+      "W4406172119",
+      "W7204124251",
+      "W4381243119"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.875,
+    "borderline_heavy": true
+  },
+  {
+    "topic": 17,
+    "name": "",
+    "keywords": [
+      "collaborative",
+      "operational",
+      "ai agents",
+      "scheduling",
+      "agents",
+      "hrc",
+      "intelligent",
+      "collaboration",
+      "intelligent robots",
+      "humanrobot"
+    ],
+    "size": 39,
+    "representative_doc_ids": [
+      "W4402141639",
+      "W4410699431",
+      "W7134198549",
+      "W7163810072",
+      "W7142437702",
+      "W7225757562"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.615,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 18,
+    "name": "",
+    "keywords": [
+      "labor",
+      "personnel",
+      "russian",
+      "digital",
+      "labor market",
+      "digitalization",
+      "market",
+      "technologies",
+      "digital technologies",
+      "modern"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "W7129007818",
+      "W4315498069",
+      "W4312644049",
+      "W4366590732",
+      "W4417502025",
+      "W7223703770"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.583,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 19,
+    "name": "",
+    "keywords": [
+      "chatgpt",
+      "writing",
+      "chatbot",
+      "write",
+      "text",
+      "emails",
+      "content",
+      "chatbots",
+      "prompt",
+      "essays"
+    ],
+    "size": 32,
+    "representative_doc_ids": [
+      "789e5ef1f3cbd07278790fcc459a38dcd858aeb6314298155529b24308c1c095",
+      "a8c4a1b689622da56d38aec191a1f3897bef8228515efed8ce8aa1ba62825d2f",
+      "2ba8c521b750212bfb65650abc8e9e1749f11df343d6f6a7ab7f98497aaf3fbc",
+      "ff9ef0e487324f1e0982a20eb6899e7c682d3f7043aba4f84b8eef8177f8eb00",
+      "2fe4a21b4b968de07962a913a93e2a5c28f837e5cadc74105d82909cdcb7359b",
+      "W4210635942"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.75,
+    "borderline_heavy": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "run_id": "20261215-235123-topics",
+  "total_sec": 11.4,
+  "api_calls": {
+    "bertopic": 0
+  },
+  "cost_usd": 0.0
+}

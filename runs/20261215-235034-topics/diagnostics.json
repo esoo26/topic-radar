@@ -1,0 +1,243 @@
+{
+  "n_topics": 18,
+  "outlier_share": 0.269,
+  "outlier_share_by_source": {
+    "news": 0.396,
+    "paper": 0.239
+  },
+  "single_source_topic_share": 0.944,
+  "news_share_by_topic": {
+    "0": 0.009,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.035,
+    "4": 0.0,
+    "5": 0.956,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 1.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.167,
+    "16": 1.0,
+    "17": 1.0
+  },
+  "borderline": {
+    "-1": {
+      "borderline_share": 0.233,
+      "expected": 0.231,
+      "heavy": false
+    },
+    "0": {
+      "borderline_share": 0.257,
+      "expected": 0.153,
+      "heavy": false
+    },
+    "1": {
+      "borderline_share": 0.016,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "2": {
+      "borderline_share": 0.241,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "3": {
+      "borderline_share": 0.07,
+      "expected": 0.161,
+      "heavy": false
+    },
+    "4": {
+      "borderline_share": 0.333,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "5": {
+      "borderline_share": 0.178,
+      "expected": 0.427,
+      "heavy": false
+    },
+    "6": {
+      "borderline_share": 0.128,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "7": {
+      "borderline_share": 0.139,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "8": {
+      "borderline_share": 0.355,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "9": {
+      "borderline_share": 0.032,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "10": {
+      "borderline_share": 0.828,
+      "expected": 0.44,
+      "heavy": true
+    },
+    "11": {
+      "borderline_share": 0.0,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "12": {
+      "borderline_share": 0.0,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "13": {
+      "borderline_share": 0.0,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "14": {
+      "borderline_share": 0.08,
+      "expected": 0.151,
+      "heavy": false
+    },
+    "15": {
+      "borderline_share": 0.444,
+      "expected": 0.199,
+      "heavy": false
+    },
+    "16": {
+      "borderline_share": 0.062,
+      "expected": 0.44,
+      "heavy": false
+    },
+    "17": {
+      "borderline_share": 0.562,
+      "expected": 0.44,
+      "heavy": false
+    }
+  },
+  "sensitivity": [
+    {
+      "min_cluster_size": 15,
+      "method": "eom",
+      "n_topics": 2,
+      "outlier_share": 0.002,
+      "outlier_share_by_source": {
+        "news": 0.0,
+        "paper": 0.003
+      },
+      "largest": 942,
+      "largest_share": 0.982
+    },
+    {
+      "min_cluster_size": 16,
+      "method": "eom",
+      "n_topics": 18,
+      "outlier_share": 0.269,
+      "outlier_share_by_source": {
+        "news": 0.396,
+        "paper": 0.239
+      },
+      "largest": 109,
+      "largest_share": 0.114
+    },
+    {
+      "min_cluster_size": 18,
+      "method": "eom",
+      "n_topics": 16,
+      "outlier_share": 0.286,
+      "outlier_share_by_source": {
+        "news": 0.484,
+        "paper": 0.239
+      },
+      "largest": 109,
+      "largest_share": 0.114
+    }
+  ],
+  "cluster_choice": {
+    "rule": "가장 큰 하위 주제가 전체 문서의 40%를 넘으면, 후보 중 가장 큰 묶음 40% 이하·미분류 35% 이하·하위 주제 2개 이상인 설정에서 원래 크기에 가장 가까운 것",
+    "triggered": true,
+    "initial": {
+      "min_cluster_size": 15,
+      "method": "eom",
+      "n_topics": 2,
+      "outlier_share": 0.002,
+      "outlier_share_by_source": {
+        "news": 0.0,
+        "paper": 0.003
+      },
+      "largest": 942,
+      "largest_share": 0.982
+    },
+    "candidates": [
+      {
+        "min_cluster_size": 16,
+        "method": "eom",
+        "n_topics": 18,
+        "outlier_share": 0.269,
+        "outlier_share_by_source": {
+          "news": 0.396,
+          "paper": 0.239
+        },
+        "largest": 109,
+        "largest_share": 0.114
+      },
+      {
+        "min_cluster_size": 18,
+        "method": "eom",
+        "n_topics": 16,
+        "outlier_share": 0.286,
+        "outlier_share_by_source": {
+          "news": 0.484,
+          "paper": 0.239
+        },
+        "largest": 109,
+        "largest_share": 0.114
+      },
+      {
+        "min_cluster_size": 20,
+        "method": "eom",
+        "n_topics": 15,
+        "outlier_share": 0.281,
+        "outlier_share_by_source": {
+          "news": 0.478,
+          "paper": 0.234
+        },
+        "largest": 109,
+        "largest_share": 0.114
+      },
+      {
+        "min_cluster_size": 22,
+        "method": "eom",
+        "n_topics": 15,
+        "outlier_share": 0.281,
+        "outlier_share_by_source": {
+          "news": 0.478,
+          "paper": 0.234
+        },
+        "largest": 109,
+        "largest_share": 0.114
+      }
+    ],
+    "chosen": {
+      "min_cluster_size": 16,
+      "method": "eom",
+      "n_topics": 18,
+      "outlier_share": 0.269,
+      "outlier_share_by_source": {
+        "news": 0.396,
+        "paper": 0.239
+      },
+      "largest": 109,
+      "largest_share": 0.114
+    },
+    "reason": "최소 묶음 15에서 가장 큰 하위 주제가 문서의 98%(942건)로 한 덩어리로 뭉쳤다. 기준을 만족하는 후보 중 원래 크기에 가장 가까운 최소 묶음 16(eom)로 다시 묶었다: 하위 주제 18개, 가장 큰 묶음 11%, 미분류 27%."
+  }
+}

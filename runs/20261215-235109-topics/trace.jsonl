@@ -1,0 +1,1 @@
+{"time": "2026-12-15T23:51:22", "step": "토픽모델", "tool": "bertopic", "input": {"corpus": "data/20261213-163109-screen/corpus.jsonl", "docs": 2035}, "output": {"n_topics": 20, "outlier_share": 0.181, "outlier_share_by_source": {"news": 0.193, "paper": 0.17}, "single_source_topic_share": 0.7}, "ms": 12118, "api_calls": 0, "cost_usd": 0.0, "tokens": null}

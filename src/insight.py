@@ -372,9 +372,14 @@ def interpretation_check(results, topics, docs, doc_topics, by_id, tracer=None):
                                   "facts": [by_id[f]["statement"] for f in r["fact_ids"] if f in by_id], "subtopics": [
             {"name": topics[t]["name"], "sample": [doc_line(d, docs) for d in samples[t] if d in docs]}
             for t in r["topics"]]}, ensure_ascii=False))
-    chk = ask_json(CHECKER, "<insights>\n" + "\n".join(blocks) + "\n</insights>", CHECK_SCHEMA, ChkList,
-                   "record_checks", "인사이트별 해석 확인 결과를 기록한다.", tracer=tracer, step="해석 확인")
-    got = {c.index: c for c in chk.checks}
+    try:
+        chk = ask_json(CHECKER, "<insights>\n" + "\n".join(blocks) + "\n</insights>", CHECK_SCHEMA, ChkList,
+                       "record_checks", "인사이트별 해석 확인 결과를 기록한다.", tracer=tracer, step="해석 확인")
+        got = {c.index: c for c in chk.checks}
+    except ValueError as e:     # 해석 확인이 실패해도 인사이트는 낸다 → '확인 못함' (D-B22)
+        if tracer:
+            tracer.log("해석 확인", "guard", "", {"형식 실패": str(e)[:200]}, 0)
+        got = {}
     for i, r in enumerate(results):
         c = got.get(i)
         r["interpretation"] = c.verdict if c and r["topics"] else "unchecked"

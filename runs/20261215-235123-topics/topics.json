@@ -1,0 +1,593 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 433,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.342,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "",
+    "keywords": [
+      "students",
+      "learning",
+      "education",
+      "communication",
+      "media",
+      "mental",
+      "climate crisis",
+      "crisis",
+      "young",
+      "health"
+    ],
+    "size": 161,
+    "representative_doc_ids": [
+      "a5b9454d0cc2893ec3e626f970d8120eeedb1e48136ddf2f218d50635377d8b2",
+      "57f26521cd03aa47c837a7de51aacf9b28b8d738fd3d25275dedcd463fcf3726",
+      "W7203613437",
+      "W4402157237",
+      "W4414705366",
+      "W4414841262"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.23,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 1,
+    "name": "",
+    "keywords": [
+      "heat",
+      "temperatures",
+      "heatwave",
+      "extreme heat",
+      "hottest",
+      "extreme",
+      "health",
+      "urban",
+      "weather",
+      "record"
+    ],
+    "size": 113,
+    "representative_doc_ids": [
+      "0c656cf89f0ed7084e822a8a45a35900deea5154adc02d52d91b4e5e65931b90",
+      "a8172177ec2b966f162b5317f3b1a7a1d6131cd9fc56051196531fcec32cf035",
+      "c58f1a2cbdb71cec465f22ba7248f91707de8948c17fcd14ffb96e97be0405f5",
+      "768a27826346726d209f46678b1f0d1a64c15a2d2912fd6ce94de12c3cb92325",
+      "W4404376448",
+      "W7224166967"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.345,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 2,
+    "name": "",
+    "keywords": [
+      "water",
+      "precipitation",
+      "river",
+      "vegetation",
+      "rainfall",
+      "model",
+      "basin",
+      "hydrological",
+      "changes",
+      "cover"
+    ],
+    "size": 108,
+    "representative_doc_ids": [
+      "e4f2ab4c7a3afa37f9d93f7b140980284c8684421dcc345c196ffe1a773fe5c7",
+      "W4404065989",
+      "W4401889370",
+      "W7168340578",
+      "W7131245340",
+      "W4386607945"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.231,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 3,
+    "name": "",
+    "keywords": [
+      "ghg",
+      "waste",
+      "emissions",
+      "greenhouse",
+      "carbon",
+      "greenhouse gas",
+      "gas",
+      "ghg emissions",
+      "emission",
+      "dairy"
+    ],
+    "size": 100,
+    "representative_doc_ids": [
+      "9bdcf8340ca50a52897d3f371e263cbe71c072bbe831f44af96cc8f8ff60c4cd",
+      "W4392000571",
+      "W4413565473",
+      "W4412363348",
+      "W4285296761",
+      "W7116862741"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.4,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 4,
+    "name": "",
+    "keywords": [
+      "coral",
+      "sea",
+      "ice",
+      "marine",
+      "coastal",
+      "reef",
+      "ocean",
+      "bleaching",
+      "reefs",
+      "arctic"
+    ],
+    "size": 95,
+    "representative_doc_ids": [
+      "ad2769878d9e4551af65ad654a8ef0a859fbcee93fef730cdc1e6f71c0aa2a9f",
+      "35c9d07eab555929798dd32ade4ab44d893f51bf742855fc9144c981cdffbc78",
+      "dfdecd53fac5ce75605a7ad5cbb59c2e6747ecf5b2a22dd1e4a544e6544a0c11",
+      "W4322489992",
+      "W4415748642",
+      "W7162118562"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.253,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 5,
+    "name": "",
+    "keywords": [
+      "summit",
+      "countries",
+      "cop28",
+      "climate summit",
+      "agreement",
+      "fossil",
+      "talks",
+      "15c",
+      "fossil fuels",
+      "paris"
+    ],
+    "size": 91,
+    "representative_doc_ids": [
+      "17090c5c55f12bdc7dd333822d0b7af52345c1673d814dbf355902ad39f72ed0",
+      "28c757a508ba9e73abdf546f651411feb160103d26aae811abf158cc6b857773",
+      "b59a85bb4190b67facd847dae9e58a42a006c59a3a9904fa3c1eed0b3ce02ede",
+      "d86f35243985643236e9059f8089ba6d121a55a7712305ae1e15c8b0f6f616e2",
+      "9d495f3e6aed357b2030db1276e0cbeb4c9d9291666fb9dfc62719cb1e68ef0d",
+      "W4379532246"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.077,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 6,
+    "name": "",
+    "keywords": [
+      "party",
+      "labour",
+      "net zero",
+      "zero",
+      "net",
+      "green",
+      "leader",
+      "rishi",
+      "mps",
+      "sunak"
+    ],
+    "size": 62,
+    "representative_doc_ids": [
+      "96abbd620de663bb79645d169fcf9cbbcdeabe4c5ebee2b0067899c659a1ffc4",
+      "afb97ac23947bbca4927d307b758dabaf8d02ec02fd65dffac3ef4386af8b425",
+      "8231937af2de6ef0553636b9029b8a20d97b15735cfd14452bfb8aec21c1e0a3",
+      "f1ddb6cd16fd3a8d94ddfea1b09035d2e7e08f63426b0d459ecdbc49e74252f7",
+      "28bb7cb4026e253c779016aab0436ee75d9b651fe27d29ad2d9273c117ff49db",
+      "967994ff6224a1acc8faafe61b74a66ad9526000b03bf47339ff62186f21e683"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.306,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 7,
+    "name": "",
+    "keywords": [
+      "farmers",
+      "adaptation",
+      "farming",
+      "agricultural",
+      "adaptation strategies",
+      "livestock",
+      "households",
+      "strategies",
+      "change adaptation",
+      "rural"
+    ],
+    "size": 60,
+    "representative_doc_ids": [
+      "W4313583361",
+      "W4414594242",
+      "W4293282316",
+      "W4412395267",
+      "W4399997882",
+      "W4284899019"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.083,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 8,
+    "name": "",
+    "keywords": [
+      "food",
+      "production",
+      "food security",
+      "crop",
+      "productivity",
+      "security",
+      "wheat",
+      "agricultural",
+      "eggs",
+      "mango"
+    ],
+    "size": 51,
+    "representative_doc_ids": [
+      "0b86356a1c1e9cd1b3d289e00d15f1b4be76cbbba99ec7208b7d77903ea59979",
+      "3326b81065277f35cfb6bcefece05351b0a09510b0ae7b7a4da9e8c72c64481b",
+      "W4306353433",
+      "W4408087578",
+      "W7225717254",
+      "W4308898350"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.098,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 9,
+    "name": "",
+    "keywords": [
+      "energy",
+      "grid",
+      "solar",
+      "bills",
+      "electricity",
+      "australia",
+      "households",
+      "nuclear",
+      "renewables",
+      "power"
+    ],
+    "size": 50,
+    "representative_doc_ids": [
+      "5b4cac740ad2a452ba46aea68988a3768df152f58a5e157bf8c654c047cb2aa9",
+      "6ae0381270176b23eaf6c21b0fd0a60f92808c6b5cf6164f1949ab75a351cb9e",
+      "7db321e16aba047c2b8e3f3cd02cce4280c1d4fc96af4d7e0de909d6118fb4cf",
+      "31b5023b7cf9a15e723cf9d056059983d338aec27710d4c1220776b9890abd17",
+      "835d163ddf7ccfd161cceacfc3516a7ab52d493e6527425acaa6cbe4257ef7c2",
+      "93ec3cf1d48f1e0eaf2eaf9e8dd0a94f3a286d9c25a2e5069a34a013ae1b2bcc"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.58,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 10,
+    "name": "",
+    "keywords": [
+      "electric",
+      "car",
+      "cars",
+      "vehicles",
+      "vehicle",
+      "sales",
+      "electric cars",
+      "standards",
+      "electric vehicles",
+      "petrol"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "d0d41dba971a16238537da7bd6d642ede06ad357ebee0cf3a2d35e5fdba657c0",
+      "a1b7c98015ef7b7788dba7629a12e6494dbaa0cd4ba98383b6d3d72a394da394",
+      "2f00c97279bdc96e278d1fcea1ed79568a3bc0c09b7a5b4a01e8f2b0746a91cb",
+      "d7481cf9c68748b7149fa4cf11360757023f93201c625b8a7772ce1fb7745aed",
+      "986a0600d7386a8654804224ee525bd07d8337e4956aa434ddbcc99449eb3882",
+      "W4280536460"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.556,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 11,
+    "name": "",
+    "keywords": [
+      "species",
+      "distribution",
+      "habitat",
+      "et al",
+      "suitable",
+      "et",
+      "biodiversity",
+      "conservation",
+      "al",
+      "assessed"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "W7215372097",
+      "W4410615353",
+      "W4320729007",
+      "W4401915421",
+      "W7131673555",
+      "W4413088154"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.194,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 12,
+    "name": "",
+    "keywords": [
+      "banks",
+      "companies",
+      "investors",
+      "bank",
+      "disclosures",
+      "firms",
+      "financial",
+      "woodside",
+      "esg",
+      "shareholders"
+    ],
+    "size": 32,
+    "representative_doc_ids": [
+      "893d2ec2c8f64817ad2cc93220f679b071235046c271cd4e9c8e98e99cb2e36c",
+      "a45f1cb1aa2bcdf5b4d8033b3d147e1510acb30c2bd91fb1128d428011907446",
+      "6fb845f2fa477cb252165738a43d33b7a2d20564f4d65b24c25517c4bb68c680",
+      "8b523871a3f279e7abe4c83793946a18a20d06df0710fcb2284523ef87af9327",
+      "W4386414853",
+      "W4406491375"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.25,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 13,
+    "name": "",
+    "keywords": [
+      "tourism",
+      "tourists",
+      "preferences",
+      "cruise",
+      "cultural",
+      "community",
+      "ethnographic",
+      "island",
+      "perspectives",
+      "islands"
+    ],
+    "size": 31,
+    "representative_doc_ids": [
+      "9a934ece3f8c1a93272a1e89d5c22e677ce24db0e759c5fd4044c495d1c22c16",
+      "976f3e580f07988180b7257f2bad9bfd7dde1aeeae4310be1903131470d18455",
+      "W7236575334",
+      "W7127622569",
+      "W4407078941",
+      "W7167409055"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.323,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 14,
+    "name": "",
+    "keywords": [
+      "malaria",
+      "dengue",
+      "incidence",
+      "disease",
+      "diseases",
+      "spread",
+      "transmission",
+      "aedes",
+      "pest",
+      "infectious"
+    ],
+    "size": 31,
+    "representative_doc_ids": [
+      "a530bb722250e840a596acf2bf91ee34f7f6c84fa1b07e86b99631de257aa54b",
+      "ab9e1cdadefb8b426c0bdbb9e747ebb00a74ea43c3132f0e63db1bb0037a36ba",
+      "W4401429559",
+      "W7215712546",
+      "W4408252152",
+      "W4385540854"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.194,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 15,
+    "name": "",
+    "keywords": [
+      "wildfires",
+      "wildfire",
+      "fires",
+      "air",
+      "air pollution",
+      "smoke",
+      "pollution",
+      "flames",
+      "people",
+      "new mexico"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "4736543527cef00fd3ae2afd1197a2fb713758e757cdff1c99e414be7709b9f8",
+      "312dbcb3de6476b2fd0604f44933a8368de5044bb32f7bb96f445dfdc51d36f7",
+      "34e56b3f0eac7bd0c0a593780935bce546164dfd567d54595150a5039babd41b",
+      "8d9a5284668397e298e7377cfb779aeb1ba41da7e0060bd227ff0a27aa62bafd",
+      "c81387a261d2f7721cd80a4f1009e15a93d342ef8fb1535f5a09f1640111e5ba",
+      "8f68a6e73981122f1de5e09546c5722e2d55cf0364a2143b75c793117b0fb97c"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.6,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 16,
+    "name": "",
+    "keywords": [
+      "law",
+      "legal",
+      "advisory",
+      "court",
+      "rights",
+      "european",
+      "international",
+      "litigation",
+      "human rights",
+      "cases"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "e42d0ca70c4b1f1bbdd78e91ef05105a6f16ba45e63f91e118ca8629c33347bc",
+      "e958725d00aedf7779d63be33a8312abc5843196699e59fb639c31920238daed",
+      "W4413797301",
+      "W4402545066",
+      "W4402380329",
+      "W7128632543"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.133,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 17,
+    "name": "",
+    "keywords": [
+      "oil",
+      "north sea",
+      "ukraine",
+      "drilling",
+      "gas",
+      "russian",
+      "oil gas",
+      "windfall",
+      "licences",
+      "north"
+    ],
+    "size": 28,
+    "representative_doc_ids": [
+      "5fe155193ae97733443f91d204c55991b6bfb4af8c37564da296e4cd15eeb717",
+      "592da7f49cf13f335ccb60d7ba983ffefb9976cae4e618d692ead153822fc1f0",
+      "c82c6f3c5f7bb02ab1b7af82c28da753a49eb1521a88c35a3210b41feca01f15",
+      "a27760d66e7329c45ca65dd9fa68aaaff4b421a68bbc17007322defd2dcdd6bd",
+      "e7325151db7b8a3a7e15a661dc70aa9d65a894b859ced3ed2a4ad27ad996e67c",
+      "119a2a4f266ec3bb69ead18eb35085fb7ec082151549099fe784e2ce9f418c44"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.393,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 18,
+    "name": "",
+    "keywords": [
+      "forest",
+      "pine",
+      "forests",
+      "trees",
+      "plant",
+      "treatments",
+      "protective",
+      "belts",
+      "tree",
+      "plantation"
+    ],
+    "size": 26,
+    "representative_doc_ids": [
+      "0d0d491017a2b6df58b69e31ee42daa9f70f521b77c00ca2563c0123a04dd65a",
+      "f32a052833dfe5b348bcfb77892117879a6cf219abd47f8a2d54fd25f3a99509",
+      "W4410453459",
+      "W7207649632",
+      "W4281774217",
+      "W4415223829"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.308,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 19,
+    "name": "",
+    "keywords": [
+      "rain",
+      "indonesia",
+      "storm",
+      "flooding",
+      "sri lanka",
+      "lanka",
+      "heavy",
+      "people",
+      "sri",
+      "death toll"
+    ],
+    "size": 24,
+    "representative_doc_ids": [
+      "d2b1130260b53a06affb7741593bd23a7228aedf6c52fb795e0719e206f1c00e",
+      "af26ceb6045389c81967a24675be42dce3489bf5ee87c3ee487eb21a7a20ceae",
+      "8652d6ce6421a3a467d34adf651e0aae134e647d21a2ee0a38be5901be5d0498",
+      "f2b933ec5ec5f49b17698119692251e0c572fc18b5a42ae3a8f4743b3e018423",
+      "3fee173ce889354d4bef92579a67b937f9edd8e877100b186f9897d860c202a2",
+      "77f748a9b65b838eaa0c2e8bc2f4e4f1deaa3d3912ae12881b3ff79834399a26"
+    ],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.792,
+    "borderline_heavy": true
+  }
+]
