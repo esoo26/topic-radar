@@ -77,8 +77,8 @@ function renderCond() {
   $("#period").textContent = "기본값: 최근 5년 · 연 단위";   // D-037
   $("#period").title = `${ys[0]}–${ys[ys.length - 1]}`;
   const mode = R.run ? ({ precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" }[R.run.mode] || R.run.mode) : null;
-  $("#source").innerHTML = (R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span> ` : "") +
-    (mode ? `<span class="tag tag-code">${esc(mode)}</span> ` : "") + `<span class="meta">${esc(R.run ? R.run.run_id : R.source)}</span>`;
+  $("#fake-flag").innerHTML = R.fake ? `<span class="tag tag-fake">! 가짜 데이터 (화면 개발용)</span>` : "";
+  $("#source").innerHTML = (mode ? `<span class="tag tag-code">${esc(mode)}</span> ` : "") + `실행 묶음 ${esc(R.run ? R.run.run_id : R.source)}`;   // 실행 기록 패널 안
   const both = V().sources.length > 1;
   $$(".src-row[data-src-for]").forEach((r) => {
     const t = tabSrc(r.dataset.srcFor);
@@ -94,7 +94,7 @@ async function toggleQuery() {
     const q = await getJSON(api("/api/query"));
     const names = { news_query: "언론 · 전체 검색", news_tag: "언론 · 태그", news_tag_query: "언론 · 태그 안 검색", paper_query: "학계 · 제목+초록", paper_title_query: "학계 · 제목 조건" };
     box.innerHTML = q.source
-      ? `<div class="subtle">사람이 승인한 수집 검색식 (언론 ${esc(q.rounds.news)}회차 · 학계 ${esc(q.rounds.paper)}회차) · ${esc(q.source)}</div>` +
+      ? `<div class="subtle">수집에 쓴 검색식 (판단 기준으로 고른 회차: 언론 ${esc(q.rounds.news)}회차 · 학계 ${esc(q.rounds.paper)}회차) · ${esc(q.source)}</div>` +
         Object.entries(q.queries).map(([k, v]) => `<div><strong>${esc(names[k] || k)}</strong><code>${esc(v)}</code></div>`).join("")
       : `<span class="subtle">승인 기록(approval.json)을 찾지 못했습니다.</span>`;
   } catch (e) { box.textContent = e.message; }
@@ -374,7 +374,7 @@ function renderTrend() {
   const rest = v.rows.filter((r) => !S.trend.includes(r.topic));
   $("#trend-chips").innerHTML = S.trend.map((k) => `<span class="chip on"><span class="sw" style="background:${TOPIC_COLORS[S.slot[k]]}"></span>${esc(row(k)?.name)}` +
     `<span class="x" role="button" tabindex="0" aria-label="빼기" data-k="${k}">✕</span></span>`).join("") +
-    (rest.length ? `<select class="chip add" id="trend-add" aria-label="하위 주제 추가" ${S.trend.length >= 4 ? "disabled" : ""}><option value="">${S.trend.length >= 4 ? "최대 4개 — 하나를 빼면 추가할 수 있어요" : `+ 하위 주제 추가 (${S.trend.length}/4)`}</option>` +
+    (rest.length ? `<select class="chip add" id="trend-add" aria-label="하위 주제 추가 (최대 4개)" ${S.trend.length >= 4 ? "disabled" : ""}><option value="">${S.trend.length >= 4 ? "최대 4개 — 하나를 빼면 추가할 수 있어요" : `+ 하위 주제 추가 (${S.trend.length}/4, 최대 4개)`}</option>` +
       rest.map((r) => `<option value="${r.topic}">${esc(r.name)}</option>`).join("") + `</select>` : "");
   $$("#trend-chips .x").forEach((x) => x.addEventListener("click", () => { const k = +x.dataset.k; S.trend = S.trend.filter((t) => t !== k); delete S.slot[k]; renderTrend(); }));
   $("#trend-add")?.addEventListener("change", (e) => { if (e.target.value !== "") { addTrend(+e.target.value); renderTrend(); } });

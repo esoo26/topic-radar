@@ -10,25 +10,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="nav">
-    <div class="frame nav-inner">
-      <div class="brand"><h1><a href="/" style="color:inherit;text-decoration:none">토픽 레이더</a></h1><span class="meta">주제 안의 하위 주제와 그 흐름</span></div>
-      <div class="meta" id="source"></div>
-    </div>
-  </header>
-
   <main class="frame">
-    <!-- 조건 바 -->
-    <section class="cond" aria-label="분석 조건">
-      <div class="cond-row">
-        <span class="cond-topic" id="topic-label">주제</span>
-        <span class="cond-item num" id="period"></span>
+    <!-- 머리줄 하나: 서비스 · 주제 · 기간 · 내보내기 (12/16 화면 정리: 탭 내용이 주인공이 되게) -->
+    <header class="abar" aria-label="분석 조건">
+      <div class="abar-row">
+        <a class="abar-brand" href="/">토픽 레이더</a>
+        <span class="abar-sep" aria-hidden="true"></span>
+        <span class="abar-topic" id="topic-label">주제</span>
+        <span class="abar-period" id="period"></span>
+        <span id="fake-flag"></span>
         <span class="spacer"></span>
-        <button class="btn btn-secondary btn-sm" id="query-btn" aria-expanded="false">검색식 보기</button>
-        <a class="btn btn-primary btn-sm" id="md-btn" href="/api/report.md">Markdown 다운로드</a>
+        <button class="abar-btn" id="query-btn" aria-expanded="false">검색식</button>
+        <a class="abar-btn" id="md-btn" href="/api/report.md">Markdown</a>
       </div>
       <div class="query-box" id="query-box" hidden></div>
-    </section>
+    </header>
 
     <!-- 탭 -->
     <nav class="tabs" role="tablist" aria-label="분석 탭">
@@ -43,6 +39,7 @@
     <!-- 실행 기록 (펼치기) -->
     <section class="chapter-indigo" id="run-panel" hidden aria-label="실행 기록">
       <p class="question">에이전트가 이 결과를 내기까지 무엇을 했고, 얼마나 걸리고, 얼마가 들었나?</p>
+      <p class="note" id="source"></p>
       <p class="note" id="run-source"></p>
       <div class="run-stats" id="run-stats"></div>
       <div class="run-steps" id="run-steps"></div>
@@ -50,7 +47,6 @@
 
     <!-- 요약 -->
     <section class="panel" data-panel="summary" role="tabpanel">
-      <p class="question">이 주제에서 무엇이 크고 무엇이 커지고 있나? AI는 무엇을 읽어 냈나?</p>
       <div class="kpis" id="kpis"></div>
       <div class="block">
         <div class="block-head"><h3>AI 인사이트</h3></div>
@@ -61,23 +57,25 @@
 
     <!-- 하위 주제 지도 -->
     <section class="panel" data-panel="map" role="tabpanel" hidden>
-      <p class="question">이 주제 안에 어떤 하위 주제가 있고, 서로 얼마나 가까운가? 원이나 행을 누르면 설명과 실제 글이 나옵니다.</p>
-      <div class="src-row" data-src-for="map" role="group" aria-label="출처">
-        <span class="subtle">출처</span>
-        <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
-        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
-      </div>
-      <div class="row-between map-controls">
-        <div class="seg" role="group" aria-label="보기">
-          <button data-view="map" aria-pressed="true">지도로 보기</button><button data-view="list" aria-pressed="false">목록으로 보기</button>
+      <div class="toolbar map-controls">
+        <div class="src-row" data-src-for="map" role="group" aria-label="출처">
+          <span class="subtle">출처</span>
+          <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
+          <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
         </div>
+        <span class="tb-sep" aria-hidden="true"></span>
+        <div class="seg" role="group" aria-label="보기">
+          <button data-view="map" aria-pressed="true">지도</button><button data-view="list" aria-pressed="false">목록</button>
+        </div>
+        <span class="tb-sep" aria-hidden="true"></span>
         <div class="src-row label-row" role="group" aria-label="이름 표시">
           <span class="subtle">이름 표시</span>
-          <label class="toggle"><input type="checkbox" data-size="big" checked>큰 하위 주제 <span class="subtle">상위 30%</span></label>
+          <label class="toggle"><input type="checkbox" data-size="big" checked>큰 <span class="subtle">상위 30%</span></label>
           <label class="toggle"><input type="checkbox" data-size="mid">중간 <span class="subtle">40%</span></label>
-          <label class="toggle"><input type="checkbox" data-size="small">작은 하위 주제 <span class="subtle">하위 30%</span></label>
+          <label class="toggle"><input type="checkbox" data-size="small">작은 <span class="subtle">하위 30%</span></label>
         </div>
-        <button class="btn btn-secondary btn-sm" id="explain-btn">이 지도 읽는 법</button>
+        <span class="spacer"></span>
+        <button class="abar-btn" id="explain-btn">이 지도 읽는 법</button>
       </div>
       <div class="map-layout" id="map-layout">
         <div class="map-main">
@@ -94,27 +92,25 @@
 
     <!-- 시간에 따른 변화 -->
     <section class="panel" data-panel="trend" role="tabpanel" hidden>
-      <p class="question">고른 하위 주제의 비중이 해마다 어떻게 변했나?</p>
-      <div class="src-row" data-src-for="trend" role="group" aria-label="출처">
-        <span class="subtle">출처</span>
-        <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
-        <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
-      </div>
-      <div class="chip-row" id="trend-chips"></div>
-      <p class="note" style="margin-top:0">하위 주제는 최대 4개까지 골라 비교할 수 있어요.</p>
-      <div class="row-between">
+      <div class="toolbar">
+        <div class="src-row" data-src-for="trend" role="group" aria-label="출처">
+          <span class="subtle">출처</span>
+          <label class="toggle"><input type="checkbox" data-src="news" checked>언론</label>
+          <label class="toggle"><input type="checkbox" data-src="paper" checked>학계</label>
+        </div>
+        <span class="tb-sep" aria-hidden="true"></span>
         <div class="seg" role="group" aria-label="값">
           <button data-metric="share" aria-pressed="true">비중</button><button data-metric="n" aria-pressed="false">건수</button>
         </div>
-        <label class="toggle"><input type="checkbox" id="show-band">95% 구간 보기</label>
+        <label class="toggle"><input type="checkbox" id="show-band">95% 구간</label>
       </div>
+      <div class="chip-row" id="trend-chips"></div>
       <div class="card"><div class="chart-wrap" id="trend"></div></div>
       <p class="note" id="trend-note"></p>
     </section>
 
     <!-- 출처별 비교 -->
     <section class="panel" data-panel="compare" role="tabpanel" hidden>
-      <p class="question">같은 하위 주제를 언론과 학계가 얼마나 다르게 다루나?</p>
       <div class="row-between">
         <p class="note" style="margin:0" id="compare-totals"></p>
         <div class="legend"><span><i class="ldot" style="background:var(--series-news)"></i>언론 비중</span><span><i class="ldot" style="background:var(--series-paper)"></i>학계 비중</span></div>
@@ -123,7 +119,6 @@
       <p class="note" id="compare-note"></p>
     </section>
 
-    <footer>디자인: docs/DESIGN.md (getdesign.md 제3자 분석 기반 시각 언어, 로고·브랜드 미사용). 숫자는 모두 코드가 계산합니다.</footer>
   </main>
 
   <script src="app.js"></script>
