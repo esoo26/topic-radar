@@ -1,0 +1,136 @@
+{
+  "approval_run": "20261215-225210-agent-collect",
+  "queries": {
+    "news_query": "\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate emergency\" OR \"greenhouse gas\" OR \"carbon emissions\" OR decarbonisation OR \"Paris Agreement\" OR \"net zero\" OR \"climate policy\" OR \"climate adaptation\"",
+    "news_tag": "",
+    "news_tag_query": "\"climate change\" OR \"global warming\" OR \"carbon emissions\" OR \"net zero\" OR decarbonisation",
+    "paper_query": "\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"greenhouse gas emissions\" OR \"carbon emissions\" OR decarbonization OR \"Paris Agreement\" OR \"climate mitigation\" OR \"climate adaptation\" OR \"net zero\"",
+    "paper_title_query": "\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"greenhouse gas\" OR \"carbon emissions\" OR decarbonization OR \"Paris Agreement\" OR \"climate policy\" OR \"climate adaptation\" OR \"climate mitigation\""
+  },
+  "news": {
+    "raw": 1500,
+    "roundup": 36,
+    "dedup": 1464,
+    "by_year": {
+      "2022": 349,
+      "2023": 350,
+      "2024": 300,
+      "2025": 261,
+      "2026": 204
+    },
+    "matched_by": {
+      "news_full": 1464,
+      "news_tag": 0,
+      "both": 0
+    }
+  },
+  "papers": {
+    "sampled": 800,
+    "non_english": 10,
+    "kept": 790,
+    "seed": 42,
+    "by_year": {
+      "2022": 106,
+      "2023": 125,
+      "2024": 156,
+      "2025": 216,
+      "2026": 187
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 1500,
+        "total": 23662,
+        "drawn": 1500,
+        "calls": 39,
+        "by_year": {
+          "2022": {
+            "total": 5783,
+            "allocated": 367,
+            "pages": 116,
+            "pages_drawn": [
+              4,
+              15,
+              18,
+              29,
+              32,
+              36,
+              82,
+              95
+            ],
+            "kept": 367,
+            "rate": 0.0635
+          },
+          "2023": {
+            "total": 5610,
+            "allocated": 356,
+            "pages": 113,
+            "pages_drawn": [
+              14,
+              18,
+              39,
+              71,
+              85,
+              86,
+              105,
+              113
+            ],
+            "kept": 356,
+            "rate": 0.0635
+          },
+          "2024": {
+            "total": 4801,
+            "allocated": 304,
+            "pages": 97,
+            "pages_drawn": [
+              14,
+              16,
+              39,
+              73,
+              77,
+              88,
+              90
+            ],
+            "kept": 304,
+            "rate": 0.0633
+          },
+          "2025": {
+            "total": 4194,
+            "allocated": 266,
+            "pages": 84,
+            "pages_drawn": [
+              2,
+              12,
+              29,
+              53,
+              71,
+              84
+            ],
+            "kept": 266,
+            "rate": 0.0634
+          },
+          "2026": {
+            "total": 3274,
+            "allocated": 207,
+            "pages": 66,
+            "pages_drawn": [
+              6,
+              15,
+              18,
+              39,
+              53
+            ],
+            "kept": 207,
+            "rate": 0.0632
+          }
+        }
+      }
+    }
+  }
+}

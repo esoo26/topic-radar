@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "기본소득과 취미생활",
+  "definition_ref": "runs/20261215-230007-definition/definition.json",
+  "news_round": "1",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(\"basic income\" OR \"guaranteed income\" OR \"universal basic income\" OR \"unconditional cash\") AND (hobby OR hobbies OR leisure OR \"free time\" OR \"side project\" OR creative OR \"pursue their interests\" OR \"personal interests\" OR \"leisure society\")",
+    "news_tag": "",
+    "news_tag_query": "",
+    "paper_query": "(\"basic income\" OR \"guaranteed income\" OR \"universal basic income\" OR \"unconditional cash transfer\") AND (leisure OR hobby OR hobbies OR \"free time\" OR \"time use\" OR \"non-work\" OR \"creative\" OR \"self-directed\")",
+    "paper_title_query": "(\"basic income\" OR \"guaranteed income\" OR \"universal basic income\" OR \"cash transfer\" OR \"unconditional\")"
+  }
+}

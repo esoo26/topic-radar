@@ -1,0 +1,8 @@
+{"time": "2026-12-15T22:52:10", "step": "사전 점검", "tool": "pipeline", "input": "preflight", "output": {"파이썬": "/Users/suhee/topic-radar/.venv", "패키지": "11/11", "키": "4/4", "판정 기준": "20261215-225123-definition", "임베딩 모델": "있음", "가디언 남은 호출": 459}, "ms": 9000, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:52:10", "step": "주제 정의", "tool": "pipeline", "input": "definition", "output": {"결과": "완료"}, "ms": 0, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:53:32", "step": "수집 계획", "tool": "pipeline", "input": "agent_collect", "output": {"결과": "완료"}, "ms": 82100, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:53:32", "step": "검색 조건 승인", "tool": "pipeline", "input": "rule", "output": {"뉴스 회차": "1", "논문 회차": "2", "이유": "뉴스 1회차 = 추정 관련 문서 10,254건으로 최대; 논문 2회차 = 정밀도 0.71(0.6 이상) 중 800건 추출 시 관련 약 568건으로 최대 (D-034·D-020)"}, "ms": 0, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:53:33", "step": "가디언 한도 점검", "tool": "pipeline", "input": "check", "output": {"뉴스 예상 건수": 23662, "예상 호출": 40, "오늘 남은 호출": 446, "상한": 120}, "ms": 1200, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:55:09", "step": "본수집", "tool": "pipeline", "input": "collect", "output": {"결과": "완료"}, "ms": 95900, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:56:43", "step": "관련성 판정", "tool": "pipeline", "input": "screen", "output": {"결과": "완료"}, "ms": 93900, "api_calls": 0, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:57:32", "step": "하위 주제 찾기", "tool": "pipeline", "input": "topics", "output": {"결과": "완료"}, "ms": 48800, "api_calls": 0, "cost_usd": 0.0, "tokens": null}

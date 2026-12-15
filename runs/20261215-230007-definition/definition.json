@@ -1,0 +1,49 @@
+{
+  "topic": "기본소득과 취미생활",
+  "topic_en": "Basic income and hobby life (leisure, hobbies and non-work activities as affected by or discussed alongside basic income)",
+  "core": "Documents that examine how a basic income (an unconditional, regular cash payment to individuals) relates to people's hobbies, leisure, creative pursuits or non-work activities, including whether such payments change time use, leisure choices or the pursuit of personal interests.",
+  "include": [
+    "Studies or pilot-program reports measuring how unconditional cash transfers or basic income recipients spend time on leisure, hobbies, arts, sports or volunteering",
+    "Essays, op-eds or policy debates arguing that basic income would free people to pursue hobbies, creative work or self-directed learning",
+    "Surveys or qualitative research on what people do with their time (hobbies, side projects, crafts, amateur art) when they receive guaranteed income",
+    "Discussions of basic income and 'leisure society' or post-work lifestyles where hobbies or personal pursuits are a central theme",
+    "Critiques arguing that basic income could encourage idleness or reduce hobby-driven or passion-based activity"
+  ],
+  "exclude": [
+    "General basic income articles about poverty, inflation, tax financing or employment effects that do not mention leisure, hobbies or personal pursuits",
+    "Articles about hobbies or leisure industries (e.g., gaming, crafts market, travel) that never mention basic income or guaranteed income",
+    "Universal basic services or in-kind programs (free transit, healthcare) discussed without any cash basic income component",
+    "Conditional cash transfers or welfare programs with work requirements, where leisure is discussed only as a penalty or compliance issue",
+    "Papers on hobby or leisure time use that merely cite basic income in a single line of background or literature review"
+  ],
+  "boundary": [
+    "INCLUDE only documents about unconditional, regular cash payments to individuals (basic income or guaranteed income in the strict sense); EXCLUDE one-off relief payments and conditional allowances with job-search or work requirements unless the document explicitly calls them basic income.",
+    "INCLUDE documents where basic income is discussed together with hobbies or leisure in a substantive way (at least one full argument or finding visible in the excerpt), even if it is not the main theme.",
+    "INCLUDE only documents about hobbies, arts, crafts, sports, games, travel or other leisure pursuits; EXCLUDE documents centered on unpaid care work, household labour, volunteering framed as civic duty, or entrepreneurship, unless they explicitly frame the activity as leisure or hobby."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기본소득을 '사람들에게 조건 없이 정기적으로 주는 현금'으로 한정할까요? 예: 재난지원금 한 번 지급, 청년수당(구직 조건 있음), 부의 소득세(근로 조건 있음)를 기본소득 문서로 볼까요?",
+      "option": "a",
+      "label": "무조건·정기 지급만 포함 (권장)",
+      "default": false
+    },
+    "q2": {
+      "question": "취미·여가가 글의 중심 주제여야 할까요, 아니면 기본소득 얘기 중 여가 이야기가 한 부분이면 될까요? 예: '기본소득이 있으면 무엇을 하며 살까?'라는 칼럼에서 여가가 절반을 차지하는 경우.",
+      "option": "b",
+      "label": "여가 논의가 실질적으로 한 단락 이상이면 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "'취미생활'을 어디까지로 볼까요? 예: 주말 등산·악기 연주·그림은 명확하지만, 자기계발 공부, 자원봉사, 육아·돌봄, 창업 준비 같은 '무급 활동'도 여기에 넣을까요?",
+      "option": "a",
+      "label": "취미·문화예술·스포츠·여가 중심으로 한정 (권장)",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Basic income and hobby life (leisure, hobbies and non-work activities as affected by or discussed alongside basic income).\nDocuments that examine how a basic income (an unconditional, regular cash payment to individuals) relates to people's hobbies, leisure, creative pursuits or non-work activities, including whether such payments change time use, leisure choices or the pursuit of personal interests.\nINCLUDE documents about:\n- Studies or pilot-program reports measuring how unconditional cash transfers or basic income recipients spend time on leisure, hobbies, arts, sports or volunteering\n- Essays, op-eds or policy debates arguing that basic income would free people to pursue hobbies, creative work or self-directed learning\n- Surveys or qualitative research on what people do with their time (hobbies, side projects, crafts, amateur art) when they receive guaranteed income\n- Discussions of basic income and 'leisure society' or post-work lifestyles where hobbies or personal pursuits are a central theme\n- Critiques arguing that basic income could encourage idleness or reduce hobby-driven or passion-based activity\nEXCLUDE documents about:\n- General basic income articles about poverty, inflation, tax financing or employment effects that do not mention leisure, hobbies or personal pursuits\n- Articles about hobbies or leisure industries (e.g., gaming, crafts market, travel) that never mention basic income or guaranteed income\n- Universal basic services or in-kind programs (free transit, healthcare) discussed without any cash basic income component\n- Conditional cash transfers or welfare programs with work requirements, where leisure is discussed only as a penalty or compliance issue\n- Papers on hobby or leisure time use that merely cite basic income in a single line of background or literature review\nBoundary decisions (set by the researcher):\n- INCLUDE only documents about unconditional, regular cash payments to individuals (basic income or guaranteed income in the strict sense); EXCLUDE one-off relief payments and conditional allowances with job-search or work requirements unless the document explicitly calls them basic income.\n- INCLUDE documents where basic income is discussed together with hobbies or leisure in a substantive way (at least one full argument or finding visible in the excerpt), even if it is not the main theme.\n- INCLUDE only documents about hobbies, arts, crafts, sports, games, travel or other leisure pursuits; EXCLUDE documents centered on unpaid care work, household labour, volunteering framed as civic duty, or entrepreneurship, unless they explicitly frame the activity as leisure or hobby.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "aaaa4a9f86f5"
+}

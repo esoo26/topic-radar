@@ -1,0 +1,196 @@
+{
+  "n_topics": 21,
+  "outlier_share": 0.305,
+  "outlier_share_by_source": {
+    "news": 0.295,
+    "paper": 0.315
+  },
+  "single_source_topic_share": 0.286,
+  "news_share_by_topic": {
+    "0": 0.307,
+    "1": 0.105,
+    "2": 0.342,
+    "3": 0.974,
+    "4": 0.685,
+    "5": 0.242,
+    "6": 0.924,
+    "7": 0.033,
+    "8": 0.224,
+    "9": 0.893,
+    "10": 0.935,
+    "11": 0.789,
+    "12": 0.946,
+    "13": 0.222,
+    "14": 0.417,
+    "15": 0.034,
+    "16": 0.815,
+    "17": 0.269,
+    "18": 0.6,
+    "19": 0.56,
+    "20": 0.333
+  },
+  "borderline": {
+    "-1": {
+      "borderline_share": 0.335,
+      "expected": 0.304,
+      "heavy": false
+    },
+    "0": {
+      "borderline_share": 0.188,
+      "expected": 0.261,
+      "heavy": false
+    },
+    "1": {
+      "borderline_share": 0.186,
+      "expected": 0.209,
+      "heavy": false
+    },
+    "2": {
+      "borderline_share": 0.266,
+      "expected": 0.27,
+      "heavy": false
+    },
+    "3": {
+      "borderline_share": 0.312,
+      "expected": 0.434,
+      "heavy": false
+    },
+    "4": {
+      "borderline_share": 0.274,
+      "expected": 0.359,
+      "heavy": false
+    },
+    "5": {
+      "borderline_share": 0.227,
+      "expected": 0.245,
+      "heavy": false
+    },
+    "6": {
+      "borderline_share": 0.485,
+      "expected": 0.421,
+      "heavy": false
+    },
+    "7": {
+      "borderline_share": 0.083,
+      "expected": 0.19,
+      "heavy": false
+    },
+    "8": {
+      "borderline_share": 0.397,
+      "expected": 0.24,
+      "heavy": false
+    },
+    "9": {
+      "borderline_share": 0.107,
+      "expected": 0.413,
+      "heavy": false
+    },
+    "10": {
+      "borderline_share": 0.565,
+      "expected": 0.424,
+      "heavy": false
+    },
+    "11": {
+      "borderline_share": 0.526,
+      "expected": 0.386,
+      "heavy": false
+    },
+    "12": {
+      "borderline_share": 0.595,
+      "expected": 0.427,
+      "heavy": false
+    },
+    "13": {
+      "borderline_share": 0.083,
+      "expected": 0.239,
+      "heavy": false
+    },
+    "14": {
+      "borderline_share": 0.389,
+      "expected": 0.29,
+      "heavy": false
+    },
+    "15": {
+      "borderline_share": 0.172,
+      "expected": 0.191,
+      "heavy": false
+    },
+    "16": {
+      "borderline_share": 0.259,
+      "expected": 0.393,
+      "heavy": false
+    },
+    "17": {
+      "borderline_share": 0.346,
+      "expected": 0.252,
+      "heavy": false
+    },
+    "18": {
+      "borderline_share": 0.36,
+      "expected": 0.337,
+      "heavy": false
+    },
+    "19": {
+      "borderline_share": 0.52,
+      "expected": 0.327,
+      "heavy": false
+    },
+    "20": {
+      "borderline_share": 0.375,
+      "expected": 0.268,
+      "heavy": false
+    }
+  },
+  "sensitivity": [
+    {
+      "min_cluster_size": 18,
+      "n_topics": 24,
+      "outlier_share": 0.309,
+      "outlier_share_by_source": {
+        "news": 0.319,
+        "paper": 0.3
+      },
+      "largest": 101
+    },
+    {
+      "min_cluster_size": 21,
+      "n_topics": 22,
+      "outlier_share": 0.291,
+      "outlier_share_by_source": {
+        "news": 0.285,
+        "paper": 0.297
+      },
+      "largest": 101
+    },
+    {
+      "min_cluster_size": 23,
+      "n_topics": 21,
+      "outlier_share": 0.305,
+      "outlier_share_by_source": {
+        "news": 0.295,
+        "paper": 0.315
+      },
+      "largest": 101
+    },
+    {
+      "min_cluster_size": 25,
+      "n_topics": 20,
+      "outlier_share": 0.282,
+      "outlier_share_by_source": {
+        "news": 0.274,
+        "paper": 0.29
+      },
+      "largest": 101
+    },
+    {
+      "min_cluster_size": 28,
+      "n_topics": 16,
+      "outlier_share": 0.313,
+      "outlier_share_by_source": {
+        "news": 0.321,
+        "paper": 0.306
+      },
+      "largest": 117
+    }
+  ]
+}

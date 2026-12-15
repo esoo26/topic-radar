@@ -1,0 +1,20 @@
+Topic: Basic income and hobby life (leisure, hobbies and non-work activities as affected by or discussed alongside basic income).
+Documents that examine how a basic income (an unconditional, regular cash payment to individuals) relates to people's hobbies, leisure, creative pursuits or non-work activities, including whether such payments change time use, leisure choices or the pursuit of personal interests.
+INCLUDE documents about:
+- Studies or pilot-program reports measuring how unconditional cash transfers or basic income recipients spend time on leisure, hobbies, arts, sports or volunteering
+- Essays, op-eds or policy debates arguing that basic income would free people to pursue hobbies, creative work or self-directed learning
+- Surveys or qualitative research on what people do with their time (hobbies, side projects, crafts, amateur art) when they receive guaranteed income
+- Discussions of basic income and 'leisure society' or post-work lifestyles where hobbies or personal pursuits are a central theme
+- Critiques arguing that basic income could encourage idleness or reduce hobby-driven or passion-based activity
+EXCLUDE documents about:
+- General basic income articles about poverty, inflation, tax financing or employment effects that do not mention leisure, hobbies or personal pursuits
+- Articles about hobbies or leisure industries (e.g., gaming, crafts market, travel) that never mention basic income or guaranteed income
+- Universal basic services or in-kind programs (free transit, healthcare) discussed without any cash basic income component
+- Conditional cash transfers or welfare programs with work requirements, where leisure is discussed only as a penalty or compliance issue
+- Papers on hobby or leisure time use that merely cite basic income in a single line of background or literature review
+Boundary decisions (set by the researcher):
+- INCLUDE only documents about unconditional, regular cash payments to individuals (basic income or guaranteed income in the strict sense); EXCLUDE one-off relief payments and conditional allowances with job-search or work requirements unless the document explicitly calls them basic income.
+- INCLUDE documents where basic income is discussed together with hobbies or leisure in a substantive way (at least one full argument or finding visible in the excerpt), even if it is not the main theme.
+- INCLUDE only documents about hobbies, arts, crafts, sports, games, travel or other leisure pursuits; EXCLUDE documents centered on unpaid care work, household labour, volunteering framed as civic duty, or entrepreneurship, unless they explicitly frame the activity as leisure or hobby.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

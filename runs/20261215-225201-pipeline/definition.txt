@@ -1,0 +1,21 @@
+Topic: Climate change.
+Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, its impacts on people and ecosystems, and the policies and responses aimed at mitigating or adapting to it.
+INCLUDE documents about:
+- Climate science on warming, greenhouse-gas emissions, temperature or sea-level change, extreme weather attributed to climate change, and climate projections
+- Impacts of climate change on health, agriculture, water, coastal areas, biodiversity or cities
+- Climate policy and governance: international agreements (e.g., UNFCCC, Paris Agreement), national carbon targets, carbon taxes, emissions trading
+- Mitigation and adaptation efforts: renewable energy transition, decarbonisation of industry or transport, adaptation planning, climate finance
+- Climate litigation, climate-related corporate disclosure, or climate activism whose stated subject is the climate problem
+- Public opinion, communication, or misinformation about climate change
+EXCLUDE documents about:
+- Pollution, air quality, or waste studies with no link to greenhouse gases or warming (e.g., microplastics in rivers, local smog)
+- Energy or electricity-market news (prices, grid outages, oil company earnings) that does not mention climate, emissions or decarbonisation as its focus
+- Weather forecasts or daily weather reports without a climate-change framing
+- Papers that use climate data or climate models only as input to a non-climate question (e.g., a model of crop genetics with temperature as a variable)
+- General environmental news (deforestation for timber, ocean plastic cleanup) where climate change is at most a passing mention
+Boundary decisions (set by the researcher):
+- INCLUDE environmental or energy-policy documents if the title or excerpt explicitly mentions climate change, emissions, carbon, or decarbonisation as a goal; EXCLUDE environmental documents that mention none of these.
+- INCLUDE papers that analyse the impact of climate change or warming on a non-climate outcome (e.g., crop yield under warming), but EXCLUDE papers that only use climate variables as controls or tools.
+- INCLUDE documents about climate change at any level (individual, firm, city, region, nation, international) as long as climate change or its mitigation/adaptation is the main subject.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

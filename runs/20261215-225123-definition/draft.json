@@ -1,0 +1,91 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, its impacts on people and ecosystems, and the policies and responses aimed at mitigating or adapting to it.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, temperature or sea-level change, extreme weather attributed to climate change, and climate projections",
+    "Impacts of climate change on health, agriculture, water, coastal areas, biodiversity or cities",
+    "Climate policy and governance: international agreements (e.g., UNFCCC, Paris Agreement), national carbon targets, carbon taxes, emissions trading",
+    "Mitigation and adaptation efforts: renewable energy transition, decarbonisation of industry or transport, adaptation planning, climate finance",
+    "Climate litigation, climate-related corporate disclosure, or climate activism whose stated subject is the climate problem",
+    "Public opinion, communication, or misinformation about climate change"
+  ],
+  "exclude": [
+    "Pollution, air quality, or waste studies with no link to greenhouse gases or warming (e.g., microplastics in rivers, local smog)",
+    "Energy or electricity-market news (prices, grid outages, oil company earnings) that does not mention climate, emissions or decarbonisation as its focus",
+    "Weather forecasts or daily weather reports without a climate-change framing",
+    "Papers that use climate data or climate models only as input to a non-climate question (e.g., a model of crop genetics with temperature as a variable)",
+    "General environmental news (deforestation for timber, ocean plastic cleanup) where climate change is at most a passing mention"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기후변화 관련 기사는 '온실가스 배출 원인·영향·대응'에 초점이 있어야 하나요, 아니면 '환경 전반(대기오염, 생물다양성, 폐기물)'까지 넓게 보나요? 예: '초미세먼지 저감 정책' 기사는 기후변화 문서인가요?",
+      "why": "대기오염·환경 정책 문서는 전체 말뭉치의 큰 비중을 차지해 이 경계에 따라 많은 문서의 라벨이 바뀝니다.",
+      "recommended": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "온실가스·기후 직접 연결만 포함",
+          "clause": "INCLUDE documents only if they explicitly connect the subject to greenhouse gases, global warming, or climate change; EXCLUDE general air-quality, pollution, or waste documents that do not make that link."
+        },
+        {
+          "id": "b",
+          "label": "기후 연결이 명시된 환경·에너지 문서 포함",
+          "clause": "INCLUDE environmental or energy-policy documents if the title or excerpt explicitly mentions climate change, emissions, carbon, or decarbonisation as a goal; EXCLUDE environmental documents that mention none of these."
+        },
+        {
+          "id": "c",
+          "label": "환경 문서 전부 포함",
+          "clause": "INCLUDE all environmental-policy documents (air, water, waste, biodiversity) even when climate change is not mentioned, since they are part of the climate-environment field."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "기후 데이터나 기후 모델을 다른 주제의 도구로만 쓴 논문은 포함할까요? 예: '기온 상승에 따른 쌀 품종 개량 연구'는 기후변화 문서인가요, 아니면 작물 육종 문서인가요?",
+      "why": "농업·보건·경제 분야 논문 중 기후 변수를 쓰는 연구가 많아, 이 기준이 여러 분야의 문서를 한꺼번에 가릅니다.",
+      "recommended": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "기후변화 자체가 주제인 경우만 포함",
+          "clause": "EXCLUDE papers that use temperature, climate data or climate models only as an input variable for a non-climate question, unless the title or excerpt names climate change as the object of study."
+        },
+        {
+          "id": "b",
+          "label": "기후변화의 영향을 분석하면 포함",
+          "clause": "INCLUDE papers that analyse the impact of climate change or warming on a non-climate outcome (e.g., crop yield under warming), but EXCLUDE papers that only use climate variables as controls or tools."
+        },
+        {
+          "id": "c",
+          "label": "기후 데이터를 쓰기만 해도 포함",
+          "clause": "INCLUDE any paper whose title or excerpt uses climate data, temperature, or climate models, regardless of whether climate change is studied."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "기후변화를 개인 행동이나 기업·지역 차원에서 다룬 문서도 포함할까요? 예: '한 지방 도시의 폭염 대책 기사'나 '항공사의 탄소중립 목표 발표'는 기후변화 문서인가요?",
+      "why": "지역 뉴스와 기업 발표는 양이 많아, 국가·국제 차원으로만 한정하면 말뭉치가 크게 줄어듭니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "개인·기업·지역 모두 포함",
+          "clause": "INCLUDE documents about climate change at any level (individual, firm, city, region, nation, international) as long as climate change or its mitigation/adaptation is the main subject."
+        },
+        {
+          "id": "b",
+          "label": "정책·국가·국제 차원만 포함",
+          "clause": "INCLUDE documents about climate change only when the actor is a government, international body, or national policy; EXCLUDE corporate, individual, or purely local climate news unless it is explicitly about a national or international policy."
+        },
+        {
+          "id": "c",
+          "label": "지역 사례는 제외, 기업은 포함",
+          "clause": "INCLUDE corporate climate commitments and industry decarbonisation; EXCLUDE purely local or municipal news that does not link to national or international climate policy."
+        }
+      ]
+    }
+  ]
+}

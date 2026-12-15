@@ -1,0 +1,50 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, its impacts on people and ecosystems, and the policies and responses aimed at mitigating or adapting to it.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, temperature or sea-level change, extreme weather attributed to climate change, and climate projections",
+    "Impacts of climate change on health, agriculture, water, coastal areas, biodiversity or cities",
+    "Climate policy and governance: international agreements (e.g., UNFCCC, Paris Agreement), national carbon targets, carbon taxes, emissions trading",
+    "Mitigation and adaptation efforts: renewable energy transition, decarbonisation of industry or transport, adaptation planning, climate finance",
+    "Climate litigation, climate-related corporate disclosure, or climate activism whose stated subject is the climate problem",
+    "Public opinion, communication, or misinformation about climate change"
+  ],
+  "exclude": [
+    "Pollution, air quality, or waste studies with no link to greenhouse gases or warming (e.g., microplastics in rivers, local smog)",
+    "Energy or electricity-market news (prices, grid outages, oil company earnings) that does not mention climate, emissions or decarbonisation as its focus",
+    "Weather forecasts or daily weather reports without a climate-change framing",
+    "Papers that use climate data or climate models only as input to a non-climate question (e.g., a model of crop genetics with temperature as a variable)",
+    "General environmental news (deforestation for timber, ocean plastic cleanup) where climate change is at most a passing mention"
+  ],
+  "boundary": [
+    "INCLUDE environmental or energy-policy documents if the title or excerpt explicitly mentions climate change, emissions, carbon, or decarbonisation as a goal; EXCLUDE environmental documents that mention none of these.",
+    "INCLUDE papers that analyse the impact of climate change or warming on a non-climate outcome (e.g., crop yield under warming), but EXCLUDE papers that only use climate variables as controls or tools.",
+    "INCLUDE documents about climate change at any level (individual, firm, city, region, nation, international) as long as climate change or its mitigation/adaptation is the main subject."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기후변화 관련 기사는 '온실가스 배출 원인·영향·대응'에 초점이 있어야 하나요, 아니면 '환경 전반(대기오염, 생물다양성, 폐기물)'까지 넓게 보나요? 예: '초미세먼지 저감 정책' 기사는 기후변화 문서인가요?",
+      "option": "b",
+      "label": "기후 연결이 명시된 환경·에너지 문서 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "기후 데이터나 기후 모델을 다른 주제의 도구로만 쓴 논문은 포함할까요? 예: '기온 상승에 따른 쌀 품종 개량 연구'는 기후변화 문서인가요, 아니면 작물 육종 문서인가요?",
+      "option": "b",
+      "label": "기후변화의 영향을 분석하면 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "기후변화를 개인 행동이나 기업·지역 차원에서 다룬 문서도 포함할까요? 예: '한 지방 도시의 폭염 대책 기사'나 '항공사의 탄소중립 목표 발표'는 기후변화 문서인가요?",
+      "option": "a",
+      "label": "개인·기업·지역 모두 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Climate change.\nDocuments whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected effects on the climate system, its impacts on people and ecosystems, and the policies and responses aimed at mitigating or adapting to it.\nINCLUDE documents about:\n- Climate science on warming, greenhouse-gas emissions, temperature or sea-level change, extreme weather attributed to climate change, and climate projections\n- Impacts of climate change on health, agriculture, water, coastal areas, biodiversity or cities\n- Climate policy and governance: international agreements (e.g., UNFCCC, Paris Agreement), national carbon targets, carbon taxes, emissions trading\n- Mitigation and adaptation efforts: renewable energy transition, decarbonisation of industry or transport, adaptation planning, climate finance\n- Climate litigation, climate-related corporate disclosure, or climate activism whose stated subject is the climate problem\n- Public opinion, communication, or misinformation about climate change\nEXCLUDE documents about:\n- Pollution, air quality, or waste studies with no link to greenhouse gases or warming (e.g., microplastics in rivers, local smog)\n- Energy or electricity-market news (prices, grid outages, oil company earnings) that does not mention climate, emissions or decarbonisation as its focus\n- Weather forecasts or daily weather reports without a climate-change framing\n- Papers that use climate data or climate models only as input to a non-climate question (e.g., a model of crop genetics with temperature as a variable)\n- General environmental news (deforestation for timber, ocean plastic cleanup) where climate change is at most a passing mention\nBoundary decisions (set by the researcher):\n- INCLUDE environmental or energy-policy documents if the title or excerpt explicitly mentions climate change, emissions, carbon, or decarbonisation as a goal; EXCLUDE environmental documents that mention none of these.\n- INCLUDE papers that analyse the impact of climate change or warming on a non-climate outcome (e.g., crop yield under warming), but EXCLUDE papers that only use climate variables as controls or tools.\n- INCLUDE documents about climate change at any level (individual, firm, city, region, nation, international) as long as climate change or its mitigation/adaptation is the main subject.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "34d6e16af3eb"
+}

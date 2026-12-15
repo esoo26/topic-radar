@@ -1,0 +1,2 @@
+{"time": "2026-12-15T22:54:56", "step": "수집", "tool": "guardian", "input": "news_full 무작위 쪽 추출 (목표 1,500건, 쪽당 50건)", "output": {"기사": 1500, "전체": 23662, "남은 호출": 427}, "ms": 82714, "api_calls": 39, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-15T22:55:09", "step": "수집", "tool": "openalex", "input": "무작위 800건 (시드 42)", "output": {"받음": 800, "비영어 제외": 10, "남음": 790}, "ms": 13062, "api_calls": 4, "cost_usd": 0.004, "tokens": null}

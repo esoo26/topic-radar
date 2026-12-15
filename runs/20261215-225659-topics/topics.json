@@ -1,0 +1,643 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 471,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.335,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "강수·적설·하천 등 수문 변화",
+    "keywords": [
+      "water",
+      "ice",
+      "precipitation",
+      "rainfall",
+      "river",
+      "snow",
+      "sea",
+      "basin",
+      "temperature",
+      "cover"
+    ],
+    "size": 101,
+    "representative_doc_ids": [
+      "94f5f09a5945de905eaeb7447dc5398527cdd7ad528f43c53833f5ed46c1e622",
+      "1cc59840e202eb285dff6f7cda59567148d0e756cdd77f5a990c973005322258",
+      "W7131245340",
+      "W4404065989",
+      "W4401889370",
+      "W4386843059"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.188,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "중국 탄소배출과 경제성장",
+    "keywords": [
+      "carbon emissions",
+      "carbon",
+      "carbon emission",
+      "digital",
+      "emissions",
+      "emission",
+      "efficiency",
+      "economic",
+      "effect",
+      "china"
+    ],
+    "size": 86,
+    "representative_doc_ids": [
+      "b7d0ae068c25cf17c77edbbacbba2ddfa6e0dea8c33aaed8cbe5f8c50df6fc1e",
+      "W4411661392",
+      "W4221124730",
+      "W4413143452",
+      "W4404487701",
+      "W4392710711"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.186,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "기후위기 담론과 언론 소통",
+    "keywords": [
+      "discourse",
+      "communication",
+      "pakistan",
+      "pakistans",
+      "crisis",
+      "climate crisis",
+      "climate change",
+      "change",
+      "responsibility",
+      "media"
+    ],
+    "size": 79,
+    "representative_doc_ids": [
+      "2fbbb8e9af5d661fbf24a8e5910235cede209853e70855419a1d5e650751e2f3",
+      "87a3922f8ffb59e8607a3ae446ccfef23e08e61b9e43370afaa292266a848465",
+      "W4414705366",
+      "W7217966243",
+      "W7202386431",
+      "W4402861207"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.266,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "호주 기후정책과 석탄 논쟁",
+    "keywords": [
+      "coal",
+      "coalition",
+      "australias",
+      "zero",
+      "net zero",
+      "australia",
+      "net",
+      "australian",
+      "government",
+      "labor"
+    ],
+    "size": 77,
+    "representative_doc_ids": [
+      "4ab998dc57116bf9003692d788790ae7a1ab4532338231a492d7637f7a6e9a63",
+      "a0b2f8c278a5c5bceaa16a96e8c8399e150777f8b31035fcde92935cd91f2dc9",
+      "f21989af902947a77979682800e26e86edd31d6b2d0721beaed1d3f137937748",
+      "96dc55887ad8f20ef5a4053d60255a2308b22b68155df07a9a593073b133b5b8",
+      "39c5e1a1c30ca94b4541a3f0525096d844aa9627c2e9cb77b7af004cffac59ca",
+      "b5adc108fbaf65b904e3cfc37452553c719ddef35acd3f68da94552a3b9a3433"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.312,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "기업의 기후 공시와 화석연료 책임",
+    "keywords": [
+      "disclosure",
+      "companies",
+      "firms",
+      "oil",
+      "fossil",
+      "disclosures",
+      "university",
+      "board",
+      "firm",
+      "fossil fuel"
+    ],
+    "size": 73,
+    "representative_doc_ids": [
+      "44d03f036cdf50d55310e79351c519ba68b0f482ed223c7d3555a7d6bb842727",
+      "8e803fe6fc3cea5d159380fc323420c832464c8b2bd56910a3b61c54c7397412",
+      "c4a3f9dcaec8ac7eb3512ac6103eac1809c53322f6f34e6b84dace625d29cf17",
+      "f2ede8b815806e58726754d42902b7b32e63dce0ceb13dbeaaba776bb4615854",
+      "W4386414853",
+      "W7215124307"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.274,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "기후변화와 청소년·건강 교육",
+    "keywords": [
+      "students",
+      "health",
+      "education",
+      "anxiety",
+      "children",
+      "mental",
+      "mental health",
+      "learning",
+      "knowledge",
+      "global warming"
+    ],
+    "size": 66,
+    "representative_doc_ids": [
+      "fa4c24792b0a2d9b476edbb1a5009bfb790ef6cf46f2ae822c94c8e8c80dd8a9",
+      "W4414034276",
+      "W7133754606",
+      "W4411140456",
+      "W7126155714",
+      "W7125019785"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.227,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "영국 정당과 기후 시위·운동",
+    "keywords": [
+      "protest",
+      "party",
+      "activists",
+      "just stop",
+      "stop",
+      "protesters",
+      "stop oil",
+      "mps",
+      "conservative",
+      "labour"
+    ],
+    "size": 66,
+    "representative_doc_ids": [
+      "498e1bc692bc1519af5f716311fc853ea7de81456c6de898679cb231b3e2fdcc",
+      "7c6ecf67fa6a0b6e49d4176748116e2f31d18867ffde3f9255390407dbde87f9",
+      "3073a1c518f969ae8cb8fe2b192eabf04959b30eee8ae8d5dd4e15e9fe8374af",
+      "631cc69ef7371eb8fed8bc6cbd1ef9f29f9171fea1e9100d4de8de8763492ed0",
+      "0306b4957d22989a0e1b2fb837a2a0cec61834f055eb984c7f7dd6499c421f44",
+      "a50845286ba29413c4c3ef1c5075bc74a1c055f00f3f86e3d68404f4e42a3d99"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.485,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 7,
+    "name": "농민·여성의 기후 적응 전략",
+    "keywords": [
+      "farmers",
+      "adaptation",
+      "gender",
+      "farming",
+      "women",
+      "adaptation strategies",
+      "rural",
+      "strategies",
+      "agricultural",
+      "agriculture"
+    ],
+    "size": 60,
+    "representative_doc_ids": [
+      "W4399997882",
+      "W4368405697",
+      "W7166866723",
+      "W4412395267",
+      "W4293282316",
+      "W4313583361"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.083,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "축산·농업 온실가스 배출 저감",
+    "keywords": [
+      "waste",
+      "ghg",
+      "greenhouse gas",
+      "greenhouse",
+      "feed",
+      "production",
+      "rice",
+      "emissions",
+      "ghg emissions",
+      "manure"
+    ],
+    "size": 58,
+    "representative_doc_ids": [
+      "e05d30b80777620021c4520e2befba46dbfeb601f7cb0febf38068fd8363e25a",
+      "W4412363348",
+      "W4413565473",
+      "W4392000571",
+      "W7165392532",
+      "W4388727654"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.397,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "유엔 기후총회와 국가 감축 목표",
+    "keywords": [
+      "countries",
+      "summit",
+      "climate summit",
+      "nations",
+      "aid",
+      "talks",
+      "paris",
+      "conference",
+      "cop28",
+      "world"
+    ],
+    "size": 56,
+    "representative_doc_ids": [
+      "55c00f24ec1f9b2ea400b119f4444466b5a78c09ee22a649babc033baad5271c",
+      "6799e79bb50dd76e06cc51fe8896381ed5f0db5d755235ad6df4b58a7516885b",
+      "0e39770314fcfab165be3a57cd276b65d52ffee52381695e1ededc6c4b738923",
+      "f2b66ece6788317360ceac75418b907f32810404af65f083a73495bb2638285b",
+      "aee21783e1a0829f6d2007cdf08464869d852194ecdcad53e90a4db1a28a5720",
+      "W7154839399"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.107,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "기후변화 관련 홍수·폭우 재해",
+    "keywords": [
+      "flood",
+      "floods",
+      "flooding",
+      "storm",
+      "hurricane",
+      "rain",
+      "disaster",
+      "disasters",
+      "homes",
+      "carolina"
+    ],
+    "size": 46,
+    "representative_doc_ids": [
+      "af262d0f63302044b8333fe4c967473614ed8c91e8abbccaf253275541c07908",
+      "ba6355aa2289b0a2c223272fbdb47fe569004208b32322142e3f07e62956e8bf",
+      "3050f4a3f58959397172d035517b3c9882cffa0c3de129284c56b4093cb0058e",
+      "36291111d315d70325058b3613462758bc572b12186d1725e7c09668a50d72ab",
+      "36bdf2dffe01bd67e21137a05cfeb3df97543539b09298e812a675d5a971b524",
+      "85ac6616cedb6471ecb76f5d80a3e6c2f93aedc1443e159913b89e236db8f6f6"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.565,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "재생에너지와 가정 에너지 요금",
+    "keywords": [
+      "solar",
+      "energy",
+      "bills",
+      "wind",
+      "electricity",
+      "renewable",
+      "homes",
+      "solar panels",
+      "households",
+      "panels"
+    ],
+    "size": 38,
+    "representative_doc_ids": [
+      "726834b8e4cf1ae1c6efc28574e92fe880526788bad624c2349664f01adada20",
+      "7fb665f813103ba5ecbdc874ce63aab62a8b1c3055d1b4a415fa5e30796df6db",
+      "786a08df30bd5a35ce2b6e7d41b99c296dc84e339b9d34e617a059afe2914224",
+      "99ffa01b91668653242173214baa66d26407c8b841c64a1cd2b7c73a1c2a3573",
+      "89f0fd2f5f5421646ebf62c51d0b5ee49359684ddd935fd9047152497ff44456",
+      "W7128525128"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.526,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "산불과 극한 고온 피해",
+    "keywords": [
+      "wildfires",
+      "fires",
+      "wildfire",
+      "texas",
+      "angeles",
+      "los angeles",
+      "los",
+      "smoke",
+      "burned",
+      "spain"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "6589b38a548dd0e975e4ee9c4093446de33fdc90580c837b1320dfe6badae29e",
+      "051ca7cf22eaf55193c9fe097155f0ba78e1911d5e09c07f262387b012e3ec05",
+      "3d5bbe83b2a636a945682f0ea018b0f934f313fff22aff84377fdbe1d8791217",
+      "0bbb54bd21e1b7a06045e6b1bd0334f3627b96b00436f60d5d9f6e3cb4c81644",
+      "60633a55b2895693fb1d0341ad8ab7a33c67b476982862da1fc08457662a46d8",
+      "bc056964b41ff432fb87cbb5a6087c92ccd21ebbd0a294da072c08a46b505917"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.595,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "기후변화가 작물 생산과 식량안보에 미치는 영향",
+    "keywords": [
+      "crop",
+      "food",
+      "production",
+      "productivity",
+      "irrigation",
+      "eggs",
+      "wheat",
+      "yields",
+      "yield",
+      "food security"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "539733383202a751a5d20cf8559a11c40c7ff98b98d0c6237d942637b4658176",
+      "W4306353433",
+      "W4408087578",
+      "W4308898350",
+      "W4386897435",
+      "W4416785093"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.083,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "건축물의 탄소배출과 저탄소 설계",
+    "keywords": [
+      "building",
+      "concrete",
+      "buildings",
+      "construction",
+      "embodied",
+      "roofs",
+      "cement",
+      "green roofs",
+      "ec",
+      "performance"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "9a4603948f7d4524a1662273eb7b5eaf106344541f7bcf45b4b0c47f1b8d93df",
+      "50f7a94ce7fb7c79341c2208e33649d86152396b31b3b26a547ee315809b073f",
+      "W7235408270",
+      "W4362670436",
+      "W4389831210",
+      "W4313293603"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.389,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 15,
+    "name": "기후변화에 따른 생물종 분포 변화",
+    "keywords": [
+      "species",
+      "distribution",
+      "habitat",
+      "et al",
+      "et",
+      "suitable",
+      "assessed",
+      "al",
+      "biodiversity",
+      "future"
+    ],
+    "size": 29,
+    "representative_doc_ids": [
+      "W4410615353",
+      "W4404004632",
+      "W7156875653",
+      "W4401915421",
+      "W7131673555",
+      "W4413088154"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.172,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 16,
+    "name": "기록적 고온과 기온 상승",
+    "keywords": [
+      "hottest",
+      "record",
+      "temperatures",
+      "average",
+      "july",
+      "records",
+      "recorded",
+      "heatwaves",
+      "temperature",
+      "september"
+    ],
+    "size": 27,
+    "representative_doc_ids": [
+      "226b9335aa045a383ed44c0493484123a81a9ab3dd967af9f274257a7e73e164",
+      "53b37cfb988b91a82557bfb1d12245b9f55064fbee2f75e3f61d14f3da0b1045",
+      "a168a8c01d094532e027f26b52aa5ffd61c823dbc7e28d1f73d78f474125010b",
+      "d78c401acc980843c7216111d9c960674d6ebcbab54b6cdcd4b39686be936c51",
+      "626396c58f1b9e2142053e4f37ced9128481e019a580a273e579641a9e13a653",
+      "W7241986149"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.259,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 17,
+    "name": "기후변화와 매개체 감염병 확산",
+    "keywords": [
+      "malaria",
+      "incidence",
+      "dengue",
+      "diseases",
+      "mosquitoes",
+      "aedes",
+      "transmission",
+      "disease",
+      "pest",
+      "infectious"
+    ],
+    "size": 26,
+    "representative_doc_ids": [
+      "f07e9f2167ec62a18379d662430b20ec25abcf4c48b678ce62957dbad12d844a",
+      "6cb32dbd26765736acb70cf84b5b2535b9c6c90da7c188b1cc70073a7ad1130d",
+      "W4401429559",
+      "W7215712546",
+      "W4408252152",
+      "W4385540854"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.346,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 18,
+    "name": "에너지 전환과 화석연료 위기",
+    "keywords": [
+      "energy",
+      "cbam",
+      "iran",
+      "transition",
+      "clean energy",
+      "russias",
+      "clean",
+      "energy agency",
+      "international energy",
+      "ukraine"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "0a3f52bdcdf9cca679f44e46e709b24d5d0a26e457857240792bb9fbd1775dfe",
+      "d3f682585adc75b6ddd3cc6689449ce77954fe443ea549c5905cda3614dbcb3d",
+      "af3577da081f6533b79f00314cdf0c11945894e3a3bf2ba7c18cec1849509e49",
+      "663d8f7ca9cc496ec8f4e1f408391fdcdbecf65e2f8b47ecc3610dba4bdcb5bf",
+      "W4311858888",
+      "W7162848721"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.36,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 19,
+    "name": "교통 부문의 탄소 저감",
+    "keywords": [
+      "cars",
+      "electric",
+      "transport",
+      "car",
+      "transportation",
+      "public transport",
+      "buses",
+      "vehicles",
+      "bus",
+      "fleet"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "e9d28d198e82869a661a1ab4ba19ae1997a4b7da2fecbee7b6f05050fbbbbf43",
+      "6739d79e92e1acc7e67e675bd41234b1e4849129d2389405c474a997304da890",
+      "a811ea7c0279b13ded6fc71b94434de424a104d037034aad7d8f5c3226b363b2",
+      "W4404690121",
+      "W4412686285",
+      "W7213309019"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.52,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 20,
+    "name": "산림 생태계와 기후 적응",
+    "keywords": [
+      "forest",
+      "pine",
+      "forests",
+      "ecosystems",
+      "native",
+      "treatments",
+      "species",
+      "protective",
+      "belts",
+      "plant"
+    ],
+    "size": 24,
+    "representative_doc_ids": [
+      "37bdcce3bdc52602ed949b1080ad4325deddf7ea966c2d20322f35e47d5367df",
+      "3b8c65ded815f1638d1c52c7984ce37a104f70d6df514ed7302ac3c0355146be",
+      "W4281774217",
+      "W7207649632",
+      "W4385800417",
+      "W4410453459"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.375,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]
