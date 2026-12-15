@@ -370,3 +370,29 @@ table.data th.c, table.data td.c { text-align: center; }
 .m-btn { border: 0; background: var(--control); color: var(--ink); border-radius: 9999px; padding: 8px 16px; font: inherit; font-size: 14px; cursor: pointer; }
 .m-btn:hover { background: var(--lavender); }
 .m-btn:disabled { opacity: 0.35; cursor: default; background: var(--control); }
+
+/* 분석 방법: 화면과 맞추기 (D-C10) */
+.m-stage { max-width: 1280px; }
+.m-foot { max-width: 1280px; }
+.m-split { display: grid; grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr); gap: 32px; align-items: start; margin-bottom: 18px; }
+@media (max-width: 900px) { .m-split { grid-template-columns: 1fr; } }
+.m-fig { margin: 0; }
+.m-shot-tabs { margin-bottom: 10px; }
+.m-shot { position: relative; border: 1px solid var(--hairline); border-radius: 10px; overflow: hidden; box-shadow: 0 6px 24px rgba(23, 19, 43, 0.08); background: var(--canvas); margin: 0 auto; }
+.m-shot img { display: block; width: 100%; height: auto; }
+.m-box { position: absolute; border: 2.5px solid var(--violet); border-radius: 8px; cursor: pointer; transition: box-shadow 0.2s, opacity 0.2s; }
+.m-box span { position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; border-radius: 50%; background: var(--violet); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 2px #fff; }
+.m-shot.spotting .m-box.spot { box-shadow: 0 0 0 9999px rgba(23, 19, 43, 0.45); z-index: 2; }
+.m-shot.spotting .m-box.dim { opacity: 0; }
+.m-fig figcaption { font-size: 13px; color: var(--ink-subtle); margin-top: 10px; text-align: center; }
+.m-legend { list-style: none; margin: 0 0 22px; padding: 0; }
+.m-legend li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; font-size: 17px; line-height: 1.45; cursor: pointer; }
+.m-legend li:hover, .m-legend li.on { background: #f3f0ff; }
+.m-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--violet); color: #fff; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+.m-does { border-top: 1px solid var(--hairline); padding-top: 14px; }
+.m-does .label, .m-chips .label { font-size: 12px; color: var(--ink-subtle); margin: 0 0 6px; display: block; }
+.m-does p:not(.label) { font-size: 14px; line-height: 1.65; color: var(--ink-muted); margin: 0; }
+.m-chips { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+.m-chips .label { width: 100%; }
+.m-chip { font-size: 13px; padding: 4px 10px; border-radius: 9999px; background: var(--control); color: var(--ink); }
+.m-plain { font-size: 15px; line-height: 1.65; margin: 10px 0 4px; }

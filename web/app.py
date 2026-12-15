@@ -246,8 +246,10 @@ def plain(step, tool, label):
         kind = "기사" if b.startswith("n") else "논문" if b.startswith("p") else "글"
         obj = {"기사": "기사를", "논문": "논문을"}.get(kind, "글을")
         return f"모은 {obj} 하나씩 읽고 판정 기준에 맞는지 판정함 — 맞는 글만 분석에 씀 ({kind} {int(b.split('-')[-1]) if b.split('-')[-1].isdigit() else b}번째 묶음)"
+    if step == "수집":
+        return {"guardian": "고른 검색어로 가디언 기사를 실제로 받음", "openalex": "고른 검색어로 OpenAlex 논문을 실제로 받음"}.get(
+            tool, "고른 검색어로 기사와 논문을 실제로 받음")
     table = {
-        "수집": "고른 검색어로 기사와 논문을 실제로 받음",
         "임베딩": "글마다 뜻을 숫자(임베딩)로 바꿈",
         "토픽모델": "뜻이 비슷한 글끼리 묶어 하위 주제를 찾음",
         "토픽 이름": "하위 주제마다 이름과 설명을 붙임",

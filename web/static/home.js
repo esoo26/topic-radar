@@ -114,13 +114,14 @@ loadRuns();
 // ---------- 4페이지: 분석 방법 (docs/method.json, 데이터 약속 (6), D-035) ----------
 // 한 번에 단계 하나를 카드로 보여 준다(발표하며 넘기기). 제목·'화면에서 보이는 것'·'뒤에서 하는 일'은 늘 보이고,
 // 수업 개념·대표 코드·판단 기준·주의점·숫자는 펼치기. 서버는 파일을 요청마다 새로 읽으므로 method.json을 고치면 새로고침으로 반영.
-const M = { steps: [], i: 0 };
+const M = { steps: [], i: 0, shots: {}, shot: 0, spot: null };
 async function loadMethod() {
   try {
-    const r = await fetch("/api/method", { cache: "no-store" });
+    const [r, rs] = await Promise.all([fetch("/api/method", { cache: "no-store" }), fetch("/method/shots.json", { cache: "no-store" })]);
     const j = await r.json();
     if (!r.ok) throw new Error(j.error || r.status);
     M.steps = (j.steps || []).slice().sort((a, b) => a.step - b.step);
+    if (rs.ok) M.shots = (await rs.json()).steps || {};
   } catch (e) {
     $("#m-stage").innerHTML = `<p class="err">분석 방법을 불러오지 못했습니다: ${esc(e.message)}</p>`;
     return;
@@ -129,12 +130,25 @@ async function loadMethod() {
   if (m) M.i = Math.max(0, Math.min(M.steps.length - 1, +m[1] - 1));
   renderMethod();
 }
-function renderMethod(scroll) {
+// 화면과 맞추기 (D-C10): 단계마다 실제 화면 캡처 위에 번호 상자를 겹치고, 오른쪽에 같은 번호로 무엇인지 적는다.
+// 번호(또는 키보드 1~4)를 누르면 그 부분만 밝게 — 발표할 때 글을 읽지 않고 화면을 가리키며 말할 수 있게.
+function figureHtml(shots) {
+  if (!shots || !shots.length) return "";
+  const sh = shots[Math.min(M.shot, shots.length - 1)];
+  const tabs = shots.length > 1 ? `<div class="seg m-shot-tabs">${shots.map((x, k) => `<button data-shot="${k}" aria-pressed="${k === M.shot}">화면 ${k + 1}</button>`).join("")}</div>` : "";
+  const boxes = (sh.markers || []).map((mk) => `<div class="m-box ${M.spot === mk.n ? "spot" : ""} ${M.spot && M.spot !== mk.n ? "dim" : ""}" data-n="${mk.n}" ` +
+    `style="left:${mk.x * 100}%;top:${mk.y * 100}%;width:${mk.w * 100}%;height:${mk.h * 100}%"><span>${mk.n}</span></div>`).join("");
+  return `<figure class="m-fig">${tabs}<div class="m-shot ${M.spot ? "spotting" : ""}"><img src="/method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
+    `<figcaption>${esc(sh.caption || "")}${sh.link ? ` · <a href="${esc(sh.link)}" target="_blank" rel="noopener">실제 화면에서 보기 ↗</a>` : ""}</figcaption></figure>`;
+}
+function renderMethod() {
   const s = M.steps[M.i];
   if (!s) { $("#m-stage").innerHTML = `<p class="empty">아직 내용이 없습니다.</p>`; return; }
   $("#m-nav").innerHTML = M.steps.map((x, k) => `<button class="m-pill ${k === M.i ? "on" : ""}" data-k="${k}" aria-current="${k === M.i}">` +
     `<span class="num">${String(x.step).padStart(2, "0")}</span>${esc(x.title)}</button>`).join("");
   $$("#m-nav .m-pill").forEach((b) => b.addEventListener("click", () => go2(+b.dataset.k)));
+  const shots = M.shots[String(s.step)] || [];
+  const sh = shots[Math.min(M.shot, Math.max(0, shots.length - 1))];
   const sec = (key, title, body) => body ? `<details class="m-more" data-key="${key}"><summary>${title}</summary>${body}</details>` : "";
   const concepts = (s.concepts || []).map((c) => `<li><strong>${esc(c.name)}</strong> <span class="tag tag-code">${esc(c.course || "")}</span><p>${esc(c.why || "")}</p></li>`).join("");
   const code = s.code && s.code.snippet ? `<p class="m-file"><code>${esc(s.code.file || "")}</code>${s.code.func ? ` · <code>${esc(s.code.func)}()</code>` : ""}</p>` +
@@ -142,23 +156,36 @@ function renderMethod(scroll) {
   const crit = (s.criteria || []).map((c) => `<li>${esc(c.rule)} ${c.decision ? `<span class="tag tag-code">${esc(c.decision)}</span>` : ""}</li>`).join("");
   const caut = (s.cautions || []).map((c) => `<li>${esc(c)}</li>`).join("");
   const nums = (s.numbers || []).map((n) => `<tr><td>${esc(n.label)}</td><td class="num">${esc(n.value)}</td><td class="subtle m-src">${esc(n.source || "")}</td></tr>`).join("");
+  const legend = sh && sh.markers && sh.markers.length ? `<ol class="m-legend">${sh.markers.map((mk) =>
+    `<li data-n="${mk.n}" class="${M.spot === mk.n ? "on" : ""}"><span class="m-n">${mk.n}</span><span>${esc(mk.label)}</span></li>`).join("")}</ol>` : "";
+  const chips = (s.concepts || []).length ? `<div class="m-chips"><span class="label">수업 개념</span>${s.concepts.map((c) => `<span class="m-chip">${esc(c.name)}</span>`).join("")}</div>` : "";
   $("#m-stage").innerHTML = `<article class="m-card">` +
     `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3></div>` +
-    `<div class="m-two"><div><p class="label">화면에서 보이는 것</p><p>${esc(s.screen || "")}</p></div>` +
-    `<div><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div></div>` +
+    (shots.length ? `<div class="m-split">${figureHtml(shots)}<div class="m-side">${legend}` +
+      `<div class="m-does"><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div>${chips}</div></div>`
+      : `<div class="m-two"><div><p class="label">화면에서 보이는 것</p><p>${esc(s.screen || "")}</p></div><div><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div></div>`) +
+    sec("screen", "화면 설명 (글)", shots.length && s.screen ? `<p class="m-plain">${esc(s.screen)}</p>` : "") +
     sec("concepts", `수업 개념 <span class="subtle">${(s.concepts || []).length}</span>`, concepts && `<ul class="m-list">${concepts}</ul>`) +
     sec("code", "대표 코드", code) +
     sec("criteria", `판단 기준 <span class="subtle">${(s.criteria || []).length}</span>`, crit && `<ul class="m-list">${crit}</ul>`) +
     sec("cautions", `주의점 <span class="subtle">${(s.cautions || []).length}</span>`, caut && `<ul class="m-list">${caut}</ul>`) +
     sec("numbers", `숫자 <span class="subtle">${(s.numbers || []).length}</span>`, nums && `<table class="data m-nums"><tbody>${nums}</tbody></table>`) +
     `</article>`;
+  $$("#m-stage [data-shot]").forEach((b) => b.addEventListener("click", () => { M.shot = +b.dataset.shot; M.spot = null; renderMethod(); }));
+  $$("#m-stage .m-legend li, #m-stage .m-box").forEach((x) => x.addEventListener("click", () => spot(+x.dataset.n)));
+  const img = $("#m-stage .m-shot img");
+  if (img) {   // 세로로 긴 캡처는 높이를 줄여 카드 안에 들어오게 (이미지는 2배 해상도)
+    const fit = () => { img.parentElement.style.maxWidth = `${Math.min(img.naturalWidth / 2, (img.naturalWidth / img.naturalHeight) * 540)}px`; };
+    img.complete ? fit() : img.addEventListener("load", fit);
+  }
   $("#m-count").textContent = `${M.i + 1} / ${M.steps.length}`;
   $("#m-prev").disabled = M.i === 0;
   $("#m-next").disabled = M.i === M.steps.length - 1;
-  if (scroll) $("#method").scrollIntoView({ behavior: "smooth", block: "start" });
 }
+function spot(n) { M.spot = M.spot === n ? null : n; renderMethod(); }
 function go2(k) {
   M.i = Math.max(0, Math.min(M.steps.length - 1, k));
+  M.shot = 0; M.spot = null;
   history.replaceState(null, "", `#method-${M.i + 1}`);
   renderMethod();
 }
@@ -170,6 +197,11 @@ document.addEventListener("keydown", (e) => {
   if (r.bottom < 80 || r.top > innerHeight - 80) return;     // 분석 방법이 화면에 보일 때만
   if (e.key === "ArrowRight") { go2(M.i + 1); e.preventDefault(); }
   else if (e.key === "ArrowLeft") { go2(M.i - 1); e.preventDefault(); }
+  else if (/^[1-9]$/.test(e.key)) spot(+e.key);
+  else if (e.key === "Escape") { M.spot = null; renderMethod(); }
+  else if (e.key === "Tab" && !e.shiftKey && (M.shots[String(M.steps[M.i].step)] || []).length > 1) {
+    const n = M.shots[String(M.steps[M.i].step)].length; M.shot = (M.shot + 1) % n; M.spot = null; renderMethod(); e.preventDefault();
+  }
   else if (e.key === "e" || e.key === "E") {
     const all = $$("#m-stage details"), open = all.some((d) => !d.open);
     all.forEach((d) => (d.open = open));
