@@ -34,6 +34,44 @@ MIN_CLUSTER_SHARE, MIN_CLUSTER_FLOOR, MIN_SAMPLES = 0.015, 15, 5
 
 def min_cluster_size(n_docs):
     return max(MIN_CLUSTER_FLOOR, round(n_docs * MIN_CLUSTER_SHARE))
+
+
+# ---------------- 문서가 너무 적을 때 (#27, D-B20) ----------------
+MIN_TOPICS = 2   # 하위 주제가 2개 미만이면 비교·흐름·인사이트가 성립하지 않는다
+
+
+class TooFewTopics(RuntimeError):
+    """관련 문서가 너무 적어 하위 주제를 나눌 수 없을 때. 메시지는 화면에 그대로 보여 줄 수 있는 문장이다.
+    파이프라인(C)은 이 예외를 따로 잡아 '문서 부족'으로 구분할 수 있다. info = 숫자 기록(dict)."""
+
+    def __init__(self, df, n_topics=None, detail=""):
+        n = len(df)
+        n_news = int((df["document_class"] == "news").sum())
+        n_paper = n - n_news
+        need = MIN_TOPICS * min_cluster_size(n)
+        if n_topics is None and not detail:      # 묶기 전에 멈춤
+            why = f"하위 주제 하나에 최소 {min_cluster_size(n)}건이 필요해 {MIN_TOPICS}개로 나누려면 {need}건 이상이 있어야 합니다"
+        elif n_topics is None:                   # 묶는 중 단어 세기 오류(묶음 0~1개)
+            why = f"뜻이 비슷한 글끼리 묶어 보니 하위 주제가 {MIN_TOPICS}개 미만으로 나왔습니다"
+        else:                                    # 묶은 뒤 점검
+            why = f"뜻이 비슷한 글끼리 묶어 보니 하위 주제가 {n_topics}개만 나왔습니다"
+        self.info = {"n_docs": n, "n_news": n_news, "n_paper": n_paper, "n_topics": n_topics,
+                     "min_cluster_size": min_cluster_size(n), "needed_docs": need, "detail": detail}
+        super().__init__(f"관련 문서가 {n}건(뉴스 {n_news}, 논문 {n_paper})뿐이라 하위 주제를 나누기 어렵습니다. "
+                         f"{why}. 더 넓은 주제로 다시 시도해 주세요.")
+
+
+def check_enough_docs(df):
+    """묶기 전 점검: 최소 묶음 크기 × 2보다 문서가 적으면 임베딩·묶기 전에 멈춘다."""
+    if len(df) < MIN_TOPICS * min_cluster_size(len(df)):
+        raise TooFewTopics(df)
+
+
+def record_insufficient(tracer, err):
+    """멈춘 이유를 실행 기록에 남긴다 (runs/<실행ID>/insufficient.json, trace.jsonl)."""
+    tracer.log("토픽모델", "guard", err.info, {"멈춤": "문서 부족", "안내": str(err)}, 0)
+    tracer.save("insufficient", {"message": str(err), **err.info})
+    tracer.summary()
 N_REP = 6   # 토픽 이름 짓기(#9)와 화면에 쓸 대표 문서 수. 출처 구성에 비례해 나눈다 (D-B09)
 N_KEYWORDS = 10
 # 경계 위주 토픽 (#22): 토픽 문서 중 판정이 '경계'인 비율이 이 값 이상이면 표시. 임시값, 실제 분포를 보고 확정.
@@ -183,8 +221,9 @@ def diagnostics(topics, doc_class):
     out = {"n_topics": int(d.loc[d.topic >= 0, "topic"].nunique()),
            "outlier_share": round(float((d.topic == -1).mean()), 3),
            "outlier_share_by_source": d.assign(o=d.topic == -1).groupby("cls")["o"].mean().round(3).to_dict()}
-    comp = d[d.topic >= 0].groupby("topic")["cls"].apply(lambda x: (x == "news").mean())
-    out["single_source_topic_share"] = round(float(((comp >= 0.9) | (comp <= 0.1)).mean()), 3)
+    comp = d[d.topic >= 0].groupby("topic")["cls"].apply(lambda x: (x == "news").mean()).astype(float)
+    # 묶음이 하나도 없으면(작은 말뭉치의 민감도 점검 등) 비율을 계산하지 않는다 (#27)
+    out["single_source_topic_share"] = round(float(((comp >= 0.9) | (comp <= 0.1)).mean()), 3) if len(comp) else None
     out["news_share_by_topic"] = comp.round(3).to_dict()
     return out
 
@@ -217,7 +256,7 @@ def sensitivity(model, doc_class, n_docs):
         d = diagnostics(lab, doc_class)
         rows.append({"min_cluster_size": size, "n_topics": d["n_topics"], "outlier_share": d["outlier_share"],
                      "outlier_share_by_source": d["outlier_share_by_source"],
-                     "largest": int(pd.Series(lab[lab >= 0]).value_counts().max())})
+                     "largest": int(pd.Series(lab[lab >= 0]).value_counts().max()) if (lab >= 0).any() else 0})
     return rows
 
 
@@ -229,9 +268,22 @@ def cmd_fit(corpus_path):
     x = center_by_source(emb, cls)
 
     t = time.time()
-    model = build_model(len(df))
-    topics, _ = model.fit_transform(df["text"].tolist(), embeddings=x)
-    topics = np.asarray(topics)
+    try:
+        check_enough_docs(df)
+        model = build_model(len(df))
+        try:
+            topics, _ = model.fit_transform(df["text"].tolist(), embeddings=x)
+        except ValueError as e:      # 묶음이 0~1개면 c-TF-IDF 단어 세기에서 sklearn 오류(min_df/max_df, 빈 어휘)가 난다
+            if any(k in str(e) for k in ("min_df", "max_df", "empty vocabulary")):
+                raise TooFewTopics(df, n_topics=None, detail=str(e)) from e
+            raise
+        topics = np.asarray(topics)
+        n_found = len(set(topics) - {-1})
+        if n_found < MIN_TOPICS:
+            raise TooFewTopics(df, n_topics=n_found)
+    except TooFewTopics as e:
+        record_insufficient(tr, e)
+        raise
     diag = diagnostics(topics, cls)
     judg = df["judgment"].to_numpy() if "judgment" in df else np.full(len(df), "relevant")
     diag["borderline"] = borderline_diag(topics, cls, judg)
@@ -270,7 +322,7 @@ def cmd_fit(corpus_path):
     tr.save("diagnostics", diag)
     tr.summary()
     print(f"  토픽 {diag['n_topics']}개, 미분류 {diag['outlier_share']:.1%} (출처별 {diag['outlier_share_by_source']}), "
-          f"한 출처 쏠림 토픽 {diag['single_source_topic_share']:.0%}")
+          f"한 출처 쏠림 토픽 {diag['single_source_topic_share'] or 0:.0%}")
     print("  민감도(최소 군집 크기 → 토픽 수, 미분류): " + " / ".join(
         f"{r['min_cluster_size']}→{r['n_topics']}개 {r['outlier_share']:.0%}" for r in diag["sensitivity"]))
     print(f"  기록: runs/{tr.run_id}/")
@@ -297,6 +349,7 @@ def cmd_run(corpus_path, subject):
     import topics_name
     import topics_shares
 
+    check_enough_docs(load_corpus(corpus_path))      # 임베딩(30초)도 하기 전에 멈춘다 (#27)
     if embeddings_ready(corpus_path):
         print("  [임베딩] 저장된 임베딩을 다시 씀")
     else:
@@ -310,9 +363,13 @@ def cmd_run(corpus_path, subject):
 COMMANDS = {"embed": cmd_embed, "fit": cmd_fit}
 
 if __name__ == "__main__":
-    if len(sys.argv) >= 4 and sys.argv[1] == "run":
-        cmd_run(sys.argv[2], sys.argv[3])
-    elif len(sys.argv) >= 3 and sys.argv[1] in COMMANDS:
-        COMMANDS[sys.argv[1]](sys.argv[2])
-    else:
-        sys.exit(__doc__)
+    try:
+        if len(sys.argv) >= 4 and sys.argv[1] == "run":
+            cmd_run(sys.argv[2], sys.argv[3])
+        elif len(sys.argv) >= 3 and sys.argv[1] in COMMANDS:
+            COMMANDS[sys.argv[1]](sys.argv[2])
+        else:
+            sys.exit(__doc__)
+    except TooFewTopics as e:        # 오류 추적 대신 안내 문장만, 종료 코드 3 = 문서 부족 (#27)
+        print(f"\n멈춤(문서 부족): {e}")
+        sys.exit(3)
