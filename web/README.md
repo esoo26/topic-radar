@@ -53,4 +53,5 @@ API
     GET /api/query    승인된 수집 검색식
     POST /api/definition/draft {topic}            판정 기준 초안 + 경계 질문 (사례 주제면 {case:true})
     POST /api/start {topic, def_id, answers}      답 적용 → 파이프라인 시작 → {run_id} (실행 중이면 409)
+    GET /api/method                              분석 방법 내용 = docs/method.json (요청마다 새로 읽음 → 파일을 고치면 새로고침으로 반영)
     GET /api/progress?run=ID                     단계 상태·최근 기록·경과 시간·자동 선택 이유·가디언·백업

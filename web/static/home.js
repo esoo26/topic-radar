@@ -1,5 +1,6 @@
 // 첫 화면(1)·검색어 입력(2)·분석 방법(4).
 const $ = (s) => document.querySelector(s);
+const $$ = (q) => [...document.querySelectorAll(q)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const MODE = { precomputed: "미리 돌린 결과", backup: "백업 결과", live: "실시간 실행", full: "전체 실행" };
 const STAGE = { definition: "주제 정의", agent_collect: "수집 계획", check: "규모·가디언 점검", collect: "본수집", screen: "관련성 판정", topics: "하위 주제 찾기" };
@@ -108,3 +109,70 @@ async function go() {
 $("#start-form").addEventListener("submit", onStart);
 $("#topic").addEventListener("input", () => ($("#topic-err").textContent = ""));
 loadRuns();
+
+
+// ---------- 4페이지: 분석 방법 (docs/method.json, 데이터 약속 (6), D-035) ----------
+// 한 번에 단계 하나를 카드로 보여 준다(발표하며 넘기기). 제목·'화면에서 보이는 것'·'뒤에서 하는 일'은 늘 보이고,
+// 수업 개념·대표 코드·판단 기준·주의점·숫자는 펼치기. 서버는 파일을 요청마다 새로 읽으므로 method.json을 고치면 새로고침으로 반영.
+const M = { steps: [], i: 0 };
+async function loadMethod() {
+  try {
+    const r = await fetch("/api/method", { cache: "no-store" });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.status);
+    M.steps = (j.steps || []).slice().sort((a, b) => a.step - b.step);
+  } catch (e) {
+    $("#m-stage").innerHTML = `<p class="err">분석 방법을 불러오지 못했습니다: ${esc(e.message)}</p>`;
+    return;
+  }
+  const m = location.hash.match(/^#method-(\d+)$/);
+  if (m) M.i = Math.max(0, Math.min(M.steps.length - 1, +m[1] - 1));
+  renderMethod();
+}
+function renderMethod(scroll) {
+  const s = M.steps[M.i];
+  if (!s) { $("#m-stage").innerHTML = `<p class="empty">아직 내용이 없습니다.</p>`; return; }
+  $("#m-nav").innerHTML = M.steps.map((x, k) => `<button class="m-pill ${k === M.i ? "on" : ""}" data-k="${k}" aria-current="${k === M.i}">` +
+    `<span class="num">${String(x.step).padStart(2, "0")}</span>${esc(x.title)}</button>`).join("");
+  $$("#m-nav .m-pill").forEach((b) => b.addEventListener("click", () => go2(+b.dataset.k)));
+  const sec = (key, title, body) => body ? `<details class="m-more" data-key="${key}"><summary>${title}</summary>${body}</details>` : "";
+  const concepts = (s.concepts || []).map((c) => `<li><strong>${esc(c.name)}</strong> <span class="tag tag-code">${esc(c.course || "")}</span><p>${esc(c.why || "")}</p></li>`).join("");
+  const code = s.code && s.code.snippet ? `<p class="m-file"><code>${esc(s.code.file || "")}</code>${s.code.func ? ` · <code>${esc(s.code.func)}()</code>` : ""}</p>` +
+    `<pre class="m-code"><code>${esc(s.code.snippet)}</code></pre>${s.code.note ? `<p class="m-note">${esc(s.code.note)}</p>` : ""}` : "";
+  const crit = (s.criteria || []).map((c) => `<li>${esc(c.rule)} ${c.decision ? `<span class="tag tag-code">${esc(c.decision)}</span>` : ""}</li>`).join("");
+  const caut = (s.cautions || []).map((c) => `<li>${esc(c)}</li>`).join("");
+  const nums = (s.numbers || []).map((n) => `<tr><td>${esc(n.label)}</td><td class="num">${esc(n.value)}</td><td class="subtle m-src">${esc(n.source || "")}</td></tr>`).join("");
+  $("#m-stage").innerHTML = `<article class="m-card">` +
+    `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3></div>` +
+    `<div class="m-two"><div><p class="label">화면에서 보이는 것</p><p>${esc(s.screen || "")}</p></div>` +
+    `<div><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div></div>` +
+    sec("concepts", `수업 개념 <span class="subtle">${(s.concepts || []).length}</span>`, concepts && `<ul class="m-list">${concepts}</ul>`) +
+    sec("code", "대표 코드", code) +
+    sec("criteria", `판단 기준 <span class="subtle">${(s.criteria || []).length}</span>`, crit && `<ul class="m-list">${crit}</ul>`) +
+    sec("cautions", `주의점 <span class="subtle">${(s.cautions || []).length}</span>`, caut && `<ul class="m-list">${caut}</ul>`) +
+    sec("numbers", `숫자 <span class="subtle">${(s.numbers || []).length}</span>`, nums && `<table class="data m-nums"><tbody>${nums}</tbody></table>`) +
+    `</article>`;
+  $("#m-count").textContent = `${M.i + 1} / ${M.steps.length}`;
+  $("#m-prev").disabled = M.i === 0;
+  $("#m-next").disabled = M.i === M.steps.length - 1;
+  if (scroll) $("#method").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function go2(k) {
+  M.i = Math.max(0, Math.min(M.steps.length - 1, k));
+  history.replaceState(null, "", `#method-${M.i + 1}`);
+  renderMethod();
+}
+$("#m-prev").addEventListener("click", () => go2(M.i - 1));
+$("#m-next").addEventListener("click", () => go2(M.i + 1));
+document.addEventListener("keydown", (e) => {
+  if (e.target.closest("input, textarea, select") || e.metaKey || e.ctrlKey || e.altKey || !M.steps.length) return;
+  const r = $("#method").getBoundingClientRect();
+  if (r.bottom < 80 || r.top > innerHeight - 80) return;     // 분석 방법이 화면에 보일 때만
+  if (e.key === "ArrowRight") { go2(M.i + 1); e.preventDefault(); }
+  else if (e.key === "ArrowLeft") { go2(M.i - 1); e.preventDefault(); }
+  else if (e.key === "e" || e.key === "E") {
+    const all = $$("#m-stage details"), open = all.some((d) => !d.open);
+    all.forEach((d) => (d.open = open));
+  }
+});
+loadMethod();

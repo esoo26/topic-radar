@@ -64,14 +64,15 @@
     <!-- 4페이지: 분석 방법 (12/15에 채움) -->
     <section class="method" id="method" aria-labelledby="method-title">
       <h2 id="method-title">분석 방법</h2>
-      <p class="muted">단계마다 화면과 뒤에서 하는 일을 나란히 설명하는 페이지입니다. 내용은 곧 채웁니다.</p>
-      <ol class="method-steps">
-        <li><strong>주제 정의</strong><span>무엇을 주제 안에 넣고 뺄지 기준을 세우고 사람이 승인</span></li>
-        <li><strong>수집 계획</strong><span>에이전트가 검색 조건을 제안하고 규모·관련성을 직접 확인한 뒤 고침 (ReAct), 사람이 승인</span></li>
-        <li><strong>수집과 판정</strong><span>뉴스와 논문을 모으고 LLM이 글마다 관련성을 판정</span></li>
-        <li><strong>하위 주제 찾기</strong><span>문장 임베딩으로 비슷한 글을 묶고(BERTopic) LLM이 이름을 붙임</span></li>
-        <li><strong>흐름 계산</strong><span>해마다 하위 주제의 비중을 코드로 계산하고 표본이 작은 칸을 표시</span></li>
-      </ol>
+      <p class="muted">단계마다 화면에서 보이는 것과 뒤에서 하는 일, 그리고 쓰인 수업 개념·대표 코드·판단 기준을 설명합니다.</p>
+      <nav class="m-nav" id="m-nav" aria-label="분석 단계"></nav>
+      <div class="m-stage" id="m-stage"><p class="empty">불러오는 중…</p></div>
+      <div class="m-foot">
+        <button class="m-btn" id="m-prev">← 이전 단계</button>
+        <span class="subtle num" id="m-count"></span>
+        <button class="m-btn" id="m-next">다음 단계 →</button>
+      </div>
+      <p class="note m-hint">키보드 ← → 로 넘기고, E로 이 단계의 자세한 내용을 모두 펼치거나 접을 수 있어요.</p>
     </section>
 
     <footer>디자인: docs/DESIGN.md (getdesign.md 제3자 분석 기반 시각 언어, 로고·브랜드 미사용).</footer>

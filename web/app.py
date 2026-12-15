@@ -128,6 +128,21 @@ def home():
     return app.send_static_file("home.html")          # 1·2·4페이지 (첫 화면 → 검색어 입력 → 분석 방법)
 
 
+@app.get("/api/method")
+def method():
+    """분석 방법 페이지 내용 (데이터 약속 (6), D-035): docs/method.json을 요청마다 새로 읽는다 → 파일을 고치면 새로고침만으로 반영."""
+    p = ROOT / "docs" / "method.json"
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return jsonify(error="docs/method.json이 아직 없습니다."), 404
+    except json.JSONDecodeError as e:
+        return jsonify(error=f"docs/method.json 형식 오류: {e.lineno}번째 줄 {e.colno}번째 글자 ({e.msg})"), 500
+    r = jsonify(steps=data)
+    r.headers["Cache-Control"] = "no-store"
+    return r
+
+
 @app.get("/share")
 def home_share():
     return app.send_static_file("home.html")          # 공유용: 같은 화면에서 저장된 분석 목록만 숨김 (home.js, D-C08)
