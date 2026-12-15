@@ -1,0 +1,56 @@
+{
+  "run_id": "20261215-195958-pipeline",
+  "topic": "기후변화",
+  "created": "2026-12-15T19:59:58",
+  "updated": "2026-12-15T20:05:51",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "runs/20261215-195917-definition/definition.json",
+  "stages": {
+    "definition": "20261215-195917-definition",
+    "agent_collect": "20261215-200010-agent-collect",
+    "collect": "20261215-200127-collect",
+    "screen": "20261215-200309-screen",
+    "topics": "20261215-200512-topics"
+  },
+  "stage_sec": {
+    "preflight": 11.6,
+    "definition": 0.0,
+    "agent_collect": 76.0,
+    "check": 1.4,
+    "collect": 101.9,
+    "screen": 94.5,
+    "topics": 67.8
+  },
+  "error": null,
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 28176,
+  "dirs": {
+    "agent-collect": "20261215-200010-agent-collect",
+    "collect": "20261215-200127-collect",
+    "screen": "20261215-200309-screen",
+    "topics-embed": "20261215-200443-topics-embed",
+    "topics": "20261215-200512-topics",
+    "topics-name": "20261215-200528-topics-name",
+    "topics-shares": "20261215-200544-topics-shares",
+    "insight": "20261215-200544-insight"
+  },
+  "approved_rounds": {
+    "news": "2",
+    "papers": "1"
+  },
+  "approval_reason": "뉴스 2회차 = 추정 관련 문서 7,540건으로 최대; 논문 1회차 = 정밀도 0.83(0.6 이상) 중 800건 추출 시 관련 약 664건으로 최대 (D-034·D-020)",
+  "guardian": {
+    "뉴스 예상 건수": 23459,
+    "예상 호출": 40,
+    "오늘 남은 호출": 492,
+    "상한": 120
+  }
+}

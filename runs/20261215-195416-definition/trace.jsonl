@@ -1,0 +1,1 @@
+{"time": "2026-12-15T19:54:26", "step": "주제 정의 초안", "tool": "llm", "input": "record_definition_draft (시도 1)", "output": {"형식 검사": "통과"}, "ms": 10665, "api_calls": 1, "cost_usd": 0.001267, "tokens": {"in": 1505, "out": 2232}}

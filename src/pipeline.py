@@ -322,7 +322,7 @@ def guardian_check(ac_id, budget, news_target=None):
     need = math.ceil(n_full / GUARDIAN_PAGE) + (math.ceil(n_tag / GUARDIAN_PAGE) if n_tag else 0)
     if news_target:
         import collect
-        need = min(need, collect.planned_guardian_calls(news_target, 2 if n_tag else 1))
+        need = min(need, collect.planned_guardian_calls(news_target, 2 if ap["queries"].get("news_tag") else 1))
     from tools import _guardian_get, guardian_params
     _, left = _guardian_get({**guardian_params("test"), "page-size": 1})
     out = {"뉴스 예상 건수": n_full + n_tag, "예상 호출": need, "오늘 남은 호출": left, "상한": budget}

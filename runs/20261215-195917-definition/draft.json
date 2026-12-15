@@ -1,0 +1,86 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected physical changes in the climate system, its impacts on nature and society, and the policies, technologies and public debate aimed at mitigating or adapting to it.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, temperature, sea-level rise, extreme weather attribution, or climate projections",
+    "Impacts of climate change on ecosystems, agriculture, health, water, or coastal communities",
+    "Mitigation policy and governance: carbon taxes, emissions trading, Paris Agreement and UN climate negotiations (COP), national net-zero targets",
+    "Adaptation measures to climate change, such as flood defences, heat-action plans, or drought-resistant crops",
+    "Climate-related energy transition debates where decarbonisation is framed as a response to global warming, such as renewables expansion to cut emissions",
+    "Public opinion, media framing, or activism about climate change, such as climate strikes or climate denial campaigns"
+  ],
+  "exclude": [
+    "Pollution, air quality, or plastic waste studies that never mention warming or greenhouse gases",
+    "General weather forecasts or single-event weather reports without a link to long-term climate change",
+    "Papers that use climate data only as an input or background for an unrelated topic, such as a crop-yield model that simply uses temperature records",
+    "Biodiversity or conservation documents that do not mention climate change as a driver or subject",
+    "Renewable-energy product, market, or stock news that does not mention emissions, warming, or climate policy"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기후 변화가 주제인 문서의 핵심 범위: 기후 변화를 '원인이나 대응'의 틀로 다루지 않고, 기온·강수 같은 기후 자체만 다루는 문서(예: 과거 몇천 년의 기후 복원 연구, 기후 모델의 계산 방법)는 포함할까요?",
+      "why": "고대 기후 복원이나 모델링 방법론 논문은 많지만, 인간 원인이나 대응을 언급하지 않아 포함 여부에 따라 문서 수가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 기후 시스템 자체를 다루면 인간 원인 언급이 없어도 포함",
+          "clause": "INCLUDE documents whose main subject is the climate system itself (past or present climate reconstruction, climate modelling methods, climate variability), even if they do not mention human causes or policy."
+        },
+        {
+          "id": "b",
+          "label": "제외: 인간 원인, 영향, 대응 중 하나가 제목·요약에 드러나야 포함",
+          "clause": "EXCLUDE climate-system studies (past climate reconstruction, climate modelling methods, climate variability) unless the title or excerpt links them to human causes, impacts, or responses to warming."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "주 주제 대 도구: 기후 변화가 논문의 주 주제는 아니지만 핵심 설명 변수로 쓰이는 경우(예: '기온 상승이 주식 시장 변동성에 미치는 영향', '기후 변화 시나리오를 입력한 경제 모델')는 어떻게 할까요?",
+      "why": "경제·금융·보건 분야에서 기후 변수를 쓰는 연구가 많아, 이 기준이 관련 문서의 상당수를 가릅니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 기후 변화(기온 상승, 배출, 기후 정책)가 분석의 중심 변수이면 포함",
+          "clause": "INCLUDE documents where climate change (warming, emissions, climate policy or climate-driven hazards) is a central explanatory or outcome variable in the title or excerpt, even if the field is economics, finance, or health."
+        },
+        {
+          "id": "b",
+          "label": "제외: 기후 변화가 배경이나 입력 데이터에 그치면 제외",
+          "clause": "EXCLUDE documents in which climate change appears only as background, as an input dataset, or as a passing motivation, even if a climate variable is used in the analysis."
+        },
+        {
+          "id": "c",
+          "label": "중간: 기후 변화가 제목에 있으면 포함, 요약에만 있으면 주변부로 분류",
+          "clause": "Label documents as BORDERLINE when climate change appears only in the excerpt and not in the title and is not the main research question."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "인접 주제 경계: 대기오염·미세먼지, 재생에너지 산업, 환경 일반 뉴스 중 온실가스나 지구온난화를 명시하지 않은 문서는 포함할까요? (예: '미세먼지 농도 저감 정책' 기사, '태양광 발전 설치량 증가' 기사)",
+      "why": "대기질과 에너지 문서는 기후 문서와 어휘가 겹쳐 많은 경계 사례가 생기며, 기준에 따라 대량의 문서가 바뀝니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "온난화·온실가스·기후정책 언급이 있을 때만 포함",
+          "clause": "INCLUDE air-quality, pollution, or renewable-energy documents only when the title or excerpt explicitly links them to climate change, global warming, greenhouse gases, emissions targets, or climate policy; otherwise EXCLUDE them."
+        },
+        {
+          "id": "b",
+          "label": "모든 대기질·재생에너지 문서를 포함",
+          "clause": "INCLUDE all air-quality, pollution, and renewable-energy documents, since they are treated as core climate-mitigation topics regardless of explicit framing."
+        },
+        {
+          "id": "c",
+          "label": "언급이 없어도 탄소·에너지 전환 맥락이면 경계 사례로 분류",
+          "clause": "Label air-quality and renewable-energy documents without explicit climate framing as BORDERLINE, not INCLUDE or EXCLUDE."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Topic: Climate change.
+Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected physical changes in the climate system, its impacts on nature and society, and the policies, technologies and public debate aimed at mitigating or adapting to it.
+INCLUDE documents about:
+- Climate science on warming, greenhouse-gas emissions, temperature, sea-level rise, extreme weather attribution, or climate projections
+- Impacts of climate change on ecosystems, agriculture, health, water, or coastal communities
+- Mitigation policy and governance: carbon taxes, emissions trading, Paris Agreement and UN climate negotiations (COP), national net-zero targets
+- Adaptation measures to climate change, such as flood defences, heat-action plans, or drought-resistant crops
+- Climate-related energy transition debates where decarbonisation is framed as a response to global warming, such as renewables expansion to cut emissions
+- Public opinion, media framing, or activism about climate change, such as climate strikes or climate denial campaigns
+EXCLUDE documents about:
+- Pollution, air quality, or plastic waste studies that never mention warming or greenhouse gases
+- General weather forecasts or single-event weather reports without a link to long-term climate change
+- Papers that use climate data only as an input or background for an unrelated topic, such as a crop-yield model that simply uses temperature records
+- Biodiversity or conservation documents that do not mention climate change as a driver or subject
+- Renewable-energy product, market, or stock news that does not mention emissions, warming, or climate policy
+Boundary decisions (set by the researcher):
+- INCLUDE documents whose main subject is the climate system itself (past or present climate reconstruction, climate modelling methods, climate variability), even if they do not mention human causes or policy.
+- INCLUDE documents where climate change (warming, emissions, climate policy or climate-driven hazards) is a central explanatory or outcome variable in the title or excerpt, even if the field is economics, finance, or health.
+- INCLUDE air-quality, pollution, or renewable-energy documents only when the title or excerpt explicitly links them to climate change, global warming, greenhouse gases, emissions targets, or climate policy; otherwise EXCLUDE them.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

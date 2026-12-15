@@ -1,0 +1,27 @@
+{
+  "run_id": "20261215-195615-pipeline",
+  "topic": "기후변화",
+  "created": "2026-12-15T19:56:15",
+  "updated": "2026-12-15T19:56:18",
+  "mode": "live",
+  "status": "failed",
+  "current_stage": "preflight",
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": null,
+  "stages": {
+    "definition": null,
+    "agent_collect": null,
+    "collect": null,
+    "screen": null,
+    "topics": null
+  },
+  "stage_sec": {},
+  "error": "사전 점검에서 멈췄어요 (API는 아직 쓰지 않았어요):\n  - 프로젝트 가상환경이 아닌 파이썬으로 실행 중이에요 (/Library/anaconda3).\n    → cd /Users/suhee/topic-radar && source .venv/bin/activate 후 다시 실행하세요.\n  - 패키지를 불러오지 못했어요: langdetect (ModuleNotFoundError), bertopic (ModuleNotFoundError), sentence_transformers (ModuleNotFoundError), umap (ModuleNotFoundError), hdbscan (ModuleNotFoundError)\n    → pip install -r requirements.txt",
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 27802
+}

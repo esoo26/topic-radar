@@ -1,0 +1,50 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected physical changes in the climate system, its impacts on nature and society, and the policies, technologies and public debate aimed at mitigating or adapting to it.",
+  "include": [
+    "Climate science on warming, greenhouse-gas emissions, temperature, sea-level rise, extreme weather attribution, or climate projections",
+    "Impacts of climate change on ecosystems, agriculture, health, water, or coastal communities",
+    "Mitigation policy and governance: carbon taxes, emissions trading, Paris Agreement and UN climate negotiations (COP), national net-zero targets",
+    "Adaptation measures to climate change, such as flood defences, heat-action plans, or drought-resistant crops",
+    "Climate-related energy transition debates where decarbonisation is framed as a response to global warming, such as renewables expansion to cut emissions",
+    "Public opinion, media framing, or activism about climate change, such as climate strikes or climate denial campaigns"
+  ],
+  "exclude": [
+    "Pollution, air quality, or plastic waste studies that never mention warming or greenhouse gases",
+    "General weather forecasts or single-event weather reports without a link to long-term climate change",
+    "Papers that use climate data only as an input or background for an unrelated topic, such as a crop-yield model that simply uses temperature records",
+    "Biodiversity or conservation documents that do not mention climate change as a driver or subject",
+    "Renewable-energy product, market, or stock news that does not mention emissions, warming, or climate policy"
+  ],
+  "boundary": [
+    "INCLUDE documents whose main subject is the climate system itself (past or present climate reconstruction, climate modelling methods, climate variability), even if they do not mention human causes or policy.",
+    "INCLUDE documents where climate change (warming, emissions, climate policy or climate-driven hazards) is a central explanatory or outcome variable in the title or excerpt, even if the field is economics, finance, or health.",
+    "INCLUDE air-quality, pollution, or renewable-energy documents only when the title or excerpt explicitly links them to climate change, global warming, greenhouse gases, emissions targets, or climate policy; otherwise EXCLUDE them."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기후 변화가 주제인 문서의 핵심 범위: 기후 변화를 '원인이나 대응'의 틀로 다루지 않고, 기온·강수 같은 기후 자체만 다루는 문서(예: 과거 몇천 년의 기후 복원 연구, 기후 모델의 계산 방법)는 포함할까요?",
+      "option": "a",
+      "label": "포함: 기후 시스템 자체를 다루면 인간 원인 언급이 없어도 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "주 주제 대 도구: 기후 변화가 논문의 주 주제는 아니지만 핵심 설명 변수로 쓰이는 경우(예: '기온 상승이 주식 시장 변동성에 미치는 영향', '기후 변화 시나리오를 입력한 경제 모델')는 어떻게 할까요?",
+      "option": "a",
+      "label": "포함: 기후 변화(기온 상승, 배출, 기후 정책)가 분석의 중심 변수이면 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "인접 주제 경계: 대기오염·미세먼지, 재생에너지 산업, 환경 일반 뉴스 중 온실가스나 지구온난화를 명시하지 않은 문서는 포함할까요? (예: '미세먼지 농도 저감 정책' 기사, '태양광 발전 설치량 증가' 기사)",
+      "option": "a",
+      "label": "온난화·온실가스·기후정책 언급이 있을 때만 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Climate change.\nDocuments whose main subject is climate change itself: its causes (chiefly human greenhouse-gas emissions), observed or projected physical changes in the climate system, its impacts on nature and society, and the policies, technologies and public debate aimed at mitigating or adapting to it.\nINCLUDE documents about:\n- Climate science on warming, greenhouse-gas emissions, temperature, sea-level rise, extreme weather attribution, or climate projections\n- Impacts of climate change on ecosystems, agriculture, health, water, or coastal communities\n- Mitigation policy and governance: carbon taxes, emissions trading, Paris Agreement and UN climate negotiations (COP), national net-zero targets\n- Adaptation measures to climate change, such as flood defences, heat-action plans, or drought-resistant crops\n- Climate-related energy transition debates where decarbonisation is framed as a response to global warming, such as renewables expansion to cut emissions\n- Public opinion, media framing, or activism about climate change, such as climate strikes or climate denial campaigns\nEXCLUDE documents about:\n- Pollution, air quality, or plastic waste studies that never mention warming or greenhouse gases\n- General weather forecasts or single-event weather reports without a link to long-term climate change\n- Papers that use climate data only as an input or background for an unrelated topic, such as a crop-yield model that simply uses temperature records\n- Biodiversity or conservation documents that do not mention climate change as a driver or subject\n- Renewable-energy product, market, or stock news that does not mention emissions, warming, or climate policy\nBoundary decisions (set by the researcher):\n- INCLUDE documents whose main subject is the climate system itself (past or present climate reconstruction, climate modelling methods, climate variability), even if they do not mention human causes or policy.\n- INCLUDE documents where climate change (warming, emissions, climate policy or climate-driven hazards) is a central explanatory or outcome variable in the title or excerpt, even if the field is economics, finance, or health.\n- INCLUDE air-quality, pollution, or renewable-energy documents only when the title or excerpt explicitly links them to climate change, global warming, greenhouse gases, emissions targets, or climate policy; otherwise EXCLUDE them.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "7aed3b12e29e"
+}

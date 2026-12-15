@@ -1,0 +1,10 @@
+{
+  "run_id": "20261215-200010-agent-collect",
+  "total_sec": 76.0,
+  "api_calls": {
+    "llm": 6,
+    "guardian": 22,
+    "openalex": 6
+  },
+  "cost_usd": 0.01463
+}

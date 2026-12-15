@@ -1,0 +1,92 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is long-term changes in Earth's climate system, their causes (mainly human greenhouse-gas emissions), observed or projected impacts, and the responses to them (mitigation, adaptation, climate policy). The central object is the climate change itself, not weather events or environmental issues in general.",
+  "include": [
+    "Climate science on warming trends, greenhouse-gas emissions, sea-level rise, or climate models and projections",
+    "Impacts of climate change on ecosystems, agriculture, health, water supply, or coastal cities",
+    "Mitigation efforts such as emissions cuts, carbon pricing, renewable-energy transition targets framed as climate action, or net-zero pledges",
+    "Adaptation measures such as flood defences, heat-resilience planning, or drought management explicitly linked to climate change",
+    "International climate negotiations and agreements (UNFCCC, Paris Agreement, COP meetings) and national climate laws",
+    "Climate-related litigation, climate disclosure rules, or climate finance debates",
+    "Public opinion, communication, or misinformation about climate change"
+  ],
+  "exclude": [
+    "Single weather events (a heatwave, typhoon or flood report) that do not mention climate change or long-term trends",
+    "General environmental topics such as air pollution, plastic waste, or biodiversity loss with no link to climate change",
+    "Energy-industry news (oil prices, power-plant outages, stock moves) that does not discuss emissions or climate policy",
+    "Papers that use climate data only as an input or background variable for an unrelated study (e.g., a crop-genetics paper that uses temperature records as a covariate)",
+    "Historical paleoclimate studies about ice ages with no bearing on current or projected warming, unless the paper explicitly frames them as relevant to modern climate change"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기사나 논문이 기후변화를 '주제'가 아니라 '배경이나 도구'로만 다루는 경우를 포함할까요? 예: 기온 자료를 공변량으로 쓴 작물 유전학 논문, 또는 '폭염 속 에어컨 판매 급증'처럼 기후변화 언급 없이 날씨만 다룬 기사.",
+      "why": "기후 데이터를 부수적으로 쓰는 문서가 전체 문서의 상당 부분을 차지할 수 있어 포함 여부가 결과를 크게 바꾼다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 제목·요약에서 기후변화가 핵심 논점이면 포함, 도구로만 쓰이면 제외",
+          "clause": "INCLUDE documents where climate change is a stated central question or policy concern in the title or excerpt; EXCLUDE documents that use temperature or climate data only as a covariate or background setting."
+        },
+        {
+          "id": "b",
+          "label": "넓게 포함: 기후 자료나 기후 변수가 등장하면 모두 포함",
+          "clause": "INCLUDE any document that uses climate or temperature variables as a substantive part of its analysis, even if climate change is not its main subject."
+        },
+        {
+          "id": "c",
+          "label": "엄격히 제외: 기후변화를 명시적으로 다루는 문서만 포함",
+          "clause": "EXCLUDE any document that does not explicitly name climate change or global warming as its subject, even if it analyzes climate variables."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "기후변화 대응이 주요 쟁점이 아닌 '부차적 주제'일 때도 포함할까요? 예: 기업 실적 기사에서 탄소배출 규제 비용이 한 단락으로 언급되는 경우, 또는 도시 계획 논문에서 홍수 위험이 기후변화와 함께 한 절로 다뤄지는 경우.",
+      "why": "에너지·기업·도시 관련 문서 중 기후 내용이 일부만 있는 것이 많아, 이 기준이 경계 문서를 크게 좌우한다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "제목·요약에서 기후변화가 중심 또는 명시적 쟁점이면 포함",
+          "clause": "INCLUDE documents whose title or excerpt names climate change, emissions, or climate policy as a main issue; EXCLUDE documents where climate appears only as a passing mention in an unrelated business, urban or energy story."
+        },
+        {
+          "id": "b",
+          "label": "요약에 기후 관련 언급이 한 번이라도 있으면 포함",
+          "clause": "INCLUDE any document whose title or excerpt mentions climate change or emissions, even briefly."
+        },
+        {
+          "id": "c",
+          "label": "기후변화가 제목에 있을 때만 포함",
+          "clause": "INCLUDE only documents whose title explicitly names climate change or global warming; EXCLUDE all others regardless of excerpt content."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "기후변화와 인접한 환경 이슈(대기오염, 미세먼지, 플라스틱, 생물다양성)를 다룰 때 포함할까요? 예: '미세먼지 저감 대책' 기사, 또는 '해양 플라스틱 감소 정책' 기사에 탄소중립 목표가 함께 언급되는 경우.",
+      "why": "환경 전반 기사가 많아, 기후와 연결 고리를 어디까지 인정할지가 문서 수를 크게 바꾼다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "기후변화(온실가스·기후정책)와 명시적으로 연결될 때만 포함",
+          "clause": "INCLUDE adjacent environmental topics (air pollution, plastics, biodiversity) only when the title or excerpt explicitly links them to climate change, greenhouse-gas emissions, or climate policy; EXCLUDE them otherwise."
+        },
+        {
+          "id": "b",
+          "label": "환경 이슈 전반을 모두 포함",
+          "clause": "INCLUDE all environmental-policy documents, including air pollution, plastics, and biodiversity, even without a climate link."
+        },
+        {
+          "id": "c",
+          "label": "대기오염·온실가스 감축이 겹치는 경우만 포함, 나머지 환경 이슈는 제외",
+          "clause": "INCLUDE documents on air pollution or energy only when they explicitly address greenhouse-gas emissions; EXCLUDE plastics and biodiversity documents entirely."
+        }
+      ]
+    }
+  ]
+}

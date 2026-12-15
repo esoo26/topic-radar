@@ -1,0 +1,50 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change",
+  "core": "Documents whose main subject is climate change itself: its causes (mainly human greenhouse-gas emissions), observed or projected physical effects, impacts on society and ecosystems, and the responses to it (mitigation, adaptation, climate policy and governance).",
+  "include": [
+    "Science of climate change: warming trends, greenhouse-gas emissions, climate models, projections, sea-level rise, extreme weather attributed to climate change",
+    "Impacts of climate change on health, agriculture, water, cities, ecosystems, or biodiversity",
+    "Climate mitigation: emissions cuts, renewable energy transition framed as a response to warming, carbon pricing, net-zero targets",
+    "Climate adaptation: flood defences, drought planning, heat-resilience measures, relocation due to climate change",
+    "International and national climate policy: UNFCCC negotiations, Paris Agreement, national climate laws, climate litigation",
+    "Climate justice and loss-and-damage debates, and corporate or investor climate commitments and disclosures"
+  ],
+  "exclude": [
+    "General weather forecasts or single-day weather events with no reference to climate change or long-term climate trends",
+    "Energy, transport, or industry news that does not mention climate, emissions, or decarbonisation as a motivation",
+    "Environmental pollution topics (air quality, plastics, chemical contamination) without a link to greenhouse gases or warming",
+    "Papers that use climate data or climate models only as a tool or background for an unrelated subject (e.g., a paleontology method or a crop-genetics study without a climate-change framing)",
+    "Ecology or conservation papers about species or habitats that do not analyse climate change as a driver"
+  ],
+  "boundary": [
+    "INCLUDE energy-transition documents only when the title or excerpt explicitly links them to climate change, emissions, decarbonisation or net-zero; EXCLUDE energy-technology or industry documents that do not state such a link.",
+    "INCLUDE papers where climate change (its causes, effects or responses) is the main subject named in the title or excerpt; EXCLUDE papers that only use climate variables, weather data or climate models as an input or background to a different main subject.",
+    "INCLUDE documents where climate change is a named central issue in the title or excerpt (e.g., a headline or lead about a climate pledge or climate regulation); EXCLUDE documents where climate appears only as a passing mention in an article about another main topic."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기후 변화를 주제로 하되 에너지 전환(예: 재생에너지 확대, 전기차 보급)을 다루는 기사가 많습니다. 기사 제목·요약에 '탄소중립'이나 '온실가스 감축'이 명시되지 않고 기술·산업 이야기만 있으면 어떻게 볼까요?",
+      "option": "a",
+      "label": "기후·온실가스 동기가 제목·요약에 드러날 때만 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "기후 데이터·기후 모델을 쓰는 논문 중, 기후 변화가 주제가 아니라 도구로만 쓰인 경우(예: 기후 자료로 전염병 확산을 분석하지만 기후 변화 자체는 다루지 않음)를 어떻게 볼까요?",
+      "option": "a",
+      "label": "기후 변화(원인·영향·대응)가 제목·요약의 주요 대상일 때만 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "기후 변화는 주요 주제가 아니지만 한 단락 이상 중요하게 다루는 문서(예: 기업 실적 기사에서 탄소 규제 비용을 언급하거나, 선거 기사에서 기후 공약이 한 축인 경우)를 어떻게 볼까요?",
+      "option": "a",
+      "label": "제목이나 요약에서 기후가 핵심 쟁점으로 드러날 때만 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Climate change.\nDocuments whose main subject is climate change itself: its causes (mainly human greenhouse-gas emissions), observed or projected physical effects, impacts on society and ecosystems, and the responses to it (mitigation, adaptation, climate policy and governance).\nINCLUDE documents about:\n- Science of climate change: warming trends, greenhouse-gas emissions, climate models, projections, sea-level rise, extreme weather attributed to climate change\n- Impacts of climate change on health, agriculture, water, cities, ecosystems, or biodiversity\n- Climate mitigation: emissions cuts, renewable energy transition framed as a response to warming, carbon pricing, net-zero targets\n- Climate adaptation: flood defences, drought planning, heat-resilience measures, relocation due to climate change\n- International and national climate policy: UNFCCC negotiations, Paris Agreement, national climate laws, climate litigation\n- Climate justice and loss-and-damage debates, and corporate or investor climate commitments and disclosures\nEXCLUDE documents about:\n- General weather forecasts or single-day weather events with no reference to climate change or long-term climate trends\n- Energy, transport, or industry news that does not mention climate, emissions, or decarbonisation as a motivation\n- Environmental pollution topics (air quality, plastics, chemical contamination) without a link to greenhouse gases or warming\n- Papers that use climate data or climate models only as a tool or background for an unrelated subject (e.g., a paleontology method or a crop-genetics study without a climate-change framing)\n- Ecology or conservation papers about species or habitats that do not analyse climate change as a driver\nBoundary decisions (set by the researcher):\n- INCLUDE energy-transition documents only when the title or excerpt explicitly links them to climate change, emissions, decarbonisation or net-zero; EXCLUDE energy-technology or industry documents that do not state such a link.\n- INCLUDE papers where climate change (its causes, effects or responses) is the main subject named in the title or excerpt; EXCLUDE papers that only use climate variables, weather data or climate models as an input or background to a different main subject.\n- INCLUDE documents where climate change is a named central issue in the title or excerpt (e.g., a headline or lead about a climate pledge or climate regulation); EXCLUDE documents where climate appears only as a passing mention in an article about another main topic.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "6d06e2d3a4fb"
+}
