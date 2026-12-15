@@ -1,0 +1,190 @@
+{
+  "approval_run": "20261216-000429-agent-collect",
+  "queries": {
+    "news_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"work from home policy\") AND (employees OR staff OR workers OR office OR employer OR job)",
+    "news_tag": "business/working-from-home",
+    "news_tag_query": "\"remote work\" OR \"remote working\" OR telework OR teleworking OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"office attendance\"",
+    "paper_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"work from home\" OR \"distributed teams\" OR \"remote teams\")",
+    "paper_title_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"remote team\" OR \"distributed team\" OR \"remote employees\" OR \"remote workers\")"
+  },
+  "news": {
+    "raw": 1500,
+    "roundup": 21,
+    "dedup": 1340,
+    "by_year": {
+      "2022": 417,
+      "2023": 268,
+      "2024": 212,
+      "2025": 270,
+      "2026": 173
+    },
+    "matched_by": {
+      "news_full": 1186,
+      "news_tag": 15,
+      "both": 139
+    }
+  },
+  "papers": {
+    "sampled": 800,
+    "non_english": 9,
+    "kept": 791,
+    "seed": 42,
+    "by_year": {
+      "2022": 137,
+      "2023": 122,
+      "2024": 139,
+      "2025": 172,
+      "2026": 221
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 1346,
+        "total": 1412,
+        "drawn": 1346,
+        "calls": 30,
+        "by_year": {
+          "2022": {
+            "total": 441,
+            "allocated": 420,
+            "pages": 9,
+            "pages_drawn": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "kept": 420,
+            "rate": 0.9524
+          },
+          "2023": {
+            "total": 282,
+            "allocated": 269,
+            "pages": 6,
+            "pages_drawn": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "kept": 269,
+            "rate": 0.9539
+          },
+          "2024": {
+            "total": 221,
+            "allocated": 211,
+            "pages": 5,
+            "pages_drawn": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "kept": 211,
+            "rate": 0.9548
+          },
+          "2025": {
+            "total": 283,
+            "allocated": 270,
+            "pages": 6,
+            "pages_drawn": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "kept": 270,
+            "rate": 0.9541
+          },
+          "2026": {
+            "total": 185,
+            "allocated": 176,
+            "pages": 4,
+            "pages_drawn": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "kept": 176,
+            "rate": 0.9514
+          }
+        }
+      },
+      "news_tag": {
+        "target": 154,
+        "total": 161,
+        "drawn": 154,
+        "calls": 5,
+        "by_year": {
+          "2022": {
+            "total": 48,
+            "allocated": 46,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 46,
+            "rate": 0.9583
+          },
+          "2023": {
+            "total": 40,
+            "allocated": 38,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 38,
+            "rate": 0.95
+          },
+          "2024": {
+            "total": 29,
+            "allocated": 28,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 28,
+            "rate": 0.9655
+          },
+          "2025": {
+            "total": 35,
+            "allocated": 33,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 33,
+            "rate": 0.9429
+          },
+          "2026": {
+            "total": 9,
+            "allocated": 9,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 9,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  }
+}

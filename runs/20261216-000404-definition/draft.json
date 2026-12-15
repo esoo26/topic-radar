@@ -1,0 +1,91 @@
+{
+  "topic": "원격근무",
+  "topic_en": "Remote work (telework, work from home, distributed work)",
+  "core": "Work in which employees or freelancers perform their job duties away from the employer's physical office, mainly from home or other off-site locations, and connect through digital tools. Documents count when they study, report on, or debate this way of working itself, including its policies, effects, and practices.",
+  "include": [
+    "Studies or surveys of employee productivity, well-being, burnout, or retention under remote or hybrid work arrangements",
+    "News on companies or governments adopting, expanding, or ending remote-work or telework policies, including return-to-office mandates",
+    "Research on management, communication, or team coordination in distributed or remote teams",
+    "Reports on labour law, taxation, or regulation of remote work (e.g., cross-border remote employment, right-to-disconnect rules, telework allowances)",
+    "Analyses of how remote work changed commercial real estate, housing demand, or urban commuting patterns",
+    "Papers or articles on digital tools and practices specifically designed for remote collaboration in organisations"
+  ],
+  "exclude": [
+    "General articles on video conferencing, messaging apps, or cloud software that do not focus on remote work arrangements",
+    "Stories about freelance or gig platforms (ride-hailing, delivery riders) where the work itself is location-bound and not remote",
+    "Online education, distance learning, or remote medicine (telehealth) unless the focus is on the staff's work arrangement",
+    "Papers that only mention remote work in passing as a pandemic background detail, with the main theme being something else such as the economy or health outcomes",
+    "Articles about digital nomad visas or tourism that are about travel or immigration rather than how people do their jobs"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "핵심 대상의 범위: '원격근무'에 재택근무와 하이브리드(주 2~3일 출근 등 출근·재택 혼합) 근무를 포함할까요? 예: '주 3일 재택, 2일 출근' 정책 기사.",
+      "why": "하이브리드 근무는 기사와 논문에서 가장 많이 다뤄지는 형태라, 포함 여부에 따라 해당 문서 수가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함(재택·하이브리드 모두)",
+          "clause": "INCLUDE documents about hybrid work arrangements that combine office and remote days, as well as fully remote or work-from-home arrangements."
+        },
+        {
+          "id": "b",
+          "label": "완전 원격·재택만 포함",
+          "clause": "INCLUDE only documents about fully remote or work-from-home arrangements; EXCLUDE documents about hybrid schedules that mix office and remote days unless the title or excerpt centers on working away from the office."
+        },
+        {
+          "id": "c",
+          "label": "출근 중심 정책 비교는 제외",
+          "clause": "INCLUDE hybrid and fully remote arrangements only when the document frames them as a change from office-based work; EXCLUDE general office-attendance policies with no remote-work component."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "주된 주제 vs 도구·배경: 기사가 주로 '부동산 시장'이나 '도시 교통'을 다루면서 재택근무 증가를 원인으로 한 줄 언급할 때 포함할까요? 예: '재택근무 확산으로 서울 오피스 공실률 상승' 기사.",
+      "why": "경제·부동산·도시 기사 중 원격근무를 원인으로 드는 문서가 많아, 어디까지 주제로 볼지가 결과를 크게 바꿉니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "원격근무 효과가 제목·요약의 중심이면 포함",
+          "clause": "INCLUDE documents where remote work or telework is the main cause or subject in the title or excerpt, even when the broader subject is real estate, urban planning, or the economy; EXCLUDE documents where remote work appears only as a passing background mention."
+        },
+        {
+          "id": "b",
+          "label": "원격근무가 명시적으로 언급되면 모두 포함",
+          "clause": "INCLUDE any document whose title or excerpt explicitly names remote work or telework as a factor, even if it is a minor background detail."
+        },
+        {
+          "id": "c",
+          "label": "원격근무 자체가 주제인 문서만 포함",
+          "clause": "INCLUDE only documents whose main subject is remote work itself; EXCLUDE documents on real estate, transport, or economics that merely cite remote work as a factor."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "인접 주제 경계: 원격 근무자를 위한 화상회의 도구나 협업 소프트웨어 신제품 기사를 포함할까요? 예: '팀 채팅 앱 신기능 출시' 기사(원격 팀을 대상으로 홍보).",
+      "why": "협업 도구 기사는 매우 많고, 원격근무를 명시적으로 겨냥하는 경우와 일반 IT 제품인 경우가 섞여 있어 경계가 자주 흔들립니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "원격 근무를 명시적으로 겨냥한 도구만 포함",
+          "clause": "INCLUDE tool or software articles only when the title or excerpt explicitly targets remote, hybrid, or distributed teams; EXCLUDE general-purpose productivity, messaging, or video tools with no remote-work framing."
+        },
+        {
+          "id": "b",
+          "label": "모든 협업 도구 기사 포함",
+          "clause": "INCLUDE all articles about collaboration, video conferencing, or messaging tools used by workers, whether or not remote work is mentioned."
+        },
+        {
+          "id": "c",
+          "label": "도구 기사는 모두 제외",
+          "clause": "EXCLUDE all articles whose main subject is a software product or tool, even when it is marketed for remote teams; INCLUDE only studies or news about how people and organisations work remotely."
+        }
+      ]
+    }
+  ]
+}

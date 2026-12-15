@@ -1,0 +1,68 @@
+{
+  "run_id": "20261216-000420-pipeline",
+  "topic": "원격근무",
+  "created": "2026-12-16T00:04:20",
+  "updated": "2026-12-16T00:09:30",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "runs/20261216-000404-definition/definition.json",
+  "stages": {
+    "definition": "20261216-000404-definition",
+    "agent_collect": "20261216-000429-agent-collect",
+    "collect": "20261216-000553-collect",
+    "screen": "20261216-000729-screen",
+    "topics": "20261216-000904-topics"
+  },
+  "stage_sec": {
+    "preflight": 9.2,
+    "definition": 0.0,
+    "agent_collect": 82.3,
+    "check": 1.2,
+    "collect": 96.0,
+    "screen": 82.9,
+    "topics": 38.5
+  },
+  "error": null,
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 49245,
+  "dirs": {
+    "agent-collect": "20261216-000429-agent-collect",
+    "collect": "20261216-000553-collect",
+    "screen": "20261216-000729-screen",
+    "topics-embed": "20261216-000852-topics-embed",
+    "topics": "20261216-000904-topics",
+    "topics-name": "20261216-000911-topics-name",
+    "topics-shares": "20261216-000925-topics-shares",
+    "insight": "20261216-000925-insight"
+  },
+  "approved_rounds": {
+    "news": "2",
+    "papers": "1"
+  },
+  "approval_reason": "뉴스 2회차 = 추정 관련 문서 235건으로 최대; 논문 1회차 = 정밀도 0.90(0.6 이상) 중 800건 추출 시 관련 약 720건으로 최대 (D-034·D-020)",
+  "expected": {
+    "news_est": 225,
+    "paper_est": 720,
+    "est": 945,
+    "hi": 1240,
+    "min_docs": 150
+  },
+  "guardian": {
+    "뉴스 예상 건수": 1573,
+    "예상 호출": 9,
+    "오늘 남은 호출": 405,
+    "상한": 120
+  },
+  "corpus_size": {
+    "n_docs": 2131,
+    "n_news": 1340,
+    "n_paper": 791
+  }
+}

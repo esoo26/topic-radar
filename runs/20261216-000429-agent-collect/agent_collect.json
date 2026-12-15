@@ -1,0 +1,1946 @@
+{
+  "topic": "원격근무",
+  "definition": "Topic: Remote work (telework, work from home, distributed work).\nWork in which employees or freelancers perform their job duties away from the employer's physical office, mainly from home or other off-site locations, and connect through digital tools. Documents count when they study, report on, or debate this way of working itself, including its policies, effects, and practices.\nINCLUDE documents about:\n- Studies or surveys of employee productivity, well-being, burnout, or retention under remote or hybrid work arrangements\n- News on companies or governments adopting, expanding, or ending remote-work or telework policies, including return-to-office mandates\n- Research on management, communication, or team coordination in distributed or remote teams\n- Reports on labour law, taxation, or regulation of remote work (e.g., cross-border remote employment, right-to-disconnect rules, telework allowances)\n- Analyses of how remote work changed commercial real estate, housing demand, or urban commuting patterns\n- Papers or articles on digital tools and practices specifically designed for remote collaboration in organisations\nEXCLUDE documents about:\n- General articles on video conferencing, messaging apps, or cloud software that do not focus on remote work arrangements\n- Stories about freelance or gig platforms (ride-hailing, delivery riders) where the work itself is location-bound and not remote\n- Online education, distance learning, or remote medicine (telehealth) unless the focus is on the staff's work arrangement\n- Papers that only mention remote work in passing as a pandemic background detail, with the main theme being something else such as the economy or health outcomes\n- Articles about digital nomad visas or tourism that are about travel or immigration rather than how people do their jobs\nBoundary decisions (set by the researcher):\n- INCLUDE documents about hybrid work arrangements that combine office and remote days, as well as fully remote or work-from-home arrangements.\n- INCLUDE documents where remote work or telework is the main cause or subject in the title or excerpt, even when the broader subject is real estate, urban planning, or the economy; EXCLUDE documents where remote work appears only as a passing background mention.\n- INCLUDE tool or software articles only when the title or excerpt explicitly targets remote, hybrid, or distributed teams; EXCLUDE general-purpose productivity, messaging, or video tools with no remote-work framing.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261216-000404-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "government-computing-network/mobile-and-remote-working",
+      "name": "Mobile and remote working"
+    },
+    {
+      "id": "education/remote-students",
+      "name": "Remote students"
+    },
+    {
+      "id": "working-in-development/working-in-development",
+      "name": "Working in development"
+    },
+    {
+      "id": "travel/working-holidays",
+      "name": "Working holidays"
+    },
+    {
+      "id": "film/working-title",
+      "name": "Working Title"
+    },
+    {
+      "id": "info/working-report",
+      "name": "Working report"
+    },
+    {
+      "id": "careers/working-life",
+      "name": "Working life"
+    },
+    {
+      "id": "business/working-from-home",
+      "name": "Working from home"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "\"remote work\" OR \"working from home\" OR \"work from home\" OR teleworking OR telework OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"remote working\"",
+        "news_tag": "",
+        "news_tag_query": "",
+        "paper_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"work from home\" OR \"distributed teams\" OR \"remote teams\")",
+        "paper_title_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"remote team\" OR \"distributed team\" OR \"remote employees\" OR \"remote workers\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 763,
+            "2023": 481,
+            "2024": 360,
+            "2025": 408,
+            "2026": 372
+          },
+          "sample": [
+            {
+              "id": "commentisfree/2026/feb/11/keir-starmer-top-civil-servant-woke-antonia-romeo-david-cameron-theresa-may",
+              "title": "If Starmer’s prospective top civil servant really is the ‘queen of woke’, let’s agree that word has lost all meaning | Zoe Williams",
+              "text": "The incoming cabinet secretary, Antonia Romeo, worked under the notoriously woke David Cameron and Theresa May. Maybe she was a double agent? says Guardian columnist Zoe Williams",
+              "date": "2026-02-11"
+            },
+            {
+              "id": "commentisfree/2026/feb/10/spanish-coolest-language-education-children-french-bad-bunny-gcse",
+              "title": "Spanish is clearly now the world’s coolest language. So why do we push children to learn French? | Gary Nunn",
+              "text": "As Bad Bunny showed at the Super Bowl, español is the coming thing. No wonder it’s now the top GCSE language choice, says journalist Gary Nunn",
+              "date": "2026-02-10"
+            },
+            {
+              "id": "australia-news/2026/feb/10/sheikh-who-led-prayer-at-sydney-protest-against-herzog-says-police-were-unhinged-and-aggressive-ntwnfb",
+              "title": "Sheikh who led prayer at Sydney protest against Herzog says police were ‘unhinged and aggressive’",
+              "text": "Any officers who acted unlawfully should face prosecution for actions, Muslim groups say",
+              "date": "2026-02-10"
+            },
+            {
+              "id": "environment/2026/feb/08/uk-employers-beehives-office-workplace-mental-health-community-nature",
+              "title": "Office buzz: UK employers turn to beehives to boost workplace wellbeing",
+              "text": "Providers report rise in demand as companies seek mental health benefits and increased sense of community",
+              "date": "2026-02-08"
+            },
+            {
+              "id": "business/2026/feb/04/nike-white-employee-discrimination-eeoc",
+              "title": "US agency investigates Nike for alleged discrimination against white workers",
+              "text": "EEOC demands firm turn over ‘DEI-related objectives’ amid Trump administration’s crackdown on diversity initiatives",
+              "date": "2026-02-04"
+            },
+            {
+              "id": "world/2026/jan/29/winter-storm-survival-power-outages",
+              "title": "Americans recount living through the deadly winter storm: ‘There was ice in the toilets’",
+              "text": "With hundreds of thousands of homes still without power, we spoke to residents affected, many confined indoors",
+              "date": "2026-01-29"
+            },
+            {
+              "id": "society/2026/jan/28/labour-risks-election-wipeout-unless-it-improves-britain-high-streets-study-finds",
+              "title": "Labour risks election wipeout unless it improves Britain’s high streets, study finds",
+              "text": "Decay of town centres a top issue among voters especially Reform UK supporters and is fuelling resentment against Westminster",
+              "date": "2026-01-28"
+            },
+            {
+              "id": "money/2026/jan/26/polygamous-working-why-are-people-secretly-doing-two-or-three-full-time-jobs-at-once",
+              "title": "Polygamous working: why are people secretly doing two or three full-time jobs at once?",
+              "text": "Holding multiple jobs without your employer’s knowledge has boomed in the age of hybrid working. Is it a canny response to job insecurity – or a fast track to getting fired?",
+              "date": "2026-01-26"
+            },
+            {
+              "id": "lifeandstyle/2026/jan/25/confessions-of-a-telephone-psychic",
+              "title": "‘I was probably just as lost as my callers’: my six months as a telephone psychic",
+              "text": "I sat there in my pyjamas, headset against my ear, and knew I was not doing the right thing",
+              "date": "2026-01-25"
+            },
+            {
+              "id": "us-news/2026/jan/23/philadelphia-trump-adminstration-lawsuit-slavery-exhibit",
+              "title": "Philadelphia sues US government for removal of slavery-related exhibit",
+              "text": "Display at President’s House site, residence to George Washington, had information on people enslaved by him",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "world/2023/may/11/nobody-believes-me-when-i-tell-them-how-bad-transpennine-express-is",
+              "title": "Nobody believes me when I tell them how bad TransPennine Express is",
+              "text": "People’s lives are being turned upside down by last-minute cancellations that make a mockery of work and family plans",
+              "date": "2023-05-11"
+            },
+            {
+              "id": "us-news/2023/may/10/george-santos-court-federal-charges",
+              "title": "George Santos pleads not guilty to fraud and money laundering",
+              "text": "New York congressman known for lying appears in federal court on charges also including theft of public funds",
+              "date": "2023-05-10"
+            },
+            {
+              "id": "business/2023/may/07/employees-employers-upper-hand-small-business",
+              "title": "The brief Age of the Worker is over – employers have the upper hand again",
+              "text": "The pandemic ushered in an era of ‘quiet quitting’ and ‘bare minimum Mondays’ but workers have since lost leverage",
+              "date": "2023-05-07"
+            },
+            {
+              "id": "lifeandstyle/2023/may/05/you-be-the-judge-should-my-partner-stop-eating-in-bed",
+              "title": "You be the judge: should my partner stop eating in bed?",
+              "text": "Hugo hates lying on all the crumbs, but for Harriet it’s the perfect place to eat. You decide and put this argument to bed",
+              "date": "2023-05-05"
+            },
+            {
+              "id": "world/2023/may/04/hungary-viktor-orban-donald-trump-cpac",
+              "title": "Hungary’s far-right PM calls for Trump’s return: ‘Come back, Mr President’",
+              "text": "Viktor Orbán, addressing European CPAC summit, attacks liberalism as a ‘virus’ and says his country is model for world",
+              "date": "2023-05-04"
+            },
+            {
+              "id": "business/2023/may/04/next-forecasts-drop-in-spring-sales-amid-cost-of-living-crisis-and-cold-weather",
+              "title": "Next forecasts drop in spring sales amid cost of living crisis and cold weather",
+              "text": "Chain’s CEO Simon Wolfson warns of ‘very challenging’ 2023 after signalling price rises of 7%",
+              "date": "2023-05-04"
+            },
+            {
+              "id": "tv-and-radio/2023/may/04/tv-tonight-not-one-for-anybody-who-has-a-fear-of-friday-the-13th",
+              "title": "TV tonight: not one for anybody who has a fear of Friday the 13th ",
+              "text": "Dermot O’Leary makes an unlucky guest appearance on Inside No 9. Plus: the bumbling boys from The Curse head to Colombia to meet the cartel. Here’s what to watch this evening",
+              "date": "2023-05-04"
+            },
+            {
+              "id": "us-news/2023/may/03/california-population-decline-states",
+              "title": "California’s population declines, again, as state grapples with housing crisis",
+              "text": "Report shows state shrank by 138,000 people in 2022, continuing a pandemic trend, but experts warn it’s too soon to declare ‘Cal-exit’",
+              "date": "2023-05-04"
+            },
+            {
+              "id": "business/2023/may/02/is-the-banking-crisis-coming-to-an-end-as-jp-morgan-ceo-notes-risks-linger",
+              "title": "Is the banking crisis coming to an end? As JP Morgan CEO notes, risks linger",
+              "text": "Jamie Dimon says this phase of bank collapses is over, but ‘other cracks in the system’ could still be revealed",
+              "date": "2023-05-02"
+            },
+            {
+              "id": "tv-and-radio/2023/may/03/bridgerton-muppets-mayhem-and-ten-pound-poms-whats-new-to-streaming-in-australia-this-may",
+              "title": "Bridgerton, Muppets Mayhem and Ten Pound Poms: what’s new to streaming in Australia this May",
+              "text": "Plus an adaptation of a Markus Zusak novel, a big-budget sci-fi mystery and an Australian creature feature",
+              "date": "2023-05-02"
+            },
+            {
+              "id": "australia-news/2022/feb/28/queensland-floods-2022-nsw-flood-weather-forecast-brisbane-lismore-grafton-qld-flooding-what-we-know",
+              "title": "Floods in Queensland and NSW: what we know about areas affected, and what’s likely to happen next",
+              "text": "Eight people have died, more are missing and hundreds have been rescued as flooding hits Brisbane, Lismore, Murwillumbah and Grafton",
+              "date": "2022-02-28"
+            },
+            {
+              "id": "australia-news/2022/feb/27/flood-waters-surge-across-brisbane-and-south-east-queensland-as-rain-bomb-threatens-lives",
+              "title": "Major flood warning issued for Brisbane after ‘rain bomb’ unleashes havoc on south-east Queensland and northern NSW",
+              "text": "Seventh person dies, with two more missing, and major flood warnings issued for Brisbane, Ipswich, Lismore and Grafton",
+              "date": "2022-02-27"
+            },
+            {
+              "id": "politics/2022/feb/27/grocery-workers-seek-better-pay-chains-reap-huge-profits",
+              "title": "Grocery workers seek better pay and conditions as chains reap huge profits",
+              "text": "Kroger workers asking for $5 raise while CEO’s salary is 904 times the median employee wage",
+              "date": "2022-02-27"
+            },
+            {
+              "id": "commentisfree/2022/feb/26/think-wfh-means-your-boss-isnt-watching-you-think-again",
+              "title": "Think WFH means your boss isn’t watching you? Think again | John Naughton",
+              "text": "Thanks to the rapid advance of little tech, employers can now monitor every online action of their remote employees",
+              "date": "2022-02-26"
+            },
+            {
+              "id": "world/2022/feb/25/covid-recovery-funding-pits-italys-dying-towns-against-each-other",
+              "title": "Covid recovery funding pits Italy’s dying towns against each other",
+              "text": "Programme that involves small communities bidding for slice of €420m fund sparks controversy and division",
+              "date": "2022-02-25"
+            },
+            {
+              "id": "lifeandstyle/ng-interactive/2022/feb/25/lockdown-lifestyles-how-lives-changed-covid-pandemic",
+              "title": "Lockdown lifestyles: how has Covid changed lives in the UK?",
+              "text": "Nearly two years after the first lockdown was implemented, legal restrictions related to coronavirus are finally being lifted. Here we chart what has changed in people’s lives",
+              "date": "2022-02-25"
+            },
+            {
+              "id": "world/2022/feb/24/people-wont-know-if-they-are-infected-britons-on-the-end-of-covid-controls",
+              "title": "‘People won’t know if they are infected’: Britons on the end of Covid controls",
+              "text": "As the government continues to lift pandemic safety measures, five people share their outlook on ‘living with Covid’",
+              "date": "2022-02-24"
+            },
+            {
+              "id": "australia-news/2022/feb/25/not-in-good-shape-more-construction-industry-collapses-could-follow-probuild",
+              "title": "‘Not in good shape’: more construction industry collapses could follow Probuild",
+              "text": "Soaring costs and Covid disruptions have hammered the sector, experts say, and governments show little sign of stepping in",
+              "date": "2022-02-24"
+            },
+            {
+              "id": "environment/2022/feb/24/passive-building-energy-efficiency-affordable-housing-new-york",
+              "title": "‘It’s a sanctuary’: the magic of quiet, low-cost, allergy-free ‘passive’ homes",
+              "text": "Energy-efficient passive design is catching on in New York and other cities as climate concerns rise",
+              "date": "2022-02-24"
+            },
+            {
+              "id": "business/2022/feb/24/ikea-opens-first-city-centre-shopping-mall-in-west-london",
+              "title": "Ikea opens first city centre shopping mall in west London",
+              "text": "Former Kings Mall in Hammersmith is fully let with a Lidl and events spaces",
+              "date": "2022-02-24"
+            }
+          ],
+          "precision": {
+            "k": 1,
+            "n": 30,
+            "p": 0.03,
+            "ci95": [
+              0.01,
+              0.17
+            ]
+          },
+          "est_relevant_total": 79,
+          "irrelevant_examples": [
+            {
+              "title": "If Starmer’s prospective top civil servant really is the ‘queen of woke’, let’s agree that word has lost all meaning | Zoe Williams",
+              "why": "공무원 인사와 정치적 호칭에 관한 글로 원격근무와 무관하다."
+            },
+            {
+              "title": "Spanish is clearly now the world’s coolest language. So why do we push children to learn French? | Gary Nunn",
+              "why": "언어 교육 선택에 관한 글로 원격근무와 무관하다."
+            },
+            {
+              "title": "Sheikh who led prayer at Sydney protest against Herzog says police were ‘unhinged and aggressive’",
+              "why": "시위와 경찰 행동에 관한 글로 원격근무와 무관하다."
+            },
+            {
+              "title": "Office buzz: UK employers turn to beehives to boost workplace wellbeing",
+              "why": "사무실 내 양봉 웰빙 프로그램으로 원격근무 정책을 다루지 않는다."
+            },
+            {
+              "title": "US agency investigates Nike for alleged discrimination against white workers",
+              "why": "DEI 관련 차별 조사로 근무 장소나 원격근무와 관련이 없다."
+            },
+            {
+              "title": "Americans recount living through the deadly winter storm: ‘There was ice in the toilets’",
+              "why": "겨울 폭풍 피해 생존기로 원격근무와 무관하다."
+            }
+          ],
+          "judgments": {
+            "commentisfree/2026/feb/11/keir-starmer-top-civil-servant-woke-antonia-romeo-david-cameron-theresa-may": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "공무원 인사와 정치적 호칭에 관한 글로 원격근무와 무관하다."
+            },
+            "commentisfree/2026/feb/10/spanish-coolest-language-education-children-french-bad-bunny-gcse": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "언어 교육 선택에 관한 글로 원격근무와 무관하다."
+            },
+            "australia-news/2026/feb/10/sheikh-who-led-prayer-at-sydney-protest-against-herzog-says-police-were-unhinged-and-aggressive-ntwnfb": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "시위와 경찰 행동에 관한 글로 원격근무와 무관하다."
+            },
+            "environment/2026/feb/08/uk-employers-beehives-office-workplace-mental-health-community-nature": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "사무실 내 양봉 웰빙 프로그램으로 원격근무 정책을 다루지 않는다."
+            },
+            "business/2026/feb/04/nike-white-employee-discrimination-eeoc": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "DEI 관련 차별 조사로 근무 장소나 원격근무와 관련이 없다."
+            },
+            "world/2026/jan/29/winter-storm-survival-power-outages": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "겨울 폭풍 피해 생존기로 원격근무와 무관하다."
+            },
+            "society/2026/jan/28/labour-risks-election-wipeout-unless-it-improves-britain-high-streets-study-finds": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "고가 상권 쇠퇴와 선거에 관한 글로 원격근무를 주제로 하지 않는다."
+            },
+            "money/2026/jan/26/polygamous-working-why-are-people-secretly-doing-two-or-three-full-time-jobs-at-once": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "하이브리드 근무 시대의 다중 취업을 다루지만 원격근무 자체가 주제인지 제목과 발췌만으로는 불분명하다."
+            },
+            "lifeandstyle/2026/jan/25/confessions-of-a-telephone-psychic": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "전화 점술사 체험기로 원격근무 정책이나 실천을 다루지 않는다."
+            },
+            "us-news/2026/jan/23/philadelphia-trump-adminstration-lawsuit-slavery-exhibit": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노예제 전시 관련 소송으로 원격근무와 무관하다."
+            },
+            "world/2023/may/11/nobody-believes-me-when-i-tell-them-how-bad-transpennine-express-is": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기차 운행 취소에 관한 글로 원격근무와 무관하다."
+            },
+            "us-news/2023/may/10/george-santos-court-federal-charges": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "정치인 사기 혐의 재판으로 원격근무와 무관하다."
+            },
+            "business/2023/may/07/employees-employers-upper-hand-small-business": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "팬데믹 이후 노동 협상력 변화를 다루나 원격근무 자체가 주제는 아니다."
+            },
+            "lifeandstyle/2023/may/05/you-be-the-judge-should-my-partner-stop-eating-in-bed": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "침대에서 먹는 습관에 관한 생활 칼럼으로 원격근무와 무관하다."
+            },
+            "world/2023/may/04/hungary-viktor-orban-donald-trump-cpac": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "헝가리 총리의 정치 연설로 원격근무와 무관하다."
+            },
+            "business/2023/may/04/next-forecasts-drop-in-spring-sales-amid-cost-of-living-crisis-and-cold-weather": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "소매 기업 매출 전망으로 원격근무와 무관하다."
+            },
+            "tv-and-radio/2023/may/04/tv-tonight-not-one-for-anybody-who-has-a-fear-of-friday-the-13th": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "TV 편성 안내로 원격근무와 무관하다."
+            },
+            "us-news/2023/may/03/california-population-decline-states": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "주택난과 인구 감소를 다루지만 원격근무가 주요 원인으로 제시되는지 발췌에서 확인되지 않는다."
+            },
+            "business/2023/may/02/is-the-banking-crisis-coming-to-an-end-as-jp-morgan-ceo-notes-risks-linger": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "은행 위기에 관한 글로 원격근무와 무관하다."
+            },
+            "tv-and-radio/2023/may/03/bridgerton-muppets-mayhem-and-ten-pound-poms-whats-new-to-streaming-in-australia-this-may": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "스트리밍 신작 안내로 원격근무와 무관하다."
+            },
+            "australia-news/2022/feb/28/queensland-floods-2022-nsw-flood-weather-forecast-brisbane-lismore-grafton-qld-flooding-what-we-know": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "홍수 피해 보도로 원격근무와 무관하다."
+            },
+            "australia-news/2022/feb/27/flood-waters-surge-across-brisbane-and-south-east-queensland-as-rain-bomb-threatens-lives": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "홍수 경보 보도로 원격근무와 무관하다."
+            },
+            "politics/2022/feb/27/grocery-workers-seek-better-pay-chains-reap-huge-profits": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "식료품 노동자 임금 문제로 원격근무와 무관하다."
+            },
+            "commentisfree/2022/feb/26/think-wfh-means-your-boss-isnt-watching-you-think-again": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "재택근무 직원에 대한 원격 모니터링이라는 원격근무 관리의 실제 쟁점을 다룬다."
+            },
+            "world/2022/feb/25/covid-recovery-funding-pits-italys-dying-towns-against-each-other": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "이탈리아 마을 재정 지원 논쟁으로 원격근무와 무관하다."
+            },
+            "lifeandstyle/ng-interactive/2022/feb/25/lockdown-lifestyles-how-lives-changed-covid-pandemic": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "팬데믹 봉쇄 이후 생활 변화 전반을 다루며 원격근무가 주제가 아니다."
+            },
+            "world/2022/feb/24/people-wont-know-if-they-are-infected-britons-on-the-end-of-covid-controls": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "코로나 방역 해제에 대한 시민 반응으로 원격근무와 무관하다."
+            },
+            "australia-news/2022/feb/25/not-in-good-shape-more-construction-industry-collapses-could-follow-probuild": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "건설업 붕괴 문제로 원격근무와 무관하다."
+            },
+            "environment/2022/feb/24/passive-building-energy-efficiency-affordable-housing-new-york": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "패시브 주택 에너지 효율에 관한 글로 원격근무와 무관하다."
+            },
+            "business/2022/feb/24/ikea-opens-first-city-centre-shopping-mall-in-west-london": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "이케아 쇼핑몰 개장 뉴스로 원격근무와 무관하다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 894,
+            "2023": 972,
+            "2024": 1096,
+            "2025": 1396,
+            "2026": 1634
+          },
+          "abstract_rate": 0.878,
+          "sample": [
+            {
+              "id": "W4389298874",
+              "title": "On working from home in European countries",
+              "text": "Purpose The authors analyzed the evolution of working from home (WFH) within industries in 12 European countries in the period 2008–2017 and studied its relationship with information and communication technologies (ICT). Design/methodology/approach The authors used data from the European Union Labour Force Survey (EU-LFS) to document the trends and levels of WFH within industries in 12 European countries. The authors further used the EU-KLEMS database and a difference-in-difference approach to study whether the fall in prices of ICT is associated with a higher share of employees who work from home in industries that depend more on ICT relative to industries that depend less. Findings The authors show that WFH has increased almost everywhere and that there is significant heterogeneity across industries. The authors provide evidence that the fall in prices of ICT is associated with a higher share of employees who work from home in industries that depend more on ICT relative to industries that depend less. This result also holds within age, gender and occupation groups. While the authors find no significant differences among gender and occupation groups, the positive association between the fall in ICT prices and WFH increases with age. Originality/value This paper has two main contributions: First, it reports that WFH has increased in European countries in the period 2008–2017. Second, it provides new explorations about the relationship between ICT and WFH by using the price variation of ICT.",
+              "date": "2023"
+            },
+            {
+              "id": "W7216113217",
+              "title": "The Importance of Emotionally Intelligent Artificial Intelligence in Improving Remote Team Performance: A Mediation-Moderation Model",
+              "text": "As remote work becomes increasingly prevalent, organizations are seeking ways to leverage emotionally intelligent artificial intelligence (AI-EI) tools to enhance virtual leadership and team performance. This study examines the role of AI-EI in improving remote team outcomes through a mediation–moderation framework. Building on literature in emotion AI, virtual leadership, and digital maturity, five hypotheses were formulated to test direct, indirect, and conditional relationships. A quantitative, cross-sectional survey of 150 participants was analyzed using regression and the PROCESS macro in SPSS. The findings indicate that AI-EI tools, in isolation, do not have a direct impact on performance (H1 rejected); however, there is marginal evidence of their influence on leadership effectiveness (H3) and moderation effects through digital maturity (H4). Mediation (H2) and moderated mediation (H5) were not supported. The study concludes that the strategic value of AI-EI lies in its contextual integration within human-led leadership, underscoring the importance of aligning technological capabilities with organizational readiness.",
+              "date": "2025"
+            },
+            {
+              "id": "W7161256739",
+              "title": "The impact of hybrid working on stress: An Ecological Momentary Assessment study of stress dynamics and variation across the day and by type of day",
+              "text": "Objectives: COVID-19 accelerated a transformational change in working practices, with large numbers of employees now combining working from home (WFH) with working from elsewhere (WFE) in a hybrid work pattern. How hybrid working influences stress is not yet well understood. The aim of this study was to utilise Ecological Momentary Assessment (EMA) to examine how real-time perceived stress dynamics differed across the day by work arrangement (work vs non-work; WFH vs WFE). Design: Single wave of EMA intensive longitudinal assessmentMethod: Twenty-two (female n=16) desk-based hybrid working university employees were recruited. Using the EMA RealLife Exp App, participants received notifications to respond to two perceived stress question five times per day at random intervals for up to 21 days, and reported work arrangement at the end of the day. Data were analysed using two-level dynamic structural equation modelling (DSEM) in Mplus 8.11 .Results: In total 1818 EMA prompts were delivered, of which 1386 were completed, with mean compliance 74.9%. Participants worked on average 9.68 (SD=3.77) days, spending 4.18 (SD=2.67) days WFH, and 5.5 days WFE (SD=3.02). Stress during 15:00-17:59 was significantly lower on non-working days compared to working days (β = -0.130, 95% CI [-0.255, -0.004]. WFH showed greater midday stress between 12:00-14:59 (β = 0.396, 95% CI [0.207, 0.559]) and higher evening stress between 18:00-20:59 (β = 0.207, 95% CI [0.020, 0.391]. Conclusion: Work arrangements impact stress differentially across the day, with stress elevated during WFH at specific ‘pinch’ points during the day compared with WFE.",
+              "date": "2026"
+            },
+            {
+              "id": "W4307549831",
+              "title": "How can the transition from office to telework be managed? The impact of tasks and workplace suitability on collaboration and work performance",
+              "text": "COVID-19 made evident the need for workplace digital transformation due to a rapid transition from office to remote work. Therefore, employers must make telework suitable for office workers who suddenly became permanent teleworkers. By using partial least squares path modeling, this article suggests the defining of telework tasks suitability and of telework workplace suitability by performing an empirical study with 691 employees who had experienced a rapid transition from office work to remote work during the pandemic. Both telework tasks suitability and telework workplace suitability are found to have a positive relationship with collaboration and work performance. Employers should therefore especially focus on communication technology when expecting employees work from home to improve work performance and enable collaboration to prevent them from feeling isolated. This study is the first to define telework tasks suitability and workplace suitability for enabling collaboration and improving work performance of teleworkers after an enforced transition from office working to teleworking.",
+              "date": "2022"
+            },
+            {
+              "id": "W7116776600",
+              "title": "Remote Work Adoption Tracks Economic Development and is Associated with a Well-being Premium for Hybrid Workers",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7252107428",
+              "title": "The Influence of Remote Work Flexibility and Transformational Leadership on Employee Performance in the Malaysian Information Technology Industry",
+              "text": "The increasing adoption of remote and hybrid work arrangements has transformed the way organizations manage employee performance, particularly within the Information Technology (IT) sector. This study investigates the influence of remote work flexibility and transformational leadership on employee performance among employees in a Malaysian IT organization. Specifically, the study examines schedule flexibility and communication quality as key dimensions of remote work flexibility. A quantitative research approach was employed, and data were collected through structured questionnaires distributed to employees who regularly engage in remote or hybrid work arrangements. The findings reveal that communication quality has a significant positive effect on employee performance, while schedule flexibility does not demonstrate a significant direct relationship with performance. Transformational leadership was found to significantly and positively influence employee performance, highlighting the importance of leadership support in remote and hybrid work environments. The study further demonstrates that communication quality and transformational leadership are stronger predictors of employee performance than schedule flexibility alone. As the study was conducted within a single Malaysian IT organization using purposive sampling, the findings should be interpreted within the context of a case-based organizational setting. Future studies are encouraged to examine these relationships across multiple organizations and industries to enhance generalizability.",
+              "date": "2026"
+            },
+            {
+              "id": "W4387601505",
+              "title": "Do I want to work from home today? Specific job crafting strategies of public service employees working from home during the COVID-19 pandemic in Germany: a qualitative study",
+              "text": "Background: After the outbreak of the COVID-19 pandemic, employees in Europe increasingly worked from home. In the German public sector, many employees experienced working from home for the first time. Concurrently, employees could use job crafting activities to alter job demands and resources while working from home. This exploratory case study aims to shed light on how public service employees craft their job demands and job resources, and how they perceive job satisfaction and productivity while working from home during the COVID-19 pandemic. A novel theoretical approach is applied to explore crafting activities that target specific job demands and resources when working from home, using a combined framework of resource-based job crafting based on the Job Demands-Resources model and time-spatial job crafting. Methods: Qualitative telephone interviews were conducted with employees from different public sectors in Germany between December 2021 and February 2022. According to the COREQ guidelines, the 12 semi-structured interviews were audio-recorded, transcribed verbatim, and content-analyzed using MAXQDA. Results: The results suggest that employees, who were new to working from home, developed personal crafting strategies for their flexible work environment. These strategies supported them in coping with hindering job demands (e.g., measures regarding work-related availability or interruptions) by optimizing their working conditions. Additionally, employees used strategies to increase their social resources (e.g., initiating meetings with colleagues) and structural resources (e.g., installing additional work equipment, planning of office days and working-from-home days). The use of given job resources and optimization of job demands are closely linked to the time-spatial demands fit. Thereby, the time-spatial demands fit is used to combine workplaces, work hours, or work tasks with the provided resources and demands to achieve an optimal work environment, which also facilitates employees' productivity and satisfaction. Conclusion: The results enrich the resource-based and time-spatial demand job crafting research by adding specific job crafting strategies utilized by public service employees. Furthermore, the results highlight job crafting strategies for enhancing job satisfaction and productivity when working from home in the post-pandemic world, thus offering valuable insights for researchers and practitioners.",
+              "date": "2023"
+            },
+            {
+              "id": "W7167846689",
+              "title": "Organizational Culture In Transition: The Influence Of Hybrid Work Models On Employee Engagement",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4409507643",
+              "title": "Cybersecurity compliance in the age of remote work: Challenges and solutions",
+              "text": "The paradigm shift to remote work has fundamentally altered the cybersecurity landscape, challenging traditional compliance frameworks and security protocols. Organizations now face multifaceted compliance hurdles as distributed workforces access sensitive resources from diverse locations using various devices, expanding the attack surface. Data protection regulations like HIPAA, GDPR, and CCPA become more difficult to navigate as employees use personal devices, unsanctioned cloud services, and untrusted networks. Key challenges include identity verification, data transfer security, audit trail maintenance, and increased detection times for compliance breaches. Effective solutions encompass enterprise-grade VPN implementations, Zero Trust architectures, cloud security tools, and comprehensive employee training. A structured approach to remote compliance involves gap analysis, policy development, implementing appropriate security technologies, comprehensive monitoring, targeted training, and continuous improvement. By combining technical controls with policy innovations and human-centered security awareness, organizations can maintain regulatory compliance while protecting critical assets in distributed work environments.",
+              "date": "2025"
+            },
+            {
+              "id": "W4321846659",
+              "title": "Coronavirus Disease-19 Pandemic and Telework: Banking Upon the Collaboration Between Workers and Employers",
+              "text": "The emergence of coronavirus disease-2019 (COVID-19) pandemic has brought about a significant change in the dynamics of health and the work profile. Telework refers to the practice of working remotely with the help of different information and communication technology applications and thereby continuing the work. Although telework definitely minimized the probability to acquire the COVID-19 infection, gradually evidence emerged suggesting problems resulting because of defective design of the workplace and long duration of working hours. It is an undeniable fact that the ongoing pandemic frankly resulted in an overnight change in the work pattern of all employees. To conclude, considering the trends of the COVID-19 pandemic, telework is expected to be there, even in the postpandemic period. This calls for the need to enhance collaboration between workers and employees to enable a reduction in the incidence of physical and mental illnesses and promotion of safe and healthy behavior.",
+              "date": "2022"
+            },
+            {
+              "id": "W7113093287",
+              "title": "Freedom and autonomy in telework in the EU",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4402936491",
+              "title": "Is More Really More? Evidence of a Curvilinear Relationship between the Extent of Telework and Employees’ Temporal Alignment of Work and Private Life in Germany",
+              "text": "Studies exploring not only whether, but also to what extent, telework can improve employees’ ability to coordinate private and work-related demands are largely absent. Using a probability-based large-scale survey of employees in Germany (N = 14,999), this study provides evidence of an inverted U-shaped relationship between the extent of telework and employees’ temporal alignment of work and private life, i.e., their success in considering personal and family matters when scheduling work. When telework comprised up to 40 percent of the total working time, employees were observed to temporally align their work and private life better than those who only worked on-site. Additional analyses indicated that particularly men, and even more so fathers, experience improved work and private life alignment with frequent teleworking. For women with and without children, however, highly extensive teleworking not only loses its positive effect, but is associated with less success in aligning work and private life compared to non-teleworking. To be able to benefit from telework, even when it is used extensively, clear rules are needed, for example, regarding expectations of accessibility for paid work as well as for home and care work.",
+              "date": "2024"
+            },
+            {
+              "id": "W7217683905",
+              "title": "VIRTUAL ONBOARDING TRAINING FOR NEWCOMERS’ LEARNING OF REMOTE WORKING TOOLS",
+              "text": "Purpose: The overall purpose of this study is to understand newcomers’ learning of remote working tools concerning their adaptation to virtual teams and how virtual onboarding training can support them. Newcomers here are newly joined members of a workplace, and virtual teams are organisations operated by geographically distributed people relying on information and communication technologies. This is examined through design science research at an entirely remote working management consultancy firm in the process of designing a web-based training for new consultants. Theory: The study is built upon the socialisation content approach rooted in the situated and social learning perspective. It provides a suitable framework to explore the multiple aspects of the continual learning process within the individual to adapt to a new job, called organisational socialisation, as well as the activities initiated by organisations to expedite newcomers’ adaptation, called onboarding. Method: The methodology used in the study is based on the design science research framework. This study followed a requirements-and development-focused design science research and included a combination of methods: document studies, qualitative content analysis, and the iterative process of human-centred design. The study combined the constructivist instructional principles while following the objectivist instructional methodology to develop a web-based training design. Results: The study has revealed that newcomers’ learning of remote working tools is intertwined with their adaptation to a virtual team. Newcomers understand social and performance aspects of the organisation while learning to use remote working tools. Insufficient learning of remote working tools aggravated challenging conditions in virtual onboarding. The study also outlined the requirements to design virtual onboarding training to support their learning and provided a tentative training design as an inspiration to address the defined requirements in practice.",
+              "date": "2022"
+            },
+            {
+              "id": "W4400418036",
+              "title": "Examining the treatment effect of teleworking on vehicle-miles driven: Applying an ordered probit selection model and incorporating the role of travel stress",
+              "text": "Teleworking gained considerable popularity during the pandemic, and understanding its impact on travel behavior is of critical interest for post-pandemic transportation planning given its high relevance to travel demand and related issues. We utilize ordered probit endogenous switching regression models to analyze 2021 data from two metropolitan regions, Dallas-Ft. Worth, TX and Washington, DC, consisting of a total of 1,584 observations. We identify factors that impact the adoption and frequency of teleworking (TWing), as well as the weekly vehicle-miles driven (VMD), while accounting for self-selection biases. We define three TW categories: non-TWing (NTW), non-usual TWing (NUTW, fewer than 3 days a week), and usual TWing (UTW, 3+ days a week). We further separate workers based on teleworking-related motives (specifically, travel-stressed or not) to compare results when the outcome variable (VMD) is likely congruent with the teleworking motivation versus when it is not. Based on the model results, we quantify and compare the impacts (i.e. the “treatment effects”) of teleworking on VMD. We find that the treatment effects on the treated – i.e. the effects on NUTWers of adopting NUTWing, and the effects on UTWers of adopting UTWing – constitute significant reductions in VMD, on average, for both travel-stressed and non-travel-stressed TWers. For travel-stressed NTWers, we find that adopting NUTW teleworking at a low frequency level (i.e., less than 3 times a week) would not significantly reduce VMD, while for non-travel-stressed UTWers, adopting NUTW would significantly increase VMD, on average. However, adopting UTWing or increasing teleworking frequency from non-usual to usual always leads to a reduction in VMD on average, whether travel-stressed or non-travel-stressed. The ordered probit endogenous switching regression methodology used here, including visualizations of factual and counterfactual effects and back-transformation of the log-transformed outcome variable, can also be applied to numerous other research topics.",
+              "date": "2024"
+            },
+            {
+              "id": "W4321350333",
+              "title": "Navigating the Unforeseen: Perceptions of Quality of Life While Working from Home in the United States During the COVID-19 Pandemic",
+              "text": "Social distancing requirements resulted in many people working from home in the United States during the COVID-19 pandemic. The topic of working from home was often discussed in the media and online during the pandemic, but little was known about how quality of life (QOL) and remote working interfaced. The purpose of this study was to describe QOL while working from home during the COVID-19 pandemic. The novel topic, unique methodological approach of the General Online Qualitative Study (D’Abundo & Franco, 2022a), and the strategic Social Distancing Sampling (D’Abundo & Franco, 2022c) resulted in significant participation throughout the world (n = 709). The United States subset of participants (n = 169) is the focus of this article. This big qual (Brower et al., 2019), large qualitative study (n >100) included the principal investigator-developed open-ended, online questionnaire entitled the “Quality of Life Home Workplace Questionnaire (QOLHWQ),” and demographic questions. Data were collected from July to September 2020 (during the height of the COVID-19 pandemic). Data analysis included open coding and categorical analysis resulting in the categories of positive, negative, both positive and negative, and neutral experiences with QOL while working from home. More participants cited increased QOL due to having more free time, less stress, and less commuting to work. The most cited issue associated with negative QOL was social isolation. As the post-peak era of the COVID-19 pandemic continues and the potential for future public health emergencies requiring social distancing exists, the findings from this study provide an important baseline understanding of remote working in the United States during the COVID-19 pandemic. As working from home either full-time or part-time becomes more common, implications of this research are likely applicable beyond the era of the COVID-19 pandemic. To promote QOL and work-life balance for employees working remotely in the United States, stakeholders may want to develop social support networks and create effective planning initiatives to prevent social isolation and maximize the benefits of remote working experiences for both employees and organizations.",
+              "date": "2023"
+            },
+            {
+              "id": "W4416810860",
+              "title": "Peripheral by Design? Exploring Belonging and Social Disconnection in Hybrid Work Models",
+              "text": "Hybrid work has reshaped the architecture of collaboration, autonomy, and flexibility in organizations—but it has also surfaced hidden inequalities in visibility, participation, and belonging [1,2]. While existing research has explored the productivity and coordination benefits of hybrid work, less attention has been paid to its psychosocial consequences, particularly the experience of exclusion and peripheral status among employees who are less physically present. This conceptual paper introduces the construct of Belonging Friction: a multidimensional form of psychological and relational strain experienced by hybrid workers who struggle to maintain connection, legitimacy, and informal influence within their teams and organizations. Grounded in social identity theory, organizational inclusion frameworks, and emerging research on proximity bias and spatial inequity, the paper develops a three-part model of belonging friction encompassing spatial, temporal, and relational dimensions. Each captures a distinct way hybrid work can undermine access to the social fabric of organizational life—from missing informal rituals and ad hoc conversations to misaligned time zones and attenuated peer recognition. The paper articulates key antecedents (e.g., remote intensity, team norms), moderators (e.g., leadership inclusion behaviors, technology use), and outcomes (e.g., disengagement, turnover intentions), while offering directions for empirical validation. By naming this latent dynamic, the paper contributes to management theory by shifting focus from binary debates on location to a relationally embedded view of inclusion, equity, and organizational cohesion. It also offers practical insights for designing hybrid systems that go beyond flexibility to foster meaningful belonging in distributed teams.",
+              "date": "2025"
+            },
+            {
+              "id": "W4406915092",
+              "title": "Home Sweet Home: How Much Do Employees Value Remote Work?",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7249323535",
+              "title": "The Rise Of Remote Work: Legal Considerations For Employers And Employees",
+              "text": "During the 21 st century, remote work has risen tremendously, and there is still a constant surge with the global pandemic that hit the world in 2019, i.e. “CORONAVIRUS”, the remote work culture has grown faster than ever. The change in work ethics and workplace dynamics is most often seen in industries like information technology, finance, healthcare, and education. This evolution has targeted people to strive for more comfort in their lives as remote work has made their lives easier with increased productivity.",
+              "date": "2025"
+            },
+            {
+              "id": "W7214928407",
+              "title": "What legislative framework should be established to govern remote work in Kazakhstan?",
+              "text": "The purpose of this article is to justify the need for introducing a separate chapter on remote work into the Labor Code of the Republic of Kazakhstan in order to establish clear and enforceable legal standards for employees and employers. The methodological basis of the research includes comparative legal analysis, formal legal analysis, and a comparative assessment of foreign regulatory approaches applied in the United States, the European Union, and the CIS states. The findings indicate that the current legal regulation of remote work in Kazakhstan remains fragmented and does not provide sufficient legal certainty or adequate guarantees for employees. The existing provisions of the Labor Code do not sufficiently regulate the contractual framework for remote work, working hours and rest periods, the limits of employer control, reimbursement of workrelated expenses, and communication between employers and employees. These gaps increase legal risks for remote employees and complicate the practical implementation of remote work. The article concludes that the development of remote work in Kazakhstan requires targeted legislative reform. The introduction of a separate chapter on remote work into the Labor Code would strengthen employee protection, ensure a balanced distribution of rights and obligations, and create appropriate legal conditions for the development of flexible forms of employment.",
+              "date": "2026"
+            },
+            {
+              "id": "W7114984955",
+              "title": "Beyond the Home Office: How Remote Work Technologies Are Permanently Restructuring Organizational Hierarchies",
+              "text": "The COVID-19 pandemic accelerated a fundamental transformation in organizational structures through the widespread adoption of remote work technologies. This empirical study examines how remote work technologies are permanently restructuring organizational hierarchies by analyzing publicly available datasets from the U.S. Bureau of Labor Statistics, Fortune 500 company performance data, and organizational structure surveys from 2019-2024. Using a mixed-methods approach combining quantitative analysis of productivity metrics and qualitative assessment of structural changes, this research investigates three key research questions: How have remote work technologies altered traditional management hierarchies? What is the relationship between remote work adoption and organizational flattening? What are the long-term implications for middle management roles? Results indicate that organizations with higher remote work adoption rates show 23% flatter hierarchical structures, 31% reduction in middle management layers, and 18% increased span of control for senior managers. The study reveals that remote work technologies serve as catalysts for permanent organizational restructuring rather than temporary adaptations. These findings have significant implications for organizational design, management theory, and future workforce planning, suggesting that the shift toward flatter, more distributed organizational structures represents a fundamental paradigm change rather than a temporary pandemic response.",
+              "date": "2025"
+            },
+            {
+              "id": "W7163641441",
+              "title": "Within-Person Dynamics of Stressors and Well-Being in Hybrid-Work Arrangements: Examining the Moderating Effects of Work Location and Telework Normativeness",
+              "text": "Hybrid work has become widespread, yet evidence on how daily job demands relate to well-being across locations is mixed. Drawing on the job demands–resources model and the challenge–hindrance framework, this diary study examined within-person links between time pressure (challenge-like) and professional isolation (hindrance-like) on the one hand and daily work engagement and emotional exhaustion on the other. Hybrid workers ( N = 88) completed surveys over 10 workdays (470 observations). Bayesian multilevel models tested day-level associations and moderation by work location (home vs. office) and telework normativeness. Time pressure was associated with higher engagement and higher exhaustion. Professional isolation was related to lower engagement and higher exhaustion. While work location generally did not moderate these links, isolation predicted higher exhaustion on remote days. Telework normativeness further qualified the time pressure–engagement link via a three-way interaction. Overall, findings suggest hybrid-work dynamics are primarily demand-driven, with remote days amplifying isolation strain and norms shaping location-specific motivational processes.",
+              "date": "2026"
+            },
+            {
+              "id": "W4293530750",
+              "title": "The Conditions of Successful Telework: Exploring the Role of Telepressure",
+              "text": "The purpose of this paper is to explore the causes of the inconsistent relationship between telework and work-life conflict, which has been reported in the research literature. We predicted that the qualitative aspects of telework, direction of work-life conflict, and telepressure would influence whether telework decreases work-life conflict. To test these predictions, data from a sample of 328 workers enrolled in the online subject recruitment platform, Prolific, were collected three times, with a one-month interval between each data collection. The analysis, based on these data, revealed that the qualitative aspects of telework had no impact on the relationship between telework and work-life conflict. In addition, telework was significantly related only to work-to-life conflict, but not life-to-work conflict. Finally, the moderating effect of telepressure was significant, such that the positive impact of telework on work-life conflict was found only for people reporting low telepressure. Based on the research findings, theoretical and practical implications were discussed.",
+              "date": "2022"
+            },
+            {
+              "id": "W7113598785",
+              "title": "Age-Related Differences in the Use of Boundary Management Tactics When Teleworking",
+              "text": "This OSF page provides the study materials, data, and mplus code for the following publication: Scheibe, S., Retzlaff, L., Hommelhoff, S., & Schmitt, A. (2024). Age-related differences in the use of boundary management tactics when teleworking: Implications for productivity and work-life balance. Journal of Occupational and Organizational Psychology, 0, 1-23. https://doi.org/10.1111/joop.12512 The dataset of Study 1 is also part of a separate project associated with the following OSF page: https://osf.io/eqbd3/.",
+              "date": "2022"
+            },
+            {
+              "id": "W7113102359",
+              "title": "Remote Work, Foreign Residents, and the Future of Global Cities",
+              "text": "As remote work opportunities expand, more people are seeking residence in foreign destinations. The resulting surge in foreign residents generates capital gains for property owners but negatively impacts renters and creates potentially important production, congestion, and amenities externalities. We study the optimal policy toward foreign residents in a model with key features emphasized in policy discussions. Using this model, we provide sufficient statistics to evaluate the impact of an influx of foreign residents and to calculate the tax/transfer policies required to implement the optimal policy. This policy involves implementing transfers to internalize agglomeration, congestion, and other potential externalities. Importantly, we find that it is not optimal to restrict, tax, or subsidize home purchases by foreign residents.",
+              "date": "2023"
+            },
+            {
+              "id": "W4401935373",
+              "title": "Teleworking for Medical Reasons: Evidence From a Spanish Multinational Company",
+              "text": "OBJECTIVES: The aim of the study is to describe the most common medical grounds for requesting or extending teleworking and to examine which requests are typically approved. This study also investigates whether there is a correlation with gender, age, or job location. METHODS: A prevalence study of 33,190 Spanish employees found that, last year, 106 teleworking requests were addressed exclusively for medical reasons. RESULTS: The most frequent cause was musculoskeletal issues (30%). Of all the requests, 58% were denied; 33% were temporarily approved, primarily for musculoskeletal reasons ( P < 0.05); and 8% were indefinitely approved. Requests were predominantly made by women ( P < 0.05). Indefinite approvals were more prevalent among male employees ( P < 0.05). CONCLUSIONS: Musculoskeletal reasons were the primary cause for teleworking applications and for the temporary granting of teleworking. Teleworking appears to be associated with gender and job location.",
+              "date": "2024"
+            },
+            {
+              "id": "W4394683219",
+              "title": "Incidence of coronary heart disease among remote workers: a nationwide web-based cohort study",
+              "text": "Coronary heart disease (CHD) risk is influenced by socioeconomic status-related parameters, particularly occupation. We investigated occupational gaps in CHD risk and how the introduction of remote work moderated the observed occupational differences in CHD risk during the coronavirus disease 2019 pandemic in Japan. Data from a web-based, nationwide cohort study, comprising 17,640 workers (aged 20-65 years) with baseline data from December 2020, were analyzed. Participants were grouped by occupation as upper-level nonmanual workers (managers/professionals) and others (reference group). The primary outcome was CHD (angina pectoris/myocardial infarction) onset retrospectively confirmed at the 1-year follow-up survey. Upper-level nonmanual workers exhibited a higher CHD incidence than others (2.3% vs. 1.7%). This association was pronounced in the younger (20-49 years) population, with a significant CHD risk (adjusted risk ratio = 1.88). Upper-level nonmanual workers exhibited nearly 15% higher remote work prevalence, with a significant remote work-related CHD risk (adjusted risk ratio = 1.92). The mediating effects of remote work explained an overall disparity of 32% among the younger population. Occupational gaps in CHD incidence in Japan differ from those in Western countries, where upper-level nonmanual workers have lower cardiovascular risk. In Japan, remote work can mediate CHD risk in the younger population of upper-level nonmanual workers.",
+              "date": "2024"
+            },
+            {
+              "id": "W4410345061",
+              "title": "The Relationship Between Home-Based Telework and Work Engagement: A Prospective Cohort Study",
+              "text": "OBJECTIVE: This study examined the relationship between the frequency of home-based telework and work engagement, considering workers' preferences for telework. METHODS: We conducted a prospective cohort study from 2020 to 2021 in Japan. RESULTS: A total of 18,170 workers completed the survey. Home-based telework performed 1-3 days per week was associated with higher work engagement compared to no home-based telework. In analyses stratified by home-based telework preference, those who preferred to telework had higher work engagement at all frequencies compared to who did not telework. Who did not prefer home-based telework showed no association between telework frequency and work engagement. CONCLUSIONS: Low- and moderate-intensity telework have beneficial effects on work engagement. Who preferred home-based telework, work engagement was higher at all frequencies compared to those who did not telework.",
+              "date": "2025"
+            },
+            {
+              "id": "W7115407565",
+              "title": "All Changed, Changed Utterly - Employees' Perceptions and Experiences of Remote Working",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4313288274",
+              "title": "Musculoskeletal disorders in university professors who telework due to COVID-19 pandemic",
+              "text": "Introduction: Teaching virtually can cause symptoms related to muscle pain due to bad postures when working with computers. Objective: To determine the presence of musculoskeletal disorders in university professors who telework during the COVID-19 pandemic. Materials and methods: Analytical cross-sectional study in professors from health programs at a northeastern Colombian university. The validated Spanish version of the Nordic Kuorinka questionnaire was used (Cronbach’s alpha 0.8-0.9). Using non-probabilistic sampling and an instrument applied virtually, 68 professors were included in the study. The dependent variable was presence of musculoskeletal disorder, whereas the independent ones were the sociodemographic conditions related to telework. The Fisher or were used for qualitative variables. Comparison of means were carried out through Student’s t test. p<0.05 values were interpreted as statistical association. Results: 67.7% of participants reported musculoskeletal disorder in at least one anatomical site, being the neck the one mostly affected. Female gender and seniority in teaching practice showed an association with the disorder (p<0.05). Conclusion: Working conditions triggered by teleworking during the pandemic are associated with the presence of musculoskeletal disorders in professors.",
+              "date": "2022"
+            },
+            {
+              "id": "W4410745964",
+              "title": "Investigating The Appropriateness Of Total Quality Management (TQM) Practices Within Remote Work Contexts ‒ An Exploratory Study On Evolving Work Paradigms In Uganda",
+              "text": "This study explores the adaptability of Total Quality Management (TQM) strategies within remote work contexts in Uganda, reflecting broader trends in Sub-Saharan Africa. Utilizing a mixed-methods approach, the research combines quantitative data from an online survey of various organizations with qualitative insights from a comprehensive literature review. The findings indicate that TQM principles are versatile and effective across different organizational sizes and sectors, enhancing operational flexibility, employee engagement, and customer satisfaction in remote settings. The study concludes that integrating digital tools and considering cultural contexts are crucial for the successful application of TQM in remote environments. These conclusions suggest a necessary shift in traditional quality management frameworks to accommodate the evolving dynamics of remote work. Keywords Total Quality Management (TQM), Remote Work, Uganda, Sub-Saharan Africa, Organisational Efficiency, Quality Improvement and Mixed methods.",
+              "date": "2025"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 27,
+            "n": 30,
+            "p": 0.9,
+            "ci95": [
+              0.74,
+              0.97
+            ]
+          },
+          "est_relevant_total": 5393,
+          "irrelevant_examples": [
+            {
+              "title": "Remote Work, Foreign Residents, and the Future of Global Cities",
+              "why": "Remote work drives foreign residence and housing effects; remote work is central but the focus is on migration and tax policy."
+            },
+            {
+              "title": "Teleworking for Medical Reasons: Evidence From a Spanish Multinational Company",
+              "why": "Concerns teleworking requests for medical reasons in a company; work arrangement is the subject but medical framing is strong."
+            },
+            {
+              "title": "Musculoskeletal disorders in university professors who telework due to COVID-19 pandemic",
+              "why": "Musculoskeletal disorders in professors who telework during COVID; telework is the context but health outcome is the main theme."
+            }
+          ],
+          "judgments": {
+            "W4389298874": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes trends in working from home across European industries and its link to ICT prices."
+            },
+            "W7216113217": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines AI-based tools for leadership and performance in remote teams, explicitly framed around remote work."
+            },
+            "W7161256739": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies stress under hybrid working arrangements combining WFH and working elsewhere."
+            },
+            "W4307549831": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies the transition from office to telework and its effect on collaboration and performance."
+            },
+            "W7116776600": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines remote work adoption across economies and well-being of hybrid workers."
+            },
+            "W7252107428": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies remote work flexibility and leadership effects on employee performance."
+            },
+            "W4387601505": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Qualitative study of public service employees' job crafting and satisfaction while working from home."
+            },
+            "W7167846689": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines hybrid work models' influence on employee engagement."
+            },
+            "W4409507643": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Addresses compliance and cybersecurity challenges for distributed workforces in remote work."
+            },
+            "W4321846659": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses telework during COVID-19 and workplace design and working-hour problems for teleworkers."
+            },
+            "W7113093287": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Title addresses freedom and autonomy in telework within the EU, a labour/regulation theme."
+            },
+            "W4402936491": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies how the extent of telework affects work-private life alignment among employees."
+            },
+            "W7217683905": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines onboarding newcomers to remote working tools and virtual teams."
+            },
+            "W4400418036": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies teleworking's effect on vehicle-miles driven, a commuting/travel pattern analysis centered on telework."
+            },
+            "W4321350333": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Describes quality of life of people working from home during the pandemic."
+            },
+            "W4416810860": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines belonging and social disconnection in hybrid work models."
+            },
+            "W4406915092": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Title asks how much employees value remote work, a direct remote-work preference topic."
+            },
+            "W7249323535": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers legal considerations for employers and employees under remote work."
+            },
+            "W7214928407": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Proposes legal framework governing remote work in Kazakhstan's labour code."
+            },
+            "W7114984955": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines how remote work technologies restructure organizational hierarchies."
+            },
+            "W7163641441": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Diary study of stressors and well-being across home and office in hybrid work."
+            },
+            "W4293530750": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies conditions under which telework reduces work-life conflict."
+            },
+            "W7113598785": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies boundary management tactics when teleworking and productivity implications."
+            },
+            "W7113102359": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Remote work drives foreign residence and housing effects; remote work is central but the focus is on migration and tax policy."
+            },
+            "W4401935373": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Concerns teleworking requests for medical reasons in a company; work arrangement is the subject but medical framing is strong."
+            },
+            "W4394683219": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines how introduction of remote work moderated occupational differences in heart disease risk among remote workers."
+            },
+            "W4410345061": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Cohort study of home-based telework frequency and work engagement."
+            },
+            "W7115407565": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Title addresses employees' perceptions and experiences of remote working."
+            },
+            "W4313288274": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Musculoskeletal disorders in professors who telework during COVID; telework is the context but health outcome is the main theme."
+            },
+            "W4410745964": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Explores applying TQM practices within remote work contexts in organisations."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"work from home policy\") AND (employees OR staff OR workers OR office OR employer OR job)",
+        "news_tag": "business/working-from-home",
+        "news_tag_query": "\"remote work\" OR \"remote working\" OR telework OR teleworking OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"office attendance\"",
+        "paper_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"distributed teams\" OR \"remote teams\")",
+        "paper_title_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"remote team\" OR \"distributed team\" OR \"remote employees\" OR \"remote workers\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 441,
+            "2023": 282,
+            "2024": 221,
+            "2025": 283,
+            "2026": 185
+          },
+          "sample": [
+            {
+              "id": "technology/2026/mar/21/atlassian-cuts-layoffs-staff-now-looking-for-work-ai",
+              "title": "First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work",
+              "text": "‘These AI agents have been really, really helpful,’ says a former Sydney employee. ‘But you couldn’t use something like that to replace an actual human worker’",
+              "date": "2026-03-20"
+            },
+            {
+              "id": "business/2026/mar/20/jp-morgan-chase-computer-estimates-monitor-hours-worked-junior-bankers",
+              "title": "JP Morgan Chase to use computer estimates to monitor hours worked by junior bankers",
+              "text": "Company says tool to compare self-reported hours with computer estimates is for ‘awareness, not enforcement’",
+              "date": "2026-03-20"
+            },
+            {
+              "id": "business/2026/mar/20/oil-price-energy-watchdog-iea-emergency-measures-work-from-home-slow-down-on-the-road",
+              "title": "Work from home and slow down on the road: world’s energy watchdog advises emergency measures as oil prices rise",
+              "text": "IEA makes 10 recommendations to help households and businesses prepare for a drawn-out disruption to energy markets",
+              "date": "2026-03-20"
+            },
+            {
+              "id": "business/2026/mar/20/ncp-car-park-operator-high-charges-administration-debt",
+              "title": "High charges, poor service: NCP hits the skids as drivers change habits",
+              "text": "Britons are likely to have little loyalty to the car park operator as it goes into administration with a £305m debt burden",
+              "date": "2026-03-20"
+            },
+            {
+              "id": "money/2026/mar/18/side-hustles-paying-tax-uk-hmrc",
+              "title": "Side hustles: what you need to know about paying tax in the UK",
+              "text": "Whether it’s buying and selling clothes online or some freelance work on the side, plan ahead for potential tax issues",
+              "date": "2026-03-18"
+            },
+            {
+              "id": "us-news/2026/mar/16/trump-susie-wiles-breast-cancer",
+              "title": "Trump chief of staff Susie Wiles diagnosed with breast cancer",
+              "text": "Wiles, 68, praised by president as ‘one of the strongest people I know’, to continue working while having treatment",
+              "date": "2026-03-16"
+            },
+            {
+              "id": "commentisfree/2026/mar/16/ai-job-layoffs-push-for-shorter-working-hours",
+              "title": "AI job layoffs are here: it’s time to revive the push for shorter working hours  | John Quiggin",
+              "text": "There’s no doubt artificial intelligence will produce real productivity improvements. It’s imperative these benefits are shared with workers",
+              "date": "2026-03-16"
+            },
+            {
+              "id": "media/2026/mar/15/nigerias-online-content-creator-market-has-boomed-can-the-skit-makers-and-streamers-make-it-pay",
+              "title": "Nigeria’s online content creator market has boomed. Can the skit-makers and streamers make it pay?",
+              "text": "As platforms make less from advertising, creators are struggling to monetise work – leading to calls for more government investment and tax breaks",
+              "date": "2026-03-15"
+            },
+            {
+              "id": "us-news/2026/mar/13/trump-ric-grenell-kennedy-center",
+              "title": "Trump announces Ric Grenell departure as Kennedy Center head",
+              "text": "President thanks Grenell for ‘outstanding work’ and says Matt Floca, vice-president of operations, will take over",
+              "date": "2026-03-13"
+            },
+            {
+              "id": "money/2026/mar/10/keyboard-jamming-sneaky-way-make-boss-think-working-from-home",
+              "title": "Keyboard jamming: the sneaky way to make your boss think you’re working from home",
+              "text": "Got a keyboard, something heavy and a desire to put your feet up during office hours? This could be the scam for you. But beware – employers are fighting back",
+              "date": "2026-03-10"
+            },
+            {
+              "id": "lifeandstyle/2025/nov/25/two-sip-martinis-iv-infusion-drips-soho-house-ceo-how-wellness-replaced-hedonism",
+              "title": "Two-sip martinis – and IV infusion drips: Soho House’s CEO on how wellness replaced hedonism",
+              "text": "It used to be all boozy lunches and late-night carousing. Now it’s hyperbaric chambers and longevity chat. Andrew Carnie, CEO of the private club, explains how life and trends have changed since the Covid era",
+              "date": "2025-11-25"
+            },
+            {
+              "id": "technology/2025/nov/22/ai-workers-tell-family-stay-away",
+              "title": "Meet the AI workers who tell their friends and family to stay away from AI",
+              "text": "When the people making AI seem trustworthy are the ones who trust it the least, it shows that incentives for speed are overtaking safety, experts say",
+              "date": "2025-11-22"
+            },
+            {
+              "id": "us-news/2025/nov/21/trump-doj-venezuela-2020-election",
+              "title": "Trump’s DoJ investigating unfounded claims Venezuela helped steal 2020 election",
+              "text": "Exclusive: Discredited election-rigging conspiracy theory could strengthen Trump’s military action against Maduro",
+              "date": "2025-11-21"
+            },
+            {
+              "id": "us-news/2025/nov/14/trump-marjorie-taylor-greene-support",
+              "title": "Trump ends support for Marjorie Taylor Greene amid growing Epstein feud",
+              "text": "President turns on ‘Wacky Marjorie’ after representative criticizes effort to block release of key Epstein documents",
+              "date": "2025-11-15"
+            },
+            {
+              "id": "business/2025/nov/13/hybrid-working-disabled-people-lords-committee",
+              "title": "Hybrid working could help get more disabled people into work, peers say",
+              "text": "Lords committee says government should consider including remote working in back-to-work initiatives",
+              "date": "2025-11-13"
+            },
+            {
+              "id": "football/2025/nov/07/i-have-to-be-alert-rayas-unbeaten-run-goes-on-and-on-for-miserly-arsenal",
+              "title": "12 shots in 12 hours: Raya’s unbeaten run goes on and on for miserly Arsenal",
+              "text": "The goalkeeper is staying grounded despite club equalling their clean sheets record that has stood for 122 years",
+              "date": "2025-11-07"
+            },
+            {
+              "id": "lifeandstyle/2025/nov/06/best-gifts-entrepreneurs",
+              "title": "Gifts for the entrepreneur in your life",
+              "text": "From CEOs to designers, 25 entrepreneurs told us the best type of gifts for these visionary and creative folks",
+              "date": "2025-11-06"
+            },
+            {
+              "id": "money/2025/nov/06/how-employers-can-help-their-staff-stay-in-work",
+              "title": "How employers can help their staff stay in work | Letters",
+              "text": "<strong>Letters:</strong> Readers respond to the government’s Keep Britain Working review that aims to tackle the growing worklessness crisis ",
+              "date": "2025-11-06"
+            },
+            {
+              "id": "australia-news/2025/nov/06/will-manslaughter-charge-be-considered-if-greg-lynn-overturns-high-country-conviction-ntwnfb",
+              "title": "Prosecutors asked if manslaughter charge will be considered if Greg Lynn overturns high country murder conviction",
+              "text": "Appeal judges also seek advice on whether motive of former Jetstar pilot would be considered in event of retrial over Carol Clay’s death",
+              "date": "2025-11-06"
+            },
+            {
+              "id": "australia-news/2025/nov/05/monique-ryan-urges-australia-to-fast-track-medical-innovation-funding-as-trump-guts-research",
+              "title": "Monique Ryan urges Australia to fast-track medical innovation funding as Trump guts research",
+              "text": "Kooyong MP urges government to release more of the earnings from the $20bn Medical Research Future Fund",
+              "date": "2025-11-05"
+            },
+            {
+              "id": "australia-news/2025/oct/24/westpac-work-from-home-case-mean-for-you-wfh",
+              "title": "Fair Work has ruled a Sydney woman can work for Westpac from home. Can you WFH too?",
+              "text": "Regulator’s decision paves way for workers with caring responsibilities to work from home while separate test case will determine if WFH rights can be applied more broadly",
+              "date": "2025-10-23"
+            },
+            {
+              "id": "business/2025/oct/21/uk-office-shop-warehouse-construction-costs-budget",
+              "title": "UK office, shop and warehouse construction plunges to 11-year low as costs soar",
+              "text": "Investment in offices falls amid uncertainty over pricing, volatile geopolitics and the economy",
+              "date": "2025-10-21"
+            },
+            {
+              "id": "us-news/ng-interactive/2025/oct/19/marjorie-taylor-greene-breaks-republican-ranks",
+              "title": "What’s happening with Marjorie Taylor Greene? Why the Maga loyalist has won some Democratic fans",
+              "text": "She’s been a true Maga believer in the past, but the Georgia representative has lately shown a streak of independence",
+              "date": "2025-10-19"
+            },
+            {
+              "id": "sport/2025/oct/15/trump-world-cup-threats-explained",
+              "title": "Could Trump really move World Cup games? The facts behind his threats",
+              "text": "Trump has threatened to move World Cup and Olympic events from US cities. We explain what he said, what’s possible, and what’s pure politics",
+              "date": "2025-10-15"
+            },
+            {
+              "id": "commentisfree/2025/oct/13/new-mexico-free-childcare-program",
+              "title": "New Mexico is providing free childcare for all. It’s time for others to do the same | Katrina vanden Heuvel",
+              "text": "The state is setting a powerful example with its first-in-the-nation plan. But the policy has support across the US",
+              "date": "2025-10-13"
+            },
+            {
+              "id": "australia-news/2025/oct/12/converting-empty-office-blocks-apartments-appears-over",
+              "title": "The dream of turning empty office blocks into apartments appears over. What went wrong?",
+              "text": "Strict planning rules and soaring refit costs are deterring landlords and developers, amid calls for government intervention to alleviate housing crunch",
+              "date": "2025-10-11"
+            },
+            {
+              "id": "business/2025/oct/10/jp-morgan-staff-told-they-must-share-biometric-data-to-access-headquarters",
+              "title": "JP Morgan staff told they must share biometric data to access headquarters",
+              "text": "Investment bank had previously planned for such information from New York workers to be voluntary",
+              "date": "2025-10-10"
+            },
+            {
+              "id": "society/2025/oct/06/experience-autistic-person-in-the-workplace-realised-it-was-ok-to-ask-for-changes-after-40-years",
+              "title": "After 40 years as an autistic person in the workplace, I realised it was OK to ask for changes | Sandra Thom-Jones",
+              "text": "Many autistic people face barriers due to stereotypes and ableist assumptions, including the belief that the neurotypical way of working is the only right way",
+              "date": "2025-10-05"
+            },
+            {
+              "id": "commentisfree/2025/oct/04/trump-judge-william-young-immigration-ruling",
+              "title": "Every American should read this judge’s stirring rebuke to Trump | Austin Sarat",
+              "text": "The court’s opinion in a case on immigrants’ right to free speech is a powerful lesson in civics",
+              "date": "2025-10-04"
+            },
+            {
+              "id": "us-news/2025/sep/30/trump-temporary-protected-status-healthcare-democrats",
+              "title": "Trump gutting protected status for immigrants will strain US healthcare, Democrats warn",
+              "text": "Exclusive: more than 100 members of Congress warn TPS cancellations will result in significant staff losses that US healthcare facilities will struggle to replace",
+              "date": "2025-09-30"
+            }
+          ],
+          "precision": {
+            "k": 3,
+            "n": 30,
+            "p": 0.1,
+            "ci95": [
+              0.03,
+              0.26
+            ]
+          },
+          "est_relevant_total": 141,
+          "irrelevant_examples": [
+            {
+              "title": "First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work",
+              "why": "AI teammates and layoffs at Atlassian; no remote-work arrangement is the subject."
+            },
+            {
+              "title": "JP Morgan Chase to use computer estimates to monitor hours worked by junior bankers",
+              "why": "Monitoring hours of junior bankers could relate to remote work oversight, but the excerpt does not mention remote or home working."
+            },
+            {
+              "title": "Work from home and slow down on the road: world’s energy watchdog advises emergency measures as oil prices rise",
+              "why": "Energy-crisis emergency advice where work-from-home is one passing recommendation among many; the main theme is energy markets."
+            },
+            {
+              "title": "High charges, poor service: NCP hits the skids as drivers change habits",
+              "why": "Car park operator administration; no remote work content."
+            },
+            {
+              "title": "Side hustles: what you need to know about paying tax in the UK",
+              "why": "Tax guidance on side hustles; not about remote work arrangements."
+            },
+            {
+              "title": "Trump chief of staff Susie Wiles diagnosed with breast cancer",
+              "why": "News about a chief of staff's cancer diagnosis; unrelated to remote work."
+            }
+          ],
+          "judgments": {
+            "technology/2026/mar/21/atlassian-cuts-layoffs-staff-now-looking-for-work-ai": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI teammates and layoffs at Atlassian; no remote-work arrangement is the subject."
+            },
+            "business/2026/mar/20/jp-morgan-chase-computer-estimates-monitor-hours-worked-junior-bankers": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Monitoring hours of junior bankers could relate to remote work oversight, but the excerpt does not mention remote or home working."
+            },
+            "business/2026/mar/20/oil-price-energy-watchdog-iea-emergency-measures-work-from-home-slow-down-on-the-road": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Energy-crisis emergency advice where work-from-home is one passing recommendation among many; the main theme is energy markets."
+            },
+            "business/2026/mar/20/ncp-car-park-operator-high-charges-administration-debt": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Car park operator administration; no remote work content."
+            },
+            "money/2026/mar/18/side-hustles-paying-tax-uk-hmrc": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Tax guidance on side hustles; not about remote work arrangements."
+            },
+            "us-news/2026/mar/16/trump-susie-wiles-breast-cancer": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "News about a chief of staff's cancer diagnosis; unrelated to remote work."
+            },
+            "commentisfree/2026/mar/16/ai-job-layoffs-push-for-shorter-working-hours": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Argument for shorter working hours amid AI layoffs; no remote work focus."
+            },
+            "media/2026/mar/15/nigerias-online-content-creator-market-has-boomed-can-the-skit-makers-and-streamers-make-it-pay": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Online content creators' monetisation; not remote work as an arrangement."
+            },
+            "us-news/2026/mar/13/trump-ric-grenell-kennedy-center": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Leadership change at the Kennedy Center; unrelated to remote work."
+            },
+            "money/2026/mar/10/keyboard-jamming-sneaky-way-make-boss-think-working-from-home": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Article on pretending to work from home and employers fighting back concerns remote work practices and monitoring."
+            },
+            "lifeandstyle/2025/nov/25/two-sip-martinis-iv-infusion-drips-soho-house-ceo-how-wellness-replaced-hedonism": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Private club wellness trends; no remote work focus."
+            },
+            "technology/2025/nov/22/ai-workers-tell-family-stay-away": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI workers' views on AI safety; not about remote work."
+            },
+            "us-news/2025/nov/21/trump-doj-venezuela-2020-election": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political investigation news; unrelated to remote work."
+            },
+            "us-news/2025/nov/14/trump-marjorie-taylor-greene-support": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political feud news; unrelated to remote work."
+            },
+            "business/2025/nov/13/hybrid-working-disabled-people-lords-committee": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Lords committee report on hybrid working and getting disabled people into work, a policy on remote work arrangements."
+            },
+            "football/2025/nov/07/i-have-to-be-alert-rayas-unbeaten-run-goes-on-and-on-for-miserly-arsenal": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Football match report; unrelated to remote work."
+            },
+            "lifeandstyle/2025/nov/06/best-gifts-entrepreneurs": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Gift guide; unrelated to remote work."
+            },
+            "money/2025/nov/06/how-employers-can-help-their-staff-stay-in-work": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Letters on worklessness and Keep Britain Working; remote work is not evident in the excerpt."
+            },
+            "australia-news/2025/nov/06/will-manslaughter-charge-be-considered-if-greg-lynn-overturns-high-country-conviction-ntwnfb": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Court case about a murder conviction; unrelated to remote work."
+            },
+            "australia-news/2025/nov/05/monique-ryan-urges-australia-to-fast-track-medical-innovation-funding-as-trump-guts-research": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Medical research funding; unrelated to remote work."
+            },
+            "australia-news/2025/oct/24/westpac-work-from-home-case-mean-for-you-wfh": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Fair Work ruling on working from home rights for a Westpac employee and a test case on WFH rights."
+            },
+            "business/2025/oct/21/uk-office-shop-warehouse-construction-costs-budget": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Construction cost and investment data; remote work is not mentioned in the excerpt."
+            },
+            "us-news/ng-interactive/2025/oct/19/marjorie-taylor-greene-breaks-republican-ranks": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political profile; unrelated to remote work."
+            },
+            "sport/2025/oct/15/trump-world-cup-threats-explained": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Sports and politics explainer; unrelated to remote work."
+            },
+            "commentisfree/2025/oct/13/new-mexico-free-childcare-program": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Childcare policy opinion; no remote work focus."
+            },
+            "australia-news/2025/oct/12/converting-empty-office-blocks-apartments-appears-over": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Office-to-residential conversion may relate to remote-work-driven real estate change, but the excerpt does not link it to remote work."
+            },
+            "business/2025/oct/10/jp-morgan-staff-told-they-must-share-biometric-data-to-access-headquarters": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Biometric office access requirement; no remote work framing in the excerpt."
+            },
+            "society/2025/oct/06/experience-autistic-person-in-the-workplace-realised-it-was-ok-to-ask-for-changes-after-40-years": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Personal essay on autistic workplace accommodations; remote work is not evident in the excerpt."
+            },
+            "commentisfree/2025/oct/04/trump-judge-william-young-immigration-ruling": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Opinion on a judge's immigration ruling; unrelated to remote work."
+            },
+            "us-news/2025/sep/30/trump-temporary-protected-status-healthcare-democrats": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Healthcare staffing and immigration status; unrelated to remote work."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 48,
+            "2023": 40,
+            "2024": 29,
+            "2025": 35,
+            "2026": 9
+          },
+          "sample": [
+            {
+              "id": "business/2025/oct/26/work-from-home-bathroom-breaks",
+              "title": "Does your boss have the right to time your bathroom breaks when you work from home? | Gene Marks",
+              "text": "For remote work arrangements to be successful, managers and employees need to meet somewhere in the middle",
+              "date": "2025-10-26"
+            },
+            {
+              "id": "money/2025/sep/24/uk-jobs-back-to-office-hybrid-working",
+              "title": "UK white-collar recruits expected in office more as hybrid working balance shifts",
+              "text": "Job ads analysis finds less flexibility than in post-pandemic period as employers ‘push for more face-to-face time’",
+              "date": "2025-09-24"
+            },
+            {
+              "id": "business/2025/aug/23/uk-workers-four-day-week",
+              "title": "More than 200,000 UK workers switch to four-day week since 2019",
+              "text": "Nearly 11% of the workforce now report doing four days across full- and part-time work, analysis finds",
+              "date": "2025-08-23"
+            },
+            {
+              "id": "commentisfree/2025/aug/21/flexible-working-whitehall-office-national-statistics",
+              "title": "Who decides when and where you work? The battle is raging in Whitehall, and the result may affect us all | Polly Toynbee",
+              "text": "The dispute over hybrid working at the Office for National Statistics is becoming a key test of worker power, says Guardian columnist Polly Toynbee",
+              "date": "2025-08-21"
+            },
+            {
+              "id": "money/2025/aug/20/hate-your-job-how-to-have-more-fun-at-work-from-thin-slicing-your-joy-to-expressing-your-personality",
+              "title": "Hate your job? How to have more fun at work - from ‘thin-slicing’ your joy to expressing your personality",
+              "text": "Forget productivity! Author and consultant Bree Groff believes the true sign of a successful workplace is how much fun the employees are having. Is this the answer to post-Covid burnout and disengagement?",
+              "date": "2025-08-20"
+            },
+            {
+              "id": "business/2025/aug/13/pwc-tracks-uk-office-attendance-with-traffic-light-dashboard",
+              "title": "PwC tracks UK office attendance with ‘traffic light’ dashboard",
+              "text": "Accountancy firm’s staff concerned by system that monitors wifi logons and swipes of work passes",
+              "date": "2025-08-13"
+            },
+            {
+              "id": "society/2025/aug/06/resistance-to-change-in-the-lifesaving-work-of-the-samaritans",
+              "title": "Resistance to change in the lifesaving work of the Samaritans | Letters",
+              "text": "<strong>Letters: </strong>Readers respond to Peter Ormerod’s piece about the organisation’s plans to close half of its branches and move volunteers to ‘regional hubs’, with some working from home",
+              "date": "2025-08-06"
+            },
+            {
+              "id": "australia-news/2025/aug/02/victoria-work-from-home-two-days-a-week-law-jacinta-allan-labor-party-state-conference",
+              "title": "Victorians could soon have the right to work from home two days a week under Australian-first laws",
+              "text": "Premier Jacinta Allan says Labor is prepared for a ‘fight’ with bosses and lobby groups who ‘cling to outdated ways of working because they don’t want to give up control’",
+              "date": "2025-08-01"
+            },
+            {
+              "id": "australia-news/2025/jul/26/return-to-office-mandates-wfh-work-from-home-policies-fair-work-commission",
+              "title": "Workers like Jason question ‘broad brush’ return to office mandates as WFH tussle heads to Fair Work showdown",
+              "text": "Employers’ edicts are increasingly conflicting with flexible work arrangements which many employees argue can boost productivity and morale",
+              "date": "2025-07-26"
+            },
+            {
+              "id": "business/2025/jul/15/fear-of-being-ordered-back-to-office-affecting-uk-staff-wellbeing-poll-finds",
+              "title": "Fear of being ordered back to office affecting UK staff wellbeing, poll finds",
+              "text": "Exclusive: More than a third of employees surveyed say stories about firms hardening stance have had impact",
+              "date": "2025-07-15"
+            },
+            {
+              "id": "commentisfree/2022/may/17/martin-lewis-queue-tory-mps-solve-cost-of-living-crisis",
+              "title": "At ease, Martin Lewis – a queue of Tory MPs is here to solve the cost of living crisis | Marina Hyde",
+              "text": "Had you thought of being paid more, suggests one minister. Who dares claim the government has no bright ideas, says Guardian columnist Marina Hyde",
+              "date": "2022-05-17"
+            },
+            {
+              "id": "commentisfree/2022/may/15/remote-working-uk-equal-jacob-rees-mogg",
+              "title": "Remote working is making the UK a more equal place – however much Jacob Rees-Mogg may sneer | Gaby Hinsliff",
+              "text": "Technology is helping people resist the gravitational pull of big cities. Surely this is a key part of ‘levelling up’ the country, says Guardian columnist Gaby Hinsliff",
+              "date": "2022-05-15"
+            },
+            {
+              "id": "business/commentisfree/2022/may/15/let-them-eat-cheese-working-from-home-is-here-to-stay",
+              "title": "Let them eat cheese… working from home is here to stay",
+              "text": "Boris Johnson can criticise working from home all he likes – the evidence is that greater flexibility can equal higher productivity",
+              "date": "2022-05-15"
+            },
+            {
+              "id": "politics/2022/may/14/boris-johnson-urges-more-people-to-return-to-office-working",
+              "title": "Boris Johnson says cheese and coffee can distract when working from home",
+              "text": "PM calls for return to offices, saying it makes staff ‘more productive, more energetic, more full of ideas’",
+              "date": "2022-05-14"
+            },
+            {
+              "id": "money/2022/may/04/pwc-offers-staff-shorter-friday-work-hours-for-summer",
+              "title": "PwC offers UK staff shorter Friday work hours for summer",
+              "text": "Accountancy firm extends its flexible-work ‘deal’ to woo staff after popular trial last summer",
+              "date": "2022-05-04"
+            },
+            {
+              "id": "business/2022/may/02/staff-london-law-firm-can-work-from-home-full-time-if-they-take-20-per-cent-pay-cut",
+              "title": "Staff at London law firm can work from home full-time – if they take 20% pay cut",
+              "text": "Stephenson Harwood makes offer as more City companies weigh up post-Covid flexibility for employees",
+              "date": "2022-05-02"
+            },
+            {
+              "id": "business/2022/apr/29/note-for-rees-mogg-office-attendance-is-no-guarantee-of-efficiency",
+              "title": "Note for Rees-Mogg: office attendance is no guarantee of efficiency | Letters ",
+              "text": "Letters:<strong> Ian Arnott</strong> recalls how ‘desk sharing’ worked out in the civil service, while <strong>Jane Roffey </strong>suspects that the MP does not trust staff to be productive when working from home. Plus letters from <strong>Pete Dorey, Rob Hull, Ian Mcnicholas </strong>and <strong>Don Brown</strong>",
+              "date": "2022-04-29"
+            },
+            {
+              "id": "technology/2022/apr/29/airbnb-embraces-home-working-with-location-blind-equal-pay-model",
+              "title": "Airbnb embraces home working with location-blind equal pay model",
+              "text": "Firm to pay staff in US, UK and other countries flat rates regardless of their region’s living costs",
+              "date": "2022-04-29"
+            },
+            {
+              "id": "politics/2022/apr/23/condescending-jacob-rees-mogg-leaves-notes-for-wfh-civil-servants",
+              "title": "‘Condescending’: Jacob Rees-Mogg leaves notes for WFH civil servants",
+              "text": "Cabinet minister accused of ‘crass’ behaviour in his campaign to get staff back in the office",
+              "date": "2022-04-23"
+            },
+            {
+              "id": "politics/2022/apr/19/civil-service-unions-condemn-rees-moggs-vindictive-back-to-office-drive",
+              "title": "Civil service unions condemn Rees-Mogg’s ‘vindictive’ back-to-office drive",
+              "text": "Bosses of FDA and PCS criticise attempt by efficiency minister to name and shame departments with more remote workers",
+              "date": "2022-04-19"
+            },
+            {
+              "id": "commentisfree/2022/apr/10/covid-shown-flexible-working-a-benefit-only-for-privileged-few",
+              "title": "Covid has shown flexible working is a benefit only for the privileged few | Sonia Sodha",
+              "text": "A pilot of four-day weeks is unlikely to bear fruit for low-paid staff with little power to negotiate terms",
+              "date": "2022-04-10"
+            },
+            {
+              "id": "money/2022/mar/27/dont-be-a-table-hogger-debretts-issues-guide-for-working-from-a-cafe",
+              "title": "‘Don’t be a table-hogger’: Debrett’s issues guide for working from a cafe",
+              "text": "With the rise of hybrid working, the etiquette bible has spelled out the cardinal rules for digital nomads",
+              "date": "2022-03-27"
+            },
+            {
+              "id": "business/2022/mar/22/dozing-from-home-how-workers-have-perfected-the-art-of-napping-on-the-job",
+              "title": "Dozing from home: how workers have perfected the art of napping on the job",
+              "text": "Homeworkers now squeeze in up to three snoozes a week, watch four TV episodes and a quarter never get out of their pyjamas, a new survey says",
+              "date": "2022-03-22"
+            },
+            {
+              "id": "money/2022/mar/14/blue-sky-thinking-new-rules-allow-digital-nomads-to-work-in-the-sun",
+              "title": "Blue-sky thinking: new rules allow digital nomads to work in the sun",
+              "text": "Setting up a remote ‘office’ is a freedom many are now used to. So why not do it in a beautiful part of the world?",
+              "date": "2022-03-14"
+            },
+            {
+              "id": "us-news/2022/feb/11/salesforce-california-luxury-ranch-employees",
+              "title": "Yoga, nature walks: Salesforce opens luxe ‘ranch’ to help remote workers connect",
+              "text": "In an internal survey, employees asked company to find ‘ways to connect’ which the 75-acre Trailblazer ranch will provide plenty of",
+              "date": "2022-02-12"
+            },
+            {
+              "id": "commentisfree/2022/jan/25/return-to-the-office-or-turn-digital-nomad-if-only-ordinary-workers-had-that-choice",
+              "title": "Unsure about returning to the office? Perhaps don’t ask a billionaire for advice | Arwa Mahdawi",
+              "text": "Airbnb’s boss says post-pandemic we could all enjoy being ‘untethered’ from workplaces while the architect of Googleplex thinks offices need to be reimagined. Perhaps it’s time to stop asking billionaires about the future of work<br>",
+              "date": "2022-01-25"
+            },
+            {
+              "id": "cities/2022/jan/24/i-dont-think-it-will-ever-be-the-same-commuters-slow-to-return-in-england",
+              "title": "‘I don’t think it will ever be the same’: commuters slow to return in England",
+              "text": "Lifting of working from home Covid guidance leads to gradual awakening in London and Manchester",
+              "date": "2022-01-24"
+            },
+            {
+              "id": "business/2022/jan/23/working-from-home-how-it-changed-us-forever",
+              "title": "Working from home: how it changed us forever",
+              "text": "As people in England are told to return to the office, five Observer writers assess the impact of the last two years on work, home – and our wider social framework",
+              "date": "2022-01-23"
+            },
+            {
+              "id": "world/2022/jan/21/civil-servants-ordered-back-to-the-office-plan-b-covid-england",
+              "title": "Civil servants ordered back to office after Covid restrictions lifted in England",
+              "text": "Unions warn against a rush back to workplaces as government departments told to return to ‘full occupancy’",
+              "date": "2022-01-21"
+            },
+            {
+              "id": "uk-news/2022/jan/20/tube-journeys-up-work-from-home-covid-guidance-ends",
+              "title": "Tube journeys up 8% after work-from-home Covid guidance ends",
+              "text": "Bus journeys were also up as Savid Javid claims Omicron coronavirus variant is ‘in retreat’",
+              "date": "2022-01-20"
+            }
+          ],
+          "precision": {
+            "k": 17,
+            "n": 29,
+            "p": 0.59,
+            "ci95": [
+              0.41,
+              0.74
+            ]
+          },
+          "est_relevant_total": 94,
+          "irrelevant_examples": [
+            {
+              "title": "More than 200,000 UK workers switch to four-day week since 2019",
+              "why": "Four-day week trend is about work schedules, not clearly about remote or hybrid work."
+            },
+            {
+              "title": "Hate your job? How to have more fun at work - from ‘thin-slicing’ your joy to expressing your personality",
+              "why": "General workplace fun and engagement without a remote-work focus in the excerpt."
+            },
+            {
+              "title": "Resistance to change in the lifesaving work of the Samaritans | Letters",
+              "why": "Letters on branch closures where some volunteers work from home; remote work is only a minor element."
+            },
+            {
+              "title": "At ease, Martin Lewis – a queue of Tory MPs is here to solve the cost of living crisis | Marina Hyde",
+              "why": "Satire on cost of living with no remote-work focus."
+            },
+            {
+              "title": "PwC offers UK staff shorter Friday work hours for summer",
+              "why": "Flexible working deal on Friday hours; remote work is not clearly the subject."
+            },
+            {
+              "title": "Covid has shown flexible working is a benefit only for the privileged few | Sonia Sodha",
+              "why": "Flexible working inequality with a four-day week focus; remote work is only partly the subject."
+            }
+          ],
+          "judgments": {
+            "business/2025/oct/26/work-from-home-bathroom-breaks": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses managing employees working from home, including monitoring and management of remote work arrangements."
+            },
+            "money/2025/sep/24/uk-jobs-back-to-office-hybrid-working": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers employers pushing staff back to the office and shifts in hybrid working arrangements."
+            },
+            "business/2025/aug/23/uk-workers-four-day-week": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Four-day week trend is about work schedules, not clearly about remote or hybrid work."
+            },
+            "commentisfree/2025/aug/21/flexible-working-whitehall-office-national-statistics": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Dispute over hybrid working policy at the ONS is a central subject."
+            },
+            "money/2025/aug/20/hate-your-job-how-to-have-more-fun-at-work-from-thin-slicing-your-joy-to-expressing-your-personality": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "General workplace fun and engagement without a remote-work focus in the excerpt."
+            },
+            "business/2025/aug/13/pwc-tracks-uk-office-attendance-with-traffic-light-dashboard": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers a firm monitoring office attendance under its hybrid working policy."
+            },
+            "society/2025/aug/06/resistance-to-change-in-the-lifesaving-work-of-the-samaritans": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Letters on branch closures where some volunteers work from home; remote work is only a minor element."
+            },
+            "australia-news/2025/aug/02/victoria-work-from-home-two-days-a-week-law-jacinta-allan-labor-party-state-conference": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Proposed legal right to work from home two days a week is a telework regulation story."
+            },
+            "australia-news/2025/jul/26/return-to-office-mandates-wfh-work-from-home-policies-fair-work-commission": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers return-to-office mandates and WFH disputes before the Fair Work Commission."
+            },
+            "business/2025/jul/15/fear-of-being-ordered-back-to-office-affecting-uk-staff-wellbeing-poll-finds": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Poll on employee wellbeing affected by return-to-office orders."
+            },
+            "commentisfree/2022/may/17/martin-lewis-queue-tory-mps-solve-cost-of-living-crisis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Satire on cost of living with no remote-work focus."
+            },
+            "commentisfree/2022/may/15/remote-working-uk-equal-jacob-rees-mogg": {
+              "label": null,
+              "relevant": null,
+              "reason": "미판정(출력 누락)"
+            },
+            "business/commentisfree/2022/may/15/let-them-eat-cheese-working-from-home-is-here-to-stay": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses evidence on working from home productivity and its persistence."
+            },
+            "politics/2022/may/14/boris-johnson-urges-more-people-to-return-to-office-working": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Government leader calling for return to offices, a return-to-office policy story."
+            },
+            "money/2022/may/04/pwc-offers-staff-shorter-friday-work-hours-for-summer": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Flexible working deal on Friday hours; remote work is not clearly the subject."
+            },
+            "business/2022/may/02/staff-london-law-firm-can-work-from-home-full-time-if-they-take-20-per-cent-pay-cut": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Firm offering full-time work-from-home arrangements in exchange for pay cut."
+            },
+            "business/2022/apr/29/note-for-rees-mogg-office-attendance-is-no-guarantee-of-efficiency": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Letters debating whether office attendance ensures productivity versus home working."
+            },
+            "technology/2022/apr/29/airbnb-embraces-home-working-with-location-blind-equal-pay-model": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Company pay policy designed for home-working staff regardless of location."
+            },
+            "politics/2022/apr/23/condescending-jacob-rees-mogg-leaves-notes-for-wfh-civil-servants": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Minister's back-to-office campaign targeting work-from-home civil servants."
+            },
+            "politics/2022/apr/19/civil-service-unions-condemn-rees-moggs-vindictive-back-to-office-drive": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Unions opposing a back-to-office drive and naming departments with remote workers."
+            },
+            "commentisfree/2022/apr/10/covid-shown-flexible-working-a-benefit-only-for-privileged-few": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Flexible working inequality with a four-day week focus; remote work is only partly the subject."
+            },
+            "money/2022/mar/27/dont-be-a-table-hogger-debretts-issues-guide-for-working-from-a-cafe": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Etiquette for working remotely from cafes amid hybrid working; remote work is present but the focus is etiquette."
+            },
+            "business/2022/mar/22/dozing-from-home-how-workers-have-perfected-the-art-of-napping-on-the-job": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Survey on napping while working from home touches on remote work behaviour but is light in tone and scope."
+            },
+            "money/2022/mar/14/blue-sky-thinking-new-rules-allow-digital-nomads-to-work-in-the-sun": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Digital nomad travel and visa topic rather than how remote work is organised."
+            },
+            "us-news/2022/feb/11/salesforce-california-luxury-ranch-employees": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Company ranch to help remote workers connect; remote work is relevant but the focus is a retreat facility."
+            },
+            "commentisfree/2022/jan/25/return-to-the-office-or-turn-digital-nomad-if-only-ordinary-workers-had-that-choice": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Opinion on returning to office and digital nomadism; remote work is a theme but the excerpt is brief."
+            },
+            "cities/2022/jan/24/i-dont-think-it-will-ever-be-the-same-commuters-slow-to-return-in-england": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyses how work-from-home guidance changes affect commuting patterns in cities."
+            },
+            "business/2022/jan/23/working-from-home-how-it-changed-us-forever": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Assesses the lasting impact of working from home on work and home life."
+            },
+            "world/2022/jan/21/civil-servants-ordered-back-to-the-office-plan-b-covid-england": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Civil servants ordered back to offices, a return-to-office policy story."
+            },
+            "uk-news/2022/jan/20/tube-journeys-up-work-from-home-covid-guidance-ends": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Tube ridership rise after WFH guidance ends touches commuting, but the excerpt centres on transport and Omicron news."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 893,
+            "2023": 971,
+            "2024": 1096,
+            "2025": 1395,
+            "2026": 1634
+          },
+          "abstract_rate": 0.878,
+          "sample": [
+            {
+              "id": "W4388229170",
+              "title": "Interpersonal conflict and psychological well-being at work: the beneficial effects of teleworking and emotional intelligence",
+              "text": "Purpose This cross-sectional study had several objectives. This paper aims to study the direct effect of teleworking on interpersonal conflict, the mediating role that interpersonal conflict can play between teleworking and psychological well-being, the moderating role emotional intelligence (EI) can play between teleworking and interpersonal conflict and whether this moderation effect can, in turn, be associated with psychological well-being (moderated mediation effect). Design/methodology/approach Path analyses using Mplus software were performed on a sample of 264 employees from 19 small- and medium-sized organizations. Findings While teleworking was associated with lower interpersonal conflict, it was not associated with enhanced psychological well-being. Interestingly, workload seemed to be associated with higher interpersonal conflict, while decision authority and support garnered from one’s supervisor seemed to be associated with lower interpersonal conflict. Teleworking was indirectly associated with higher psychological well-being via interpersonal conflict. Finally, EI played a moderating role between teleworking and lower interpersonal conflict. This was, in turn, associated with higher psychological well-being. Practical implications EI is an essential skill to develop in the workplace. Originality/value A deepened understanding of the role played by EI at work could help organizations to provide positive work environments, both in person and online. This is especially relevant today, with the continued increase in teleworking practices and the resulting rapidly changing interpersonal relationships.",
+              "date": "2023"
+            },
+            {
+              "id": "W7122408121",
+              "title": "Post-Pandemic Transformations in Work Culture: A Cross-Cultural Study of Remote Work, Productivity, and Social Well-Being",
+              "text": "The COVID-19 pandemic accelerated a historic shift in work culture, forcing organizations across the world to adopt remote and hybrid work practices. This research examines post-pandemic transformations in work culture through a cross-cultural analysis of remote work productivity, employee well-being, social connectedness, and organizational adaptability. A mixed-methods study involving 720 respondents from India, the United States, Japan, and Germany reveals diverse patterns in remote work outcomes shaped by cultural norms, technological readiness, and organizational policies. Findings indicate that while remote work increases flexibility, focus time, and job satisfaction, it also heightens challenges related to isolation, blurred work–life boundaries, and digital fatigue. The paper proposes a global framework for sustainable future work models that balance productivity with human-centred well-being.",
+              "date": "2025"
+            },
+            {
+              "id": "W7167021474",
+              "title": "The Role of Remote Work Policies on Entrepreneurial Team Productivity in Tech Companies in Southeast, Nigeria",
+              "text": "Abstract This study examined how remote work policies affect the productivity of entrepreneurial teams in various tech companies in Southeast Nigeria through flexible work hours and remote collaboration. Based on previous empirical studies and a descriptive survey of 254 employees from 10 firms, the study analyzed the degree of influence flexible work hours have on the volume of project deliverables and how remote collaboration affects project working. The study employed a Likert-type questionnaire and analyzed the data using the Pearson correlation. The study found a very strong positive correlation between flexible working hours and project deliverables (r = 0.96, p < .01) and a strong positive correlation between virtual collaboration and project working (r = 0.82, p < .01). The study found that not only adaptive strategies but also flexible work policies and remote collaboration tools are key productivity drivers in Nigeria’s developing technology sector. The study suggested that companies should focus on providing flexible work policies, collaboration tools, and culturally adaptive working practices to achieve competitive advantage. Keywords: Flexible scheduling, Virtual collaboration, Project deliverables, Project efficiency, Tech firms",
+              "date": "2026"
+            },
+            {
+              "id": "W7172532617",
+              "title": "On the policy relevance of modeling choice: Causal evidence from GPS-tracked diaries regarding the effect of telework on travel in Switzerland",
+              "text": "The net effect of telework on transport demand remains actively debated. This study estimates causal treatment effects on weekly kilometres travelled using ordered probit switching regression (OPSR) applied to the TimeUse+ GPS-tracked diary data from Switzerland. OPSR corrects for selection bias that arises when unobserved factors jointly influence telework adoption and travel outcomes. The results reinforce the narrative that telework reduces travel distance and that rebound effects are too small to offset foregone commutes by a wide margin. Relative to a no-telework reference scenario, the estimated travel reduction attributable to the current telework situation is − 16 % . Unit treatment effects correspond approximately to the two-way commute distance. Crucially, these causal estimates are substantially larger than those obtained from simple group comparisons, underscoring that failing to account for self-selection leads to considerable underestimation of the true treatment effects — a methodological lesson with policy relevance well beyond this study’s scope.",
+              "date": "2026"
+            },
+            {
+              "id": "W7220220200",
+              "title": "STRATEGIC MANAGEMENT OF REMOTE AND HYBRID WORK MODELS IN MODERN ORGANIZATIONS",
+              "text": "Background: Remote and hybrid work are not simply location policies. They change coordination costs, access to information, the rhythm of meetings, the meaning of visibility and the way employees experience autonomy. Aims: This article examines the mechanisms that connect the topic to organizational or policy performance and identifies the conditions that make those mechanisms stronger or weaker. Research Method: A structured narrative review integrates peer-reviewed research with authoritative policy, statistical, and professional sources, including OECD (2024b); Barrero et al. (2023). Sources are coded by outcome, mechanism, boundary condition, and practical implication. Results and Conclusion: The synthesis indicates that outcomes are heterogeneous. The debate is often framed as office versus home, but the more useful question is which tasks require co- location, which benefit from quiet individual work, and what management practices keep the two modes connected. Six recurring themes show that implementation quality, information, capability, and institutional context frequently matter as much as the headline policy or technology. Contribution: The article offers an evidence-based framework for organizations managing distributed knowledge work that translates the literature into decision principles without claiming primary data that were not collected.",
+              "date": "2026"
+            },
+            {
+              "id": "W4297917551",
+              "title": "Measuring the impact of remote working adaptation on employees' well-being during COVID-19: insights for innovation management environments",
+              "text": "Purpose A new type of digital-based worker emerged during the COVID-19. As a result, during the adjustment to this scenario, family, resources and emotions were impacted. Technological and emotional skills were crucial to give continuity and certainty to business. However, despite benefits, remote working has negative consequences, especially in well-being perception. This study proposes a model to measure the impact on the well-being perception of workers that adapted their job to remote positions during a pandemic and offers a valuable framework to understand future emerging changes in remote working and the relationship with well-being perception, especially during crisis scenarios. Design/methodology/approach The study used an online questionnaire and a structural equation methodology by partial least squares (PLS) using SmartPLS 3.3.3. Data were obtained from 567 respondents workers who adapted to their jobs during the pandemic in Mexico. Findings The results showed that six model dimensions: human relations (RH), emotions (E), well-being behaviors related to Covid-19 (CB), family economics (EF), routines and habits (RS) and family life (VF) were positive and significant to reflect the Index of Perception of Well-being (iWB) using a structural equation model. This indicates how the lockdown process changed people's perception of well-being and concerns. According with this, for remote working employees, two dimensions were relevant: RH and EF. This finding is relevant because during emergency lockdown, these workers needed to adapt their activities and were separated from all human interactions. Practical implications The researchers’ model of Index of Perception of Well-being (iWB) has conceptual and practical implications. From a conceptual point of view, it offers a methodology to measure the relationships between remote working and employees' well-being perception. While for practice, it offers managerial implications to better manage remote working adaptation without compromising people's well-being to create future innovation management environments (IME) for organizations. Originality/value This study contributes to develop research about changes in workers' well-being perception during digital adaptation.",
+              "date": "2022"
+            },
+            {
+              "id": "W4377085258",
+              "title": "REMOTE WORK: SOME ASPECTS OF LEGAL REGULATION",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W7110554146",
+              "title": "The Impact of Remote Work on Local Employment, Business Relocation, and Local Home Costs",
+              "text": "https://www.bls.gov/osmr/research-papers/2022/ec220080.htm",
+              "date": "2022"
+            },
+            {
+              "id": "W4214565446",
+              "title": "Remote Work Reasonable? Why the COVID-19 Pandemic Calls for a Reinterpretation of the Reasonable Accommodation Standard, and How Companies Can Respond",
+              "text": "creates an open question as to how a post-COVID-19 world will affect the disabled workforce.1 At its passage, the Americans with Disabilities Act (ADA) estimated approximately forty-three million Americans to be disabled.2 Since 2008, the Department of Labor has provided statistics on the rate of unemployment amongst individuals with disabilities versus able bodied individuals. Statistics from 2019 showed that 79.2% of individuals with a disability were not in the labor force at all, compared with 31.1% of individuals without a disability.3 For 2020, the labor force and employment rates of individuals with disabilities showed that 20.5% of individuals with disabilities above the age of 16 were in the labor force: there was an employment to population ratio of 17.9% and an unemployment rate of 12.6%, versus 67.1% of individuals without disabilities above the age of 16 in the labor force during the same period, with an employment to population ratio of 61.8%, and an unemployment rate of 7.9% for individuals without disabilities.4 Individuals with disabilities are entering the labor force and employed at one-third of the rate of individuals without disabilities; where we go from here and how courts-and 2022] REMOTE WORK \"REASONABLE\"?213 include telework, 5 or not, or somewhere in between, has the potential to change all this.6 This Note will consider the effects of the shift to telework on individuals who are disabled. Because the telework workforce consists primarily of management, financial, professional, and other corporate-oriented jobs, 7 I will consider the effects of telework policies primarily on these populations, though I acknowledge that there is a large portion of individuals who are disabled who work in the service industry.8 This Note will consider both the benefits and the drawbacks of telework for a wide range of physically, mentally, and emotionally impaired individuals. Part I will introduce the ADA and focus on the history of reasonable accommodations for disabled workers in the corporate workplace. Part II will explore the benefits and drawbacks of making telework a reasonable accommodation-or of a long-term company policy in favor of telework-the prospect of continued telework offers benefits and drawbacks to both the employees it is meant to serve, and to their employers. After analyzing these benefits and drawbacks of telework in Part II, Part III will consider whether working from home will be a reasonable accommodation under the ADA moving forward. The relevant statutory language, caselaw, and Equal Employment Opportunity Commission (EEOC) guidances will be analyzed in answering this question. This Note will not advocate for making telework a wholesale reasonable accommodation; rather, it suggests that a telework accommodation may be appropriate for some employee-employer relationships in at least some instances, and detrimental in other 5.I will refer to telework interchangeably as either telework, work-from-home, or remote work. The terms are used interchangeably by case law, scholarly literature, and cultural sources, so my usage will track with the sources I am analyzing, but all terms refer to the same concept. Similarly, I will refer to disabilities as either \"disabilities\" or \"impairments,\" and mental impairments as either \"mental\" or \"psychological\" throughout the paper. Again, these terms are often used interchangeably in the literature, amongst their respective pairs, and my usage will track with the sources I analyze.6. See Lisa Schur & Douglas L. Kruse, Coronavirus Could Revolutionize Work Opportunities for People with Disabilities, CONVERSATION (May 5, 2020),",
+              "date": "2022"
+            },
+            {
+              "id": "W7138944527",
+              "title": "Impact of Hybrid Work Mode on Job Satisfaction and Work–Life Balance in the Hospitality Industry",
+              "text": "Hybrid work models have emerged in a number of industries as a result of the post-pandemic evolution of working norms. Due to its service-oriented orientation, the hospitality industry has always relied on physical presence; nonetheless, several departments have progressively embraced hybrid work arrangements. The effect of hybrid work modes on work-life balance and job satisfaction in the hospitality sector is investigated empirically in this study. The research design used was both descriptive and analytical. Using Google Forms, a structured questionnaire was used to gather primary data from 31 respondents who worked in various hotel departments. Employee views of productivity, stress levels, communication effectiveness, and general contentment under hybrid work arrangements were assessed using percentage analysis and interpretative techniques. The results show that, especially for administrative and revenue-related positions, hybrid work has a beneficial impact on worker productivity, job satisfaction, and work-life balance. Its use in operational departments that need to interface directly with guests is still restricted, though. The study comes to the conclusion that in order to improve employee well-being without sacrificing service quality, hybrid work should be deliberately introduced based on role fit. Keywords: hospitality sector, job satisfaction, work-life balance, employee productivity, organizational support, and hybrid work",
+              "date": "2026"
+            },
+            {
+              "id": "W4387641915",
+              "title": "An Accommodation for Whom? Has the COVID-19 Pandemic Changed the Landscape of Flexible and Remote Work for Workers with Disabilities?",
+              "text": "At the start of the COVID-19 pandemic, flexible and remote work was viewed as a silver bullet that would increase employment rates among people with disabilities. This view fails to recognize that not all workers with disabilities can obtain jobs that can be done remotely or on a flexible schedule. Data from the 2019 and 2021 years of the Current Population Survey and the American Community Survey were used to examine if disabled workers' gender, race, ethnicity, age, and education, increase (or decrease) their chances of accessing flexible and remote work and if the group of workers with disabilities who access such options expanded since the COVID-19 pandemic. Findings indicate that compared to their non-disabled counterparts, prior to the pandemic, workers with disabilities reported similar rates of flexible and remote work. Workers with disabilities, however, had lower rates of remote work after the start of the pandemic. Regardless of year, flexible and remote work rates vary by demographic group, with disabled workers who are white, female, and college-educated more likely to access these options than multiply marginalized disabled workers.",
+              "date": "2023"
+            },
+            {
+              "id": "W7112185465",
+              "title": "Culture Shock: Exploring the Truths & Benefits of Remote Work in Higher Education",
+              "text": "In “Culture Shock,” Gallup’s 2023 publication, the authors explore the COVID-19 pandemic’s impact on work and life, urging a reevaluation of leadership strategies, especially for remote work. They highlight a significant shift, with many U.S. employees hesitant to return to traditional offices, favoring new remote work environments that integrate work and life. This shift is also evident in higher education, where faculty see benefits in productivity and well-being, despite some pressure to revert to old norms. Clifton and Harter (2023) argue that the focus should be on how organizations build and maintain relationships in this evolving landscape. Their thesis emphasizes adapting to cultural changes to thrive. Gallup’s insights are crucial for addressing leadership challenges, bridging gaps between employer and employee expectations, and recognizing the power shift towards employees. This review applies these concepts to higher education, particularly nursing academia, and offers recommendations for innovation, culture, onboarding, mentoring, engagement, performance, and well-being.",
+              "date": "2025"
+            },
+            {
+              "id": "W7220300200",
+              "title": "Remote Work and Its Impact on Employee Productivity and Mental Health",
+              "text": "The rise of remote work, accelerated by the global pandemic, has significantly transformed the workplace landscape. As more organizations adopt flexible work models, it is crucial to understand how remote work impacts employee productivity and mental health. This study investigates these two critical aspects by examining existing literature, conducting surveys, and analyzing qualitative interviews with remote workers across various industries. The research highlights that while remote work offers increased flexibility and eliminates commuting time, it also presents unique challenges, including potential isolation, blurred work-life boundaries, and feelings of burnout. In terms of productivity, the study finds mixed outcomes, with some employees reporting enhanced efficiency due to a more focused environment, while others struggle with distractions at home, lack of supervision, and reduced collaboration. Mental health, on the other hand, appears to be more negatively impacted, with significant increases in stress, anxiety, and loneliness reported by remote workers. However, the severity of these effects varies depending on factors such as individual personality, the support systems in place, and the nature of the work. The research also identifies key strategies that organizations can implement to mitigate these challenges, including regular check-ins, mental health resources, and fostering a sense of community among remote teams. This study provides valuable insights for employers seeking to optimize remote work environments, improve employee well-being, and enhance productivity. As the trend toward remote work continues, future research should explore long-term effects and the effectiveness of hybrid work models in balancing productivity with mental health. This study contributes to the ongoing discourse on remote work and offers actionable recommendations for organizations navigating the post-pandemic workplace.",
+              "date": "2025"
+            },
+            {
+              "id": "W4414980186",
+              "title": "Task Aligned Technology: Enhancing Cross Unit Collaboration in Remote Work Environments",
+              "text": "The growing prevalence of remote and hybrid work models has transformed how organizations coordinate tasks and collaborate across functional units. This study investigates whether IT media fit moderates the relationship between remote work intensity and cross unit collaboration. Drawing on Media Synchronicity Theory (MST), the research posits that communication media must align with task requirements particularly synchronicity needs to enhance collaboration outcomes. A quasi experimental, longitudinal design was used, analyzing weekly team level data from digital trace logs (Slack, Microsoft Teams) and surveys assessing remote work intensity and IT media alignment. The study employed Generalized Linear Mixed Models (GLMM) with interaction terms to evaluate the moderating effect of IT media fit. Key findings indicate that remote work alone does not significantly improve collaboration metrics such as network centrality or cross functional reply rates. However, in conditions of high IT media fit, remote work intensity positively correlates with more robust cross unit collaboration. These results were robust across multiple model specifications and validated through lagged temporal analysis, bias checks, and alternative statistical techniques. This research extends MST by incorporating the emotional and contextual dimensions of digital communication tools and emphasizing the need for tool task synchronicity in remote settings. The study provides actionable recommendations for organizations, including aligning communication tools with specific task types, training teams in digital collaboration practices, and designing adaptive communication policies. As digital collaboration becomes central to modern organizational life, the strategic fit between media and task emerges as a vital determinant of remote work effectiveness.",
+              "date": "2025"
+            },
+            {
+              "id": "W7163080878",
+              "title": "Managers in the context of hybrid work: the impact of ICT demands on outcomes",
+              "text": "Purpose This paper responds to recent theoretical calls to identify domain-specific resources in the digital work era. It examines the internal regulatory mechanism through which ICT demands impact managers' well-being, job performance and presenteeism in hybrid work environments, focussing on the mediating role of digital well-being as a previously underexplored regulatory pathway. Design/methodology/approach Drawing on the job demands-resources (JD-R) theory, recently refined to address digital workplace complexities, this study explores how digital well-being, as a personal resource, mediates the relationship between ICT demands and managerial outcomes. The study employed purposive sampling to survey 350 managers from various industries in Poland via computer-assisted telephone interviewing (CATI). Structural equation modelling (SEM) was used to analyse the data. Findings ICT demands were not directly associated with managers' well-being or job performance, but were positively associated with presenteeism. Digital well-being significantly mediated these relationships. High ICT demands tended to deplete this personal resource, whereas maintaining digital well-being reduced the negative impact of ICT demands, sustaining better well-being and job performance while decreasing presenteeism. These findings highlight digital well-being as a crucial protective factor in digitally intensive work contexts. Originality/value This study extends the JD-R framework by validating digital well-being as a specific ICT-related resource essential for self-regulation in hybrid work. It offers practical guidance for organisations to mitigate digital presenteeism and enhance job performance by incorporating digital well-being into organisational strategies through training, boundary-setting, and promoting sustainable ICT use habits.",
+              "date": "2026"
+            },
+            {
+              "id": "W7153318155",
+              "title": "On the Application of Labor Standards and the Legal Equilibrium of Interests between Labor and Management in the Context of Telework",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7219967470",
+              "title": "Human Capital Analytics for Predicting Employee Turnover in Hybrid Work Environments",
+              "text": "Purpose: This study aims to examine the role of human capital analytics in predicting employee turnover within hybrid work environments and to explore its implications for strategic human resource management. Subjects and Methods: The research employs a systematic literature-based approach by synthesizing empirical and theoretical studies related to people analytics, predictive modeling, and hybrid work practices. Various sources are analyzed to identify key predictors of employee turnover and to evaluate the effectiveness of advanced analytical techniques in workforce management. Results: The findings reveal that integrating multiple data sources such as performance metrics, employee engagement indicators, digital collaboration patterns, and employee experience measures significantly enhances the accuracy of turnover predictions compared to traditional descriptive approaches. Advanced techniques, including machine learning and multivariate analysis, enable organizations to uncover complex and non-linear relationships among workforce variables. Additionally, hybrid work environments introduce unique challenges, including digital fatigue, weakened interpersonal relationships, and blurred work-life boundaries, which contribute to higher turnover risks. These findings highlight the importance of adopting analytics-driven strategies to address emerging workforce dynamics. Conclusions: In conclusion, human capital analytics serves as a powerful tool for predicting employee turnover and supporting proactive retention strategies. Its integration into HR practices enhances organizational agility, promotes data-driven decision-making, and strengthens long-term workforce sustainability in hybrid work settings.",
+              "date": "2026"
+            },
+            {
+              "id": "W4386824208",
+              "title": "Climate mitigation potentials of teleworking are sensitive to changes in lifestyle and workplace rather than ICT usage",
+              "text": "The growth in remote and hybrid work catalyzed by the COVID-19 pandemic could have significant environmental implications. We assess the greenhouse gas emissions of this transition, considering factors including information and communication technology, commuting, noncommute travel, and office and residential energy use. We find that, in the United States, switching from working onsite to working from home can reduce up to 58% of work's carbon footprint, and the impacts of IT usage are negligible, while office energy use and noncommute travel impacts are important. Our study also suggests that achieving the environmental benefits of remote work requires proper setup of people's lifestyle, including their vehicle choice, travel behavior, and the configuration of home and work environment.",
+              "date": "2023"
+            },
+            {
+              "id": "W7125712551",
+              "title": "Hybrid Work, Energy, Recovery",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4406705874",
+              "title": "Transactional Analysis as A Tool for Managing Remote Employees: The Application of Psychological “Hungers” Analysis",
+              "text": "The article examines the continued relevance of Transactional Analysis (TA) as a tool for addressing challenges faced by managers in the modern workplace. The authors focus specifically on the rise of remote work arrangements, which became much more common after the start of the COVID-19 pandemic. The article analyzes how this new working arrangement affects the ability of managers to satisfy the needs of their employees. To do this, the authors use Eric Berne’s concept of three basic psychological hungers or needs: stimulation, recognition, and structure.",
+              "date": "2024"
+            },
+            {
+              "id": "W7225458102",
+              "title": "Social crafting and helping behavior in hybrid work settings: The inverted U-shape effect of remote work intensity",
+              "text": "In remote and hybrid work settings, where interpersonal relationships may become more isolated, understanding which employee behaviors can sustain helping behavior is increasingly important. To address this challenge, we draw on the Conservation of Resources theory and the feedback–organizational citizenship behavior framework to examine the process wherein an employee’s social crafting as a proactive resource-investment behavior elicits feedback from others, which in turn enhances work engagement, and ultimately promotes helping behavior in remote and hybrid work. We further examine the role of remote work intensity as a boundary condition that shapes the effectiveness of this resource-gain process. Based on a four-wave longitudinal study of 278 full-time employees in Japan working remotely at least once per week, the analysis yielded two primary findings. First, social crafting had a positive indirect effect on helping behavior through the sequential mediation of feedback from others and work engagement over a 1-year period. Second, remote work intensity curvilinearly moderated this indirect effect, such that the positive association between social crafting and helping behavior was strongest at moderate levels of remote work intensity. This study contributes to job crafting and virtual work research by demonstrating the longitudinal mechanism through which social crafting fosters helping behavior and by identifying the optimal level of remote work intensity for sustaining this process. This research suggests that effective hybrid work designs should balance autonomy with opportunities for interpersonal interaction.",
+              "date": "2026"
+            },
+            {
+              "id": "W4413293429",
+              "title": "Remote work optimization: Reducing environmental impact while enhancing productivity",
+              "text": "Remote work has transformed the way data science teams work. It helps reduce environmental impact while allowing teams to remain productive—or even work more efficiently. This paper discusses how businesses can improve their remote work strategies to meet sustainability goals without affecting teamwork or performance. A major advantage is cutting down on carbon emissions from commuting and reducing reliance on physical office spaces, with research- backed estimates supporting these benefits. At the same time, the study examines how working remotely affects key aspects of data science workflows, from data pre-processing and model development to team collaboration, as per real-world examples and survey results, this paper lays out key strategies for making remote work more efficient. It focuses using cloud- based tools, adaptable communication techniques, and AI-powered solutions to increase productivity. By looking at real-world examples and survey results, this paper lays out key strategies for making remote work more efficient. It emphasizes using cloud-based tools, flexible communication methods, and AI-powered solutions to boost productivity. However, simply shifting to remote work isn’t enough companies need smart policies that promote strong teamwork, adaptable work schedules, and eco-friendly home office setups while keeping employees motivated. When done right, remote work can balance sustainability with high performance, creating a long-term model that benefits both businesses and the environment. Organizations that carefully plan and implement strategies connecting sustainability goals with productivity improvements can make remote work a win-win for everyone.",
+              "date": "2025"
+            },
+            {
+              "id": "W7163866437",
+              "title": "Analysis of Non-Financial Compensation in Improving Employee Work Motivation in the Hybrid Work Era",
+              "text": "This study aims to analyze the role of non-financial compensation in enhancing employee motivation in the hybrid work era. Digital transformation and global shifts are driving companies to implement more flexible work models, which have implications for human resource management, particularly regarding employee motivation and performance. In this context, non-financial compensation is becoming increasingly important as it can address employees’ psychological and social needs that cannot be met by financial rewards alone. This study employs a literature review method to analyze various relevant recent scientific journals. The findings indicate that non-financial compensation, such as recognition, a supportive work environment, career development opportunities, and work flexibility, has a positive and significant impact on employee motivation. Additionally, the implementation of a hybrid work system further underscores the importance of non-financial elements in enhancing employee engagement and satisfaction. However, challenges such as digital fatigue and a decline in social interaction still need to be managed effectively. Therefore, companies must balance financial and non-financial compensation appropriately to foster sustainable work motivation and improve employee performance in the hybrid work era.",
+              "date": "2026"
+            },
+            {
+              "id": "W4402448658",
+              "title": "Advantages and disadvantages of remote work in six areas of project management depending on the frequency of remote work",
+              "text": "Purpose: The aim of the article is to identify the advantages and disadvantages of remote work in six areas of project management depending on the frequency of remote work. The study is of theoretical and empirical nature. The theoretical part presents the factors influencing remote work during the COVID-19 pandemic. Its empirical part presents the employees’ opinions on the impact of working remotely (online) during the COVID-19 pandemic on working in project teams. Methodology: Literature review and critical analysis of web research. A study was conducted on a group of 82 respondents working remotely on projects, members of the Project Management Institute Poland Chapter (PMI PC). Six areas of project management were analysed, including: working time, communication, labour costs, work environment, risk of computer malfunction and conditions for teamwork. The data obtained through questionnaire surveys was analysed using a statistical package. Factor analysis was used for statistical analyses. To extract the factors, the principal components method was adopted, and the VARIMAX procedure was used as the rotation method. A descriptive statistical analysis was performed. Findings: Project team employees discover a number of positive and negative effects of working remotely. The positive ones include: the possibility of adapting work to private life, greater punctuality of performed tasks, saving time and money as it is not necessary to travel to work, increased satisfaction with the effects of work and a sense of security against contracting the virus due to the lack of contact with other employees. The negative ones include: limited direct contact with other employees, no traditional conversations over coffee for discussions and conversations with colleagues, limited access to company resources, no financial support from the employer, increased costs of office work at home, susceptibility to cyber-attacks, increased stress due to problems with remote cooperation with other employees and weakening interpersonal relations. Implications: The study provides new evidence on the most salient risks and challenges faced by remote workers in project teams. They demonstrate different factors affecting remote work depending on the frequency it is performed.Originality/Value: The research results fill the research gap and broaden the knowledge about the impact of various factors on the remote work of project team employees during a pandemic. They constitute practical recommendations and are a source of knowledge for managers of various levels and employees working remotely.",
+              "date": "2024"
+            },
+            {
+              "id": "W4296212654",
+              "title": "The effects of remote work on collaboration among information workers",
+              "text": "Brief summary: This study analysed a large database of emails, calendars, instant messages, video/audio calls and workweek hours routinely generated by 61 182 US Microsoft employees in the months before and after 4th March 2020, when the company mandated that all non-essential employees change to full-time working from home (WFH). Remote working led to more 'siloed' work groups, fewer phone calls but more e-mails.",
+              "date": "2022"
+            },
+            {
+              "id": "W4296625151",
+              "title": "Remote work and the COVID-19 pandemic: An artificial intelligence-based topic modeling and a future agenda",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W7155045695",
+              "title": "Digital Education without Protection? Unpacking Policy Gaps between Remote Working Expansion and Academic Staff Well-Being in Higher Education Institutions in Tanzania",
+              "text": "The purpose of this article is to examine the mismatch between digital education policies and the well-being of academic staff in the lived realities of remote work as it expands in higher education institutions in Tanzania. Although these policies seek to improve access, flexibility, and continuity, they often overlook hidden workload, psychosocial pressures, and the wider human costs of digital academic work. Guided by the Job Demands–Resources (JD–R) Theory and supported by Self-Determination Theory (SDT), the study uses a PRISMA 2020-informed systematic review of 35 papers from Scopus, ERIC, Google Scholar, and African Journals Online, together with selected national and institutional policy documents, reports, and related publications, including the National ICT Policy (Tanzania), the Tanzania Education and Training Policy, institutional digital learning guidelines, and the TCU Guidelines for Online and Blended Delivery Modes of Courses for University Institutions in Tanzania of 2022. Sources were selected using defined inclusion and exclusion criteria and were analysed thematically. The findings reveal a clear mismatch between policy priorities and academic staff well-being, as policies emphasise technological adoption, access, and efficiency while underestimating invisible labour, workload intensification, technostress, and work–life boundary erosion. The study concludes that digital education policies in Tanzania remain insufficiently aligned with staff well-being and calls for more human-centred frameworks that integrate workload regulation, psychosocial support, and recognition of digital academic labour to improve the sustainability and effectiveness of higher education. The study is significant because it shifts thinking by showing that job demands, resources, and well-being are shaped not only by how work is designed, but also by the policies that guide it. It highlights that without workload-sensitive, human-centred policies, remote work can put more pressure on academic staff rather than supporting their well-being.",
+              "date": "2026"
+            },
+            {
+              "id": "W7215434251",
+              "title": "The impact of hybrid working models on work-life balance: A mediation analysis among female IT professionals in the National Capital Region, India",
+              "text": "The COVID-19 pandemic led to widespread adoption of hybrid working models which resulted in significant changes to workplace dynamics. The researchers employ three mediation analysis methods to study how hybrid work systems impact work-life balance (WLB) of female IT workers in India's National Capital Region (NCR). Our research uses Baron and Kenny's (1986) causal steps method to analyze survey data from 120 female IT professionals for testing four hypotheses about direct and mediated effects between variables. The research demonstrates that hybrid work setups benefit WLB (β=0.72, p<0.001) through two processes which include reduced workplace challenges (indirect effect=0.23, Sobel z=4.2, p<0.001) and increased organizational support (indirect effect=0.29, Sobel z=5.1, p<0.001). The communication problems create a negative effect on the advantages (β=-0.52, p<0.001) which organizations provide their employees because they create support that increases work performance (β=0.48, p<0.001). The research results validate flexibility stigma theory and Conservation of Resources framework by providing HR policy recommendations that help organizations achieve gender equity in hybrid work environments. The practical applications focus on three areas which include technology infrastructure development, mental health support systems, and performance evaluation frameworks that promote inclusivity for teams working in different locations.",
+              "date": "2026"
+            },
+            {
+              "id": "W4395697661",
+              "title": "Productive Innovation or Disruptive Irritation: An Exploration of Stakeholder Perspective on Remote Work in the Institutes of Higher learning in Zimbabwe (A Case of Midlands State University)",
+              "text": "Objective: The major objective of this study was to establish whether remote work was yielding positive results in the Institutions of higher learning. In order to achieve the major objective, the study explored the advantages of remote work and the challenges that are associated with remote work. Furthermore, the study explored some intervention mechanisms that may be can be implemented to support remote work. Method: In order to achieve the research objectives, the study adopted the qualitative study, using a case study design. Convenience sampling methods was adopted to come up with a sample of 45 participants that would be interviewed. Face to face interviews were conducted using semi-structured interviews. Result: After data collection and analysis, the study results showed that remote work enables employee flexibility, employee autonomy, increased employee productivity as well as cost savings. The results of the study also showed that remote work also comes with its own challenges such as isolation, role conflict and technological challenges. Furthermore, the study found that there are some intervention mechanisms that can be employed to support remote working in the institutions of higher learning. The intervention mechanisms include training, technological infrastructure, data access and mental health care. Conclusion: Conclusions from the study indicate that remote work is viable and beneficial at MSU. However, the study also established that remote work has its own challenges. The study concluded that the challenges can be mitigated by some intervention mechanisms.",
+              "date": "2024"
+            }
+          ],
+          "non_english_in_sample": 1,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 22,
+            "n": 29,
+            "p": 0.76,
+            "ci95": [
+              0.58,
+              0.88
+            ]
+          },
+          "est_relevant_total": 4543,
+          "irrelevant_examples": [
+            {
+              "title": "REMOTE WORK: SOME ASPECTS OF LEGAL REGULATION",
+              "why": "Title on legal regulation of remote work, but excerpt is empty so scope is unclear."
+            },
+            {
+              "title": "Remote Work Reasonable? Why the COVID-19 Pandemic Calls for a Reinterpretation of the Reasonable Accommodation Standard, and How Companies Can Respond",
+              "why": "Remote work as reasonable accommodation for disabled workers; remote work is central but framed around legal accommodation standards."
+            },
+            {
+              "title": "Impact of Hybrid Work Mode on Job Satisfaction and Work–Life Balance in the Hospitality Industry",
+              "why": "Hybrid work mode effects on job satisfaction in hospitality; topic fits but hybrid framing is in a specific sector."
+            },
+            {
+              "title": "On the Application of Labor Standards and the Legal Equilibrium of Interests between Labor and Management in the Context of Telework",
+              "why": "Title concerns labor standards in telework, but excerpt is empty so depth is unclear."
+            },
+            {
+              "title": "Hybrid Work, Energy, Recovery",
+              "why": "Title suggests hybrid work and energy, but excerpt is empty so focus is unclear."
+            },
+            {
+              "title": "Analysis of Non-Financial Compensation in Improving Employee Work Motivation in the Hybrid Work Era",
+              "why": "Non-financial compensation for motivation in hybrid work era; hybrid work is context but main subject is HR motivation."
+            }
+          ],
+          "judgments": {
+            "W4388229170": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies teleworking's effects on interpersonal conflict and psychological well-being of employees."
+            },
+            "W7122408121": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Cross-cultural study of remote and hybrid work productivity and well-being."
+            },
+            "W7167021474": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines remote work policies and remote collaboration effects on team productivity."
+            },
+            "W7172532617": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Estimates causal effect of telework on travel and commuting patterns."
+            },
+            "W7220220200": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Review of strategic management of remote and hybrid work models in organizations."
+            },
+            "W4297917551": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Measures well-being impact of remote working adaptation on employees."
+            },
+            "W4377085258": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title on legal regulation of remote work, but excerpt is empty so scope is unclear."
+            },
+            "W7110554146": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyses impact of remote work on local employment, business relocation and home costs."
+            },
+            "W4214565446": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Remote work as reasonable accommodation for disabled workers; remote work is central but framed around legal accommodation standards."
+            },
+            "W7138944527": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Hybrid work mode effects on job satisfaction in hospitality; topic fits but hybrid framing is in a specific sector."
+            },
+            "W4387641915": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines access to flexible and remote work for workers with disabilities after COVID-19."
+            },
+            "W7112185465": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Gallup-based discussion of remote work benefits and return-to-office shifts in higher education."
+            },
+            "W7220300200": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies remote work impact on employee productivity and mental health."
+            },
+            "W4414980186": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies collaboration across units under remote work intensity with tools for remote teams."
+            },
+            "W7163080878": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines managers' well-being and performance in hybrid work environments."
+            },
+            "W7153318155": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title concerns labor standards in telework, but excerpt is empty so depth is unclear."
+            },
+            "W7219967470": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Predicts employee turnover in hybrid work environments using HR analytics."
+            },
+            "W4386824208": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Assesses emissions effects of switching from onsite to remote/hybrid work."
+            },
+            "W7125712551": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title suggests hybrid work and energy, but excerpt is empty so focus is unclear."
+            },
+            "W4406705874": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Applies transactional analysis to managing remote employees' needs."
+            },
+            "W7225458102": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies helping behavior and remote work intensity in hybrid settings."
+            },
+            "W4413293429": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses remote work strategies for productivity and environmental impact in data science teams."
+            },
+            "W7163866437": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Non-financial compensation for motivation in hybrid work era; hybrid work is context but main subject is HR motivation."
+            },
+            "W4402448658": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes advantages and disadvantages of remote work in project management teams."
+            },
+            "W4296212654": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Large-scale study of remote work effects on collaboration at Microsoft."
+            },
+            "W4296625151": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Remote work during COVID-19 topic modeling; remote work is in title but excerpt is empty."
+            },
+            "W7155045695": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines remote work expansion and academic staff well-being and policy gaps."
+            },
+            "W7215434251": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies hybrid working models' effect on work-life balance of IT professionals."
+            },
+            "W4395697661": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Explores stakeholder views on remote work advantages and challenges in higher education institutions."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 82.3
+}

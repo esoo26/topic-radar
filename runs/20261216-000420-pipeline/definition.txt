@@ -1,0 +1,21 @@
+Topic: Remote work (telework, work from home, distributed work).
+Work in which employees or freelancers perform their job duties away from the employer's physical office, mainly from home or other off-site locations, and connect through digital tools. Documents count when they study, report on, or debate this way of working itself, including its policies, effects, and practices.
+INCLUDE documents about:
+- Studies or surveys of employee productivity, well-being, burnout, or retention under remote or hybrid work arrangements
+- News on companies or governments adopting, expanding, or ending remote-work or telework policies, including return-to-office mandates
+- Research on management, communication, or team coordination in distributed or remote teams
+- Reports on labour law, taxation, or regulation of remote work (e.g., cross-border remote employment, right-to-disconnect rules, telework allowances)
+- Analyses of how remote work changed commercial real estate, housing demand, or urban commuting patterns
+- Papers or articles on digital tools and practices specifically designed for remote collaboration in organisations
+EXCLUDE documents about:
+- General articles on video conferencing, messaging apps, or cloud software that do not focus on remote work arrangements
+- Stories about freelance or gig platforms (ride-hailing, delivery riders) where the work itself is location-bound and not remote
+- Online education, distance learning, or remote medicine (telehealth) unless the focus is on the staff's work arrangement
+- Papers that only mention remote work in passing as a pandemic background detail, with the main theme being something else such as the economy or health outcomes
+- Articles about digital nomad visas or tourism that are about travel or immigration rather than how people do their jobs
+Boundary decisions (set by the researcher):
+- INCLUDE documents about hybrid work arrangements that combine office and remote days, as well as fully remote or work-from-home arrangements.
+- INCLUDE documents where remote work or telework is the main cause or subject in the title or excerpt, even when the broader subject is real estate, urban planning, or the economy; EXCLUDE documents where remote work appears only as a passing background mention.
+- INCLUDE tool or software articles only when the title or excerpt explicitly targets remote, hybrid, or distributed teams; EXCLUDE general-purpose productivity, messaging, or video tools with no remote-work framing.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

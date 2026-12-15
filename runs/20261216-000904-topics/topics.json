@@ -1,0 +1,553 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 312,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.179,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "재택근무 성과와 직무 결정요인",
+    "keywords": [
+      "telework",
+      "teleworking",
+      "teleworkers",
+      "job performance",
+      "performance",
+      "job",
+      "perceived",
+      "covid19",
+      "employees",
+      "associated"
+    ],
+    "size": 107,
+    "representative_doc_ids": [
+      "W4362700946",
+      "W4311104037",
+      "W4362508717",
+      "W4317510125",
+      "W4384030832",
+      "W4387204309"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.056,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "디지털 노마드와 카페 원격근무",
+    "keywords": [
+      "coffee",
+      "day",
+      "people",
+      "zoom",
+      "coworking",
+      "laptop",
+      "office",
+      "years",
+      "cafe",
+      "digital nomads"
+    ],
+    "size": 85,
+    "representative_doc_ids": [
+      "75427283826fa0fd6032467cf80b6819b2c87a64448006d358dbbce768db66af",
+      "4b6216a454b768c120f6486c31ab7643b38be2c9ecd1427e23d7e8d6025031d7",
+      "74bab849d8e6d9e584f38d541e0724b1d320b665fcb25c533bfc6afe6a916da1",
+      "db647871eca62ade870a9cec6f2288878865ed46fe6e50c7bf064fa3801116b5",
+      "9ddc95cf20c09585ba58bef405e824719f5c9e4a318f6413a9ea8e1483b8e0d8",
+      "W4388663031"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.647,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "원격근무의 생산성과 직원 참여",
+    "keywords": [
+      "remote work",
+      "remote",
+      "productivity",
+      "employee",
+      "engagement",
+      "employee engagement",
+      "autonomy",
+      "impact remote",
+      "motivation",
+      "satisfaction"
+    ],
+    "size": 83,
+    "representative_doc_ids": [
+      "W7166138764",
+      "W4410014515",
+      "W7215168449",
+      "W7219959251",
+      "W7171453315",
+      "W7119483635"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.012,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "재택근무의 건강과 정신건강 영향",
+    "keywords": [
+      "wfh",
+      "working home",
+      "home",
+      "covid19",
+      "sedentary",
+      "pandemic",
+      "working",
+      "covid19 pandemic",
+      "health",
+      "disabled"
+    ],
+    "size": 83,
+    "representative_doc_ids": [
+      "00199ce716354cf478ef082e13b21317ae8629d9a599ff44fe2840438c1888aa",
+      "W4366610496",
+      "W4362529910",
+      "W4296101622",
+      "W4297547686",
+      "W4400201823"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.084,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "공무원 사무실 복귀 정책 논쟁",
+    "keywords": [
+      "civil",
+      "servants",
+      "government",
+      "civil servants",
+      "reesmogg",
+      "minister",
+      "union",
+      "office",
+      "claim",
+      "jacob"
+    ],
+    "size": 70,
+    "representative_doc_ids": [
+      "fc4af3405cab75f2ec232b7a7f356f7f6d12453e68e899056dbb38af45d0b585",
+      "109e5416d3982266443a60d47c5a54322edb646d550e0cf791edc04ce3e7d9f1",
+      "c7b8adc471686e688770c306e614b63bb643570afe8fa6e49d5e70b0c1c0b439",
+      "393c863b2e7ecad7d980d92ce1f55955d5a51f1acb952bdef7d5b9995147b42b",
+      "23059049179cc31c9b16796b23be55178e270b371ad2471e5d3041823b81ae0e",
+      "af04df7f2afd65688e8a291155fee56f762e746087d7eb43f2742072c90671d3"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.229,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "원격근무의 심리적 고립과 스트레스",
+    "keywords": [
+      "remote working",
+      "covid19",
+      "remote",
+      "pandemic",
+      "covid19 pandemic",
+      "loneliness",
+      "remotely",
+      "remote work",
+      "wage",
+      "disadvantages"
+    ],
+    "size": 60,
+    "representative_doc_ids": [
+      "W4389287256",
+      "W4285082797",
+      "W4390930479",
+      "W4403101267",
+      "W4309512513",
+      "W4308581699"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.1,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "하이브리드 근무의 효과",
+    "keywords": [
+      "hybrid work",
+      "hybrid",
+      "engagement",
+      "employee",
+      "employee engagement",
+      "work models",
+      "models",
+      "impact hybrid",
+      "worklife",
+      "productivity"
+    ],
+    "size": 60,
+    "representative_doc_ids": [
+      "74fcac284463f6b04755edd2d35d4006a4152f47b6b94cd51557d361712d3fb7",
+      "W4400833973",
+      "W7160874591",
+      "W4414545509",
+      "W7216955728",
+      "W4409275812"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.017,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 7,
+    "name": "재택근무와 도시 이동·주거 변화",
+    "keywords": [
+      "energy",
+      "migration",
+      "residential",
+      "travel",
+      "trips",
+      "cities",
+      "transport",
+      "metropolitan",
+      "oil",
+      "teleworking"
+    ],
+    "size": 57,
+    "representative_doc_ids": [
+      "b619d8cc162e46d94d194edcb10b52f61d826a955b3078d879969adaec8ea166",
+      "993be002b877ff7e8886aed51e93e036bfbd6a34b067d1fccd11ead6967ef6f7",
+      "W4411186382",
+      "W7214914545",
+      "W4392166188",
+      "W4404445736"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.316,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "원격근무의 노동법과 법적 규제",
+    "keywords": [
+      "legal",
+      "law",
+      "labor",
+      "regulation",
+      "crossborder",
+      "rights",
+      "legislation",
+      "code",
+      "protection",
+      "employment"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "W4362701663",
+      "W4415208922",
+      "W7164888774",
+      "W4315702526",
+      "W4383300904",
+      "W4386803574"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.111,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "하이브리드 근무 시대의 리더십",
+    "keywords": [
+      "hybrid work",
+      "hybrid",
+      "leadership",
+      "team",
+      "communication",
+      "work model",
+      "culture",
+      "team dynamics",
+      "organizational",
+      "internal communication"
+    ],
+    "size": 34,
+    "representative_doc_ids": [
+      "W7131069368",
+      "W7160276454",
+      "W4408081807",
+      "W4411789679",
+      "W7171299920",
+      "W7172137911"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.029,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "재택근무와 육아·젠더 갈등",
+    "keywords": [
+      "women",
+      "teachers",
+      "children",
+      "men",
+      "conflict",
+      "mothers",
+      "parenting",
+      "parents",
+      "worktofamily",
+      "worktofamily conflict"
+    ],
+    "size": 33,
+    "representative_doc_ids": [
+      "b73f04f7683156fc29f48f8194cc2d87100e1f7fc7c1e9a74308fe17b43b9d75",
+      "W7154813739",
+      "W4381185821",
+      "W7219691552",
+      "W4280582228",
+      "W4289779069"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.273,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "원격근무의 사이버보안과 감시",
+    "keywords": [
+      "cybersecurity",
+      "security",
+      "cyber",
+      "surveillance",
+      "threats",
+      "privacy",
+      "awareness",
+      "software",
+      "risks",
+      "monitoring"
+    ],
+    "size": 32,
+    "representative_doc_ids": [
+      "5dd239d0fda831d0defed66d418b9fe82f10421c8206b988b37536664c2f2861",
+      "2e4d0e673f9c77abb8477b46ef0b01905ca7d2a1d8e5b9b87562f5be6b576e20",
+      "W4408805511",
+      "W4410267222",
+      "W4414517328",
+      "W4400118291"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.375,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "재택근무에 따른 도심 경기와 통근 변화",
+    "keywords": [
+      "rail",
+      "housing",
+      "london",
+      "sales",
+      "journeys",
+      "cities",
+      "shopping",
+      "station",
+      "precovid",
+      "transport"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "8341bad254c7820e25d5032ed701437218c801ed56a831be15f8e883059cc169",
+      "cc4727f23477e95884b087c0121b64245adfbe50ae86c1c18d3697ad8aaa51c6",
+      "67d74c426b6ebeb51312941a8ddd2e08e7095b3faccaafd4e45138011ed56342",
+      "451d70de3c3e70d339dd4aad54809394d9ee5abb41972c986e9b22ae0834eb65",
+      "f4c90c3444d3123561147e77382b302861a3b1b40110fd3393912040f7de0a23",
+      "21f442b87a83a765846847d88726a742c477a36f5192a676990c9a7dd08de9df"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.64,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "빅테크 기업의 사무실 출근 명령",
+    "keywords": [
+      "musk",
+      "amazon",
+      "week",
+      "ceo",
+      "staff",
+      "return office",
+      "return",
+      "memo",
+      "days week",
+      "elon"
+    ],
+    "size": 21,
+    "representative_doc_ids": [
+      "8dfcb850b92390a694a9fb77672e3bc1bc3f9896e7ceb604e7554e4b5d182592",
+      "70c508b7107fce38670cdc6d9b1675006e4ce796ba9973d852653c60c577a11e",
+      "495dd17270c44f2434a61cc35a557897541a447d2caeb011f954e1056866a5d6",
+      "344dc3f6b959659f73a8165578b24f88ae311bafbe4266087c149e9f2b83659c",
+      "0ac2909766b1bbf5dc023e822a6ef2ae0b752d31b5046ba3cf0dc23253c27380",
+      "c7a82cb48276aced3584e9cb0dc63836c684b0d317a57383a6a7b310590a481b"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.095,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "분산팀의 협업과 프로젝트 관리",
+    "keywords": [
+      "teams",
+      "team",
+      "engineering",
+      "distributed",
+      "project",
+      "distributed teams",
+      "projects",
+      "agile",
+      "team members",
+      "collaboration"
+    ],
+    "size": 20,
+    "representative_doc_ids": [
+      "W7250405598",
+      "W7218109202",
+      "W4393868152",
+      "W4311869551",
+      "W4413451881",
+      "W4414980004"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.2,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 15,
+    "name": "원격근무 환경의 리더십 스타일",
+    "keywords": [
+      "leadership",
+      "transformational",
+      "leaders",
+      "subordinates",
+      "leadership remote",
+      "styles",
+      "leadership communication",
+      "communication",
+      "leadership styles",
+      "empathetic"
+    ],
+    "size": 20,
+    "representative_doc_ids": [
+      "W7128797091",
+      "W4415270199",
+      "W4415206597",
+      "W4407867959",
+      "W7134805583",
+      "W7204466981"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.05,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 16,
+    "name": "런던 캐나리워프 등 오피스 시장 변화",
+    "keywords": [
+      "canary",
+      "wharf",
+      "canary wharf",
+      "london",
+      "hsbc",
+      "property",
+      "city london",
+      "docklands",
+      "building",
+      "portfolio"
+    ],
+    "size": 18,
+    "representative_doc_ids": [
+      "5b089f82ed169a9a34d4f30967ceb30b1f3cd001be7317b4875c35df5f4f4254",
+      "f89bd6b56a3da79888b553409dc5c915f0b960c1d95722257bc9aafc9e09fe10",
+      "a4f9a160d0caef3457a1449871722f08ae9f552f18ae94c73c3b92556c429104",
+      "82ff280f1aca2cee64036f3b1da2f2e7c8559daecbd358e5af285c32b70d80f1",
+      "468160969af6fd655fed99b7c357c83722f44d11cd2e9d5ce6c00485a1864599",
+      "a84e0c8d0338b6940d3f025952717427db25d13020ad605cb1e26b0f8b183778"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.611,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 17,
+    "name": "금융권 사무실 출근 의무화",
+    "keywords": [
+      "bank",
+      "staff",
+      "days",
+      "days week",
+      "week",
+      "banks",
+      "office days",
+      "barclays",
+      "uk staff",
+      "street"
+    ],
+    "size": 18,
+    "representative_doc_ids": [
+      "cac6540daaa1e262943dc4e4a84cc87b3401c916676c5a84f6636f7c902f3e5f",
+      "8261f79bd1dddfa4ff09f80b47f5b102958e4086372e476f3faf93d55e1a00aa",
+      "e2d0952216e82c7295950990cb4491bbc061787b56b2db80341d7577c1496506",
+      "8be76e1d37c02c90ff571119f461f88d8b4f4313a57ee548e4d590c3e87401e7",
+      "c74fb079ba5b78dd7f06cd5808079f3611ebe40d796222df00b621b1f6f0a600",
+      "0c4f3217325f9ccdef7713c924b98809741eb0acdcc3959fd73bcf2614537477"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.056,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "원격근무",
+  "definition_ref": "runs/20261216-000404-definition/definition.json",
+  "news_round": "2",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"work from home policy\") AND (employees OR staff OR workers OR office OR employer OR job)",
+    "news_tag": "business/working-from-home",
+    "news_tag_query": "\"remote work\" OR \"remote working\" OR telework OR teleworking OR \"hybrid working\" OR \"hybrid work\" OR \"return to office\" OR \"return-to-office\" OR \"remote workers\" OR \"office attendance\"",
+    "paper_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"work from home\" OR \"distributed teams\" OR \"remote teams\")",
+    "paper_title_query": "(\"remote work\" OR \"remote working\" OR \"working from home\" OR teleworking OR telework OR \"hybrid work\" OR \"hybrid working\" OR \"remote team\" OR \"distributed team\" OR \"remote employees\" OR \"remote workers\")"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "n_topics": 18,
+  "outlier_share": 0.266,
+  "outlier_share_by_source": {
+    "news": 0.253,
+    "paper": 0.272
+  },
+  "single_source_topic_share": 0.667,
+  "news_share_by_topic": {
+    "0": 0.028,
+    "1": 0.847,
+    "2": 0.0,
+    "3": 0.157,
+    "4": 0.986,
+    "5": 0.083,
+    "6": 0.117,
+    "7": 0.368,
+    "8": 0.083,
+    "9": 0.0,
+    "10": 0.242,
+    "11": 0.281,
+    "12": 0.96,
+    "13": 1.0,
+    "14": 0.05,
+    "15": 0.0,
+    "16": 1.0,
+    "17": 1.0
+  },
+  "borderline": {
+    "-1": {
+      "borderline_share": 0.179,
+      "expected": 0.188,
+      "heavy": false
+    },
+    "0": {
+      "borderline_share": 0.056,
+      "expected": 0.081,
+      "heavy": false
+    },
+    "1": {
+      "borderline_share": 0.647,
+      "expected": 0.383,
+      "heavy": false
+    },
+    "2": {
+      "borderline_share": 0.012,
+      "expected": 0.07,
+      "heavy": false
+    },
+    "3": {
+      "borderline_share": 0.084,
+      "expected": 0.128,
+      "heavy": false
+    },
+    "4": {
+      "borderline_share": 0.229,
+      "expected": 0.435,
+      "heavy": false
+    },
+    "5": {
+      "borderline_share": 0.1,
+      "expected": 0.101,
+      "heavy": false
+    },
+    "6": {
+      "borderline_share": 0.017,
+      "expected": 0.113,
+      "heavy": false
+    },
+    "7": {
+      "borderline_share": 0.316,
+      "expected": 0.206,
+      "heavy": false
+    },
+    "8": {
+      "borderline_share": 0.111,
+      "expected": 0.101,
+      "heavy": false
+    },
+    "9": {
+      "borderline_share": 0.029,
+      "expected": 0.07,
+      "heavy": false
+    },
+    "10": {
+      "borderline_share": 0.273,
+      "expected": 0.16,
+      "heavy": false
+    },
+    "11": {
+      "borderline_share": 0.375,
+      "expected": 0.174,
+      "heavy": false
+    },
+    "12": {
+      "borderline_share": 0.64,
+      "expected": 0.425,
+      "heavy": false
+    },
+    "13": {
+      "borderline_share": 0.095,
+      "expected": 0.44,
+      "heavy": false
+    },
+    "14": {
+      "borderline_share": 0.2,
+      "expected": 0.089,
+      "heavy": false
+    },
+    "15": {
+      "borderline_share": 0.05,
+      "expected": 0.07,
+      "heavy": false
+    },
+    "16": {
+      "borderline_share": 0.611,
+      "expected": 0.44,
+      "heavy": false
+    },
+    "17": {
+      "borderline_share": 0.056,
+      "expected": 0.44,
+      "heavy": false
+    }
+  },
+  "sensitivity": [
+    {
+      "min_cluster_size": 15,
+      "method": "eom",
+      "n_topics": 15,
+      "outlier_share": 0.087,
+      "outlier_share_by_source": {
+        "news": 0.21,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    },
+    {
+      "min_cluster_size": 16,
+      "method": "eom",
+      "n_topics": 14,
+      "outlier_share": 0.074,
+      "outlier_share_by_source": {
+        "news": 0.171,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    },
+    {
+      "min_cluster_size": 18,
+      "method": "eom",
+      "n_topics": 12,
+      "outlier_share": 0.066,
+      "outlier_share_by_source": {
+        "news": 0.146,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    },
+    {
+      "min_cluster_size": 20,
+      "method": "eom",
+      "n_topics": 11,
+      "outlier_share": 0.066,
+      "outlier_share_by_source": {
+        "news": 0.146,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    },
+    {
+      "min_cluster_size": 22,
+      "method": "eom",
+      "n_topics": 11,
+      "outlier_share": 0.066,
+      "outlier_share_by_source": {
+        "news": 0.146,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    }
+  ],
+  "cluster_choice": {
+    "rule": "가장 큰 하위 주제가 전체 문서의 40%를 넘으면, 후보 중 가장 큰 묶음 40% 이하·미분류 35% 이하·하위 주제 2개 이상인 설정에서 원래 크기에 가장 가까운 것",
+    "triggered": true,
+    "initial": {
+      "min_cluster_size": 18,
+      "method": "eom",
+      "n_topics": 12,
+      "outlier_share": 0.066,
+      "outlier_share_by_source": {
+        "news": 0.146,
+        "paper": 0.026
+      },
+      "largest": 502,
+      "largest_share": 0.428
+    },
+    "candidates": [
+      {
+        "min_cluster_size": 15,
+        "method": "eom",
+        "n_topics": 15,
+        "outlier_share": 0.087,
+        "outlier_share_by_source": {
+          "news": 0.21,
+          "paper": 0.026
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 16,
+        "method": "eom",
+        "n_topics": 14,
+        "outlier_share": 0.074,
+        "outlier_share_by_source": {
+          "news": 0.171,
+          "paper": 0.026
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 20,
+        "method": "eom",
+        "n_topics": 11,
+        "outlier_share": 0.066,
+        "outlier_share_by_source": {
+          "news": 0.146,
+          "paper": 0.026
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 22,
+        "method": "eom",
+        "n_topics": 11,
+        "outlier_share": 0.066,
+        "outlier_share_by_source": {
+          "news": 0.146,
+          "paper": 0.026
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 24,
+        "method": "eom",
+        "n_topics": 11,
+        "outlier_share": 0.066,
+        "outlier_share_by_source": {
+          "news": 0.146,
+          "paper": 0.026
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 27,
+        "method": "eom",
+        "n_topics": 10,
+        "outlier_share": 0.061,
+        "outlier_share_by_source": {
+          "news": 0.138,
+          "paper": 0.023
+        },
+        "largest": 502,
+        "largest_share": 0.428
+      },
+      {
+        "min_cluster_size": 15,
+        "method": "leaf",
+        "n_topics": 22,
+        "outlier_share": 0.36,
+        "outlier_share_by_source": {
+          "news": 0.304,
+          "paper": 0.388
+        },
+        "largest": 85,
+        "largest_share": 0.072
+      },
+      {
+        "min_cluster_size": 16,
+        "method": "leaf",
+        "n_topics": 20,
+        "outlier_share": 0.326,
+        "outlier_share_by_source": {
+          "news": 0.261,
+          "paper": 0.359
+        },
+        "largest": 85,
+        "largest_share": 0.072
+      },
+      {
+        "min_cluster_size": 18,
+        "method": "leaf",
+        "n_topics": 18,
+        "outlier_share": 0.266,
+        "outlier_share_by_source": {
+          "news": 0.253,
+          "paper": 0.272
+        },
+        "largest": 107,
+        "largest_share": 0.091
+      },
+      {
+        "min_cluster_size": 20,
+        "method": "leaf",
+        "n_topics": 16,
+        "outlier_share": 0.257,
+        "outlier_share_by_source": {
+          "news": 0.228,
+          "paper": 0.272
+        },
+        "largest": 107,
+        "largest_share": 0.091
+      },
+      {
+        "min_cluster_size": 22,
+        "method": "leaf",
+        "n_topics": 14,
+        "outlier_share": 0.271,
+        "outlier_share_by_source": {
+          "news": 0.228,
+          "paper": 0.292
+        },
+        "largest": 107,
+        "largest_share": 0.091
+      },
+      {
+        "min_cluster_size": 24,
+        "method": "leaf",
+        "n_topics": 14,
+        "outlier_share": 0.271,
+        "outlier_share_by_source": {
+          "news": 0.228,
+          "paper": 0.292
+        },
+        "largest": 107,
+        "largest_share": 0.091
+      },
+      {
+        "min_cluster_size": 27,
+        "method": "leaf",
+        "n_topics": 14,
+        "outlier_share": 0.271,
+        "outlier_share_by_source": {
+          "news": 0.228,
+          "paper": 0.292
+        },
+        "largest": 107,
+        "largest_share": 0.091
+      }
+    ],
+    "chosen": {
+      "min_cluster_size": 18,
+      "method": "leaf",
+      "n_topics": 18,
+      "outlier_share": 0.266,
+      "outlier_share_by_source": {
+        "news": 0.253,
+        "paper": 0.272
+      },
+      "largest": 107,
+      "largest_share": 0.091
+    },
+    "reason": "최소 묶음 18에서 가장 큰 하위 주제가 문서의 43%(502건)로 한 덩어리로 뭉쳤다. 기준을 만족하는 후보 중 원래 크기에 가장 가까운 최소 묶음 18(leaf)로 다시 묶었다: 하위 주제 18개, 가장 큰 묶음 9%, 미분류 27%."
+  }
+}

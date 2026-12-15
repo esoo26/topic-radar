@@ -1,0 +1,491 @@
+{
+  "subject": "원격근무",
+  "topics": {
+    "0": {
+      "name": "재택근무 성과와 직무 결정요인",
+      "verified": true,
+      "problems": [],
+      "description": "재택근무가 직무 성과, 스트레스, 동기부여, 웰빙에 미치는 영향과 결정요인을 분석한 연구들이다.",
+      "evidence_doc_ids": [
+        "W4362700946",
+        "W4311104037",
+        "W4297359962"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4410809098",
+        "W4307549831",
+        "W4281653268",
+        "W4402051303",
+        "W4410811320",
+        "W4400855806",
+        "W4401635316",
+        "W4393076374",
+        "W4392390773",
+        "a23b47c97b81052f00314a02c05b92f9dfd789865e5b6921260bf35f602bc0ee",
+        "W4391866918",
+        "W4297359962"
+      ],
+      "name_source": "llm"
+    },
+    "1": {
+      "name": "디지털 노마드와 카페 원격근무",
+      "verified": true,
+      "problems": [],
+      "description": "디지털 노마드, 카페, 코워킹 등 장소를 옮겨 다니며 일하는 원격근무 생활 방식을 다룬 기사와 연구들이다.",
+      "evidence_doc_ids": [
+        "75427283826fa0fd6032467cf80b6819b2c87a64448006d358dbbce768db66af",
+        "4b6216a454b768c120f6486c31ab7643b38be2c9ecd1427e23d7e8d6025031d7",
+        "W4388663031"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "85517e879e2a58490096663a5a1cf92a64a005d918a6d56a54de487345c380c8",
+        "8c1a2e3fbb0ce76909113a1b01a41ce7d32636d33cb34183e70ca221c77e16be",
+        "2a0b52763a42e45c1a04d54babac06a9532046b6272f69fa737cadbd5f3c88aa",
+        "cf251165cf780862090da07c9cece86eb9abb5d3dd956cfe309c2f8388f89cd1",
+        "b199d484f127cf76d8e04ef460750776aa4471763b22aae96070b77b5103c52b",
+        "e62766d7afba49b2debbcbda7b6d936d863f6524b1423d82f7dd3be2a9a38c29",
+        "397f94ead6bed32884e00d1e176673d925044054a2984013118d0b736f60b0d8",
+        "W7237825498",
+        "89c4319271d699ed0e3b993d1a69dfbe364de15c28f22bdb91347b9f3ca6b3ab",
+        "7551f136840c49c7bbf5a6561f0697fcbabb73baf0d3fd5fee6b6ff9d9bf9bcd",
+        "c7d3c6780a8ccc87161f668cd36e31dcacafda1002bcb2e549c856501c463d86",
+        "3ce7898d58e9834f29e40a913888b606799b2a621a16ab7f91c60ed94ee15424"
+      ],
+      "name_source": "llm"
+    },
+    "2": {
+      "name": "원격근무의 생산성과 직원 참여",
+      "verified": true,
+      "problems": [],
+      "description": "원격근무가 직원의 생산성, 몰입(engagement), 자율성, 만족도에 주는 영향을 체계적으로 살핀 연구들이다.",
+      "evidence_doc_ids": [
+        "W7166138764",
+        "W4410014515",
+        "W7215168449"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4285030819",
+        "W7212780432",
+        "W4309045605",
+        "W7133203974",
+        "W7215550421",
+        "W7217990118",
+        "W7134858008",
+        "W7167732478",
+        "W7165025892",
+        "W7155517781",
+        "W7220529092",
+        "W4415476795"
+      ],
+      "name_source": "llm"
+    },
+    "3": {
+      "name": "재택근무의 건강과 정신건강 영향",
+      "verified": true,
+      "problems": [],
+      "description": "재택근무가 건강, 좌식 생활, 스트레스, 정신건강, 업무 기능 저하에 미치는 영향을 다룬 연구와 기사들이다.",
+      "evidence_doc_ids": [
+        "W4366610496",
+        "W4362529910",
+        "W4297547686"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "59f067b1ebcdc5d53203b97918210e46b9a74687349efb3657b83647fac4a909",
+        "W4408388401",
+        "aac1926c9f583538f8e1e07ed124352449a80020364891574648af89138deea8",
+        "0aebd0d67c9fb47447b11aa0d94d4be22717802af41891fd03827192a34cd886",
+        "W4393275793",
+        "W7130514023",
+        "W4414841158",
+        "W4407635280",
+        "W4380081744",
+        "W4297222234",
+        "W4212862676",
+        "W7222711428"
+      ],
+      "name_source": "llm"
+    },
+    "4": {
+      "name": "공무원 사무실 복귀 정책 논쟁",
+      "verified": true,
+      "problems": [],
+      "description": "정부와 공무원의 재택근무 축소, 사무실 복귀 명령 및 이에 대한 노조와 정치권의 반발을 다룬 기사들이다.",
+      "evidence_doc_ids": [
+        "fc4af3405cab75f2ec232b7a7f356f7f6d12453e68e899056dbb38af45d0b585",
+        "23059049179cc31c9b16796b23be55178e270b371ad2471e5d3041823b81ae0e",
+        "109e5416d3982266443a60d47c5a54322edb646d550e0cf791edc04ce3e7d9f1"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "bc698adc22d4fbf489bfd652384d01136662f1372fc5da9d55b39972b5942e74",
+        "b2e13cfefed3ad839008c55b391a870f0adfcb202cc475aa83bd5e9260e34a11",
+        "f5c0b60c44aab7c7101944f73f57ecd62b274760931821262800c36319f4d1fb",
+        "5a7510355b42411d0d02c86884147410ce50d236a9e0a56f23b085bca23d54f0",
+        "af990e883af33390945bfbd629656e33627733691abe8ca15ea93924d86c3862",
+        "59b282cec90a04556cdf9725783f1cca2dfa37b84a579189a8e0f3f8660dc23a",
+        "5b4166d030ec6c5c040e98e3fb8dfbeacf4584d10c8c80374e683d86659a0e18",
+        "b384cb6c90a630eb61c149b61ceeb52b79726195cb78feb55870a1f7df049488",
+        "60cceebd2cbc4515f28c84c30326bea54bfae707ad2f6e82407a5461c2cd5cfb",
+        "4a58059c9efb67b2d54aeb1b00eae25f9a49d34d2b64804fbcd7b1fbf00ba377",
+        "d17d5b6e5c9b75ca98b45bdc9f74b5453b51b096fcde9ddd6705cb905e8bc294",
+        "be676a6795998eefc4aee65d563be2af8d17a5002517199317a1a9faeef1c402"
+      ],
+      "name_source": "llm"
+    },
+    "5": {
+      "name": "원격근무의 심리적 고립과 스트레스",
+      "verified": true,
+      "problems": [],
+      "description": "원격근무가 직원의 정신건강, 외로움, 스트레스, 임금 및 조직 지원에 미치는 영향을 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W4389287256",
+        "W4285082797",
+        "W4291673103"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4393323121",
+        "W4383066897",
+        "W4214836175",
+        "W4415501413",
+        "W4367794906",
+        "W4386805446",
+        "W4407258782",
+        "W4282968311",
+        "9e3cd2f946785e607eef4b43fadea1bfb3d3d13179ee4a37f93be37cbed6ec83",
+        "W4407693691",
+        "W7237020928",
+        "W4291673103"
+      ],
+      "name_source": "llm"
+    },
+    "6": {
+      "name": "하이브리드 근무의 효과",
+      "verified": true,
+      "problems": [],
+      "description": "사무실과 재택을 병행하는 하이브리드 근무가 직원의 웰빙, 몰입, 생산성, 일과 삶의 균형에 미치는 영향을 다룬다.",
+      "evidence_doc_ids": [
+        "74fcac284463f6b04755edd2d35d4006a4152f47b6b94cd51557d361712d3fb7",
+        "W4400833973",
+        "W7160874591"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4409415303",
+        "W4407614703",
+        "W7221454155",
+        "W4382201236",
+        "W4413308292",
+        "5459565b11b662d9b6707f608c8b6cc87061d86c7b31682a463935cb9109fe1f",
+        "W7204083258",
+        "W4413903346",
+        "e5d0c9a858e098be8781464ce1e5be47123e9507dc1273f1e60d223c4d4b1e23",
+        "W7134107101",
+        "W7171826216",
+        "W7225795798"
+      ],
+      "name_source": "llm"
+    },
+    "7": {
+      "name": "재택근무와 도시 이동·주거 변화",
+      "verified": true,
+      "problems": [],
+      "description": "재택근무 확산이 도시 통근, 교통 이용, 대도시 탈출 및 주거 수요 변화에 미치는 영향을 다룬다.",
+      "evidence_doc_ids": [
+        "b619d8cc162e46d94d194edcb10b52f61d826a955b3078d879969adaec8ea166",
+        "993be002b877ff7e8886aed51e93e036bfbd6a34b067d1fccd11ead6967ef6f7",
+        "W4411186382"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4400581990",
+        "W7225257091",
+        "W4404195809",
+        "c6dc75e04463478519bf68f70c9e83c9e0018e6ab610a851825a4513edebf494",
+        "W4417233206",
+        "W4411229165",
+        "f7c013a2b7c05c05d665ec0e6d4348c2b902c3172fedf05242dc7de92b472a4c",
+        "W7134809576",
+        "390ceaae6688980afc0640fbc42b84ed110b38ff7cd481f238ba9633245d479d",
+        "W7113102359",
+        "e3c8c21f0c59ddbf1012965427f6db722db01732126efe523d6b01a5b68b5997",
+        "8f9a4f813835a63a86510ad3a0d609d12fd7647967c8c02257ba8104e8410da2"
+      ],
+      "name_source": "llm"
+    },
+    "8": {
+      "name": "원격근무의 노동법과 법적 규제",
+      "verified": true,
+      "problems": [],
+      "description": "원격근무자의 노동권, 근로시간, 근로계약, 국경 간 재택근무 등 법적 쟁점과 규제를 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W4362701663",
+        "W7164888774",
+        "W4383300904"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4321461721",
+        "W4407177401",
+        "W4379364830",
+        "W7164863065",
+        "W7162692569",
+        "W7213180872",
+        "W4416851015",
+        "W7224077232",
+        "W4402349118",
+        "8269258aaf0fe084570cc7101b931b931e49767f35b3a14943b99fc7563363af",
+        "W4295747935",
+        "W4388305194"
+      ],
+      "name_source": "llm"
+    },
+    "9": {
+      "name": "하이브리드 근무 시대의 리더십",
+      "verified": true,
+      "problems": [],
+      "description": "하이브리드 근무 환경에서 관리자의 리더십, 팀 커뮤니케이션, 조직 문화 변화를 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W7131069368",
+        "W7160276454",
+        "W4408081807"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7128558371",
+        "W7169533799",
+        "W4414135303",
+        "W7127401499",
+        "W7165473125",
+        "W4413430861",
+        "W7165840011",
+        "W4416605003",
+        "W7213934908",
+        "W7132845640",
+        "W4410771000",
+        "W7167012194"
+      ],
+      "name_source": "llm"
+    },
+    "10": {
+      "name": "재택근무와 육아·젠더 갈등",
+      "verified": true,
+      "problems": [],
+      "description": "재택근무 중 자녀 돌봄, 워크-패밀리 갈등, 성별에 따른 역할 부담과 가사 분담 문제를 다룬다.",
+      "evidence_doc_ids": [
+        "b73f04f7683156fc29f48f8194cc2d87100e1f7fc7c1e9a74308fe17b43b9d75",
+        "W7154813739",
+        "W4280582228"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7161629332",
+        "W7220569271",
+        "W4404604630",
+        "W4320510756",
+        "af606ace0178b96b150d7b5cc1c7253d0a327c38337919e73b36041ccc7979ab",
+        "W4379347579",
+        "W4399415521",
+        "W7161113475",
+        "W7112351844",
+        "W7160499066",
+        "ae61f6a437d1333bc340de0a7779e63d579623668fd67f4a185113eb1fe09b66",
+        "a389d866c1f1e1ce27a1dd65421cba477aee35ace5c66e8c1df18eb7d8a56a83"
+      ],
+      "name_source": "llm"
+    },
+    "11": {
+      "name": "원격근무의 사이버보안과 감시",
+      "verified": true,
+      "problems": [],
+      "description": "원격근무 환경의 사이버 보안 위협, 정보 보호 인식, 직원 모니터링(감시 소프트웨어)을 다룬다.",
+      "evidence_doc_ids": [
+        "5dd239d0fda831d0defed66d418b9fe82f10421c8206b988b37536664c2f2861",
+        "W4408805511",
+        "W4410267222"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7208732579",
+        "W4402273152",
+        "1b2704bb2543ea9f1c6fa96669bf27387f21a5ad26ab4c64be261609ae72b804",
+        "W4411848939",
+        "W4312767840",
+        "W4402781097",
+        "W4412883488",
+        "91121a70a7eb7f952bb4a5eabf38c64a74922b7ebc759ebc2db5a07cf5d7469b",
+        "W4407254999",
+        "bfe9352c79a423fbdc84600705d213187f93b15e1b4706948804f3a47ee8a681",
+        "539881cf1e8dd52292da9253f60ed82bee1996419e5f08a8b3f3611d029e141d",
+        "W7134927310"
+      ],
+      "name_source": "llm"
+    },
+    "12": {
+      "name": "재택근무에 따른 도심 경기와 통근 변화",
+      "verified": true,
+      "problems": [],
+      "description": "재택근무 확대로 도심 통근 열차 이용, 도심 상점 매출, 부동산 수요가 달라진 현상을 다룬 기사들이다.",
+      "evidence_doc_ids": [
+        "8341bad254c7820e25d5032ed701437218c801ed56a831be15f8e883059cc169",
+        "67d74c426b6ebeb51312941a8ddd2e08e7095b3faccaafd4e45138011ed56342",
+        "f4c90c3444d3123561147e77382b302861a3b1b40110fd3393912040f7de0a23"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "78ed2c9180fffbfb8c2bb1a95347e2addb2b0df08c99f85a8d97920efc06d284",
+        "02f295f5797927bec2456486ac0b00d323b2a1155b41f7fd5ec5cf2db958b13f",
+        "936c6056892bdf7332f4cb173bad6900459fcfe736aac46cfcf2498c42066556",
+        "d55d5f6d39e100446c7d4b6e4ab283f221ccb7b38998e96e2ebfd4e2e7160c69",
+        "d2d83d3ad5a3aa66e2078ca165c8e95f619b02178142e56d636c77d9ec127550",
+        "1b884f1b18b54287bf20950394e3730e24c0eca8f0b009e2dfcd83d8c825f92c",
+        "c37679425b1968118d3ac4917626218958bc53070b2ef1f1e76db7ed122433d5",
+        "4825f1e4e0a35c929c5d3a8050102c487071cd642341a3d2cea54ed84d4f0d08",
+        "59c644269efd2e801e1480a25729eeb903d2575c031be74f274c019857e2ccf8",
+        "aa3349f07239b074ea451edbf1efb668a78832efc91aa2f2e4337eee2cdf722f",
+        "3dae99be4186b900085f2e207b03e59b4086f82d632b9a694ee4e556f86e59c2",
+        "df55b9a3e642a3b82c8c670a2c39dae9dc781ab9fbb54db869e1912156924ace"
+      ],
+      "name_source": "llm"
+    },
+    "13": {
+      "name": "빅테크 기업의 사무실 출근 명령",
+      "verified": true,
+      "problems": [],
+      "description": "아마존, 애플, 테슬라 등 기업 CEO가 직원에게 주 5일 또는 주 3일 사무실 출근을 요구한 사례와 반응을 다룬다.",
+      "evidence_doc_ids": [
+        "8dfcb850b92390a694a9fb77672e3bc1bc3f9896e7ceb604e7554e4b5d182592",
+        "495dd17270c44f2434a61cc35a557897541a447d2caeb011f954e1056866a5d6",
+        "c7a82cb48276aced3584e9cb0dc63836c684b0d317a57383a6a7b310590a481b"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "604dc0b52f3d53b4cb3dd4edcd3170c3337e352b50ddab2a7902780a5985f02e",
+        "a7c50210d414b41c65a80ff0ae63751a6635d5ac43bc0fd0e38b7d9f97f8f6f3",
+        "cc515083d68d2f55ba1e61a509c59713dc8df6a9561a7f2def1b8790497cb4be",
+        "056012f083f810ab0aa658b483bb49493c5b97b28032682c9b263d144b779a3f",
+        "c5268c6413fc6a9bb65af96a55a21eb28cc5164b7c6f402b4dff0bb7610c6ca3",
+        "46a8d352a541a139cf58d7d1797baaa46e8d46cdc2961f8903155a92b5add83a",
+        "7ae0d37d30b60cc71877a2ca0bcc70b3ba0f80f92f36752ae2888c22ec9d62b8",
+        "e6ba19bb8c89f2c5c05f3af99f0893052a2f2b96ab17443e99093e5482c7aca2",
+        "d3ff226f03fddbba203e7204419b8c4df0b49390092f9ef553805dbd313c9da0",
+        "0240152eb3411d74cb5489d3b7a49b3791dcb35b19773d618353a8e5b4232a7e",
+        "3278878da2b86bc4717c7daf814451af4b4b0fb2339592a7e45d6869c52285a9",
+        "6e2bd39326f55a1a839194d81f4134efc2c9b137f472dfaa4f867e54902b21e8"
+      ],
+      "name_source": "llm"
+    },
+    "14": {
+      "name": "분산팀의 협업과 프로젝트 관리",
+      "verified": true,
+      "problems": [],
+      "description": "원격·분산 팀의 협업, 프로젝트 관리, 애자일 방식과 디지털 협업 도구를 다룬 연구들이다.",
+      "evidence_doc_ids": [
+        "W7250405598",
+        "W7218109202",
+        "W4393868152"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4312378215",
+        "W7166117521",
+        "90ced12b0316cb99721072d39f86136fa589ba6f9cbee43c4da63311ba441ce4",
+        "W7105917325",
+        "W4320923774",
+        "W4406448176",
+        "W4413293429",
+        "W4366588991",
+        "W4220652227",
+        "W4318994483",
+        "W4312950319",
+        "W4392664927"
+      ],
+      "name_source": "llm"
+    },
+    "15": {
+      "name": "원격근무 환경의 리더십 스타일",
+      "verified": true,
+      "problems": [],
+      "description": "원격 근무 환경에서 리더의 변혁적·공감적 리더십과 소통이 직원 만족과 몰입에 미치는 영향을 다룬다.",
+      "evidence_doc_ids": [
+        "W7128797091",
+        "W4415270199",
+        "W4407867959"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4403453625",
+        "W7208736651",
+        "W4405558080",
+        "W7124753802",
+        "W6907667333",
+        "W4392910155",
+        "W7220278230",
+        "W4390730928",
+        "W4409892819",
+        "W4413887537",
+        "W4311069760",
+        "W7161554874"
+      ],
+      "name_source": "llm"
+    },
+    "16": {
+      "name": "런던 캐나리워프 등 오피스 시장 변화",
+      "verified": true,
+      "problems": [],
+      "description": "HSBC 등 금융사의 이전과 재택·하이브리드 근무 확산에 따른 캐나리워프 등 업무지구 오피스 수요 변화를 다룬다.",
+      "evidence_doc_ids": [
+        "5b089f82ed169a9a34d4f30967ceb30b1f3cd001be7317b4875c35df5f4f4254",
+        "f89bd6b56a3da79888b553409dc5c915f0b960c1d95722257bc9aafc9e09fe10",
+        "a84e0c8d0338b6940d3f025952717427db25d13020ad605cb1e26b0f8b183778"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "94070f8406be6b9e0f50d608cb6bdb4241d60dbb698cb5f3ec04062b6c228f95",
+        "f7c8b61e342f2f4f32e34363a42f589dec9aae5b9b16a7a60f2fb082a3816b66",
+        "45561d780f9192bf709c450b579c0bd8f46213bb8cbdd174b13ecf405a1feb33",
+        "5c44f0ec84d4866782098c88ac03a76615b9fe63c63fd8bb007f209a330844af",
+        "591559c70994af026da9839fbe98f0cf130fde921038ce98c0af5dd483b0b64f",
+        "a462cd85ea448e4e959155d5e7d5897854825c9e6ba92d1c2a1c0c85d0c96196",
+        "13085b55469d621ad0c15b1db7d4a0a8068d3c371670ad5c6fcc315acf04e76e",
+        "57dc7a96ce74b4de9a4bbe33f3a3d32c84da759a96f45a9b7f694fae249dfb64",
+        "4244760528d30ddb4de993668d27d047399e60943e12a5e27a6b84d8e5e00688",
+        "3c35d96bda6e748df2eeaca44b0f8947a459819d421900866151a530a760af79",
+        "c53eb1d8e64e8cf43f72e79bc0061ceab8b50a686576d84c92184661ec674db5",
+        "1ed9d3444e8f80537a67283cbced6d36312216dc8dbad5f396dd971e9a102092"
+      ],
+      "name_source": "llm"
+    },
+    "17": {
+      "name": "금융권 사무실 출근 의무화",
+      "verified": true,
+      "problems": [],
+      "description": "바클레이즈, HSBC, 산탄데르 등 은행들이 직원에게 주 며칠 사무실 출근을 의무화하고 보너스와 연계한 정책과 반발을 다룬다.",
+      "evidence_doc_ids": [
+        "cac6540daaa1e262943dc4e4a84cc87b3401c916676c5a84f6636f7c902f3e5f",
+        "8261f79bd1dddfa4ff09f80b47f5b102958e4086372e476f3faf93d55e1a00aa",
+        "8be76e1d37c02c90ff571119f461f88d8b4f4313a57ee548e4d590c3e87401e7"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "ecdfbe8cc096ae75c6ab1aef326407be24dbd4ffd37e1aa3afb0b10dc5131107",
+        "3aec41d203b0c2c1f2604d2246124ce7a0e9e37b8da53ceb18cf09c81860c92c",
+        "6a688108779fa3d1837cf5bc7f68c06bc1b443ea6e66b8d18228a1d058a555db",
+        "479c825f9d7aa8bbcc462f30fa0ca4681661164550f1c6bc6079cf0002411a2e",
+        "1959aada14115de4b42f63f601a0d6e21c9fdf40b8da1614dd2d4dd9afb43b45",
+        "034edb5db1690bcaccc92fdf806c1d8903bf7836b9dc955eb0d2b45cdd1a8c1d",
+        "ceb65112c7a5ad213ee88f015b2a1545b9fe3e40d01bb664ecf9ae3784eb93e6",
+        "5e3507ca02798dffe999104fd3628f49431fb18fe53b804150238cbe8d750615",
+        "e2c56380778358b5f4482201bf28f3eb9037f861ed0659bd235c8e59687a7f1b",
+        "ec980c404aea784bb469742f886f45edae5bc9dd10a3175d589202c8451e126c",
+        "e43015c4b1b749692cfdf0ebf1f70c2c1176940d07d03355db2e18f0edc0a9bf",
+        "82ce44ef10154469b8a9ef30775b65d9bc8076425d0a0f81aaabc952fd5f641d"
+      ],
+      "name_source": "llm"
+    }
+  }
+}
