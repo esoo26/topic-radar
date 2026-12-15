@@ -1,0 +1,557 @@
+[
+  {
+    "step": 1,
+    "title": "주제 정의",
+    "screen": "주제를 입력하면 경계 질문 3개가 추천 보기를 미리 고른 채로 나오고, '분석 시작'을 누르면 기준이 확정된다.",
+    "does": "LLM이 판정 기준 초안(핵심·포함·제외)과 객관식 경계 질문 3개를 만든다. 사용자가 고른 보기의 기준 문장은 LLM이 아니라 코드가 기준에 덧붙이므로, 어떤 답이 어떤 문장이 됐는지 그대로 추적된다.",
+    "concepts": [
+      {
+        "name": "Human-in-the-loop",
+        "course": "2주차 · 용어사전 테마 01",
+        "why": "LLM이 알 수 없는 사용자의 경계 판단을, 무엇을 모으기 전에 받아 둔다."
+      },
+      {
+        "name": "Output Parser · 출력 가드레일",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "질문 수 상한, 내용 없는 보기 제거, 보기가 2개 미만인 질문 제외를 코드가 검사한다."
+      },
+      {
+        "name": "숫자·결정은 코드, LLM은 정해진 칸만",
+        "course": "6주차 · 용어사전 테마 02 (Python REPL 원칙)",
+        "why": "답을 기준에 반영하는 일을 코드가 해서 같은 답이면 항상 같은 기준이 나온다."
+      }
+    ],
+    "code": {
+      "file": "src/definition.py",
+      "func": "apply_answers",
+      "snippet": "def apply_answers(draft, answers=None):\n    answers = answers or {}\n    boundary, record = [], {}\n    for q in draft[\"questions\"]:\n        oid = answers.get(q[\"id\"])\n        default = oid not in {o[\"id\"] for o in q[\"options\"]}\n        if default:\n            oid = q[\"recommended\"]\n        opt = next(o for o in q[\"options\"] if o[\"id\"] == oid)\n        boundary.append(opt[\"clause\"])\n        record[q[\"id\"]] = {\"question\": q[\"question\"], \"option\": oid, \"label\": opt[\"label\"], \"default\": default}\n    defn = {k: draft[k] for k in (\"topic\", \"topic_en\", \"core\", \"include\", \"exclude\")}\n    defn.update({\"boundary\": boundary, \"clarifications\": [], \"answers\": record, \"revisions\": [], \"frozen\": False})\n    return defn",
+      "note": "고른 보기(답이 없으면 추천 보기)의 영어 기준 문장을 '경계 결정'으로 덧붙이고, 무엇을 골랐는지 기록한다."
+    },
+    "criteria": [
+      {
+        "rule": "경계 질문을 먼저 묻고, 애매한 문서로 1회 수정한 뒤 고정한다. 남은 오차는 따로 측정한다.",
+        "decision": "D-025"
+      },
+      {
+        "rule": "답은 코드가 기준에 붙인다. 경계 결정과 일반 목록이 부딪치면 경계 결정을 따른다.",
+        "decision": "D-A08"
+      },
+      {
+        "rule": "보기는 판정 LLM이 볼 수 있는 제목·짧은 발췌로 가를 수 있는 것만 낸다.",
+        "decision": "D-C04"
+      },
+      {
+        "rule": "무대에서는 짧은 경로: 추천 보기를 미리 고르고, 사용자는 바꾸고 싶을 때만 바꾼다.",
+        "decision": "D-034"
+      }
+    ],
+    "cautions": [
+      "질문 3개로는 경계를 다 담지 못한다. AI와 노동으로 시험하자 'AI로 볼 범위'(D-018)와 '방법으로서의 AI'(D-A05 ①)는 묻지 않았다.",
+      "짧은 경로는 애매한 문서 확인 없이 기준을 확정하고, 기후변화에는 정답 라벨이 없어 남은 오차를 재지 않았다.",
+      "긴 경로에서 LLM의 수정 제안은 문서 한 건에서 과잉 일반화하기도 했다. 고정 전에 사람이 승인하는 단계는 데모 후 과제다."
+    ],
+    "numbers": [
+      {
+        "label": "기후변화 주제 정의(초안 + 답 반영) 시간",
+        "value": "64.5초",
+        "source": "runs/20261214-181543-definition/summary.json"
+      },
+      {
+        "label": "기후변화 주제 정의 LLM 비용",
+        "value": "$0.001",
+        "source": "runs/20261214-181543-definition/summary.json"
+      },
+      {
+        "label": "경계 질문 수",
+        "value": "3개",
+        "source": "runs/20261214-181543-definition/definition.json"
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "title": "수집 계획 (ReAct)",
+    "screen": "실행 중 화면에 '수집 계획' 단계가 진행되고, 실행 기록에는 회차별 검색식, 표본 관련 비율과 구간, 고른 회차와 이유가 남는다.",
+    "does": "LLM이 검색식을 제안하면(생각) 코드가 미리보기 도구로 연도별 건수와 무작위 표본을 받고(행동), 판정기로 표본 관련 비율과 95% 구간을 계산해 돌려준다(관찰). LLM은 관찰을 보고 수용하거나 고치며, 최대 회차에서 멈춘 뒤 회차는 판단 기준에 따라 자동으로 고른다.",
+    "concepts": [
+      {
+        "name": "ReAct (생각 → 행동 → 관찰)",
+        "course": "2주차 · 용어사전 테마 01",
+        "why": "검색식이 데이터를 충분히, 관련 있게 잡는지 에이전트가 직접 확인한다. '데이터 수집이 현실적인가'에 대한 답이다."
+      },
+      {
+        "name": "Tool-use · Tool Schema · Search API",
+        "course": "6주차 · 용어사전 테마 02",
+        "why": "가디언·OpenAlex 미리보기가 도구이고, LLM의 답은 정해진 JSON 스키마(도구 형식)로만 받는다."
+      },
+      {
+        "name": "종료 조건 · 무한 루프 방지",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "최대 회차(사례 3회, 무대 2회)에서 멈추고, '수정'이라면서 검색식이 같으면 수용으로 처리한다."
+      }
+    ],
+    "code": {
+      "file": "src/agent_collect.py",
+      "func": "run",
+      "snippet": "    for rnd in range(1, max_rounds + 1):\n        obs = act_and_observe(q, tr, rnd, {t[\"id\"] for t in tags})\n        history.append(obs)\n        text = \"\\n\\n\".join(observation_text(o, tags) for o in history)\n        # ... (화면 출력 생략)\n        if rnd == max_rounds:\n            break\n        rv = ask_json(SYSTEM, f\"Topic: {topic}\\n<definition>\\n{DEF_TEXT}\\n</definition>\\n\\n\"\n                              f\"Observations so far:\\n{text}\\n\\nDecide: accept the latest queries, or revise them.\",\n                      REVIEW_SCHEMA, Review, \"review_queries\", \"관찰을 보고 수용하거나 수정한다.\", tracer=tr, step=f\"{rnd}회차 생각\")\n        if rv.decision == \"accept\":\n            break\n        new_q = Plan(**rv.model_dump(exclude={\"decision\"}))\n        # ... ('수정'인데 검색식이 그대로면 수용으로 처리 — 출력 가드레일)\n        q = new_q",
+      "note": "회차마다 도구 실행과 표본 판정(행동·관찰)을 하고, 지금까지의 관찰 전체를 LLM에 보여 줘 수용·수정을 정하게 한다."
+    },
+    "criteria": [
+      {
+        "rule": "검색 단계는 재현율 우선. NOT은 동음이의어에만 쓰고, 95% 구간이 겹치면 개선으로 보지 않는다.",
+        "decision": "D-019"
+      },
+      {
+        "rule": "뉴스는 전부 모아 판정하므로 추정 관련 문서 수가 가장 큰 회차, 논문은 추출 후 판정하므로 정밀도 0.6 이상 중 남을 관련 논문이 가장 많은 회차.",
+        "decision": "D-020"
+      },
+      {
+        "rule": "회차 선택은 위 기준으로 자동, 선택과 이유는 실행 기록에. 지난 실행 두 건에서 사람이 고른 회차와 같았다.",
+        "decision": "D-C05"
+      },
+      {
+        "rule": "무대(실시간 모드)에서는 최대 2회차(수정 1회).",
+        "decision": "D-033"
+      }
+    ],
+    "cautions": [
+      "표본이 30건이라 구간이 넓다. 같은 검색식에서도 표본 관련 7/28과 4/30이 나왔다(D-020).",
+      "에이전트는 표본의 잡음을 쫓아 우연히 본 단어를 NOT으로 빼며 판정 기준을 어긴 적이 있다(D-019). 규칙과 사람의 감독이 필요한 근거다.",
+      "도구를 고르는 것은 LLM이 아니다. 도구 호출은 코드가 하고 LLM은 검색식만 제안·수정한다(워크플로 안의 ReAct, D-004)."
+    ],
+    "numbers": [
+      {
+        "label": "AI와 노동 1회차 뉴스(전체 검색) 표본 관련",
+        "value": "6/29 = 0.21 [0.10, 0.38], 추정 관련 964건",
+        "source": "runs/20261212-185647-agent-collect/agent_collect.json"
+      },
+      {
+        "label": "AI와 노동 1회차 논문 표본 관련",
+        "value": "19/30 = 0.63 [0.46, 0.78]",
+        "source": "runs/20261212-185647-agent-collect/agent_collect.json"
+      },
+      {
+        "label": "AI와 노동 루프 시간·비용",
+        "value": "120.6초, $0.020",
+        "source": "runs/20261212-185647-agent-collect/agent_collect.json, summary.json"
+      },
+      {
+        "label": "기후변화 루프 시간",
+        "value": "78.1초",
+        "source": "runs/20261215-000001-agent-collect/agent_collect.json"
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "title": "본수집",
+    "screen": "실행 중 화면에 '본수집' 단계가 진행되고, 실행 기록에 받은 기사·논문 수와 가디언 호출 수가 남는다.",
+    "does": "승인된 검색식으로 가디언 뉴스와 OpenAlex 논문을 받고, 묶음 기사 제외·중복 제거·영어 판별을 한다. 사례 주제는 뉴스 전부와 논문 1,500건 무작위, 무대(실시간 모드)는 뉴스를 연도별로 비례 배분해 무작위 쪽을 뽑고(1,500건) 논문은 800건이다.",
+    "concepts": [
+      {
+        "name": "Search API",
+        "course": "6주차 · 용어사전 테마 02",
+        "why": "기간·언어·태그를 지정할 수 있는 공식 API로 모은다(크롤링 대신)."
+      },
+      {
+        "name": "API 키 · 환경변수",
+        "course": "3주차 Vibe Coding 실습",
+        "why": "키는 .env에만 두고, 오류 메시지에 찍히지 않게 가린다."
+      },
+      {
+        "name": "API 비용 구조 · 저작권",
+        "course": "15주차 AI 에이전트 윤리 및 비즈니스 모델",
+        "why": "가디언 하루 500회를 여러 실행이 나눠 쓰고, 기사 원문은 Git에 올리지 않는다."
+      }
+    ],
+    "code": {
+      "file": "src/collect.py",
+      "func": "allocate",
+      "snippet": "def allocate(target, totals):\n    \"\"\"목표 건수를 연도별 전체 수에 비례해 정수로 나눈다(최대 나머지 방식). 전체 수를 넘지 않는다.\"\"\"\n    whole = sum(totals.values())\n    if whole <= target:\n        return dict(totals)\n    raw = {y: target * n / whole for y, n in totals.items()}\n    alloc = {y: int(v) for y, v in raw.items()}\n    for y in sorted(raw, key=lambda y: raw[y] - alloc[y], reverse=True)[: target - sum(alloc.values())]:\n        alloc[y] += 1\n    return alloc",
+      "note": "무대용 표본 1,500건을 연도별 전체 기사 수에 비례해 나눈다. 연도마다 추출률이 같아 가중치 없이 비중을 추정할 수 있다."
+    },
+    "criteria": [
+      {
+        "rule": "뉴스는 전부 모아 판정(재현율), 논문은 1,500건 무작위 추출 후 판정(정밀도).",
+        "decision": "D-020"
+      },
+      {
+        "rule": "무대에서는 연도별 비례 배분 + 무작위 쪽 추출(쪽당 50건, 시드 고정).",
+        "decision": "D-A09"
+      },
+      {
+        "rule": "본수집 전에 필요한 가디언 호출 수를 계산해 이번 실행 상한(120회)이나 오늘 남은 호출을 넘으면 멈춘다.",
+        "decision": "D-C04"
+      },
+      {
+        "rule": "원문 데이터는 Git에 올리지 않는다. 수집 코드와 문서 ID 목록으로 재현한다.",
+        "decision": "D-008"
+      },
+      {
+        "rule": "영어만, 라이브 블로그·뉴스레터·묶음 기사는 제외.",
+        "decision": "D-013"
+      }
+    ],
+    "cautions": [
+      "쪽 단위 추출은 날짜로 묶인 군집 추출이라 같은 수의 단순 무작위보다 분산이 조금 크다. 전체·태그 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(D-A09).",
+      "뉴스는 가디언 하나(영국 매체)의 시각이고, 논문은 초록이 있는 것만 쓰므로 초록을 내지 않는 출판사가 빠진다(D-002).",
+      "사례 주제(전부 받기)와 무대(무작위 표본)는 수집 방식이 다르다. 무대 결과는 같은 주제라도 표본 오차를 가진다."
+    ],
+    "numbers": [
+      {
+        "label": "AI와 노동 뉴스: 받은 기사 → 묶음 기사 제외 → 중복 제거",
+        "value": "6,319 → 131건 제외 → 4,593건",
+        "source": "runs/20261212-194856-collect/collect_summary.json"
+      },
+      {
+        "label": "AI와 노동 논문: 무작위 추출 → 비영어 제외",
+        "value": "1,500 → 1,492건",
+        "source": "runs/20261212-194856-collect/collect_summary.json"
+      },
+      {
+        "label": "AI와 노동 본수집 시간·가디언 호출",
+        "value": "152.9초, 33회",
+        "source": "runs/20261212-194856-collect/summary.json"
+      },
+      {
+        "label": "기후변화 첫 실행(전부 받기)",
+        "value": "23,089건, 400.3초, 가디언 116회 → 무작위 쪽 추출로 바꾼 이유",
+        "source": "runs/20261215-002320-collect/collect_summary.json, summary.json"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "title": "관련성 판정",
+    "screen": "실행 중 화면에 '관련성 판정' 단계가 진행되고, 하위 주제 지도에서 원을 누르면 나오는 실제 글마다 관련·경계 표시가 붙는다.",
+    "does": "Haiku가 글 40건씩을 판정 기준에 비춰 관련·경계·무관 3단계로 판정하고 이유를 한 문장 남긴다. 관련과 경계를 말뭉치에 넣고, 판정의 정확도는 사용자가 LLM 판정을 가린 채 매긴 정답 라벨로 층화 가중 추정한다.",
+    "concepts": [
+      {
+        "name": "입력 가드레일 (프롬프트 주입 방지)",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "수집한 글은 <documents> 안의 자료로만 넘기고, 그 안의 지시는 따르지 않게 한다."
+      },
+      {
+        "name": "Output Parser · 환각 제어",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "형식이 틀리면 다시 묻고, 판정이 빠진 글은 '미판정'으로 남긴다(지어내지 않음)."
+      },
+      {
+        "name": "품질 평가",
+        "course": "14주차 에이전트 성능 평가 및 비용 최적화",
+        "why": "정밀도·재현율을 정답 라벨로 재고 구간과 함께 보고한다."
+      }
+    ],
+    "code": {
+      "file": "src/relevance.py",
+      "func": "judge",
+      "snippet": "    out = {}\n    for i in range(0, len(docs), batch_size):\n        batch = docs[i:i + batch_size]\n        lines = \"\\n\".join(json.dumps({\"id\": d[\"id\"], \"title\": d[\"title\"], \"text\": (d.get(\"text\") or \"\")[:600]},\n                                     ensure_ascii=False) for d in batch)\n        user = f\"<definition>\\n{definition}\\n</definition>\\n\\n<documents>\\n{lines}\\n</documents>\"\n        res = ask_json(SYSTEM, user, SCHEMA, Judgments, \"record_judgments\", \"문서별 관련성 판정을 기록한다.\",\n                       tracer=tracer, step=f\"관련성 판정 {i // batch_size + 1}\")\n        ids = {d[\"id\"] for d in batch}\n        got = {j.id: j for j in res.judgments if j.id in ids}\n        for d in batch:\n            j = got.get(d[\"id\"])\n            out[d[\"id\"]] = ({\"label\": j.label, \"relevant\": j.label == \"relevant\", \"reason\": j.reason} if j\n                            else {\"label\": None, \"relevant\": None, \"reason\": \"미판정(출력 누락)\"})\n    return out",
+      "note": "글을 40건씩 묶어 기준과 함께 넘기고, 돌아온 판정 중 넘긴 글의 것만 받으며 빠진 글은 '미판정'으로 표시한다."
+    },
+    "criteria": [
+      {
+        "rule": "판정 입력은 뉴스 제목+요약문, 논문 제목+초록.",
+        "decision": "D-A01"
+      },
+      {
+        "rule": "자동화가 AI인지: AI·ML 등 명시, intelligent/cognitive, 스스로 인식·학습·판단하면 AI. 규칙 기반 RPA·일반 IT는 아님.",
+        "decision": "D-018"
+      },
+      {
+        "rule": "3단계 판정, 두 출처 모두 관련+경계를 말뭉치에 넣는다.",
+        "decision": "D-A06, D-A07"
+      },
+      {
+        "rule": "정답 라벨은 LLM 판정을 가린 채 사용자가 먼저 매긴다(기준점 효과 방지).",
+        "decision": "D-016"
+      },
+      {
+        "rule": "고친 기준은 처음 라벨과 겹치지 않는 새 표본으로 평가한다.",
+        "decision": "D-A05"
+      }
+    ],
+    "cautions": [
+      "뉴스 정밀도는 0.68로, 관련이 아닌 글이 섞인다. 경계 문서는 주변 하위 주제(AI를 HR·교육·안전 도구로 쓰는 연구, 현장 기술 도입)에 몰려 있다(D-B12).",
+      "3판 평가 표본은 30건이라 구간이 넓고, 논문도 경계를 넣는 규칙은 이 표본을 본 뒤 정했다(D-A07).",
+      "현재 API는 온도를 지정할 수 없어 같은 설정에서도 판정이 흔들린다. 1판과 2판 사이 뉴스 판정 일치율은 0.975였다(기준 변화분 포함, D-A06)."
+    ],
+    "numbers": [
+      {
+        "label": "말뭉치 뉴스 (관련 + 경계) / 판정한 뉴스",
+        "value": "969 (407 + 562) / 4,593",
+        "source": "runs/20261213-163109-screen/screen_summary.json"
+      },
+      {
+        "label": "말뭉치 논문 (관련 + 경계) / 판정한 논문",
+        "value": "1,066 (639 + 427) / 1,492",
+        "source": "runs/20261213-163109-screen/screen_summary.json"
+      },
+      {
+        "label": "3판 뉴스 정밀도 · 재현율 [95% 구간]",
+        "value": "0.683 [0.395, 0.882] · 0.805 [0.282, 0.921]",
+        "source": "eval/labels_result_v3.json"
+      },
+      {
+        "label": "3판 논문 정밀도 · 재현율 [95% 구간]",
+        "value": "0.865 [0.536, 0.965] · 1.0 [0.785, 1.0]",
+        "source": "eval/labels_result_v3.json"
+      },
+      {
+        "label": "1판 뉴스 정밀도 · 재현율 (출발점)",
+        "value": "0.92 · 0.555",
+        "source": "eval/labels_result.json"
+      },
+      {
+        "label": "3판 전체 판정 시간·비용",
+        "value": "320.9초, $0.26",
+        "source": "runs/20261213-153345-screen/summary.json"
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "title": "하위 주제 찾기",
+    "screen": "하위 주제 지도: 원 크기는 문서 수, 원을 누르면 이름·설명·키워드·변화·실제 글이 나오고, 경계 위주 하위 주제는 점선 원이다.",
+    "does": "글을 임베딩(문장 의미를 숫자 벡터로)하고 출처별 평균을 뺀 뒤, 차원을 줄여 빽빽하게 모인 무리를 찾는다(BERTopic: UMAP + HDBSCAN). 무리마다 두드러진 키워드를 계산하고, LLM이 대표 글과 무작위 표본 제목을 보고 이름과 설명을 지으면 코드가 검사한다.",
+    "concepts": [
+      {
+        "name": "임베딩 · 유사도",
+        "course": "8주차 RAG 기반 트렌드 분석",
+        "why": "단어가 달라도 뜻이 가까운 글을 같은 무리로 묶는다."
+      },
+      {
+        "name": "출력 가드레일",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "토픽 이름의 근거 글이 넘긴 글 안에 있는지, 빈 이름·중복·허용되지 않은 문자를 검사한다."
+      },
+      {
+        "name": "하네스 (시드·설정 고정)",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "시드 42와 설정값을 params.json에 남겨 같은 입력이면 같은 결과를 낸다."
+      },
+      {
+        "name": "토픽모델 · 밀도 기반 군집",
+        "course": "수업 외 (보충)",
+        "why": "토픽 수를 미리 정하지 않고, 어느 무리에도 속하지 않는 글은 '미분류'로 남긴다."
+      }
+    ],
+    "code": {
+      "file": "src/topics.py",
+      "func": "center_by_source",
+      "snippet": "def center_by_source(emb, doc_class):\n    \"\"\"출처별 평균 빼기 (D-B06): 뉴스는 뉴스 평균을, 논문은 논문 평균을 빼고 다시 길이 1로 만든다.\n    문체 차이로 같은 내용이 출처별로 갈라지는 것을 막는다(출처 고정효과 제거).\"\"\"\n    out = emb.copy()\n    for k in np.unique(doc_class):\n        out[doc_class == k] -= emb[doc_class == k].mean(axis=0)\n    return out / np.linalg.norm(out, axis=1, keepdims=True)",
+      "note": "뉴스체와 논문체의 차이 때문에 같은 내용이 출처별로 갈라지지 않도록, 출처마다 평균 벡터를 빼고 다시 정규화한다."
+    },
+    "criteria": [
+      {
+        "rule": "한 글에 하위 주제 하나. 비중은 '그 주제를 주로 다룬 글의 비율'이다.",
+        "decision": "D-B01"
+      },
+      {
+        "rule": "어느 무리에도 속하지 않는 글은 '미분류'로 남겨 비중의 분모에 넣는다.",
+        "decision": "D-B03"
+      },
+      {
+        "rule": "출처별 평균을 빼고 군집한다.",
+        "decision": "D-B06"
+      },
+      {
+        "rule": "최소 군집 크기 = 문서 수의 1.5%(최소 15). 어떤 주제를 넣어도 토픽 하나의 몫 하한이 같다.",
+        "decision": "D-B08"
+      },
+      {
+        "rule": "이름은 출처 구성에 비례한 대표 글 + 무작위 표본 제목으로 짓고, 한글·영문·숫자·기본 기호만 허용한다.",
+        "decision": "D-B09, D-B18"
+      },
+      {
+        "rule": "글의 70% 이상이 '경계' 판정이면 경계 위주 하위 주제로 표시한다.",
+        "decision": "D-B12"
+      }
+    ],
+    "cautions": [
+      "출처 평균을 빼도 한 출처가 90% 이상인 하위 주제가 많다. 실제 관심의 차이와 문체 차이를 완전히 분리하지 못했다(D-B11).",
+      "경계 위주 하위 주제 7개는 관련 없는 글이 섞였을 수 있어 해석에 주의한다(D-B12).",
+      "이름 검사(name_verified)는 형식 검사다. 이름이 내용에 맞는지는 보장하지 않으며, 임베딩은 글의 앞 256토큰만 읽는다(D-B09, D-B07)."
+    ],
+    "numbers": [
+      {
+        "label": "AI와 노동 하위 주제 수 · 미분류 비율",
+        "value": "20개 · 18.1%",
+        "source": "runs/20261214-100333-topics/diagnostics.json"
+      },
+      {
+        "label": "한 출처가 90% 이상인 하위 주제 비율",
+        "value": "0.7",
+        "source": "runs/20261214-100333-topics/diagnostics.json"
+      },
+      {
+        "label": "경계 위주 하위 주제",
+        "value": "7개",
+        "source": "runs/20261214-100333-topics/topics.json"
+      },
+      {
+        "label": "기후변화 첫 실행 하위 주제 수 · 미분류 비율",
+        "value": "23개 · 22.0%",
+        "source": "runs/20261215-003206-topics/diagnostics.json"
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "title": "흐름 계산 · 인사이트",
+    "screen": "요약 탭의 인사이트 3개(제목 + '자세히'), 시간에 따른 변화(95% 구간, 표본 작은 해는 빈 점·점선), 출처별 비교. AI가 쓴 글과 코드가 계산한 숫자를 구분해 표시한다.",
+    "does": "출처·연도별 비중과 구간, 연도 추세 검정, 뉴스−논문 차이를 코드가 계산한다. 인사이트는 코드가 세 패턴(겹침·변화의 장소·사건과 지속)의 사실을 계산하고 LLM은 문장만 쓰며, 문장 속 숫자는 코드가 사실과 대조하고 내용 설명은 LLM이 새 표본과 다시 대조한다(주제 A는 사람이 검토·승인).",
+    "concepts": [
+      {
+        "name": "Python REPL 원칙 (숫자는 코드)",
+        "course": "6주차 · 용어사전 테마 02",
+        "why": "LLM은 숫자를 만들지 않는다. 모든 비중·구간·검정은 코드가 계산한다."
+      },
+      {
+        "name": "검증된 결과 · 환각 제어",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "숫자 대조에 실패한 인사이트는 코드가 만든 문장으로 바꾸고, 그 사실을 기록한다."
+      },
+      {
+        "name": "Human-in-the-loop",
+        "course": "2주차 · 용어사전 테마 01",
+        "why": "미리 돌린 사례 주제의 인사이트는 사람이 읽고 승인한 기록을 남긴다."
+      }
+    ],
+    "code": {
+      "file": "src/insight.py",
+      "func": "check_numbers",
+      "snippet": "def check_numbers(ins, by_id, name_nums):\n    cited = [by_id[i] for i in ins.fact_ids if i in by_id]\n    allowed = {a.replace(\",\", \"\") for f in cited for a in f[\"allowed\"]} | name_nums | METHOD_NUMS\n    allowed |= {a[2:] for a in allowed if a.startswith(\"n=\")}\n    allowed |= {a[:-1] for a in allowed if a[-1:] in (\"개\", \"건\")}      # '20개'를 문장에서 '20'으로 뽑아도 맞게\n    nums = numbers_in(ins.headline + \" \" + \" \".join(ins.details))\n    unmatched = [x for x in nums if x not in allowed]\n    problems = ([\"근거 사실 없음\"] if not cited else []) + ([\"없는 사실 ID\"] if len(cited) < len(ins.fact_ids) else [])\n    return cited, nums, unmatched, problems",
+      "note": "LLM이 쓴 제목·근거 문장에서 숫자를 모두 뽑아, 그 문장이 인용한 사실(코드 계산)에 있는 숫자인지 하나씩 대조한다."
+    },
+    "criteria": [
+      {
+        "rule": "숫자는 코드, LLM은 정해진 칸(검색식·규모 판단·토픽 이름·인사이트 문장)만.",
+        "decision": "D-005"
+      },
+      {
+        "rule": "비중 = n/전체(미분류 포함), 윌슨 구간, 추세는 코크란-아미티지 검정, 여러 하위 주제를 한꺼번에 보므로 BH q값.",
+        "decision": "D-B11"
+      },
+      {
+        "rule": "표본 작은 칸은 표시하고, 인사이트는 q < 0.05인 확실한 차이만.",
+        "decision": "D-B10"
+      },
+      {
+        "rule": "인사이트는 탭 하나로는 안 보이는 세 패턴: 겹침, 변화의 장소, 사건과 지속.",
+        "decision": "D-B17"
+      },
+      {
+        "rule": "해석 확인은 '하위 주제가 무엇에 관한 것인가'만 판정한다. 크기·변화는 코드가 확정한 사실.",
+        "decision": "D-B16"
+      },
+      {
+        "rule": "숫자 대조에 실패한 인사이트는 그 하나만 코드 기본 문장으로 바꾼다.",
+        "decision": "D-B18"
+      },
+      {
+        "rule": "출처 합친 비중은 더하기 방식, 출처 구성 변화 주의 문구를 함께 표시.",
+        "decision": "D-C03"
+      }
+    ],
+    "cautions": [
+      "해석 확인도 같은 계열 LLM이라 독립 검증이 아니다. 그래서 미리 돌린 주제 A만 사람이 검토했고, 현장 실행(주제 B)은 'AI 해석' 표시에 맡긴다(D-B14).",
+      "해마다 뉴스와 논문의 구성이 달라, 한 출처에 몰린 하위 주제는 실제 관심 변화 없이도 합친 비중이 움직일 수 있다(D-C03).",
+      "2022년 뉴스처럼 작은 칸은 구간이 넓다. 화면의 빈 점·점선 칸은 방향만 참고한다(D-031, D-B10)."
+    ],
+    "numbers": [
+      {
+        "label": "주제 A 인사이트 3개: 숫자 대조 · 해석 확인 · 사람 검토",
+        "value": "3개 통과 · supported 1, partial 2 · 3개 승인",
+        "source": "runs/20261214-100333-topics/insights.json"
+      },
+      {
+        "label": "예: 할리우드 작가·배우 파업과 AI",
+        "value": "59건 중 51건(86%)이 2023년, 비중 25.0% → 0.5%(2026년)",
+        "source": "runs/20261214-100333-topics/insights.json"
+      },
+      {
+        "label": "예: 논문 'AI 불안과 직무 불안정성' 비중",
+        "value": "0.0% → 3.2% → 7.7% → 9.5% → 16.1% (2022~2026)",
+        "source": "runs/20261214-100333-topics/insights.json"
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "title": "안전과 통제 (모든 단계 공통)",
+    "screen": "탭 줄 오른쪽 '실행 기록' 버튼을 누르면 단계별 시간·호출 수·비용·검사 결과가 펼쳐지고 Markdown으로 내려받는다. 사전 점검에 걸리면 고치는 방법이 나온다.",
+    "does": "단계 순서·모델·시드는 코드가 고정하고(하네스), 실행 전 사전 점검과 가디언 호출·LLM 비용·반복 상한을 둔다(실행 가드레일). 모든 LLM 호출은 한 함수를 거쳐 형식 검사·재요청과 시간·토큰·비용 기록을 받는다.",
+    "concepts": [
+      {
+        "name": "Agentic Workflow · Single vs Multi-Agent",
+        "course": "2주차 · 용어사전 테마 01, 6주차 · 테마 02",
+        "why": "단계 순서는 코드가 고정하고 단계 안의 판단만 LLM이 맡는 싱글 에이전트. 가장 단순한 구조부터."
+      },
+      {
+        "name": "안전과 통제 ①~⑤ (하네스·입력·실행·출력 가드레일·검증된 결과)",
+        "course": "7주차 Harnessing & Guardrails",
+        "why": "실패해도 멈추거나 표시하고, 틀린 숫자나 키가 화면에 나가지 않게 한다."
+      },
+      {
+        "name": "안전과 통제 ⑥ 트레이싱 · 토큰 비용 · Latency",
+        "course": "14주차 에이전트 성능 평가 및 비용 최적화",
+        "why": "단계별 시간·호출·비용을 runs/<실행ID>/trace.jsonl에 남겨 병목과 비용을 찾는다."
+      }
+    ],
+    "code": {
+      "file": "src/llm.py",
+      "func": "ask_json",
+      "snippet": "    if tracer and tracer.cost_usd >= RUN_BUDGET_USD:\n        raise BudgetExceeded(f\"실행당 비용 상한 ${RUN_BUDGET_USD} 도달\")\n    tool = {\"name\": tool_name, \"description\": tool_desc, \"input_schema\": schema}\n    # ...\n    for attempt in (1, 2):\n        # ...\n        resp = _client.messages.create(model=MODEL, max_tokens=max_tokens, system=system, tools=[tool],\n                                       tool_choice={\"type\": \"tool\", \"name\": tool_name}, messages=messages)\n        # ... (시간·토큰·비용을 실행 기록에 남김)\n        block = next((b for b in resp.content if b.type == \"tool_use\"), None)\n        try:\n            if block is None:\n                raise ValueError(\"도구 호출 없이 답함\")\n            parsed = model_cls.model_validate(block.input)\n        # ... (형식이 틀리면 오류를 알려 주고 한 번 더 묻는다)",
+      "note": "비용 상한을 먼저 확인하고, LLM이 정해진 JSON 형식(도구)으로만 답하게 한 뒤 pydantic으로 검사한다. 틀리면 한 번 더 묻고, 두 번 실패하면 멈춘다."
+    },
+    "criteria": [
+      {
+        "rule": "성능 평가는 안전과 통제 6항목으로.",
+        "decision": "D-006"
+      },
+      {
+        "rule": "단계 순서는 코드가 고정, 수집 단계만 ReAct, 싱글 에이전트.",
+        "decision": "D-004"
+      },
+      {
+        "rule": "LLM은 Claude Haiku 5.5, 모델명은 .env에서 고정.",
+        "decision": "D-007"
+      },
+      {
+        "rule": "사전 점검: 가상환경·패키지·키·판정 기준·임베딩 모델·가디언 남은 호출. 하나라도 실패하면 API를 쓰기 전에 멈춘다.",
+        "decision": "D-C05"
+      },
+      {
+        "rule": "가디언 하루 500회·분당 60회를 여러 실행이 나눠 쓴다.",
+        "decision": "D-003"
+      }
+    ],
+    "cautions": [
+      "가드레일은 실제 실패에서 하나씩 생겼다: 오류 메시지의 키 노출(가림), LLM이 빈 태그 칸에 따옴표를 써 넣은 일(빈칸 정리·후보 목록 검사), 가상환경 없이 시작한 실행(사전 점검). 아직 겪지 않은 유형은 남아 있을 수 있다.",
+      "출력 가드레일은 대부분 형식 검사다. 숫자는 코드로 전부 대조하지만, 이름·해석의 의미가 맞는지는 표본 대조와 사람 검토에 기댄다.",
+      "비용 상한($0.50)은 실행당 LLM 비용만 본다. 가디언 호출 한도는 사전 점검과 본수집 전 점검이 따로 지킨다."
+    ],
+    "numbers": [
+      {
+        "label": "실행당 LLM 비용 상한",
+        "value": "$0.50",
+        "source": "src/llm.py (RUN_BUDGET_USD)"
+      },
+      {
+        "label": "기후변화 첫 실행 본수집 전 점검",
+        "value": "예상 호출 116회, 오늘 남은 499회, 상한 120회",
+        "source": "runs/20261214-235958-pipeline/trace.jsonl"
+      },
+      {
+        "label": "기후변화 첫 실행 단계별 시간 (본수집 · 판정 · 하위 주제)",
+        "value": "400.3초 · 105.2초 · 57.9초",
+        "source": "runs/20261214-235958-pipeline/trace.jsonl"
+      },
+      {
+        "label": "가상환경 없이 시작한 실행이 멈춘 이유",
+        "value": "No module named 'langdetect'",
+        "source": "runs/20261214-201619-pipeline/manifest.json"
+      }
+    ]
+  }
+]

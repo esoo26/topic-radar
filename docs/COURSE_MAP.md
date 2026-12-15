@@ -5,9 +5,9 @@
 | 개념 (출처) | 토픽 레이더에서 맡는 자리 | 구현 위치 |
 |---|---|---|
 | Agentic Workflow / 워크플로 vs 에이전트 (용어사전 테마 01) | 전체 단계 순서 고정, 단계 안의 판단은 LLM | src/pipeline.py (주제 정의 → 수집 계획 → 점검 → 본수집 → 판정 → 토픽, 순서는 코드) |
-| ReAct, Tool-use, 종료 조건 (테마 01) | 수집 루프: 검색어 → 규모 미리보기 → 관찰 → 수정, 최대 3회 | (예정) |
+| ReAct, Tool-use, 종료 조건 (테마 01) | 수집 루프: 검색어 → 규모 미리보기 → 관찰 → 수정, 최대 3회 | src/agent_collect.py run() (생각: ask_json 제안·검토 → 행동·관찰: act_and_observe()가 미리보기 도구 실행 + 표본 판정·윌슨 구간 → 수용/수정, 종료 조건 MAX_ROUNDS·`--rounds`, '수정'인데 변경 없으면 수용) |
 | Human-in-the-loop (테마 01) | 수집 전 검색어·규모 승인, 품질 평가 정답 라벨 | 인사이트 사람 검토: src/insight.py approve |
-| Tool Schema, Search API (테마 02) | 가디언·OpenAlex 도구 정의 | (예정) |
+| Tool Schema, Search API (테마 02) | 가디언·OpenAlex 도구 정의 | src/tools.py (guardian_counts_and_sample·openalex_counts_and_sample·guardian_tags = 루프의 미리보기 도구, TOOL_SCHEMAS = 도구 설명·입력 스키마 형식); LLM 답은 src/llm.py ask_json에서 JSON 스키마 도구로 강제(tool_choice) |
 | Python REPL 원칙 (테마 02) | 숫자는 코드가 계산 | src/topics_shares.py (비중·구간·검정 모두 코드, LLM은 숫자를 만들지 않음) |
 | Single vs Multi-Agent (테마 02) | 싱글 에이전트 선택 근거 (D-004) | docs/DECISIONS.md |
 | API 키, 환경변수, Git (테마 02) | .env, .gitignore, 기록 체계 | .env.example, .gitignore |
