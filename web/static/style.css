@@ -406,4 +406,5 @@ table.data th.c, table.data td.c { text-align: center; }
 .search-btn:disabled { opacity: 0.5; cursor: wait; }
 .search-box .err:empty { display: none; }
 .search-box .err { margin: 6px 4px 0; }
-.src-detail-2 { margin-top: 4px; }
+.src-detail-2 { margin-top: 2px; }
+#start .src-detail:not(.src-detail-2) { margin-top: 18px; margin-bottom: 0; }   /* 기간: 검색 상자와 조금 띄우고, 출처와는 붙인다 */
