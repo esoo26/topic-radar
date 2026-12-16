@@ -228,11 +228,13 @@ loadMethod();
 // 실제 분석 결과의 하위 주제 지도(coords.csv)를 레이더 화면에 깔고, 빔이 지나갈 때 하위 주제가 '잡히는' 모습.
 // 위치는 지도 좌표를 원판 안으로 옮긴 것이라 대략적이다(지도 탭과 같은 의미: 가까울수록 비슷한 내용).
 const RADAR = { blips: [], t0: performance.now(), period: 6000 };
+const RADAR_RUN = "20261216-092145-pipeline";
 async function loadRadar() {
   try {
     const runs = (await (await fetch("/api/runs")).json()).runs || [];
     const ok = runs.filter((r) => r.status === "done" && r.has_result);
-    const pick = ok.find((r) => r.mode === "precomputed") || ok.find((r) => r.mode === "backup") || ok[0];
+    // 레이더에 쓸 결과: '크리스마스' 분석(12/16 사용자 선택) → 없으면 미리 돌린 결과 → 백업 → 가장 최근
+    const pick = ok.find((r) => r.run_id === RADAR_RUN) || ok.find((r) => r.mode === "precomputed") || ok.find((r) => r.mode === "backup") || ok[0];
     if (!pick) return;
     const R = await (await fetch(`/api/result?src=news,paper&run=${encodeURIComponent(pick.run_id)}`)).json();
     const rows = (R.view && R.view.rows) || [];
@@ -256,7 +258,7 @@ async function loadRadar() {
       let deg = (Math.atan2(y, x) * 180) / Math.PI; if (deg < 0) deg += 360;
       return { el: c, x, y, deg, name: p.r.name, show: top.has(p.r.topic), hit: -1e9 };
     });
-    $("#radar-cap").textContent = `'${R.topic_label}' 분석에서 찾은 하위 주제 ${pts.length}개 · 점 크기 = 문서 수`;
+    $("#radar").setAttribute("aria-label", `레이더: '${R.topic_label}' 분석에서 찾은 하위 주제 ${pts.length}개`);
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(tickRadar);
     else RADAR.blips.forEach((b) => b.el.classList.add("lit"));
   } catch (e) { /* 레이더는 꾸밈이라 실패해도 첫 화면은 그대로 */ }

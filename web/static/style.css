@@ -462,3 +462,8 @@ table.data th.c, table.data td.c { text-align: center; }
 .radar figcaption { font-size: 12px; color: var(--ink-subtle); text-align: center; margin-top: 12px; }
 .hero h2 { font-size: clamp(34px, 3.4vw, 46px); }
 .hero .lead { max-width: 34em; }
+/* 12/16: 레이더를 조금 작게 → 첫 화면 안에 특징 띠까지 보이게, 글자는 살짝 크게 */
+.hero { padding: 44px 48px 36px; gap: 48px; grid-template-columns: minmax(0, 1.25fr) minmax(280px, 1fr); }
+.radar { max-width: min(430px, 56vh); justify-self: center; width: 100%; }
+.hero h2 { font-size: clamp(36px, 3.6vw, 50px); }
+.hero .lead { font-size: 19px; }
