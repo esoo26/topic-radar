@@ -1,0 +1,50 @@
+{
+  "topic": "기본소득",
+  "topic_en": "Basic income (기본소득) — policy proposals, pilots, and debate on unconditional regular cash payments",
+  "core": "Basic income is a policy in which a government or organisation pays every member of a defined population a regular cash amount without a means test or work requirement. The topic covers proposals, pilots, evaluations, and public debate about such unconditional universal cash transfers.",
+  "include": [
+    "Proposals, platforms, or legislation to introduce a universal basic income or basic income dividend, including national, regional, or municipal versions (e.g., a candidate's pledge for monthly payments to all adults)",
+    "Pilot programmes or experiments that give unconditional regular cash to all residents of a area or to a defined group without means testing (e.g., Finland's 2017–2018 pilot, Stockton's guaranteed income trial, Korea's regional 기본소득 trials)",
+    "Empirical evaluations of basic income pilots or universal cash transfers, covering employment, health, poverty, or wellbeing outcomes",
+    "Economic or fiscal analysis of how a universal basic income would be financed, its distributional effects, or its cost",
+    "Debate pieces on the ethics, justification, or political feasibility of basic income, including arguments about automation-driven job loss",
+    "Coverage of 기본소득 as a political issue in Korea, including party positions, local government ordinances, and the difference between 기본소득 and 재난지원금 or 기본대출"
+  ],
+  "exclude": [
+    "Means-tested or conditional transfers such as 기초생활보장, 생계급여, earned income tax credits, or negative income tax schemes that require income checks, unless the document explicitly frames them as a basic income",
+    "One-off emergency relief payments (e.g., COVID-19 relief checks, 재난지원금) with no stated plan for regular recurring payments, unless the document links them to a basic income proposal",
+    "Generic articles about universal basic services (free healthcare, education, housing) without a cash payment component",
+    "Papers that mention basic income only in a reference list, a single sentence of background, or a list of policy options, with no discussion of it",
+    "Articles about job guarantees, minimum wage, or wage subsidies that do not propose unconditional cash to all"
+  ],
+  "boundary": [
+    "EXCLUDE one-off emergency relief payments (e.g., 재난지원금) unless the document explicitly links them to a proposal for regular recurring basic income.",
+    "EXCLUDE means-tested or work-conditioned cash transfers even if they are labelled 기본소득 or 'basic income', unless the document describes the scheme as universal and unconditional.",
+    "INCLUDE documents where basic income is one of several discussed topics if the excerpt gives a substantive argument, evaluation, or design detail about it, not just a passing mention."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "재난지원금처럼 일회성으로 전 국민에게 현금을 주는 기사 (예: '전 국민 10만 원 지급')도 기본소득에 포함할까요? 정기 지급 계획이 없는 경우입니다.",
+      "option": "b",
+      "label": "제외: 정기 지급 계획 또는 기본소득 연결이 명시된 경우만 포함",
+      "default": false
+    },
+    "q2": {
+      "question": "자산조사나 근로 조건이 붙은 현금 복지(예: 근로장려금, 음의 소득세, 청년 기본소득이라 부르지만 소득 기준이 있는 사업)를 기본소득으로 볼까요?",
+      "option": "b",
+      "label": "설계 기준: 보편성·무조건성이 있어야 포함, 명칭만으로는 불인정",
+      "default": false
+    },
+    "q3": {
+      "question": "기본소득을 주로 다루지 않고 자동화·실업 논쟁이나 복지국가 개혁을 다루면서 기본소득을 여러 대안 중 하나로 짧게 언급하는 기사는 포함할까요? (예: '로봇세와 기본소득이 대안으로 거론된다')",
+      "option": "b",
+      "label": "실질 논의: 기본소득에 대해 찬반이나 설계를 구체적으로 논하면 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Basic income (기본소득) — policy proposals, pilots, and debate on unconditional regular cash payments.\nBasic income is a policy in which a government or organisation pays every member of a defined population a regular cash amount without a means test or work requirement. The topic covers proposals, pilots, evaluations, and public debate about such unconditional universal cash transfers.\nINCLUDE documents about:\n- Proposals, platforms, or legislation to introduce a universal basic income or basic income dividend, including national, regional, or municipal versions (e.g., a candidate's pledge for monthly payments to all adults)\n- Pilot programmes or experiments that give unconditional regular cash to all residents of a area or to a defined group without means testing (e.g., Finland's 2017–2018 pilot, Stockton's guaranteed income trial, Korea's regional 기본소득 trials)\n- Empirical evaluations of basic income pilots or universal cash transfers, covering employment, health, poverty, or wellbeing outcomes\n- Economic or fiscal analysis of how a universal basic income would be financed, its distributional effects, or its cost\n- Debate pieces on the ethics, justification, or political feasibility of basic income, including arguments about automation-driven job loss\n- Coverage of 기본소득 as a political issue in Korea, including party positions, local government ordinances, and the difference between 기본소득 and 재난지원금 or 기본대출\nEXCLUDE documents about:\n- Means-tested or conditional transfers such as 기초생활보장, 생계급여, earned income tax credits, or negative income tax schemes that require income checks, unless the document explicitly frames them as a basic income\n- One-off emergency relief payments (e.g., COVID-19 relief checks, 재난지원금) with no stated plan for regular recurring payments, unless the document links them to a basic income proposal\n- Generic articles about universal basic services (free healthcare, education, housing) without a cash payment component\n- Papers that mention basic income only in a reference list, a single sentence of background, or a list of policy options, with no discussion of it\n- Articles about job guarantees, minimum wage, or wage subsidies that do not propose unconditional cash to all\nBoundary decisions (set by the researcher):\n- EXCLUDE one-off emergency relief payments (e.g., 재난지원금) unless the document explicitly links them to a proposal for regular recurring basic income.\n- EXCLUDE means-tested or work-conditioned cash transfers even if they are labelled 기본소득 or 'basic income', unless the document describes the scheme as universal and unconditional.\n- INCLUDE documents where basic income is one of several discussed topics if the excerpt gives a substantive argument, evaluation, or design detail about it, not just a passing mention.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "39b50faeb3cd"
+}

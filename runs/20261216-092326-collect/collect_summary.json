@@ -1,0 +1,189 @@
+{
+  "approval_run": "20261216-092157-agent-collect",
+  "queries": {
+    "news_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Father Christmas\" OR \"Santa Claus\") AND (tradition OR shopping OR church OR celebrate OR celebration OR gifts OR carols OR dinner OR market OR festive OR advent OR nativity OR presents)",
+    "news_tag": "lifeandstyle/christmas",
+    "news_tag_query": "holiday OR festive OR shopping OR gifts OR celebrate OR tradition OR church OR dinner",
+    "paper_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Santa Claus\" OR \"Christmas tree\" OR \"Christmas market\") AND (holiday OR tradition OR celebration OR custom OR practice OR observance OR shopping OR festive OR season)",
+    "paper_title_query": "Christmas"
+  },
+  "news": {
+    "raw": 1459,
+    "roundup": 9,
+    "dedup": 1437,
+    "by_year": {
+      "2022": 316,
+      "2023": 321,
+      "2024": 304,
+      "2025": 279,
+      "2026": 217
+    },
+    "matched_by": {
+      "news_full": 1249,
+      "news_tag": 175,
+      "both": 13
+    }
+  },
+  "papers": {
+    "sampled": 310,
+    "non_english": 4,
+    "kept": 306,
+    "seed": 42,
+    "by_year": {
+      "2022": 34,
+      "2023": 80,
+      "2024": 54,
+      "2025": 66,
+      "2026": 72
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 1280,
+        "total": 6961,
+        "drawn": 1271,
+        "calls": 31,
+        "by_year": {
+          "2022": {
+            "total": 1582,
+            "allocated": 291,
+            "pages": 32,
+            "pages_drawn": [
+              1,
+              8,
+              9,
+              24,
+              28,
+              32
+            ],
+            "kept": 282,
+            "rate": 0.1783
+          },
+          "2023": {
+            "total": 1526,
+            "allocated": 281,
+            "pages": 31,
+            "pages_drawn": [
+              4,
+              5,
+              18,
+              22,
+              24,
+              30
+            ],
+            "kept": 281,
+            "rate": 0.1841
+          },
+          "2024": {
+            "total": 1416,
+            "allocated": 260,
+            "pages": 29,
+            "pages_drawn": [
+              2,
+              7,
+              13,
+              14,
+              16,
+              28
+            ],
+            "kept": 260,
+            "rate": 0.1836
+          },
+          "2025": {
+            "total": 1401,
+            "allocated": 258,
+            "pages": 29,
+            "pages_drawn": [
+              3,
+              11,
+              17,
+              20,
+              21,
+              22
+            ],
+            "kept": 258,
+            "rate": 0.1842
+          },
+          "2026": {
+            "total": 1036,
+            "allocated": 190,
+            "pages": 21,
+            "pages_drawn": [
+              1,
+              3,
+              8,
+              10
+            ],
+            "kept": 190,
+            "rate": 0.1834
+          }
+        }
+      },
+      "news_tag": {
+        "target": 220,
+        "total": 1197,
+        "drawn": 188,
+        "calls": 11,
+        "by_year": {
+          "2022": {
+            "total": 229,
+            "allocated": 42,
+            "pages": 5,
+            "pages_drawn": [
+              3
+            ],
+            "kept": 42,
+            "rate": 0.1834
+          },
+          "2023": {
+            "total": 275,
+            "allocated": 51,
+            "pages": 6,
+            "pages_drawn": [
+              2,
+              6
+            ],
+            "kept": 51,
+            "rate": 0.1855
+          },
+          "2024": {
+            "total": 242,
+            "allocated": 44,
+            "pages": 5,
+            "pages_drawn": [
+              3
+            ],
+            "kept": 44,
+            "rate": 0.1818
+          },
+          "2025": {
+            "total": 272,
+            "allocated": 50,
+            "pages": 6,
+            "pages_drawn": [
+              6
+            ],
+            "kept": 22,
+            "rate": 0.0809
+          },
+          "2026": {
+            "total": 179,
+            "allocated": 33,
+            "pages": 4,
+            "pages_drawn": [
+              4
+            ],
+            "kept": 29,
+            "rate": 0.162
+          }
+        }
+      }
+    }
+  }
+}

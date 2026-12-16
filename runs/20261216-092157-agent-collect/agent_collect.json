@@ -1,0 +1,1958 @@
+{
+  "topic": "크리스마스",
+  "definition": "Topic: Christmas (the holiday, its customs, and its commercial and cultural practice).\nDocuments about Christmas as a holiday: its religious observance, traditions, customs, and the social, commercial, and cultural practices that surround it each December. The central object is the Christmas holiday itself and how people celebrate, observe, or market it.\nINCLUDE documents about:\n- Religious observance of Christmas: church services, Nativity and Advent events, Christmas Eve and Christmas Day masses, and clergy or congregation statements about the holiday\n- Holiday traditions and customs: Christmas trees, gift-giving, Santa Claus, Christmas cards, carols, Christmas dinners, and family rituals\n- Commercial Christmas: holiday shopping seasons, Christmas sales, retail promotions, Christmas advertising campaigns, and gift spending reports\n- Christmas-specific public events and entertainment: Christmas markets, light festivals, Christmas films, specials, and concerts presented as Christmas programming\n- Social and policy coverage of the holiday season: Christmas holiday closures, public-holiday debates, charity drives tied to Christmas, and holiday-season worker issues\n- Scholarly studies of Christmas practices, history, or meaning, including sociology, anthropology, and religious studies of the holiday\nEXCLUDE documents about:\n- Documents that mention Christmas only in passing as a date or deadline (e.g., 'the product ships before Christmas' or 'the bill is due December 25') with no focus on the holiday\n- Year-end or New Year topics that do not center on Christmas (e.g., New Year's resolutions, Lunar New Year, general year-end financial reports)\n- Other December or winter holidays where Christmas is not the subject (e.g., Hanukkah, Diwali, Yule) unless the document compares them directly with Christmas\n- Christmas used as a name or metaphor without the holiday as subject (e.g., a band named 'Christmas Eve', a car model 'Christmas Blue', or a phrase like 'Christmas came early' about an unrelated event)\n- Pure Christian theology or doctrine of the Incarnation that does not discuss the holiday or its observance\nBoundary decisions (set by the researcher):\n- INCLUDE general year-end or holiday-season shopping and advertising reports (December gift buying, end-of-year sales) even when Christmas is not named, because they are the commercial side of the Christmas season.\n- INCLUDE a document only if Christmas is its main subject as shown in the title or excerpt; EXCLUDE documents where Christmas is just a setting, backdrop, or a seasonal date for an unrelated event.\n- INCLUDE films, songs, books, and shows set during Christmas or presented as holiday programming, even when the story's main theme is not Christmas.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261216-092052-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "baileys-christmas/baileys-christmas",
+      "name": "Baileys Christmas"
+    },
+    {
+      "id": "christmas-gifts/christmas-gifts",
+      "name": "Christmas gifts"
+    },
+    {
+      "id": "christmas-breaks/christmas-breaks",
+      "name": "Christmas Breaks"
+    },
+    {
+      "id": "christmas-shop/christmas-shop",
+      "name": "Christmas Shop"
+    },
+    {
+      "id": "billingtons-christmas/billingtons-christmas",
+      "name": "Billington's christmas"
+    },
+    {
+      "id": "lifeandstyle/christmas",
+      "name": "Christmas"
+    },
+    {
+      "id": "mr-porter-christmas/mr-porter-christmas",
+      "name": "Mr Porter Christmas"
+    },
+    {
+      "id": "media/christmas-ads",
+      "name": "Christmas ads"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Father Christmas\" OR \"Santa Claus\") AND (tradition OR shopping OR church OR celebrate OR celebration OR gifts OR carols OR dinner OR market OR festive OR holiday OR advent OR nativity OR presents)",
+        "news_tag": "",
+        "news_tag_query": "Christmas",
+        "paper_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Santa Claus\" OR \"Christmas tree\" OR \"Christmas market\") AND (holiday OR tradition OR celebration OR custom OR practice OR observance OR shopping OR festive OR season)",
+        "paper_title_query": "Christmas"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 1732,
+            "2023": 1658,
+            "2024": 1541,
+            "2025": 1488,
+            "2026": 1111
+          },
+          "sample": [
+            {
+              "id": "sport/2026/aug/11/portland-lloyd-center-ice-rink-closure-tonya-harding",
+              "title": "The last lap at Lloyd Center: how America is losing its mall ice rinks",
+              "text": "The rink where Tonya Harding first skated was an affordable community institution for six decades. Its closure echoes the disappearance of mall ice across the US",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "environment/2026/aug/11/east-london-blocks-residents-without-water-supply-tower-hamlets",
+              "title": "They cannot even flush their toilets: life in east London blocks where taps often run dry",
+              "text": "Devons Road estate residents describe months-long ordeal of not being able to wash, clean or cook for much of the day",
+              "date": "2026-08-11"
+            },
+            {
+              "id": "tv-and-radio/2026/aug/10/i-cant-watch-it-without-sobbing-your-happiest-tv-endings",
+              "title": "‘I can’t watch it without sobbing’: your happiest TV endings",
+              "text": "From poignant farewells to adorable cuddly toy monkeys, these are the televisual finales that turn Guardian readers into puddles of joy",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "lifeandstyle/2026/aug/11/job-that-changed-me-toy-r-us-store",
+              "title": "A job that changed me: Working at a toy store was my teen feminist awakening ",
+              "text": "I loved the business of selling toys – it felt like I was selling joy. But my least favourite part was the gendered language",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "business/2026/aug/10/john-lewis-managing-director-peter-ruis-quits-job",
+              "title": "John Lewis managing director Peter Ruis quits job after less than three years",
+              "text": "Surprise departure comes after department store chain’s chair warned of ‘really tough trading conditions’",
+              "date": "2026-08-10"
+            },
+            {
+              "id": "lifeandstyle/2026/aug/09/readers-reply-what-do-you-wish-you-could-buy-in-vending-machines",
+              "title": "Readers reply: What do you wish you could buy in vending machines?",
+              "text": "The long-running series in which readers answer other readers’ questions on subjects ranging from trivial flights of fancy to profound scientific and philosophical concepts",
+              "date": "2026-08-09"
+            },
+            {
+              "id": "environment/2026/aug/08/rosemary-parslow-obituary",
+              "title": "Rosemary Parslow obituary",
+              "text": "Conservationist who became an authority on the wildlife of the Isles of Scilly and collected specimens for the Natural History Museum",
+              "date": "2026-08-08"
+            },
+            {
+              "id": "business/2026/aug/07/july-jobs-report-middle-east-conflict",
+              "title": "US unexpectedly lost 23,000 jobs in July as slump in growth continues",
+              "text": "Estimates for previous two months were revised down sharply but unemployment rate held steady at 4.1%",
+              "date": "2026-08-07"
+            },
+            {
+              "id": "sport/2026/aug/07/dazn-australia-test-series-rights-bangladesh-cricket",
+              "title": "Dazn buys Australia series rights as platforms jostle over England white-ball tour",
+              "text": "Dazn has bought the UK rights for Australia’s Test series against Bangladesh in a landmark deal for the streaming platform",
+              "date": "2026-08-07"
+            },
+            {
+              "id": "tv-and-radio/2026/aug/07/hamnet-to-on-falling-the-seven-best-films-to-watch-on-tv-this-week",
+              "title": "Hamnet to On Falling: the seven best films to watch on TV this week",
+              "text": "The gut-wrenching performance that won Jessie Buckley an Oscar. Plus, a powerful critique of the gig economy by debut director Laura Carreira",
+              "date": "2026-08-07"
+            },
+            {
+              "id": "lifeandstyle/ng-interactive/2025/dec/19/last-minute-christmas-gift-ideas-best-presents-australia",
+              "title": "Last-minute Christmas gift ideas: 56 of the best presents to buy in a pinch in Australia",
+              "text": "The best thoughtful gifts you can buy for Christmas – even when time is running out",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "thefilter-us/2025/dec/18/what-readers-bought",
+              "title": "Sleep masks, mug warmers and mini projectors: the products our readers flocked to in 2025",
+              "text": "We recommended hundreds of products in 2025, but these 11 really struck a chord with Filter US readers",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "us-news/2025/dec/18/pope-new-york-archbishop-trump-immigration",
+              "title": "Pope’s naming of New York archbishop signals continued challenge to Trump on immigration",
+              "text": "Ronald Hicks, who endorsed message condemning ICE raids, to lead one of biggest US archdioceses",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "politics/2025/dec/18/sir-keir-eliot-ness-radon-liz-proving-tv-gold-another-year-of-westminster-psychodrama",
+              "title": "From Keir as Eliot Ness to Radon Liz on YouTube – the 2025 alternative politics awards",
+              "text": "With the Christmas recess stopping our politicians causing more havoc, it’s time for the Guardian’s parliamentarian of the year awards",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "society/2025/dec/18/nhs-england-on-high-alert-as-flu-admissions-surge-amid-staff-strikes",
+              "title": "Stay at home if you have flu symptoms, experts urge amid fears of second surge",
+              "text": "NHS England on high alert as admissions reach all-time high for this time of year",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "uk-news/2025/dec/18/how-tommy-robinson-has-completely-missed-the-christian-message",
+              "title": "How Tommy Robinson has completely missed the Christian message | Letters",
+              "text": "<strong>Letters: </strong>Readers respond to the far-right extremist’s conversion and his recent ‘Unite the Kingdom’ carols event",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "thefilter/2025/dec/18/how-to-host-stress-free-christmas",
+              "title": "Make lists, borrow bedding and put a bow on everything: how to host a stress-free Christmas",
+              "text": "With a bit of planning, plenty of delegation and the right home comforts, you can reduce the Christmas cortisol",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "science/2025/dec/18/swearing-can-boost-performance-lowering-inhibitions-study",
+              "title": "Don’t hold back, swearing can boost performance by lowering inhibitions, study finds",
+              "text": "Study finds dropping an expletive can raise confidence and help people push harder during physically demanding tasks",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "business/2025/dec/18/bank-of-england-interest-rate-cut-inflation-monetary-policy-committee",
+              "title": "Narrow Bank of England vote puts end of interest rate-cutting cycle in sight",
+              "text": "Another reduction expected next year but monetary policy committee is deeply divided over inflation prospects",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "football/2025/dec/18/rehanne-skinner-west-ham-manager-exit-wsl",
+              "title": "Rehanne Skinner sacked as West Ham manager with club second-bottom of WSL",
+              "text": "West Ham have sacked their women’s team manager, Rehanne Skinner, saying ‘recent results have not matched expectations’",
+              "date": "2025-12-18"
+            },
+            {
+              "id": "football/2022/dec/29/rodgers-eyes-january-shopping-spree-as-stale-leicester-look-for-a-refresh",
+              "title": "Rodgers eyes January shopping spree as stale Leicester look for a refresh",
+              "text": "The coach has an exquisite eye for a purchase this time of year and is looking for a winger, left-back and centre-back in the sales",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "commentisfree/2022/dec/29/no-such-thing-freak-weather-2023-storm-elliott",
+              "title": "There’s no such thing as ‘freak’ weather any more – and 2023 already looks like a disaster movie | John Vidal",
+              "text": "Why are the world’s leaders still in denial about extreme weather, asks former Guardian environment editor John Vidal",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/29/are-you-bored-yet-round-up-the-kids-lace-up-your-skates-visit-an-ice-cave-or-even-walk-through-some-lungs",
+              "title": "Are you bored yet? Round up the kids, lace up your skates, visit an ice cave or even walk through some lungs",
+              "text": "Break with tradition, abandon the sofa and visit some of the country’s new winter attractions. Fun for all the family",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "commentisfree/2022/dec/30/change-isnt-graceful-but-we-live-in-a-graceless-age-so-happy-new-year-now-get-on-with-it",
+              "title": "Change isn’t graceful but we live in a graceless age. So happy new year – now get on with it! | Jack Vening",
+              "text": "What do you have to lose? You have so much potential and you’re here for such a brief moment",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "film/2022/dec/29/the-best-new-years-eve-scenes-ranked",
+              "title": "The best New Year’s Eve scenes – ranked",
+              "text": "We trawl acres of celluloid for the best New Year’s Eves, from romcoms and musicals to gangster flicks and comedies, from parties-for-two to hellishly elaborate dance sequences",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "artanddesign/2022/dec/29/i-expected-an-lp-but-it-was-a-watercolour-map-of-melbourne-the-christmas-present-ill-never-forget",
+              "title": "‘I expected an LP, but it was a watercolour map of Melbourne’ – the Christmas present I’ll never forget",
+              "text": "My tough scouser grandma was a weaver of yarns, a teller of blitz stories, a bowler for Lancashire – and painter of meticulous maps as unforgettable as her",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "business/2022/dec/29/kitten-boom-battersea-dogs-cats-home-blamed-cost-living-crisis",
+              "title": "Kitten boom at Battersea Dogs & Cats Home blamed on cost of living crisis",
+              "text": "Centre in London says record number born on site is a result of fewer people being able to afford cost of neutering",
+              "date": "2022-12-29"
+            },
+            {
+              "id": "society/2022/dec/28/police-cannabis-citation-dying-cancer-patient-kansas",
+              "title": "A dying US cancer patient used cannabis to ease pain. His hospital called the police",
+              "text": "‘You’d think they would have shown compassion’: patient’s son decries Kansas police who issued citation as father suffered",
+              "date": "2022-12-28"
+            },
+            {
+              "id": "tv-and-radio/2022/dec/28/mayflies-review-bleak-drama-death-betrayal-best-friends-80s-indie-soundtrack",
+              "title": "Mayflies review – Martin Compston reveals hidden depths in this drama of death and betrayal",
+              "text": "The Line of Duty actor displays impressive restraint in this series – an adaptation of a novel about a fortysomething who makes a death pact due to his terminal cancer",
+              "date": "2022-12-28"
+            },
+            {
+              "id": "world/2022/dec/28/with-weeds-on-the-tarmac-a-deserted-southend-airport-looks-to-the-future",
+              "title": "With weeds on the forecourt, a deserted Southend airport looks to the future",
+              "text": "All scheduled flights have ceased at London’s sixth airport, but some think there may still be logic to it as a business",
+              "date": "2022-12-28"
+            }
+          ],
+          "precision": {
+            "k": 2,
+            "n": 30,
+            "p": 0.07,
+            "ci95": [
+              0.02,
+              0.21
+            ]
+          },
+          "est_relevant_total": 502,
+          "irrelevant_examples": [
+            {
+              "title": "The last lap at Lloyd Center: how America is losing its mall ice rinks",
+              "why": "Mall ice rink closures are unrelated to Christmas as a holiday."
+            },
+            {
+              "title": "They cannot even flush their toilets: life in east London blocks where taps often run dry",
+              "why": "Water supply problems in London estates have no connection to Christmas."
+            },
+            {
+              "title": "‘I can’t watch it without sobbing’: your happiest TV endings",
+              "why": "Reader-picked TV finales do not concern Christmas."
+            },
+            {
+              "title": "A job that changed me: Working at a toy store was my teen feminist awakening ",
+              "why": "A personal essay about toy-store work does not center on Christmas."
+            },
+            {
+              "title": "John Lewis managing director Peter Ruis quits job after less than three years",
+              "why": "A retail executive's departure is not about Christmas trading or the holiday."
+            },
+            {
+              "title": "Readers reply: What do you wish you could buy in vending machines?",
+              "why": "Vending machine reader Q&A has no Christmas focus."
+            }
+          ],
+          "judgments": {
+            "sport/2026/aug/11/portland-lloyd-center-ice-rink-closure-tonya-harding": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Mall ice rink closures are unrelated to Christmas as a holiday."
+            },
+            "environment/2026/aug/11/east-london-blocks-residents-without-water-supply-tower-hamlets": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Water supply problems in London estates have no connection to Christmas."
+            },
+            "tv-and-radio/2026/aug/10/i-cant-watch-it-without-sobbing-your-happiest-tv-endings": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Reader-picked TV finales do not concern Christmas."
+            },
+            "lifeandstyle/2026/aug/11/job-that-changed-me-toy-r-us-store": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A personal essay about toy-store work does not center on Christmas."
+            },
+            "business/2026/aug/10/john-lewis-managing-director-peter-ruis-quits-job": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A retail executive's departure is not about Christmas trading or the holiday."
+            },
+            "lifeandstyle/2026/aug/09/readers-reply-what-do-you-wish-you-could-buy-in-vending-machines": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Vending machine reader Q&A has no Christmas focus."
+            },
+            "environment/2026/aug/08/rosemary-parslow-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "An obituary of a conservationist is unrelated to Christmas."
+            },
+            "business/2026/aug/07/july-jobs-report-middle-east-conflict": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A monthly jobs report is unrelated to the Christmas holiday."
+            },
+            "sport/2026/aug/07/dazn-australia-test-series-rights-bangladesh-cricket": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Cricket broadcasting rights have no connection to Christmas."
+            },
+            "tv-and-radio/2026/aug/07/hamnet-to-on-falling-the-seven-best-films-to-watch-on-tv-this-week": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A weekly TV film listing with no Christmas programming focus."
+            },
+            "lifeandstyle/ng-interactive/2025/dec/19/last-minute-christmas-gift-ideas-best-presents-australia": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "A guide to Christmas gift-buying is squarely about holiday gift-giving customs and commerce."
+            },
+            "thefilter-us/2025/dec/18/what-readers-bought": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "A year-end list of popular products does not clearly tie to holiday shopping or Christmas."
+            },
+            "us-news/2025/dec/18/pope-new-york-archbishop-trump-immigration": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A church appointment and immigration politics do not concern the Christmas holiday."
+            },
+            "politics/2025/dec/18/sir-keir-eliot-ness-radon-liz-proving-tv-gold-another-year-of-westminster-psychodrama": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A political awards piece mentions the Christmas recess only as a timing setting."
+            },
+            "society/2025/dec/18/nhs-england-on-high-alert-as-flu-admissions-surge-amid-staff-strikes": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Flu admissions and NHS staffing do not center on Christmas."
+            },
+            "uk-news/2025/dec/18/how-tommy-robinson-has-completely-missed-the-christian-message": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Letters on a far-right figure's 'Unite the Kingdom' carols event touch on Christmas-season religious events but the holiday is not clearly the subject."
+            },
+            "thefilter/2025/dec/18/how-to-host-stress-free-christmas": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "A guide to hosting a Christmas gathering addresses holiday customs and celebration directly."
+            },
+            "science/2025/dec/18/swearing-can-boost-performance-lowering-inhibitions-study": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A study on swearing and performance has no connection to Christmas."
+            },
+            "business/2025/dec/18/bank-of-england-interest-rate-cut-inflation-monetary-policy-committee": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Bank of England rate policy is unrelated to Christmas."
+            },
+            "football/2025/dec/18/rehanne-skinner-west-ham-manager-exit-wsl": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A football manager sacking is unrelated to Christmas."
+            },
+            "football/2022/dec/29/rodgers-eyes-january-shopping-spree-as-stale-leicester-look-for-a-refresh": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "January transfer shopping in football does not concern the Christmas holiday."
+            },
+            "commentisfree/2022/dec/29/no-such-thing-freak-weather-2023-storm-elliott": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A column on extreme weather does not concern Christmas."
+            },
+            "lifeandstyle/2022/dec/29/are-you-bored-yet-round-up-the-kids-lace-up-your-skates-visit-an-ice-cave-or-even-walk-through-some-lungs": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Winter family attraction ideas during the holidays may not be Christmas-specific based on the excerpt."
+            },
+            "commentisfree/2022/dec/30/change-isnt-graceful-but-we-live-in-a-graceless-age-so-happy-new-year-now-get-on-with-it": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A New Year essay does not center on Christmas."
+            },
+            "film/2022/dec/29/the-best-new-years-eve-scenes-ranked": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "The focus is New Year's Eve scenes, not Christmas."
+            },
+            "artanddesign/2022/dec/29/i-expected-an-lp-but-it-was-a-watercolour-map-of-melbourne-the-christmas-present-ill-never-forget": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "A personal memoir about a Christmas present touches on gift-giving, but the holiday is only the framing device."
+            },
+            "business/2022/dec/29/kitten-boom-battersea-dogs-cats-home-blamed-cost-living-crisis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A kitten population story is unrelated to Christmas."
+            },
+            "society/2022/dec/28/police-cannabis-citation-dying-cancer-patient-kansas": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A police and cannabis story has no connection to Christmas."
+            },
+            "tv-and-radio/2022/dec/28/mayflies-review-bleak-drama-death-betrayal-best-friends-80s-indie-soundtrack": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A drama review about terminal illness is unrelated to Christmas."
+            },
+            "world/2022/dec/28/with-weeds-on-the-tarmac-a-deserted-southend-airport-looks-to-the-future": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "An airport's status is unrelated to Christmas."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 40,
+            "2023": 88,
+            "2024": 58,
+            "2025": 79,
+            "2026": 79
+          },
+          "abstract_rate": 0.901,
+          "sample": [
+            {
+              "id": "W4392523211",
+              "title": "Are the Fasts of the Apostles, the Dormition and Christmas Obligatory or Voluntary (or Even Prohibited)? Religious Controversy in Eleventh- and Twelfth-Century Byzantium",
+              "text": "This article seeks to cast light on a debate in eleventh- and twelfth-century Byzantium. At that time it was discussed whether the fasts of the Apostles, the Dormition and Christmas were obligatory or a matter of personal choice. The champions of the latter view argued that there was no canon requiring their observance. Others accused them of laxity but found it difficult to argue their case. Since proof texts were few and far between and not as informative as they would have wished the defenders of the fasts came to quite different conclusions.",
+              "date": "2024"
+            },
+            {
+              "id": "W4413874223",
+              "title": "THE ROLE AND SIGNIFICANCE OF CHRISTMAS IN THE FORMATION OF SPIRITUAL LIFE",
+              "text": "Aim: The main research goal was to show the influence of Christmas on shaping and forming the everyday life of a selected group of students. In addition, the goal was to determine to what extent Christmas influences the integration of the family community. Methods: The study used the diagnostic survey method using a survey tool. In addition, the method of analysis and synthesis of literature and research results, the monographic-descriptive method and statistical data analysis were used. Results: Both human and spiritual formation of each person requires permanent action on the part of the person, as well as all entities participating in the process of education and pedagogy. The conducted research has shown that the time of Christmas experienced in the Catholic spirit and Catholic tradition has a significant meaning for the spiritual deepening of the individual. This time is an opportunity for personal reflection on one's spiritual life and strengthening faith in God and family ties. Conclusion: Based on the analysis of the research results, it can be stated that Christmas time has a significant meaning for the further development of a person's spiritual life. Establishing a proper model of life based on Catholic values has a significant impact on all the values and aspects of life. A modern person who is sensitive and filled with certain ideals perceives the contemporary trends of secularization and contempt for a culture based on Christian values quite critically. Originality: Human life, and especially its ethical and moral aspect, has a very significant impact on the shape of one's personality in the present and future. In an era of many turmoils, threats and anxieties, it is necessary to base one's model of life on the right foundation built on the basis of Christian axiology. An important and key element of human life remains one's fidelity to the tradition and teachings of the Church. Keyword: faith, life. formation, shaping, catholic values, morality, ethics, Christmas.",
+              "date": "2025"
+            },
+            {
+              "id": "W4310380707",
+              "title": "Money-saving tips, cards and apps to cut your Christmas costs",
+              "text": "Discover the apps and discount cards that can save you money on everything from food shopping and eating out to fuel bills",
+              "date": "2022"
+            },
+            {
+              "id": "W7247717208",
+              "title": "Study on the Cultural Influence and Ethical Lessons in Korean Society with a Focus on the Novel “A Christmas Carol” by Charles Dickens",
+              "text": "In the global context, particularly in Christian nations, Christmas is considered a culturally and ethically significant time. In this study, we examine Charles Dickens' novel, “A Christmas Carol,” and the celebration of Christmas in Korea. We explore the values of Christmas in Korea derived from the significance and importance of this novel. These values include repentance, empathy, compassion, and the importance of humanity. Korean Christmas is regarded as a time for practicing these values, bearing a message akin to the transformation of characters like Scrooge. Furthermore, “A Christmas Carol” conveys a message of improvement and change over time, emphasizing change and growth in Korean Christmas. People reflect on their past, correct their mistakes, nurture hope for the future, and experience personal growth and transformation. Additionally, the novel raises awareness of social injustice and inequality, offering alternatives. In Korean society, Christmas encourages the willingness to care for and help others, facilitating discussions and understanding of societal issues. For these reasons, “A Christmas Carol” is considered a culturally and ethically significant time in Korean Christmas, and the two are intertwined in various aspects. This study explores the interaction between cultural change and ethical teachings by 'A Christmas Carol' and investigates the impact of this work on Christmas culture and social change. It serves as the basis for emphasizing moral principles and humanity during the Christmas season, and this research provides suggestions for future research directions, aiming to deepen the understanding of Dickens' work and the importance of “A Christmas Carol.” Through these efforts, it is expected that valuable insights into the connection between Christmas culture and moral messages will be gained. In this study, we will delve into the enduring appeal and cultural significance of “A Christmas Carol,” discussing how this novel has evolved into a beloved holiday tradition and a true symbol of Christmas. We will also examine the adaptation of this novel into various media and its influence on holiday season celebrations. Insights into the impact of this novel on Korean society and its continued significance in modern times will be provided, suggesting a direction for a healthier and more desirable path for Korean society.",
+              "date": "2023"
+            },
+            {
+              "id": "W4223429928",
+              "title": "Air pollution in five Indian megacities during the Christmas and New Year celebration amidst COVID-19 pandemic",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4388537583",
+              "title": "Repitch the Hits Before Christmas Break",
+              "text": "The year is winding down, but there's still time to boost your best-performing content before the ball drops. Reporters are always on the lookout for stories to spotlight in the weeks surrounding Christmas and New Years. Organizations can expand the reach of their self-produced videos, features and reports by taking proactive measures during this famously slow period within the annual media cycle. “Hold a planning meeting with your team to identify the great stories you've done over the last three to six months that you can pitch again,” suggests Bob Finnerty, associate vice president of communications, Rochester Institute of Technology (Rochester, NY). “Think of it as a little bit of earned media and owned media working in conjunction during the holiday season — there are inevitably some gems in your archives that just didn't get the attention they should have back in September when everyone was so busy.” Finnerty, who has worked as a newspaper reporter and editor, suggests looking for stories on evergreen topics — specifically those that performed well among your audience the first time around. Then refer to analytics to identify the pieces that have high potential to gain traction beyond your institution's communication channels. Source: Bob Finnerty, Associate Vice President of Communications, Rochester Institute of Technology, Rochester, NY. Phone (585) 329-2267. Email: [email protected]. Website: www.rit.edu",
+              "date": "2023"
+            },
+            {
+              "id": "W4394570055",
+              "title": "Christmas thaw in Czechia – just a myth",
+              "text": "The question of Christmas weather is always in the centre of media attention during December. However, pictures and paintings showing snow covered country and towns are not the prevailing reality, as we describe in our paper. On the other hand, when no snow cover occurs during Christmas days, most people talk about “Christmas thaw”. But we have found that most cases with snowless Christmas related to days without snow cover many days before Christmas, i.e., there had been no snow to thaw right before/during Christmas. Actually, thaw and its definition is another point we discuss here. Further, we focus on occurrence of “white” and “rainy” Christmas as well as on significant cooling during the festive days.",
+              "date": "2024"
+            },
+            {
+              "id": "W7248772931",
+              "title": "The Santa Claus Menace: The Contentious History of Christmas Trees in the United States, 1880-1945",
+              "text": "Today, tree farms across the United States are growing an estimated 350 million Christmas trees to supply the more than 25 million natural Christmas trees that are sold in the United States every year. While some scholars have begun to examine the environmental history of Christmas trees in the context of widespread deforestation by the turn of the twentieth century, they have largely focused on community trees or the rise of artificial trees as alternatives. This article explores an understudied aspect of Christmas tree history: theft. Stealing Christmas trees was a widespread practice during the holiday’s precipitous rise in popularity following the Civil War through the end of World War II. The theft of Christmas trees is part of a longer history of timber theft in North American history and is a critical part of early forestry and conservation concerns. By the late 1920s, governments began passing legislation outlawing Christmas tree theft, but the practice largely increased during the Great Depression. This article explores the contentious history of the Christmas tree through theft, exploring its role in a longstanding forest culture that regarded forests as a common resource and the emerging friction over resource use between rural Americans and the bureaucratic state.",
+              "date": "2026"
+            },
+            {
+              "id": "W4408802375",
+              "title": "Joulu Kotona (Christmas at home): translocal multilingual practices in a Facebook music livestream during COVID-19",
+              "text": "This paper looks at how a Finnish music trio and its audience managed to reconcile locality and globality during a Christmas concert streamed through Facebook Live amidst the COVID-19 pandemic. It does so as this pandemic forced the numerous and hugely popular Christmas concerts in Finland that are usually held in churches and other venues to move online, where musicians were now not just addressing local, Finnish-speaking listeners but a global audience. Specifically, I examine how both the musicians and the audience constructed this Christmas-at-home concert as a distinctly translocal event through adopting various multilingual practices that enabled them to experience local and global senses of identity and community. Using an online ethnographic perspective, which combines discourse-centred online ethnography with analytic autoethnography, I discuss transcripts of the musicians’ spoken discourse, written comments from the audience in Facebook Live’s chat, and excerpts from an interview with one of the musicians to showcase the translocality of digital communication; the translocality of Finnish culture; and the translocality of the Christmas and the Christmas-at-home experience in pandemic times.",
+              "date": "2025"
+            },
+            {
+              "id": "W7161139896",
+              "title": "VISUAL ASPECTS OF IDENTITY IN THE DESIGN OF CHRISTMAS CARDS OF THE EARLY 20TH CENTURY (based on materials from the family archive)",
+              "text": "The article analyzes the visual characteristics of Christmas greeting cards of the early 20th century from the personal archive of Prof. Andriy Rudnytskyi, in terms of the presence of visual markers of Ukrainian ethnocultural identity and artistic and compositional means of its representation. In general, there are a significant number of publications about historical postcards of the mentioned period, which are in the collections of museums, libraries, and private collections, both thematic albums and scientific articles of an art, ethnographic, and local history direction. This study does not concern a specially formed collection; these are postcards that have been accidentally preserved in the family and are also interesting from an ideological perspective. According to the content characteristics the existing postcards can be divided into three main groups: with secular subjects, religious subjects, and with folk attributes. The main part of the collection consists of postcards with religious Christmas motifs, as well as those that indirectly depict Christmas through Ukrainian ritual traditions. In addition to the main, directly communicative function, Ukrainian Christmas cards were a means of cultural and educational activity, popularization of Ukrainian cultural and artistic heritage, their creation was approached with all responsibility; the visual content was compactly arranged, informatively rich, aimed at preserving and forming Ukrainian ethno-cultural priorities in the absence of their own state. For famous Ukrainian artists, work on the design of Christmas cards was a very important task. The conclusions of the article may be useful in terms of modern challenges in the context of digital technologies, which enhance the importance of a responsible approach to the choice of visual markers of ethnocultural identity in terms of the impact of mass visual content on public consciousness.",
+              "date": "2026"
+            },
+            {
+              "id": "W4385667030",
+              "title": "The Spy Girls and the Quest for “Forbidden” Literacy: Rural Chinese Girls’ Negotiation of “No Christmas” School Policy Through Subversive Literacy Practices",
+              "text": "This article is a critical ethnographic study that examines rural Chinese girls’ literacy practices in sanctioned and unsanctioned spaces, and their negotiations with the articulated and delivered literacy program. In particular, this study focuses on a group of 1st-grade girls, who I call the “Spy Girls,” engaged in the celebration of Christmas, and their interactions with unauthorized literacy practices or “forbidden literacy” that challenge the institutional and structural discourse in relation to gender and school policies. Using a feminist lens, I argue that although local governments have deemed celebrating Christmas to be a compromise of tradition and unpatriotic, the girls’ practices exemplified the ways they negotiate gender roles and construct literate identities through appropriating acceptable forms of literacy expression to communicate under the radar.",
+              "date": "2023"
+            },
+            {
+              "id": "W4398170734",
+              "title": "KOLIADKAS IN CHRISTMAS RITUALS (PSKOV-PECHORA OBOZERYE AND VELIKORECHYE REGIONS)",
+              "text": "The article, based on an analysis of materials from the folklore archive of Pskov State University, recorded on the territory of the Pskov-Pechora Obozerye and Velikorechye regions during folklore expeditions of the 1970s–2010s, presents the place of koliadkas in the Christmas and New Year home-to-home walk complex and identifies stable elements of their structures. The practice of “under the window” performance of koliadkas of a general type (addressed to the whole family) in the period from Christmas Eve to Epiphany by mixed gender and age groups of singers, often mummers, has been noted. An analysis of the structure of koliadkas showed an almost universal absence of a benevolent and majestic part in their composition, which indicates a transformation of the genre, as it leads to the loss of the song’s original semantics, that is a spell for the well-being of the family for the coming year. Koliadkas of the Pskov-Pechora Obozerye and Velikorechye regions are usually short texts that open with a ritual beginning and continue with a request, demand and threat in the main part.",
+              "date": "2023"
+            },
+            {
+              "id": "W4377043079",
+              "title": "Techniques of violating the literary and cultural code of Christmas in Victorian England in J. K. Jerome’s short prose (on the material of the work ‘Told After Supper’)",
+              "text": "The study aims to identify the techniques of violating the literary and cultural code of Christmas in Victorian England in J. K. Jerome’s short prose. The work ‘Told After Supper’ was chosen as the research material. The study is novel in that it is the first to consider the chosen work through the lens of parodying traditional Christmas genres, as well as the cultural tradition associated with the celebration of Christmas. The paper identifies the key features of the genres of the Christmas story and ghost stories and analyses in detail how Jerome modifies them in his work. Considerable attention is paid to the kind of peculiarities of everyday life and personality traits of representatives of Victorian England that are parodied, as well as the way the comic effect is achieved in the text under consideration. As a result, it has been found that the main parodying techniques in ‘Told After Supper’ are the rationalisation of the miraculous, which destroys the atmosphere characteristic of Christmas genres, the absurdity arising from the multiple repetitions of plot devices, the hyperbolisation of the “narrator’s unreliability”, the projection of the conduct of the living on the world of ghosts and the explication of the social underside of British respectability.",
+              "date": "2023"
+            },
+            {
+              "id": "W4399351640",
+              "title": "“My canary died. Come to us for Christmas”: The dynamics of the genre canon of a message in a postcard in diachrony and in ontogenesis (based on postcards written by children from the corpus “I am writing to you”)",
+              "text": "The article features the speech genre “a message in a postcard” in Russian communicative practice of two periods: the period before 1917 Revolution and the Soviet period. The research is based on a subcorpus of 253 postcards written by children from the collection of postcards digital corpus “I am writing to you”. By observing the mastery of the genre canon by non-adult native speakers, we consider both the specifics of the speech genre and the dynamics of its changes that occurred at the turning point of two periods. The analysis showed that the speech genre “a message in a postcard” is sensitive to a large number of factors of different nature: its material substrate; achievements of scientific and technological progress; changes in the worldview and value picture of the world that occur in the linguistic and cultural community; the influence of dominant practices of using the visual component in communication. The changes brought by 1917 Revolution led to serious differences in the genre canon of the pre-revolutionary and the Soviet periods, which were reflected in children’s genre experiences. If in prerevolutionary children’s messages in postcards we observe vivid signs of natural written speech and even oral speech – ease, weak spelling control, phonetic principle of spelling, dialogical structuring, in postcards of Soviet children we see the use of speech templates, frequency of the collective addressee, strong spelling control, isomorphic intention of the text and visual design. Interpreting these differences, we conclude that before 1917, a message in a postcard was considered a kind of everyday family and friendly communication, close to its oral form, whereas in Soviet times the genre acquired a pronounced rhetorical public character. The sub-genre structure of analyzed speech genre also differs: in the pre-revolutionary collection, we find a variety of subgenres genres (“message”, “news”, “for memory”, “story about an event”, “from a trip”, etc.), and in Soviet times the genre repertoire narrowed to congratulations. Thus, a postcard written by children shows the genesis of the genre canon better, since the process of mastering the system of existing genre forms by an immature native speaker vividly profiles the specifics of these forms.",
+              "date": "2024"
+            },
+            {
+              "id": "W7217585709",
+              "title": "IMPULSIVE BUYING BEHAVIOR IN SOCIAL MEDIA AND E-COMMERCE TO CHRISTMAS STAIN MANDAILING STUDENTS",
+              "text": "This study shows the use of social media which greatly influences impulse buying behavior as an unplanned shopping style, among students. The factors that cause impulse buying are the attitude of spontaneity, excitement and stimulation, synchrony, product animation, satisfaction, and several other factors. The data shows that of the 50 students studied, 39 of them experienced high impulse buying. It is proven by their frequent buying online and without planning. The purpose of this study was to produce a study of consumer behavior, especially impulse buying through social media, especially for STAIN Mandailing Natal students. The method used is descriptive qualitative which describes the condition of impulse buying behavior in students. Data collection techniques are literature study and interviews. Impulse buying behavior also occurs due to stimulation from e-commerce applications that offer interesting goods, resulting in an urge to buy more.",
+              "date": "2022"
+            },
+            {
+              "id": "W7115819091",
+              "title": "Nearly All Vermonters Expect White Christmas, Four in Ten Have Real Trees This Year 12/16/2025",
+              "text": "Four in ten Vermont residents will have a real Christmas tree this year and most often cite the look or smell or tradition as the reason. Seven in eight Vermonters plan to celebrate Christmas, most of whom will celebrate it as a family or cultural holiday rather than a religious one. Given the heavy early snows, most Vermonters expect a white Christmas.",
+              "date": "2025"
+            },
+            {
+              "id": "W7153328007",
+              "title": "HOLIDAY TRADITIONS IN DICKENS’ CHRISTMAS PROSE",
+              "text": "The genre of short Christmas prose is today one of the most popular literary genres in the literature of many countries, especially since it was created in the 19th century by some of the most prominent writers of that time. Walter Scott and Washington Irving, for example, were fans of English Christmas traditions and rituals, and their works depict a panorama of the folk Christmas celebration, but do not specify its content, limiting themselves only to the genre and theme of a Christmas night story by the hearth.",
+              "date": "2026"
+            },
+            {
+              "id": "W4210541070",
+              "title": "A Review of Chemical Weed Control Practices in Christmas Tree Production in the United States",
+              "text": "Christmas trees are sensitive to weed competition, especially during establishment. In initial stages of the tree crop, weeds can utilize available soil moisture and trees may succumb to drought stress. In later stages, weeds can even interfere with production practices. Non-chemical weed control methods alone may not provide effective weed control. Chemical weed management strategies involve the use of preemergence and postemergence herbicides at the right timing and application rates. There are many herbicides that are used in Christmas tree production in the United States, and each has specific application guidelines and weed control spectra. Moreover, crop trees vary in tolerance by species and tree age. Growers need to be careful while applying herbicides as many of these chemicals can cause injury to Christmas trees. Repeated application of herbicides with the same mechanism of action has resulted in development of herbicide resistance among several weed species. Managing herbicide resistance has now become an important issue. More research is required on identifying and managing herbicide resistance among weed species in Christmas tree production. Future research needs to focus on herbicide and mulch combinations, herbicide rotations, and tank mixing different herbicides with different mechanisms of actions and how these affect Christmas tree varieties.",
+              "date": "2022"
+            },
+            {
+              "id": "W7240082459",
+              "title": "Christmas Gifts for Mom From Daughter: The Letter She Never Wrote",
+              "text": "Christmas gifts for mom from daughter are rarely about the gift at all. They are about the letter a daughter has been meaning to write for years and never quite finished. This Christmas, the gift is the letter, printed on a card she reads the moment she opens the box, while the necklace it comes with is the part she wears every day after. Picture it. Christmas morning, the house still quiet. Yo mom opens a wine red wooden box and a soft LED light comes on inside it. The pendant catches the light first. Then she sees the card. She reads it twice, because the first time her eyes blur, and then she looks up at you. That look is the whole gift. Everything else is packaging. The featured keepsake is the To My Beautiful Mom Love Knot Necklace from SKH Radiant Expressions. The card inside t box reads in full: To My Beautiful Mom. I'm because you are: so much of me is made from what I learned from you. It doesn't matter how far I go in life, I will always be your little girl and you will always be my loving mother. Thank you for the sacrifices you make every day. I love you with all my heart. To the world, you may be just a mother, but to me, you are the entire world. Love, Your Daughter The Love Knot pendant is an unbroken knot with no beginning and no end, in a 14K white gold or 18K yellow gold finish. Made to order in the USA, free US shipping in 3 to 7 business days, priced from $69.95 to $109.95 depending on finish and box. The Luxury Box is a wine red wooden gift box with a built-in LED that lights the pendant when she opens it. See it here: https://skhradiantexpressns.com/products/to-my-beautiful-mom-i-am-who-i-am-because-of-you-love-knot-necklace For the daughter who lives far away, the Hearts as One Love Knot Necklace for Mom carries the card that closes the distance: Mother and daughter, our hearts beat as one, a connection that can never be broken. Though I may not always be able to hold you in my arms, you will forever reside in my heart. Thank you f believing in me as much as I believe in you. Love, Your Daughter. See it here: https://skhradiantexpressions.com/products/hearts-as-one-love-knot-necklace-for-mom-shop-81401-3425 The complete store guide, with more daughter-to-mom pieces and every card in full, lives here: https://skhradiantexpressions.com/blogs/gift-inspiration-ideas/christmas-gifts-for-mom-from-daughter-she-held-everything-tether-now-hold-her-close Christmas gifts for mom from daughter should sound like you on your bravest day. Pick the card that says the sentence you have never managed to say out loud, and let the box say it for you. From SKH Radiant Expressions: https://skhradiantexpressions.comogorioheur",
+              "date": "2026"
+            },
+            {
+              "id": "W4382994428",
+              "title": "IMPACT OF AWARENESS-RAISING CAMPAIGN ON PREVENTION OF PYROTECHNIC-RELATED HAND INJURIES IN NORTH MACEDONIA DURING CHRISTMAS HOLIDAYS",
+              "text": "Firecrackers and other pyrotechnic materials are used worldwide to celebrate national, religious, cultural festivals and holidays. In our country the use of firecrackers is usually during the holiday season, particularly during New Year's and Christmas days. The majority of users of firecrackers are adolescents who want to make the celebration more exciting, not being aware of the harmful effects and severe injures they can get by using pyrotechnics. The injuries caused by using pyrotechnics can vary from moderate such as first or second-degree burns to severe injuries like traumatic amputation of the fingers and hand, resulting in life-long mutilation. These injuries are expected to have long-term functional and psychological sequalae. Our clinic started an awareness-raising campaign on prevention of pyrotechnic-hand injuries (PPH campaign) named \"Don't let the firecrackers ruin your holidays”. The aim of this article is to present the impact of our PPH campaign in awareness raising against the use of pyrotechnic explosives and prevention of severe hand injuries by educating 15-16-year-old students about the dangers of using pyrotechnics and emphasizing the complexity of the hand and its importance in everyday life. We used an anonymous questionnaire in order to see what was the impact of our presentation and discussions on students during the PPH campaign. From our 5-year experience with this type of campaign, we can see that awareness campaigns gave excellent results in decreasing the number of hand injuries. Therefore, our goal is this PPH awareness–raising campaign to be organized every year for generations to come.",
+              "date": "2023"
+            },
+            {
+              "id": "W7225407497",
+              "title": "The Art of Giving: Extraordinary Nautical Art Gifts for Christmas 2026",
+              "text": "An inspirational Christmas gift guide for art collectors, maritime enthusiasts, and coastal living aficionados, presenting fine art canvas prints and curated collections by artist Jordan Dimitrov for the 2026 holiday season.",
+              "date": "2026"
+            },
+            {
+              "id": "W7112073288",
+              "title": "Staying Warm at the Christmas Market",
+              "text": "Sharing some traditional Alsatian spiced hot wine with my new Irish friends Mark and Caleb to celebrate the holidays and the end of the semester, of course posing in front of the beautifully decorated tree in Strasbourg's world-famous Christmas market. Submitted as part of the Spring 2025 Study Abroad Photo Contest.",
+              "date": "2024"
+            },
+            {
+              "id": "W7219387187",
+              "title": "The Islamic Resonance of Universal Morality: A Comparative Analysis of A Christmas Carol",
+              "text": "This article highlights the alignment of Islamic principles and Western morality by undertaking a comparative analysis of the moral principles in A Christmas Carol and their compatibility with fundamental tenets of Sunni Islam. This qualitative research employs thematic analysis to revisit the morality in A Christmas Carol, and then, comparative analysis is used to examine the compatibility of the morality found in the story and Sunni Islamic doctrines. The themes of charity, communal responsibility, repentance, and eschatological accountability are central of the story. When compared with Islamic ethics, those themes deeply echo the Islamic concepts of repentance (Tawbah), brotherhood (Ukhuwah Insaniyyah), charity (Zakat and Sadaqah), and belief in the Day of Judgment (Qiyamah), respectively. This provides evidence that morality in A Christmas Carol is not limited to Christian or secular humanist themes. It echoes the moral universality in which people of different beliefs share in common. can serve as a bridge for cross-cultural and interfaith dialogue, highlighting the universal nature of core values across seemingly disparate religious traditions.",
+              "date": "2026"
+            },
+            {
+              "id": "W4403149096",
+              "title": "The phenomenon of cultural communication in the context of polish christmas nativity scenes",
+              "text": "The article traces the genesis, development, and current state of Polish Christmas nativity scenes as a form of cultural interaction. It identifies the role of nativity scenes in preserving and transmitting cultural traditions, as well as reflecting historical events. The article highlights their impact on the formation of national identity and collective memory, as well as their contribution to cultural communication both in Poland and beyond. Although the term \"szopka\" began to be used in the 19th century, the tradition of setting up nativity scenes in honor of the birth of Christ dates back to the Middle Ages. Nativity plays combined both religious and secular elements. The \"live nativity scene,\" as a type of Christmas performance, not only recreated biblical events but also contributed to the preservation of cultural traditions, the mutual understanding between different peoples, and the strengthening of civic ties. Over time, representatives of the people (townspeople, peasants, artisans, and soldiers) began accompanying the Holy Family at the nativity scene. Szopki evolved: increasingly more national, folk, patriotic, and customary elements were added to their content and appearance. In the 18th century, nativity scenes with moving figures became popular. Among them, the Kraków nativity scenes (so-called Kraków Bethlehem), whose history dates back to the 19th century, are some of the most famous. They have survived to the present day and have been inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. Nativity scenes in Poland, influenced by Franciscan traditions, became not only religious symbols but also cultural artifacts, blending biblical stories with secular elements. Over time, they constantly changed and acquired new forms and cultural meanings.",
+              "date": "2024"
+            },
+            {
+              "id": "W4401400191",
+              "title": "Implementation of Predicting the Availability of Chicken Eggs on Christmas Day Using Artificial Neural Network Backpropagation",
+              "text": "Prediction can be called a science that is used to predict events that are likely to occur in the future based on past events. One of the other prediction methods in circulation is Backpropagation Neural Network. Backpropagation Neural Network (BPNN) is a Neural Network (NN) that is forward in nature and does not have a loop through which signals flow from input neurons to output neurons. This research aims to determine a prediction of egg supply in 2023, especially during Christmas in Manokwari district to meet market and customer needs. By analyzing the availability of egg supplies in the city of Manokwari from January 2018 to December 2022. From the methods used in this research, starting from data collection methods as well as variables and research stages which include the data collection process, data sharing, then training and data testing and validation crosswise, the prediction pattern for the number of egg stocks is 12-16-1, where there are 12 variables in the input layer, then 16 variables in the hidden layer, 1 variable in the output layer, the learning rate value is 0.9 and the value the momentum is 0.1, resulting in a prediction of egg stock in 2023, especially in December, of 131053 eggs. With a MAPE value of 27.4767%. with the results of a feasible prediction model value. With the predicted results, the number of egg stocks in 2023, especially in December (during Christmas celebrations) in Manokwari Regency is 131,053 eggs during December 2023.",
+              "date": "2024"
+            },
+            {
+              "id": "W7168256280",
+              "title": "Christmas Tree: Ritual, Globalization, and Ocean Preservation in Tanimbar Island",
+              "text": "This article examines the entanglement of ritual practice, globalization, and indigenous ecological ethics through the unique case of Christmas tree performances in Tanimbar Island, Eastern Indonesia. While the Christmas tree originates as a European Christian cultural invention, its arrival in Tanimbar—mediated by Dutch missionaries—generates a radically different mode of ritualization and ecological engagement. Drawing on autoethnographic fieldwork, this study identifies three key dynamics: (1) the Christianization and emotionalization of the Christmas tree as a liturgical symbol; (2) the community’s deliberate rejection of industrial and plastic Christmas trees associated with global markets; and (3) the use of mangrove trees (Tongke) as Christmas trees framed within local cosmology, SASI customary law, and oceanic ecological ethics. The findings demonstrate that Tanimbar communities situate Christmas not merely as a religious ritual but as a negotiation of identity, ecological stewardship, and resistance to global debates on religion, ecology, and indigenous knowledge by demonstrating how Christian rituals are reindigenized, ocean-centered, and ecologically restorative.",
+              "date": "2026"
+            },
+            {
+              "id": "W4385769462",
+              "title": "Integrating the Rate of Moisture Loss into Needle Retention Testing to Improve the Selection of Balsam Fir (Abies balsamea) for Use as Christmas Trees",
+              "text": "A study was conducted to identify balsam fir (Abies balsamea) for use in Christmas tree breeding programs in Northeastern North America. A total of sixty-four phenotypically good trees were identified from a provincial clonal seed orchard in New Brunswick, a multi-aged natural seed production area in Nova Scotia, and an operational plantation in Quebec, Canada. Trees were selected for good growth and form, numbers, and vigour of internodal branches, acceptable crown taper, needle colour, age class, branch angle, needle configuration, and freedom from insects and diseases or deformities, all traits deemed desirable in a Christmas tree. Three branches from each tree were collected at two harvest dates each year, one early and one late during the normal harvesting season in 2020, 2021, and 2022. Qualitative assessments of colour and branch pliability were performed weekly in conjunction with needle loss rub tests. A quantitative assessment of moisture loss was conducted weekly by measuring branch weights. The combination of qualitative and quantitative assessments was used to identify 7 of the 64 trees for which one or more tested branches consistently remained green and pliable, retained the majority of their needles, and lost moisture at a significantly reduced rate in all six testing periods. Grafts of the seven ‘Select’ trees are currently being integrated into seed orchards in the three participating provinces. These second-generation seed orchards are part of breeding programs designed to develop Christmas trees that will perform well under warm fall conditions, an outcome of climate change. The results from this study combined with the progeny testing of the ‘Select’ trees will be used to test for the heritability of needle retention, a key trait for the next generation of Christmas trees in the Northeast.",
+              "date": "2023"
+            },
+            {
+              "id": "W7115911508",
+              "title": "I Will Be Home for Christmas when Distance Becomes Devotion",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4409570407",
+              "title": "Christmas Break: Predictive Value of Holiday Avian Wishbone Traditions Among Frontline Healthcare Workers in a Prospective Trial",
+              "text": "Objective: To assess the impact of winning a wishbone contest on the likelihood of subsequent goal attainment. Design: Prospective cohort study. Setting: A large urban academic emergency department in the United States. Participants: 40 frontline emergency department clinicians including supervising and resident physicians and physician assistants. Participants were enrolled between December 8, 2023 and January 10, 2024 and followed for three months. Main Outcome Measures: The primary outcomes were feasibility of performing wishbone contests in the emergency department and attainment of a pre-specified wish by the end of the three-month follow-up period. Results: Forty participants who met eligibility criteria were enrolled in the study and 37 completed follow-up at three months. Half identified as female and professional roles (resident physician, attending physician and physician assistant) were equally distributed. Overall, 38% of wishes were realized at three month follow-up. There was no association between winning the wishbone competition and realizing the wish. Participants who perceived a greater degree of control over the outcome of their wish were more likely to have their wish realized (RR1.2, 95% CI 1.05-1.37). Conclusion: Frontline healthcare workers will engage in luckiness-boosting wishbone contests even in a busy emergency department environment. In our study, there was no association between winning the wishbone competition and goal or wish achievement. Participants who reported and perceived a greater degree of control over the outcome of their wish, however, were more likely to have their wish realized. Holiday cheer and wishful thinking traditions may indicate the feasibility of future work in extending positive thinking among frontline healthcare workers.",
+              "date": "2025"
+            }
+          ],
+          "non_english_in_sample": 1,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 20,
+            "n": 29,
+            "p": 0.69,
+            "ci95": [
+              0.51,
+              0.83
+            ]
+          },
+          "est_relevant_total": 237,
+          "irrelevant_examples": [
+            {
+              "title": "Money-saving tips, cards and apps to cut your Christmas costs",
+              "why": "Money-saving apps and cards for 'Christmas costs' suggest holiday spending, but the excerpt is mostly generic saving advice."
+            },
+            {
+              "title": "Air pollution in five Indian megacities during the Christmas and New Year celebration amidst COVID-19 pandemic",
+              "why": "Air pollution during Christmas and New Year celebrations; the holiday is a setting for the measurement, with no excerpt text to confirm focus on celebrations."
+            },
+            {
+              "title": "Repitch the Hits Before Christmas Break",
+              "why": "Media pitching advice that mentions Christmas only as a slow period in the news cycle."
+            },
+            {
+              "title": "“My canary died. Come to us for Christmas”: The dynamics of the genre canon of a message in a postcard in diachrony and in ontogenesis (based on postcards written by children from the corpus “I am writing to you”)",
+              "why": "Studies children's postcard genre; the title's Christmas invitation is just one example, not the central subject."
+            },
+            {
+              "title": "A Review of Chemical Weed Control Practices in Christmas Tree Production in the United States",
+              "why": "Weed control in Christmas tree production concerns the agricultural crop rather than the holiday's customs."
+            },
+            {
+              "title": "Implementation of Predicting the Availability of Chicken Eggs on Christmas Day Using Artificial Neural Network Backpropagation",
+              "why": "Predicts egg supply for Christmas Day in a region; the holiday is the demand context, and the focus is supply forecasting."
+            }
+          ],
+          "judgments": {
+            "W4392523211": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Byzantine debate over whether the Christmas fast is obligatory, a study of the holiday's religious observance."
+            },
+            "W4413874223": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies the influence of Christmas on students' everyday spiritual life and family integration."
+            },
+            "W4310380707": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Money-saving apps and cards for 'Christmas costs' suggest holiday spending, but the excerpt is mostly generic saving advice."
+            },
+            "W7247717208": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines Christmas celebration in Korea and the cultural values tied to A Christmas Carol."
+            },
+            "W4223429928": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Air pollution during Christmas and New Year celebrations; the holiday is a setting for the measurement, with no excerpt text to confirm focus on celebrations."
+            },
+            "W4388537583": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Media pitching advice that mentions Christmas only as a slow period in the news cycle."
+            },
+            "W4394570055": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines the Christmas weather and the 'Christmas thaw' folk notion in Czechia, tied to the holiday's popular imagery."
+            },
+            "W7248772931": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "History of Christmas tree theft and the tree trade in the United States, a holiday custom."
+            },
+            "W4408802375": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes a Christmas concert streamed online during COVID-19, a Christmas-specific musical event."
+            },
+            "W7161139896": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes the visual identity of early 20th-century Christmas cards, a holiday custom."
+            },
+            "W4385667030": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies rural Chinese girls celebrating Christmas despite a 'no Christmas' school policy, a policy and practice issue about the holiday."
+            },
+            "W4398170734": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies koliadka carol-singing in Christmas home-to-home ritual walks."
+            },
+            "W4377043079": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes parody of Christmas literary and cultural conventions in Victorian Christmas stories."
+            },
+            "W4399351640": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Studies children's postcard genre; the title's Christmas invitation is just one example, not the central subject."
+            },
+            "W7217585709": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies impulse buying of Christmas-related items through social media and e-commerce among students."
+            },
+            "W7115819091": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Survey on Vermonters' Christmas plans, real trees, and white Christmas expectations."
+            },
+            "W7153328007": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines holiday traditions in Dickens' Christmas prose."
+            },
+            "W4210541070": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Weed control in Christmas tree production concerns the agricultural crop rather than the holiday's customs."
+            },
+            "W7240082459": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Christmas gift guide and card for a mother, a gift-giving custom centered on Christmas morning."
+            },
+            "W4382994428": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Firecracker injury prevention campaign aimed at the Christmas and New Year holiday season."
+            },
+            "W7225407497": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Christmas 2026 gift guide for art, a commercial holiday gift-giving promotion."
+            },
+            "W7112073288": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Photo of a Christmas market in Strasbourg celebrating the holidays."
+            },
+            "W7219387187": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Comparative moral analysis of A Christmas Carol, a Christmas-themed story."
+            },
+            "W4403149096": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies Polish Christmas nativity scenes as a cultural tradition."
+            },
+            "W4401400191": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Predicts egg supply for Christmas Day in a region; the holiday is the demand context, and the focus is supply forecasting."
+            },
+            "W7168256280": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines Christmas tree ritual performances and their globalization in Tanimbar Island."
+            },
+            "W4385769462": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Breeding balsam fir for Christmas trees is a horticultural study, with the holiday only as the end use."
+            },
+            "W7115911508": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title refers to being home for Christmas, but there is no excerpt to confirm the holiday is the subject."
+            },
+            "W4409570407": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Wishbone contest tied to the Christmas break in an ED study; the holiday tradition is the hook, but the focus is goal attainment."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Father Christmas\" OR \"Santa Claus\") AND (tradition OR shopping OR church OR celebrate OR celebration OR gifts OR carols OR dinner OR market OR festive OR advent OR nativity OR presents)",
+        "news_tag": "lifeandstyle/christmas",
+        "news_tag_query": "holiday OR festive OR shopping OR gifts OR celebrate OR tradition OR church OR dinner",
+        "paper_query": "(Christmas OR Xmas OR \"Santa Claus\" OR \"Christmas tree\" OR \"Christmas market\" OR \"Christmas holiday\" OR \"Christmas season\") AND (holiday OR tradition OR celebration OR custom OR observance OR shopping OR festive OR gift OR consumer)",
+        "paper_title_query": "Christmas"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 1582,
+            "2023": 1526,
+            "2024": 1416,
+            "2025": 1401,
+            "2026": 1036
+          },
+          "sample": [
+            {
+              "id": "business/2026/sep/03/john-lewis-youtube-chat-show-angela-scanlon",
+              "title": "John Lewis to launch YouTube chatshow to improve AI search results",
+              "text": "Department store chain’s Gift List ‘vodcast’ will be hosted by TV presenter Angela Scanlon",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "commentisfree/2026/sep/03/september-reset-better-person-workout-october",
+              "title": "The September reset is real. I’m about to become a better person, flaxseed by flaxseed | Emma Brockes",
+              "text": "Small changes are what I’m aiming for – 10-minute workouts, cleaning out my handbag. Then I’m less likely to have failed come October, says Guardian columnist Emma Brockes",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "lifeandstyle/2026/sep/03/i-dont-chase-the-dollar-i-never-did-the-astonishing-hidden-life-of-mr-t",
+              "title": "‘I don’t chase the dollar. I never did’: the astonishing hidden life of Mr T",
+              "text": "He grew up in the ghetto, became a global superstar – then gave it all up. Why did he step away from the spotlight?",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "postcards-from-the-piste/2026/sep/01/slow-skiing-in-the-french-alps-spas-food-and-villages",
+              "title": "Slow skiing in the French Alps: leisurely lunches, spa sessions and village visits",
+              "text": "The mountains aren’t just for adrenaline junkies. Here’s proof that foodies, culture buffs and luxury spa enthusiasts can find respite and restoration on a ski holiday",
+              "date": "2026-09-01"
+            },
+            {
+              "id": "culture/2026/aug/31/whistle-down-the-wind-hayley-mills-attenborough",
+              "title": "‘The whistling on the theme tune? That’s Dickie Attenborough!’ Hayley Mills on Whistle Down the Wind",
+              "text": "‘I’d just made two films in America. Shooting on a Lancashire farm was very different. There was mud everywhere – and we’d be eating dripping, jam butties and fried eggs in buns’",
+              "date": "2026-08-31"
+            },
+            {
+              "id": "commentisfree/2026/aug/31/the-hill-i-will-die-on-no-self-respecting-adult-picky-bits",
+              "title": "The hill I will die on: No self-respecting adult should use the term ‘picky bits’ | Laura Snapes",
+              "text": "It’s the Boaty McBoatface of dinner time. Britons, resist the supermarkets’ cutesy branding and have some dignity, says the Guardian’s deputy music editor, Laura Snapes",
+              "date": "2026-08-31"
+            },
+            {
+              "id": "stage/2026/aug/30/mark-rylance-darren-raymond-interview-intermission-tartuffe-remixed-marylebone-theatre-london",
+              "title": "‘That’s what saved me’: Darren Raymond and Mark Rylance on the prison drama workshop that brought them together",
+              "text": "A masterclass led by the actor helped set Raymond on a new path. Now the head of a theatre company, he has coaxed his friend back to the stage for a show to encourage young people to fall in love with performing",
+              "date": "2026-08-30"
+            },
+            {
+              "id": "tv-and-radio/2026/aug/29/tv-tonight-nick-mohammed-has-a-licence-to-thrill-at-the-proms",
+              "title": "TV tonight: Nick Mohammed has a licence to thrill at the Proms",
+              "text": "It’s a huge celebration of classic James Bond music! Plus: a fascinating look at what happened when Wham! went to China. Here’s what to watch this evening",
+              "date": "2026-08-29"
+            },
+            {
+              "id": "thefilter/2026/aug/28/best-august-bank-holiday-deals-filter-uk-tested-products",
+              "title": "From sustainable sponges to seriously comfy walking boots: the best August bank holiday deals on the products we love",
+              "text": "We’ve rounded up genuinely good offers on Filter-recommended and tested products across home, beauty, travel and more",
+              "date": "2026-08-28"
+            },
+            {
+              "id": "education/2026/aug/28/digested-week-is-there-anything-sadder-than-the-end-of-summer",
+              "title": "Digested week: Is there anything sadder than the end of summer? | Emma Brockes",
+              "text": "Plus, views from the Cotswolds of Harry and Meghan’s return, and the embarrassing anachronism that is Ali G",
+              "date": "2026-08-28"
+            },
+            {
+              "id": "football/2026/feb/20/football-news-jim-ratcliffe-escapes-fa-charges-jose-mourinho-vincent-kompany-premier-league",
+              "title": "Football news: Ratcliffe escapes FA charges; Mourinho made ‘huge mistake’, says Kompany",
+              "text": "Sir Jim Ratcliffe will not be charged by the Football Association over his claim the United Kingdom has been ‘colonised by immigrants’",
+              "date": "2026-02-20"
+            },
+            {
+              "id": "technology/ng-interactive/2026/feb/20/ai-future-work-technology-white-collar",
+              "title": "Nascent tech, real fear: how AI anxiety is upending career ambitions",
+              "text": "AI has convinced computer science students to shift majors and white-collar workers to change careers, while some are embracing it",
+              "date": "2026-02-20"
+            },
+            {
+              "id": "uk-news/2026/feb/20/digested-week-spa-days-for-nerds-and-other-coping-mechanisms",
+              "title": "Digested week: Spa days for nerds and other coping mechanisms",
+              "text": "Discovering Oxford’s Norrington Room, leaning into Pancake Day sainthood and dreaming of a house just for introverts",
+              "date": "2026-02-20"
+            },
+            {
+              "id": "uk-news/2026/feb/19/police-former-prince-andrew-mountbatten-windsor-sandringham",
+              "title": "King says ‘law must take its course’ after Andrew Mountbatten-Windsor’s arrest",
+              "text": "Former prince released under investigation as searches continue at the Royal Lodge in Windsor",
+              "date": "2026-02-19"
+            },
+            {
+              "id": "us-news/2026/feb/19/jeffrey-epstein-cbp-officer-st-thomas",
+              "title": "Revealed: Epstein cultivated relationship with CBP officer, causing US investigation",
+              "text": "Guardian review of US justice department files reveals Epstein interacted with six CBP officers. The officer investigated denied any knowledge of trafficking underage girls",
+              "date": "2026-02-19"
+            },
+            {
+              "id": "commentisfree/2026/feb/19/the-guardian-view-on-the-royals-and-the-law-no-more-managed-disgrace",
+              "title": "The Guardian view on the royals and the law: no more managed disgrace | Editorial",
+              "text": "<strong>Editorial:</strong> The police investigation into the king’s brother forces Britain to confront whether privilege can coexist with democratic scrutiny and the rule of law",
+              "date": "2026-02-19"
+            },
+            {
+              "id": "lifeandstyle/2026/feb/19/denmark-no-sex-recession",
+              "title": "Say goodbye to the sex drought! What the Danes can teach us about making more love",
+              "text": "While other countries are deep in a sex recession, the Danish drive shows no signs of stalling. How do they stay so frisky?",
+              "date": "2026-02-19"
+            },
+            {
+              "id": "australia-news/2026/feb/18/i-will-do-you-and-him-in-julian-ingram-threatened-former-de-facto-partner-a-decade-before-lake-cargelligo-murders-court-documents-say-ntwnfb",
+              "title": " ‘I will do you and him in’: Julian Ingram threatened former de facto partner a decade before Lake Cargelligo murders, court documents say",
+              "text": "<strong>Exclusive: </strong>Man accused of triple murders last month previously sentenced to prison after intimidating another partner",
+              "date": "2026-02-18"
+            },
+            {
+              "id": "lifeandstyle/2026/feb/16/pizza-hut-feasts-and-improvised-altars-lunar-new-year-in-australias-small-town-chinese-restaurants",
+              "title": "Pizza Hut feasts and improvised altars: lunar new year in Australia’s small town Chinese restaurants",
+              "text": "They’re normally behind the wok or taking orders, year-round. But when it’s time to celebrate, these Chinese restaurant families create their own traditions",
+              "date": "2026-02-16"
+            },
+            {
+              "id": "business/2026/feb/16/royal-mail-late-deliveries-parcels-letters",
+              "title": "Royal Mail blames bad weather and sickness for late deliveries",
+              "text": "Strain on service means rounds are missed on a daily basis and parcels are prioritised over letters, says report",
+              "date": "2026-02-16"
+            },
+            {
+              "id": "thefilter/2026/jan/23/best-duvets-tested-uk",
+              "title": "The best duvets in the UK for every season and sleeper, tested",
+              "text": "Too hot, too cold, never right? From microfibre to British wool, sustainable down to dual-tog designs, these are the duvets worth cosying up to",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "music/2026/jan/23/riot-ensemble-review-milton-court-london-paxton-meredith-lonsdale",
+              "title": "Riot Ensemble review – from meditations to mariachi in new music of maximal difference",
+              "text": "The new music group’s engaging programme of works by Corie Rose Soumah, Anna Meredith, Alex Paxton and Eden Lonsdale moved from the swaggering to the subtle",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "tv-and-radio/2026/jan/23/television-100-years-old-biggest-tv-moments-of-century",
+              "title": "From Attenborough’s gorilla mayhem to TV’s first gay kiss: the 100 biggest moments from a century of television",
+              "text": "The moon landing! Royal weddings! Janet Jackson’s $550,000 nipple! As television turns 100, we charts its journey from terrifyingly dangerous to the thing that unites us",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "business/2026/jan/23/british-retail-sales-jump-as-online-jewellery-firms-offer-surprise-christmas-sparkle",
+              "title": "British retail sales jump as online jewellery firms offer surprise Christmas sparkle",
+              "text": "Sales volume rise of 0.4% in December confounds forecasts as new survey shows sharp rebound in consumer confidence",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "sport/2026/jan/23/alex-honnold-free-solo-taipei-101-netflix-livestream",
+              "title": "Alex Honnold’s made-for-Netflix free solo of Taipei 101 draws awe – and unease",
+              "text": "The Free Solo star will attempt to climb the 1,667ft skyscraper without ropes in a live Netflix broadcast, drawing awe, ethical concern and global attention",
+              "date": "2026-01-23"
+            },
+            {
+              "id": "business/2026/jan/22/bm-the-works-hit-by-tough-christmas-trading",
+              "title": "B&M and The Works hit by tough Christmas trading",
+              "text": "Retailers report weaker sales over festive period amid ‘subdued consumer confidence’",
+              "date": "2026-01-22"
+            },
+            {
+              "id": "food/2026/jan/22/jacket-potatoes-sexy-again-humble-spud-became-fast-food-sensation",
+              "title": "‘We want to make jacket potatoes sexy again!’: how the humble spud became a fast food sensation",
+              "text": "After Spudulike closed in 2024, the reign of the jacket potato seemed over in the UK. But now the favourite is back, piled with new toppings, sold by new companies and promoted all over social media by potato influencers",
+              "date": "2026-01-22"
+            },
+            {
+              "id": "commentisfree/2026/jan/22/bondi-terror-attack-people-calling-me-hero",
+              "title": "After the Bondi terror attack people keep calling me a hero. But I am not a hero. I’m a mum who was at a Hanukah event | Jessica Rozen",
+              "text": "My phone zoom helped me see better. One man was on the footbridge. He was holding a gun. It was pointed towards me",
+              "date": "2026-01-21"
+            },
+            {
+              "id": "environment/2026/jan/21/scientific-rigour-and-the-dangers-of-microplastics",
+              "title": "Scientific rigour and the dangers of microplastics | Letters",
+              "text": "Letters:<strong> Joe Yates</strong>, <strong>Prof Philip J Landrigan</strong>, <strong>Prof Jennifer Kirwan</strong> and <strong>Prof Jamie Davies </strong>respond to an article on doubts raised about studies on microplastics in the human body",
+              "date": "2026-01-21"
+            },
+            {
+              "id": "business/2026/jan/21/uk-inflation-rose-december-interest-rate-hold-likely",
+              "title": "UK inflation rises for first time in five months to 3.4% in December",
+              "text": "Bigger than forecast rise probably temporary but analysts rule out Bank of England interest rate cut in February",
+              "date": "2026-01-21"
+            }
+          ],
+          "precision": {
+            "k": 2,
+            "n": 29,
+            "p": 0.07,
+            "ci95": [
+              0.02,
+              0.22
+            ]
+          },
+          "est_relevant_total": 480,
+          "irrelevant_examples": [
+            {
+              "title": "John Lewis to launch YouTube chatshow to improve AI search results",
+              "why": "John Lewis Gift List vodcast suggests seasonal gift marketing, but the excerpt does not clearly frame it as Christmas-focused."
+            },
+            {
+              "title": "The September reset is real. I’m about to become a better person, flaxseed by flaxseed | Emma Brockes",
+              "why": "A September self-improvement column with no Christmas focus."
+            },
+            {
+              "title": "‘I don’t chase the dollar. I never did’: the astonishing hidden life of Mr T",
+              "why": "A profile of Mr T with no connection to Christmas."
+            },
+            {
+              "title": "Slow skiing in the French Alps: leisurely lunches, spa sessions and village visits",
+              "why": "Travel piece about skiing in the French Alps, not about Christmas."
+            },
+            {
+              "title": "‘The whistling on the theme tune? That’s Dickie Attenborough!’ Hayley Mills on Whistle Down the Wind",
+              "why": "Film interview about Whistle Down the Wind, which is not a Christmas story or programme."
+            },
+            {
+              "title": "The hill I will die on: No self-respecting adult should use the term ‘picky bits’ | Laura Snapes",
+              "why": "Opinion on the phrase 'picky bits' with no Christmas focus."
+            }
+          ],
+          "judgments": {
+            "business/2026/sep/03/john-lewis-youtube-chat-show-angela-scanlon": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "John Lewis Gift List vodcast suggests seasonal gift marketing, but the excerpt does not clearly frame it as Christmas-focused."
+            },
+            "commentisfree/2026/sep/03/september-reset-better-person-workout-october": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A September self-improvement column with no Christmas focus."
+            },
+            "lifeandstyle/2026/sep/03/i-dont-chase-the-dollar-i-never-did-the-astonishing-hidden-life-of-mr-t": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "A profile of Mr T with no connection to Christmas."
+            },
+            "postcards-from-the-piste/2026/sep/01/slow-skiing-in-the-french-alps-spas-food-and-villages": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Travel piece about skiing in the French Alps, not about Christmas."
+            },
+            "culture/2026/aug/31/whistle-down-the-wind-hayley-mills-attenborough": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Film interview about Whistle Down the Wind, which is not a Christmas story or programme."
+            },
+            "commentisfree/2026/aug/31/the-hill-i-will-die-on-no-self-respecting-adult-picky-bits": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Opinion on the phrase 'picky bits' with no Christmas focus."
+            },
+            "stage/2026/aug/30/mark-rylance-darren-raymond-interview-intermission-tartuffe-remixed-marylebone-theatre-london": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Theatre interview with no link to Christmas."
+            },
+            "tv-and-radio/2026/aug/29/tv-tonight-nick-mohammed-has-a-licence-to-thrill-at-the-proms": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "TV listings about a Proms James Bond concert, not Christmas."
+            },
+            "thefilter/2026/aug/28/best-august-bank-holiday-deals-filter-uk-tested-products": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "August bank holiday product deals, not Christmas."
+            },
+            "education/2026/aug/28/digested-week-is-there-anything-sadder-than-the-end-of-summer": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Weekly digest about the end of summer with no Christmas focus."
+            },
+            "football/2026/feb/20/football-news-jim-ratcliffe-escapes-fa-charges-jose-mourinho-vincent-kompany-premier-league": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Football news with no connection to Christmas."
+            },
+            "technology/ng-interactive/2026/feb/20/ai-future-work-technology-white-collar": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Article about AI and career anxiety, not Christmas."
+            },
+            "uk-news/2026/feb/20/digested-week-spa-days-for-nerds-and-other-coping-mechanisms": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Weekly digest with no Christmas focus."
+            },
+            "uk-news/2026/feb/19/police-former-prince-andrew-mountbatten-windsor-sandringham": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Police investigation news about a former prince, not Christmas."
+            },
+            "us-news/2026/feb/19/jeffrey-epstein-cbp-officer-st-thomas": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Investigative news about Epstein and CBP officers, not Christmas."
+            },
+            "commentisfree/2026/feb/19/the-guardian-view-on-the-royals-and-the-law-no-more-managed-disgrace": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Editorial on royals and the law, not Christmas."
+            },
+            "lifeandstyle/2026/feb/19/denmark-no-sex-recession": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Article about Danish sex rates, not Christmas."
+            },
+            "australia-news/2026/feb/18/i-will-do-you-and-him-in-julian-ingram-threatened-former-de-facto-partner-a-decade-before-lake-cargelligo-murders-court-documents-say-ntwnfb": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Court reporting on a murder case with no Christmas focus."
+            },
+            "lifeandstyle/2026/feb/16/pizza-hut-feasts-and-improvised-altars-lunar-new-year-in-australias-small-town-chinese-restaurants": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Lunar New Year celebrations, which the definition excludes."
+            },
+            "business/2026/feb/16/royal-mail-late-deliveries-parcels-letters": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Royal Mail delivery performance report with no Christmas focus."
+            },
+            "thefilter/2026/jan/23/best-duvets-tested-uk": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Product guide to duvets with no Christmas focus."
+            },
+            "music/2026/jan/23/riot-ensemble-review-milton-court-london-paxton-meredith-lonsdale": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Concert review of contemporary music, not Christmas."
+            },
+            "tv-and-radio/2026/jan/23/television-100-years-old-biggest-tv-moments-of-century": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Feature on television history, not Christmas."
+            },
+            "business/2026/jan/23/british-retail-sales-jump-as-online-jewellery-firms-offer-surprise-christmas-sparkle": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers December retail sales and online jewellery firms' Christmas offers, which is commercial Christmas coverage."
+            },
+            "sport/2026/jan/23/alex-honnold-free-solo-taipei-101-netflix-livestream": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Free solo climbing livestream story with no Christmas focus."
+            },
+            "business/2026/jan/22/bm-the-works-hit-by-tough-christmas-trading": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Reports on retailers' weaker Christmas trading and festive-period sales."
+            },
+            "food/2026/jan/22/jacket-potatoes-sexy-again-humble-spud-became-fast-food-sensation": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Article about the jacket potato fast-food trend with no Christmas focus."
+            },
+            "commentisfree/2026/jan/22/bondi-terror-attack-people-calling-me-hero": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Account of the Bondi attack that mentions Hanukkah only as the event attended, not as subject."
+            },
+            "environment/2026/jan/21/scientific-rigour-and-the-dangers-of-microplastics": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Letters on microplastics science with no Christmas focus."
+            },
+            "business/2026/jan/21/uk-inflation-rose-december-interest-rate-hold-likely": {
+              "label": null,
+              "relevant": null,
+              "reason": "미판정(출력 누락)"
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 229,
+            "2023": 275,
+            "2024": 242,
+            "2025": 272,
+            "2026": 179
+          },
+          "sample": [
+            {
+              "id": "money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+              "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+              "text": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models",
+              "date": "2026-12-06"
+            },
+            {
+              "id": "food/2026/dec/06/german-zimtsterne-portuguese-honey-cake-bolo-de-mel-recipes-ben-mervis",
+              "title": "German zimtsterne and Portuguese honey cake: festive baking recipes compiled by Ben Mervis",
+              "text": "Spicy and warming bakes for the festive table",
+              "date": "2026-12-06"
+            },
+            {
+              "id": "commentisfree/2026/dec/06/chat-christmas-what-no-one-wants-to-hear",
+              "title": "Looking forward to a good chat at Christmas? Here’s what no one wants to hear about | Polly Hudson",
+              "text": "Inspired by Kourtney Kardashian’s list of conversational no-nos, these topics should be off the menu at every family gathering, writes Polly Hudson",
+              "date": "2026-12-06"
+            },
+            {
+              "id": "thefilter/2026/dec/05/best-stocking-fillers-foodies-christmas-gifts",
+              "title": "Snacky Christmas: the best foodie stocking fillers for 2026",
+              "text": "Edible presents, thoughtfully chosen, are often the best and most sustainable kind of gift. Here are our expert’s favourite posh pickings",
+              "date": "2026-12-05"
+            },
+            {
+              "id": "film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
+              "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
+              "text": "It was bittersweet for movie-goers who came to sing along at The Muppet Christmas Carol after the cockney actor’s death this week",
+              "date": "2026-12-05"
+            },
+            {
+              "id": "lifeandstyle/2026/dec/04/whats-been-eating-all-the-holly-berries",
+              "title": "What’s been eating all the holly berries?",
+              "text": "<strong>Brief letters: </strong>Berry Christmas | Ode to Yiewsley | Dropped dinner | Fintan Slye",
+              "date": "2026-12-04"
+            },
+            {
+              "id": "tv-and-radio/2026/dec/04/rivals-recreates-wham-last-christmas-video-longing-looks",
+              "title": "Rivals recreates Wham!’s Last Christmas, complete with longing looks",
+              "text": "Made by original director, video portrays Rivals cast at Christmas and is a thank you to fans, show says",
+              "date": "2026-12-04"
+            },
+            {
+              "id": "thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
+              "title": "We tested thousands of holiday gifts. These 150 made the cut",
+              "text": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds",
+              "date": "2026-12-04"
+            },
+            {
+              "id": "stage/2026/dec/04/a-christmas-carol-royal-lyceum-edinburgh",
+              "title": "Ebenezer roams Edinburgh in a chilly Christmas Carol that bursts into spirited song",
+              "text": "Lyrics that celebrate community brighten up a bleak night as Stuart Bowman’s Scrooge undergoes his transformation in this rich production",
+              "date": "2026-12-04"
+            },
+            {
+              "id": "thefilter-us/2026/dec/04/best-gifts-moms-caretakers",
+              "title": "I asked moms, aunties and caregivers for the gifts they actually want this year",
+              "text": "I asked mothers and caregivers about their favorite gifts, from jewelry to experiences, so you can get something as special as they are",
+              "date": "2026-12-04"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/15/post-haste-how-to-make-sure-your-packages-arrive-in-time-for-christmas-cut-off-dates",
+              "title": "Post haste for cut-off dates: how to make sure your packages arrive on time for Christmas",
+              "text": "After a year of watching parcels disappear into a postal black hole, Elizabeth Quinn shares her hard-learned strategies for smoother deliveries",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "food/2022/dec/14/christmas-cheers-10-australian-sparkling-wines-to-celebrate-this-season",
+              "title": "Christmas cheers: 10 Australian sparkling wines to celebrate this season",
+              "text": "With budget bubbles for under $20, mid-price sparklings of the red and pink kind, plus one bougie brut, it’s going to be a very merry Christmas.",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "food/2022/dec/14/christmas-day-drinks-tips-from-aperitifs-to-the-cheeseboard-and-beyond",
+              "title": "Christmas Day drinks tips, from aperitifs to the cheeseboard and beyond",
+              "text": "Cognac and calvados, table spirits for dining … the Observer’s wine expert chooses special drinks to sip on the big day",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/14/cant-serve-turkey-this-christmas-here-are-10-delicious-alternatives-as-picked-by-top-chefs",
+              "title": "Can’t serve turkey this Christmas? Here are 10 delicious alternatives – as picked by top chefs",
+              "text": "With the festive staple in short supply and more expensive than ever, this could be the year to try something new. How about slow-roasted lamb, or mullet with sage and onion?",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "food/2022/dec/14/how-to-make-pork-pie-recipe-felicity-cloake",
+              "title": "How to make the perfect pork pie – recipe | Felicity Cloake's Masterclass",
+              "text": "The festive favourite gets our resident perfectionist’s treatment",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/14/moment-changed-me-grandmas-recipe-christmas",
+              "title": "A moment that changed me: I thought Grandma’s recipe had died with her – and Christmas would never be the same",
+              "text": "The festive season started when we tucked into the fruit tart she made every year. After she was gone, we just wanted to recreate it – and feel like we had her with us again",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "business/2022/dec/14/how-inflation-stole-christmas-in-uk-in-five-charts",
+              "title": "How inflation stole Christmas in UK: in five charts",
+              "text": "As millions say they are cutting back, we look at key areas fuelling a Christmas cost of living crisis",
+              "date": "2022-12-14"
+            },
+            {
+              "id": "commentisfree/2022/dec/14/why-i-skipped-christmas-and-why-you-might-like-to-try-it-too",
+              "title": "Why I skipped Christmas – and why you might like to try it too | Sandy Summons",
+              "text": "Stressed out from multiple yuletide family visits, we fled to New York one year and returned with a new-found clarity about what was really important",
+              "date": "2022-12-13"
+            },
+            {
+              "id": "commentisfree/2022/dec/13/you-remember-wendy-she-slept-with-your-father-what-i-learned-writing-mums-christmas-cards",
+              "title": "‘You remember Wendy – she slept with your father’: what I learned writing Mum’s Christmas cards | Zoe Williams",
+              "text": "There I was, filling them out for her, when the revelations started flying",
+              "date": "2022-12-13"
+            },
+            {
+              "id": "business/2022/dec/13/uk-christmas-shoppers-urged-to-return-to-high-street-amid-royal-mail-strikes",
+              "title": "UK Christmas shoppers urged to return to high street amid Royal Mail strikes",
+              "text": "Retailers suggest visiting shops to avoid delivery disappointment on eve of post worker walkout",
+              "date": "2022-12-13"
+            },
+            {
+              "id": "food/2022/dec/11/get-into-the-festive-spirit-with-seasonal-drinks",
+              "title": "Get into the festive spirit with these seasonal bottles | David Williams",
+              "text": "Whether it’s light and easy or rich and spicy, these drinks will help your big meal go with a bang, says David Williams",
+              "date": "2022-12-11"
+            },
+            {
+              "id": "travel/2022/dec/10/10-of-europes-best-cosy-cabins-for-winter",
+              "title": "10 of Europe’s best cosy cabins for winter",
+              "text": "Perfect snow, hot saunas, twinkling stars and the snuggliest blankets. We pick the most scenic winter hideaways",
+              "date": "2022-12-10"
+            },
+            {
+              "id": "food/2022/dec/09/espresso-clementine-pavlova-recipe-benjamina-ebuehi",
+              "title": "Benjamina Ebuehi’s recipe for espresso and clementine pavlovas | The sweet spot",
+              "text": "Coffee cream gives this dish a tiramisu-like twist to bring the wow factor to the festive season",
+              "date": "2022-12-09"
+            },
+            {
+              "id": "film/2022/dec/10/why-should-santa-be-white-or-cis-the-camp-where-anyone-can-learn-to-be-father-christmas",
+              "title": "Why should Santa be white or cis? The camp where anyone can learn to be Father Christmas",
+              "text": "An Australian film-maker has followed three new Santas – one trans, one black and one disabled – as they learn the ropes, while their fellow Father Christmases adapt to the times",
+              "date": "2022-12-09"
+            },
+            {
+              "id": "media/2022/dec/08/the-ultimate-vision-of-hell-from-the-bbc",
+              "title": "The ultimate vision of hell from the BBC | Brief letters",
+              "text": "<strong>Brief letters: </strong>An internet-only world | Rishi Sunak | Sad Christmas song | Bread sauce society | A galling discovery",
+              "date": "2022-12-08"
+            },
+            {
+              "id": "business/2022/dec/08/pubs-and-restaurants-expect-rail-strikes-to-hit-third-of-christmas-bookings",
+              "title": "Pubs and restaurants expect rail strikes to hit third of Christmas bookings",
+              "text": "Action ‘could cost hospitality sector £1.5bn in lost sales’ in peak season as it continues to struggle with rising costs",
+              "date": "2022-12-08"
+            },
+            {
+              "id": "world/2022/dec/08/rome-solar-powered-christmas-tree-lights-row-italy",
+              "title": "Rome’s solar-powered Christmas tree lights spark row over ‘ugly’ panels",
+              "text": "Critics accuse authorities of ‘bogus environmentalism’ over installation in historic Piazza Venezia",
+              "date": "2022-12-08"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/09/australias-best-premade-christmas-puddings-and-how-to-make-them-better",
+              "title": "Australia’s best premade Christmas puddings – and how to make them better",
+              "text": "A panel of pudding enthusiasts have put store-bought puddings to the test. They share the results; plus, a pastry chef’s tips on how best to serve it",
+              "date": "2022-12-08"
+            },
+            {
+              "id": "lifeandstyle/2022/dec/08/tell-us-has-your-holiday-travel-been-affected-by-the-strikes",
+              "title": "Tell us: has your holiday travel been affected by the strikes?",
+              "text": "We would like to hear from people who have cancelled their Christmas holidays or travel plans due to the strikes",
+              "date": "2022-12-08"
+            },
+            {
+              "id": "food/2022/dec/08/christmas-pudding-flavoured-crisps-boxing-day-curry-peanuts-disgusting-festive-food-jay-rayner",
+              "title": "Why is festive food so disgusting? | Jay Rayner",
+              "text": "There’s no seasonal cheer in the supermarkets’ annual serving of dreadful edible trinkets",
+              "date": "2022-12-08"
+            }
+          ],
+          "precision": {
+            "k": 18,
+            "n": 30,
+            "p": 0.6,
+            "ci95": [
+              0.42,
+              0.75
+            ]
+          },
+          "est_relevant_total": 718,
+          "irrelevant_examples": [
+            {
+              "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+              "why": "Etsy sellers closing shops before Christmas over an AI policy; Christmas sales are mentioned but the story centers on the platform's AI policy, not the holiday."
+            },
+            {
+              "title": "German zimtsterne and Portuguese honey cake: festive baking recipes compiled by Ben Mervis",
+              "why": "Festive baking recipes, but the excerpt only says 'festive table' without naming Christmas, so holiday focus is uncertain."
+            },
+            {
+              "title": "What’s been eating all the holly berries?",
+              "why": "Brief letters digest whose only visible Christmas reference is a 'Berry Christmas' letter heading; Christmas is not clearly the subject."
+            },
+            {
+              "title": "Rivals recreates Wham!’s Last Christmas, complete with longing looks",
+              "why": "Recreation of Wham!'s Christmas song video by a TV show; Christmas music is involved but the piece is mainly about a music video homage."
+            },
+            {
+              "title": "I asked moms, aunties and caregivers for the gifts they actually want this year",
+              "why": "Gift suggestions for mothers and caregivers with no clear Christmas or holiday framing in the excerpt."
+            },
+            {
+              "title": "Post haste for cut-off dates: how to make sure your packages arrive on time for Christmas",
+              "why": "Parcel delivery advice keyed to Christmas cut-off dates; Christmas is a deadline context rather than the holiday as subject, though the holiday-shopping season is implied."
+            }
+          ],
+          "judgments": {
+            "money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Etsy sellers closing shops before Christmas over an AI policy; Christmas sales are mentioned but the story centers on the platform's AI policy, not the holiday."
+            },
+            "food/2026/dec/06/german-zimtsterne-portuguese-honey-cake-bolo-de-mel-recipes-ben-mervis": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Festive baking recipes, but the excerpt only says 'festive table' without naming Christmas, so holiday focus is uncertain."
+            },
+            "commentisfree/2026/dec/06/chat-christmas-what-no-one-wants-to-hear": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Opinion piece on conversation topics at Christmas family gatherings, a holiday custom and family ritual."
+            },
+            "thefilter/2026/dec/05/best-stocking-fillers-foodies-christmas-gifts": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Gift guide for Christmas stocking fillers, covering holiday gift-giving and commercial season."
+            },
+            "film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Christmas film screening where fans sing along to The Muppet Christmas Carol, presented as holiday programming."
+            },
+            "lifeandstyle/2026/dec/04/whats-been-eating-all-the-holly-berries": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Brief letters digest whose only visible Christmas reference is a 'Berry Christmas' letter heading; Christmas is not clearly the subject."
+            },
+            "tv-and-radio/2026/dec/04/rivals-recreates-wham-last-christmas-video-longing-looks": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Recreation of Wham!'s Christmas song video by a TV show; Christmas music is involved but the piece is mainly about a music video homage."
+            },
+            "thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Holiday gift guide tied to the December gift-buying season, a commercial holiday-season topic."
+            },
+            "stage/2026/dec/04/a-christmas-carol-royal-lyceum-edinburgh": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Stage production of A Christmas Carol presented as seasonal entertainment."
+            },
+            "thefilter-us/2026/dec/04/best-gifts-moms-caretakers": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Gift suggestions for mothers and caregivers with no clear Christmas or holiday framing in the excerpt."
+            },
+            "lifeandstyle/2022/dec/15/post-haste-how-to-make-sure-your-packages-arrive-in-time-for-christmas-cut-off-dates": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Parcel delivery advice keyed to Christmas cut-off dates; Christmas is a deadline context rather than the holiday as subject, though the holiday-shopping season is implied."
+            },
+            "food/2022/dec/14/christmas-cheers-10-australian-sparkling-wines-to-celebrate-this-season": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Wine recommendations explicitly for celebrating Christmas, a holiday dining custom."
+            },
+            "food/2022/dec/14/christmas-day-drinks-tips-from-aperitifs-to-the-cheeseboard-and-beyond": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Drink tips for Christmas Day, a holiday meal custom."
+            },
+            "lifeandstyle/2022/dec/14/cant-serve-turkey-this-christmas-here-are-10-delicious-alternatives-as-picked-by-top-chefs": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Christmas dinner alternatives to turkey, addressing a festive meal tradition."
+            },
+            "food/2022/dec/14/how-to-make-pork-pie-recipe-felicity-cloake": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Pork pie recipe described as a festive favourite, but the holiday is only a minor framing."
+            },
+            "lifeandstyle/2022/dec/14/moment-changed-me-grandmas-recipe-christmas": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Personal essay about recreating a grandmother's festive fruit tart as a family Christmas ritual."
+            },
+            "business/2022/dec/14/how-inflation-stole-christmas-in-uk-in-five-charts": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers the cost-of-living effect on Christmas spending and cutbacks, a commercial holiday topic."
+            },
+            "commentisfree/2022/dec/14/why-i-skipped-christmas-and-why-you-might-like-to-try-it-too": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Opinion piece about skipping Christmas and its family obligations, centrally about the holiday's observance."
+            },
+            "commentisfree/2022/dec/13/you-remember-wendy-she-slept-with-your-father-what-i-learned-writing-mums-christmas-cards": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Essay about writing Christmas cards, a holiday custom, as the central frame."
+            },
+            "business/2022/dec/13/uk-christmas-shoppers-urged-to-return-to-high-street-amid-royal-mail-strikes": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers Christmas shopping and retailers during a postal strike, a holiday-season commercial topic."
+            },
+            "food/2022/dec/11/get-into-the-festive-spirit-with-seasonal-drinks": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Festive drinks for a big meal; the excerpt avoids naming Christmas, so holiday focus is uncertain."
+            },
+            "travel/2022/dec/10/10-of-europes-best-cosy-cabins-for-winter": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Winter travel accommodation list with no Christmas focus."
+            },
+            "food/2022/dec/09/espresso-clementine-pavlova-recipe-benjamina-ebuehi": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Dessert recipe pitched at the festive season, but Christmas is not named and is only a loose framing."
+            },
+            "film/2022/dec/10/why-should-santa-be-white-or-cis-the-camp-where-anyone-can-learn-to-be-father-christmas": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Documentary about training people to play Father Christmas, centering on the Santa tradition."
+            },
+            "media/2022/dec/08/the-ultimate-vision-of-hell-from-the-bbc": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Brief letters digest with a 'Sad Christmas song' item, but Christmas is only one minor letter topic."
+            },
+            "business/2022/dec/08/pubs-and-restaurants-expect-rail-strikes-to-hit-third-of-christmas-bookings": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers the Christmas bookings and hospitality sales season affected by rail strikes."
+            },
+            "world/2022/dec/08/rome-solar-powered-christmas-tree-lights-row-italy": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Controversy over Christmas tree lights in Rome, a Christmas decoration and public light display."
+            },
+            "lifeandstyle/2022/dec/09/australias-best-premade-christmas-puddings-and-how-to-make-them-better": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Tests store-bought Christmas puddings, a traditional holiday food."
+            },
+            "lifeandstyle/2022/dec/08/tell-us-has-your-holiday-travel-been-affected-by-the-strikes": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Reader call about cancelled Christmas travel due to strikes; Christmas is mentioned but the focus is travel disruption."
+            },
+            "food/2022/dec/08/christmas-pudding-flavoured-crisps-boxing-day-curry-peanuts-disgusting-festive-food-jay-rayner": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Commentary on festive supermarket food such as Christmas pudding crisps and Boxing Day products, a holiday commercial and food custom."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 42,
+            "2023": 76,
+            "2024": 51,
+            "2025": 73,
+            "2026": 69
+          },
+          "abstract_rate": 0.891,
+          "sample": [
+            {
+              "id": "W4412724009",
+              "title": "The tourism potential of Christmas markets in Europe",
+              "text": "Christmas markets have become a symbol of a new modern Western European culture that combines historical continuity with the new challenges of the world’s geo-economic development. These economic changes transform Christmas markets into mass cultural events. The article provides a brief historical overview of the centuries-old tradition of Christmas markets, which originally originated in German-speaking countries and has long since arrived in many European countries. Contemporary Christmas markets are an important part of the branding of certain regions of the world and in Europe in particular. They help to take the regional development of cities and regions in Europe to another level, with the aim of attracting investment and tourism that will positively develop these locations. To understand which European locations are particularly popular around Christmas, this article takes a closer look at 288 European cities. The premise was that the city should have a Christmas attraction such as a Christmas market. A large-scale analysis of demand volumes identified which European cities are particularly popular around Christmas in 2024.",
+              "date": "2025"
+            },
+            {
+              "id": "W7202162311",
+              "title": "Portrayal of Christmas in the contemporary Swedish children’s literature",
+              "text": "Children’s literature plays a significant role in the process of educating and upbringing of children as it accompanies them from the first days of life. It helps children to learn and understand the surrounding world, displays different experiences, comments on various feelings and emotions, and interprets diverse situations. It is both educational and entertaining. Thus, the aim of the article is to identify how the image of Christmas in Sweden is represented in Swedish children’s books, if it reflects peculiar features of the holiday and gives understanding of its specificity. In order to achieve the goal, the authors analyse the children’s literature development in Sweden, scrutinise a range of children’s books written by Swedish writers, and summarise the main features of Christmas mentioned in Swedish books for children. Although such names as Zacharias Topelius, Elsa Beskow and Selma Lagerlöf are directly connected with Swedish literature for children, the focus of the research is laid upon contemporary literature and writers, Astrid Lindgren being the first among them. The findings of the research 1) highlight that Swedish literature for children is distinctive due to its sincerity and openness to current real world issues and complicated topics and 2) prove that Christmas is portrayed in Swedish children’s literature via five human senses — vision, hearing, olfaction, tactility, and taste, although not all of them are simultaneously included. Such portrayal enables feasible perception of the realia that allow children to discover and comprehend the world independently.",
+              "date": "2026"
+            },
+            {
+              "id": "W7117893565",
+              "title": "The Times of Ceylon Christmas Number Periodicals as Archaeological Artifacts for Examining the Colonial Era in Sri Lanka.",
+              "text": "AbstractThe Times of Ceylon Christmas Number (TCCN) publications, released each year from 1909 to 1979, serve as essential artifacts for piecing together Sri Lanka’s colonial history. By employing methods from archaeology, media studies, and historical analysis, this interdisciplinary research investigates these publications as complex representations of British colonialism. The study sheds light on the TCCN's role in mediating colonial ideologies, hybridizing cultural identities, and documenting socio-economic transformations through an analysis of textual content, visual imagery, advertisements, and material features (such as typography and paper quality). The insights into print culture, consumerism, gender roles, and cross-cultural exchanges revealed by the periodicals position them as essential resources for historians, archaeologists, and anthropologists. This research promotes the incorporation of ephemeral print media into postcolonial studies, highlighting their importance in safeguarding intangible heritage and contesting Eurocentric historical narratives.",
+              "date": "2025"
+            },
+            {
+              "id": "W4223503592",
+              "title": "A Christmas Pastoral Visit during the Pandemic in Poland: Changing Discursive Strategies and Communicative Scripts",
+              "text": "The aim of this article is to present changes in the Catholic religious discourse in the pandemic. The author carries out a detailed analysis of pastoral visits to parishioners. The article’s topicality is justified by the analysis of issues within discourse studies and genology. This study of religious discourse focuses on a set of communication practices typical of Polish Catholics making a discourse community united by a vision of the world created in this case by the Catholic Church. The parameters of the religious discourse presented in the article include ritualised communication scenarios, dynamically configured discursive roles and its immersion in both tradition and contemporary culture. The author refers to selected dialogue and monologue prayers promoted and recommended in parishes as a form of home prayer replacing pastoral visits forbidden during the pandemic. The event whose scenario is preserved in liturgy agendas provided for Polish dioceses, assuming contact between the rector of a parish church and specific home churches, changed both discursive and generic formulas. In 2020, this became a home prayer performed according to the scenario recommended to believers prepared in particular parishes. The genological analysis of selected prayers, including their structure, intentions, their vision of the world, and style, demonstrates the inclination of the institutional Church to promote and preserve traditional prayer formulas.",
+              "date": "2022"
+            },
+            {
+              "id": "W7160766565",
+              "title": "The Christmas tradition of praising Jesus in the folk culture of the Pskov-Pechora Obozerye and Velikorechye regions",
+              "text": "Based on the analysis of materials from the folklore archive of Pskov State University, recorded on the territories of the Pskov-Pechora Obozerye and Velikorechye during the folklore expeditions of the 1970s–2010s, the author of the article determines the place of Christmas songs in the overall Christmas and New Year traditional complex, identifies the persistent elements in their structure, clarifies the specifics of performing the songs in the folk environment. It was established that the performance of the Christmas carol was the central event of the Christmas procession and constitutes the center of its meaning. The practices of singing the Christmas carols in the house on Christmas morning and singing them outside in front of windows on Christmas Eve were noted. The songs were performed by groups of Christoslavs (people praising Jesus), sometimes mummers, among whom the male parts stood out. The Christoslavs were trying to follow the canonical song-recitative manner of church hymns. At the same time, the original Church Slavonic texts underwent significant changes in the mouths of illiterate singers (replacement of lexical units, compositional rearrangements and additions, combining the fragments of different liturgical texts into one, etc.). The article also provides a description of fragmentarily preserved or reviving traditional ritual actions associated with the Christmas-Yuletide complex. The songs performed by the Christoslavs during their processions gradually replaced the Yuletide songs, which had also been popular on these territories before. At the same time, the analysis of the material shows that the Christoslav songs transformed in the folk environment under the influence of the Yuletide songs. The Christmas songs acquire the features of spells for the well-being of the family for the coming year: texts open with a ritual introduction and finish with a demand for gifts. In the oral stories about the performance of Christmas songs, the “Yuletide” terminology dominates.",
+              "date": "2026"
+            },
+            {
+              "id": "W4391327177",
+              "title": "Anti-Religious Agitation in Tula Province in 1922-1923: \"Komsomol Christmas\"",
+              "text": "The purpose of this article is to study the anti-religious company against the Russian Orthodox Church and other traditional religious organizations in the RSFSR and the USSR (on the example of Tula province) in 1922-1923. The issue of holding mass anti-religious events is reflected, the plans of their organization, used methodological recommendations, methods and techniques of anti-religious propaganda are investigated. The conclusion is made about the low effectiveness of carnivals, street processions and mockery of religious tradition. It is pointed out that the central authorities changed their approaches to anti-religious policy, shifting its focus from mockery to propaganda of a natural scientific materialistic worldview.",
+              "date": "2023"
+            },
+            {
+              "id": "W4400940009",
+              "title": "Air Quality Monitoring with Low-Cost Sensors: A Record of the Increase of PM2.5 during Christmas and New Year’s Eve Celebrations in the City of Queretaro, Mexico",
+              "text": "The high concentrations of particulate matter (PM) in the atmosphere have adverse effects on both the environment and human health, as well as on urban and faunal biodiversity. Short-term events, such as the burning of fireworks, attributable to human activity, result in a significant and rapid increase in PM concentration levels within the atmosphere. We present findings derived from observations made using low-cost PM sensors deployed as part of the Environmental Monitoring Network in Querétaro, Mexico. These sensors utilize the Environmental Geo Monitoring Stations (EMGA) device, developed by the Institute of Geosciences at UNAM. The observation period spanned from 10 December 2023 to 10 January 2024, encompassed the Christmas and New Year holidays, and focused on PM2.5 concentrations, and a comparison with a similar period from 10 February 2024 to 10 March 2024 considered a typical activity period in the area. The results reveal two substantial increases in PM2.5 concentrations (from less than 50 µg/m3 to more than 340 µg/m3) over time and spatial distribution during this period, with notable increases observed during the festive season coincident with the Christmas and New Year celebrations. Specifically, prolonged periods exceeding up to 6 h were noted on festivity days. This research offers insight into the effects, trends, and spatial–temporal distribution of pollutants within the city of Queretaro, which may be used as a reference for other cities around the world.",
+              "date": "2024"
+            },
+            {
+              "id": "W7160557233",
+              "title": "Christmas and Conspicuous Consumption: \"People Want Something That Shows Money\"",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7153328007",
+              "title": "HOLIDAY TRADITIONS IN DICKENS’ CHRISTMAS PROSE",
+              "text": "The genre of short Christmas prose is today one of the most popular literary genres in the literature of many countries, especially since it was created in the 19th century by some of the most prominent writers of that time. Walter Scott and Washington Irving, for example, were fans of English Christmas traditions and rituals, and their works depict a panorama of the folk Christmas celebration, but do not specify its content, limiting themselves only to the genre and theme of a Christmas night story by the hearth.",
+              "date": "2026"
+            },
+            {
+              "id": "W4223429928",
+              "title": "Air pollution in five Indian megacities during the Christmas and New Year celebration amidst COVID-19 pandemic",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4411445279",
+              "title": "Ontological (in)security in servicescapes: Consuming the Christmas market experience",
+              "text": "This interpretive, qualitative study explores ontological (in)security within the servicescape of Manchester’s Christmas Market. We scrutinise this temporary setting, revealing evidence of paradoxes which create uncertainty and ontological (in)security for consumers. Specifically, we identify a social paradox, encompassing crowds and the conduct of ‘others’ within the space; a safety paradox, including material paraphernalia of security and security actors present; and a sensorial paradox, involving stimuli such as light, scent, and sound. We provide a critical context for unpacking consumers’ cognitive, emotional, and physiological responses to wider servicescape settings with implications which reach beyond our temporary context. In doing so, we contribute to the marketing theory of servicescapes, where the paradoxes of ontological (in)security are not yet well understood.",
+              "date": "2025"
+            },
+            {
+              "id": "W7125824744",
+              "title": "Oddities of Love and Salvation in W.S. Maugham’s ‘Christmas Holiday’",
+              "text": "Somerset Maugham’s Christmas Holiday (1939), the last novel of his middle phase, represents a striking departure from the realism that characterizes much of his fiction. Unlike earlier works marked by psychological depth, this novel explores man–woman relationships through illogical and impractical notions of sexual relations and salvation. The heroine Lydia, burdened by guilt for crimes she never committed, embodies abnormal complexity and becomes the central figure in the narrative’s exploration of human suffering. Her devotion to her imprisoned husband Robert, despite his destructive influence, underscores her odd psyche and complicates the theme of love and sacrifice. Alongside Lydia, Charley, Simon, and Robert provide contrasting perspectives: Charley, a sensitive painter from a wealthy family, undergoes transformation through exposure to Lydia’s tragic life; Simon, cynical yet hardworking, introduces Charley to Lydia and voices pragmatic views on sexuality; Robert, Lydia’s husband, embodies brutality and ruin. Critics such as Richard A. Cordell nevertheless praise the novel’s stylistic excellence, ranking it among Maugham’s finest works. Ultimately, Christmas Holiday juxtaposes Lydia’s abnormal devotion and Robert’s cruelty with Charley’s moral awakening, presenting a symbolic abstraction of human relationships that abandons realism in favor of philosophical oddity and stylistic refinement.",
+              "date": "2026"
+            },
+            {
+              "id": "W4280575885",
+              "title": "FINAL CYCLE OF CHRISTMAS HOLIDAYS IN LEMKIVSHCHYNA",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4404487768",
+              "title": "«KWOK, KWOK, A HUNDRED HENS, AND ONE COCK, SO MANY EGGS AS THE STARS IN THE SKY»: HOUSEHOLD MAGIC IN THE RITES OF THE CHRISTMAS AND EPIPHANY OF THE BOYKOS",
+              "text": "The aim of the offered article is coverage of the layer of customary and ritual, worldview phenomena associated with magical rites of economic direction. For this purpose, the information obtained during field research on the territory of Boykivshchyna region is introduced into scientific circulation, systematized and analyzed. The object of the research is the traditional worldview and customary-ritual culture of the residents of Boykivshchyna region, and the subject is the magic actions of sound imitation of the voices and behavior of domestic birds, in particular hens, which is made during the Christmas and Epiphany cycle of holidays. The ceremonial time, place (on the floor, under the table, in the corner or in the middle of the house, on the threshold, in the wicker basket) and the performers of magic actions (children, hostess, host, older family members) are set. The functional purpose, actional and verbal levels of the studied magic custom are revealed. Among the verbal magic, sayings, ritual dialogues are separate. Examples of contact and harmful magic are presented. The means of protective magic are considered. The use of Christmas attributes and ritual food with production semantics is also worth attention. The varieties, local differences, interpretations, beliefs, custom instructions, ritual taboos, are characterized. The archaic methods of increasing the number of hens in the household and the existence of additional rituals have been found. It is found that in some places of Boykivshchyna the researched custom has been preserved till nowadays.",
+              "date": "2024"
+            },
+            {
+              "id": "W4310380707",
+              "title": "Money-saving tips, cards and apps to cut your Christmas costs",
+              "text": "Discover the apps and discount cards that can save you money on everything from food shopping and eating out to fuel bills",
+              "date": "2022"
+            },
+            {
+              "id": "W7118429895",
+              "title": "Christmas Eye: An Unwanted Christmas Gift",
+              "text": "Christmas Eye is also known as “Harvester’s keratitis” due to the strong occupational association with summer harvesting activities, and ‘Albury-Wodonga syndrome’ due to the geographical region to which its incidence is limited, from Canberra to the Albury-Wodonga region of north-east Victoria and south-west New South Wales. This combination makes Christmas Eye a festive nightmare for agricultural workers in this region, with pain often impeding the ability to work.",
+              "date": "2026"
+            },
+            {
+              "id": "W7161401645",
+              "title": "Paul Laurence Dunbar’s Christmas Mask: Sentiment, Authenticity, and Black Poetics",
+              "text": "This essay examines how Paul Laurence Dunbar uses Christmas to test the limits of sentiment and social critique. Reading across dialect and non-dialect poems (and, briefly, short fiction), I argue that Dunbar ironizes the holiday’s familiar rhetoric of generosity, exposing it as both linguistic failure—words like “Christmas” ringing hollow—and economic hypocrisy, where charity conceals exploitation. The “Christmas mask” extends his broader poetics of performance: festive cheer conceals deprivation while still preserving fragile longings for the renewal of community. By situating his Christmas writings within the sentimental overdetermination of the holiday, I show how Dunbar turns the season into an overlooked site for examining authenticity and performance and how artifice might sustain hope in postbellum Black life and literature.",
+              "date": "2026"
+            },
+            {
+              "id": "W4408687970",
+              "title": "A BRIEF HISTORY OF EUROPEAN CHRISTMAS MARKETS. CASE STUDY: THE CITY OF CRAIOVA (2020-2024)/O SCURTĂ ISTORIE A PIEȚELOR DE CRĂCIUN DIN EUROPA. STUDIU DE CAZ: ORAȘUL CRAIOVA (2020-2024)",
+              "text": "The study «A brief history of European Christmas Markets. Case Study: The City of Craiova (2020-2024)» aims to present a brief history of Christmas markets in Europe and to identify how these seasonal events have become, in recent years, a real entertainment industrie, with application on the Craiova Christmas Market. The Christmas markets began to appear in the early Middle Ages for economic reasons: in winter, the food merchants recorded modest sales and began to sell their products near churches, where residents met for Christmas services. The meat sellers were joined by the pastry shops, the confectioners, the toy manufacturers, the ornaments producers, etc. The authorities encouraged and regulated these markets, established the venues, the period, the objects that can be sold. The locals were joined by visitors from other localities, which contributed to the increase in income from these events. At the end of the 19th century, in the Germanic space, the cradle of Christmas markets and the promoter of the decorated tree, the Christmas markets were increasingly numerous and the period of their holding was extended. In the following century, also in Germany, the use of luminous decorations, the specific music, the aromas of mulled wine and gingerbread was imposed, which contributed to the creation of the \"Christmas atmosphere\", much exploited commercially today. The Craiova Christmas Market began to become a symbol of the city every winter season. The organizers aim every year to exceed their limits in terms of elements of novelty and uniqueness, to bring to the attention of the public varied themes that would attract tourists of all ages, from all social categories and even from abroad. The visibility of the event has increased year by year thanks to intense promotion on radio and television, the written press, but also on Facebook, Instagram or TikTok platforms.",
+              "date": "2024"
+            },
+            {
+              "id": "W4414338314",
+              "title": "Children’s belief in Santa Claus and Moral behavior: A two-wave longitudinal study of children’s prosocial behavior during Christmas",
+              "text": "Children are told that Santa Claus is a real agent who can observe them, judge them, and reward them. Famously, He's making a list, he's checking it twice; He's going to find out who's naughty or nice . Our goal was to determine which factors, if any, influence whether belief in Santa or other traditions associated with the Christmas Festival influence a child’s moral behavior. We conducted a pilot in 2019, then replicated and extended our findings in 2021 and 2022. Overall, we collected analyzable data from 440 UK-based parents who reported on their child’s (ages 4 to 9) behavior at two timepoints: During mid/late November, and the week preceding Christmas Day (December 25). We constructed and refined a tool for parental report of everyday behaviors of children that broadly covers positive/prosocial behavior and negative/antisocial behaviors. We find that a child’s belief alone is insufficient to predict positive behaviors, but that the presence and intensity of Christmas rituals influence positive behavior, and specifically influence unprompted behaviors. Further, a parent’s intention to model Christmas relevant behaviors indirectly affects the child’s behavior. Other potential predictors of behavioral improvements were ruled out, including parents’ mood, whether parents’ explicitly reminded their children of Santa, the amount of free-time and family-time a child had during the Christmas period, and various aspects of religiosity (though our sample was highly secular). We report, for the first time, that a child’s behavior actually improves as Christmas Day approaches, and though the effect is small, it is primarily attributable to participation and exposure to Christmas rituals. These results have practical and theoretical implications for the evolution of moralizing religions in our species.",
+              "date": "2025"
+            },
+            {
+              "id": "W4389738045",
+              "title": "“This Is Not Your Santa”: Roma Children Visualize Christmas",
+              "text": "By discussing visualizations of Christmas by Hungarian children, I integrate children’s drawings and ideas about the holiday as they relate to education, authorship, and ways in which the Roma view the world. While images and figures of the traditional holiday appear as standard tropes, interpretations of the respective drawings provide insights into the children’s perceptions of – and wishes and aspirations for Christmas. Their images highlight anthropologically challenging socio-economic, educational, and familial aspects of Roma culture.",
+              "date": "2023"
+            },
+            {
+              "id": "W4364355389",
+              "title": "Christmas Images as Seasonal Customs in Picture Books",
+              "text": "This study aimed to find out the images and messages of Christmas, which has become a new seasonal custom in Korea, through the picture books for young children. A total of 47 books were selected for analysis. Based on the thematic analysis method, researchers repeatedly read picture books and derived categories by discussions. Major findings are as follow: first, there was a custom of decoration such as Christmas tree, wreath, strands, etc., which made a distinctive atmosphere from everyday life. Second, people was hanging around with family, neighbors and friends in Christmas seasons, sharing food, gifts and greeting cards. Third, children showed anticipation and imagination toward Santa Claus. Unique, rather than typical styles of Christmas customs were featured. The results suggest that we need to create the meaning of Christmas with children. It is hoped that this study will serve as a starting point for forming an educational discourse on Christmas for young children.",
+              "date": "2023"
+            },
+            {
+              "id": "W7171288088",
+              "title": "Constructing Brand Memory Through Melodrama in Greek Advertising: Jumbo's 2019 Christmas Commercial \"The Sailor\"",
+              "text": "Abstract This article examines the Greek Christmas advertisement Jumbo antistrofi metrisis 2019 - O naftikos! (Jumbo αντίστροφη μέτρηση 2019 - Ο ναυτικός!; Jumbo Countdown 2019 - The Sailor!) as a cultural text situated at the intersection of cinema, television, online video, and participatory digital culture. It argues that the commercial does more than promote products: it appropriates recognizable codes of family and maritime melodrama in order to activate memories of childhood, festive time, family absence, sacrifice, and expectation. The theoretical framework brings together memory studies and genre theory, drawing on Halbwachs’s collective memory, Assmann’s cultural memory, Nora’s lieux de mémoire, Erll’s intermedial circulation, Hirsch’s postmemory, and Landsberg’s prosthetic memory, alongside Altman’s semantic, syntactic, and pragmatic model, Neale’s account of repetition and difference, and the contributions of Brooks, Gledhill, Elsaesser, and Williams to melodrama theory. Methodologically, the study combines qualitative interpretive analysis, close reading of the video, and an indicative reading of public YouTube comments as evidence of reception. The article shows that the advertisement constructs brand memory not merely as logo recall but as culturally embodied mnemonic attachment: the brand becomes linked to emotional schemas recognized as “our own,” as part of a collective and popular experience. Its effectiveness lies precisely in its capacity to transform a commercial promise into a narrative of emotional and moral recognition. Keywords: Cultural memory, melodrama, advertising, brand memory, Greek audiovisual culture.",
+              "date": "2026"
+            },
+            {
+              "id": "W4410561143",
+              "title": "Contemplating and Proclaiming the Meaning of Christmas: A Biblical Hermeneutical Study on the Incarnation of Christ and Its Implications for the Life of Believers",
+              "text": "This study examines the meaning of Christmas from a biblical perspective and explores how its values can be lived out and proclaimed daily by believers. Christmas is often observed as an annual tradition without a profound understanding of the incarnation of Christ and the fulfilment of God's promise of salvation. The research employs biblical hermeneutics, utilising an expository approach and thematic analysis of Old and New Testament texts. The findings reveal that Christmas affirms Jesus as the HaMoshia (Saviour), reflects the paradox of the Kingdom of God, and serves as a call to proclaim the Gospel. In conclusion, Christmas is not merely an annual celebration but a summons to live in the light of Christ and to proclaim the message of salvation to the world each day.",
+              "date": "2024"
+            },
+            {
+              "id": "W7124231058",
+              "title": "The Christmas Sisters, A Screenplay",
+              "text": "The Christmas Sisters is a screenplay about the Snow sisters and their father and how love, faith, and family can accomplish to save a beloved tree farm. A Hallmark staple, The Christmas Sisters offers all the comforts of a good Christmas movie but through the lens of a family and sisterly dynamic. By getting to know Holly, Eve, Joy, and Noelle, the true spirit of Christmas shines through, showing the audience that the miracle of the holiday season is found in each other.",
+              "date": "2026"
+            },
+            {
+              "id": "W4401400191",
+              "title": "Implementation of Predicting the Availability of Chicken Eggs on Christmas Day Using Artificial Neural Network Backpropagation",
+              "text": "Prediction can be called a science that is used to predict events that are likely to occur in the future based on past events. One of the other prediction methods in circulation is Backpropagation Neural Network. Backpropagation Neural Network (BPNN) is a Neural Network (NN) that is forward in nature and does not have a loop through which signals flow from input neurons to output neurons. This research aims to determine a prediction of egg supply in 2023, especially during Christmas in Manokwari district to meet market and customer needs. By analyzing the availability of egg supplies in the city of Manokwari from January 2018 to December 2022. From the methods used in this research, starting from data collection methods as well as variables and research stages which include the data collection process, data sharing, then training and data testing and validation crosswise, the prediction pattern for the number of egg stocks is 12-16-1, where there are 12 variables in the input layer, then 16 variables in the hidden layer, 1 variable in the output layer, the learning rate value is 0.9 and the value the momentum is 0.1, resulting in a prediction of egg stock in 2023, especially in December, of 131053 eggs. With a MAPE value of 27.4767%. with the results of a feasible prediction model value. With the predicted results, the number of egg stocks in 2023, especially in December (during Christmas celebrations) in Manokwari Regency is 131,053 eggs during December 2023.",
+              "date": "2024"
+            },
+            {
+              "id": "W4405353935",
+              "title": "All I want for Christmas…is a precisely defined research question",
+              "text": "This Christmas, five years on from the publication of the International Conference on Harmonisation E9 Addendum on Estimands and Sensitivity Analysis in Clinical Trials (ICH E9 (R1) addendum), we describe a fictitious, festive randomised controlled trial conducted by Santa Claus to answer the question: does a reindeer’s pre-flight meal impact performance? It is important that all clinical trials are designed, conducted and analysed to address clear and meaningful research questions. To address this, the ICH E9 (R1) addendum introduced the estimand framework. These guidelines clarified the importance of precisely defining the treatment effects targeted in trials of health care interventions by using estimands. However, estimands can be challenging to understand and appreciate. We use this fictitious example to explain what an estimand is and demonstrate why there is a need for their use, turning Santa’s initial vague research question into a more precise question in line with the addendum by using estimands. Whilst light-hearted in nature we hope that this article will facilitate application of the international trial guidelines (ICH E9 (R1)) that are now adopted worldwide and require the use of estimands.",
+              "date": "2024"
+            },
+            {
+              "id": "W4313261127",
+              "title": "М. Lysenko's Christmas Kontakion “Today the Virgin Gives Birth to the Transcendent One”: Technical Characteristics, Performance Features",
+              "text": "The purpose of the research is to introduce into scientific circulation one of the most significant spiritual and musical works of Mykola Lysenko, the Christmas kontakion “Today the Virgin Gives Birth to the Transcendent One”. The research methodology. The author of the research uses a structural-functional method to analyse the musical material, as well as a comparative-historical method to explain the original transformation of biblical texts by the composer, which fits into the general spiritually oriented methodological system. The scientific novelty of the research. The article offers a musicological and performing analysis of one of the composer's brightest spiritual works, the Christmas kontakion “Today the Virgin Gives Birth to the Transcendent One”, with the aim of introducing it into scientific circulation. Conclusions. The analysis of the structure of the work, musical and performing means has shown that M. Lysenko, in his work on the ancient church melody of the Christmas kontakion in the chant version of the Kyiv Pechersk Lavra, significantly changed the melody of the original. So much so that he completely rethought the content concept of church chanting. In the composer's version, the festive chant of the Nativity of Christ took on the meaning of a world event that changed the world order due to its significance. The church singing turned into a choral concert with vivid contrasting episodes in which the events of Christmas are conveyed as separate pictures, emphasising their significance for humanity and depicting the nativity characters in a pronounced and almost cinematic way. The composer used a wide range of musical means: original interpretation of the form (fugue elements), extensive use of textural contrasts (solo episodes, choral unisons), strong tonal movement (deviation to the third degree of kinship), expressive choral fingering.",
+              "date": "2022"
+            },
+            {
+              "id": "W4392523211",
+              "title": "Are the Fasts of the Apostles, the Dormition and Christmas Obligatory or Voluntary (or Even Prohibited)? Religious Controversy in Eleventh- and Twelfth-Century Byzantium",
+              "text": "This article seeks to cast light on a debate in eleventh- and twelfth-century Byzantium. At that time it was discussed whether the fasts of the Apostles, the Dormition and Christmas were obligatory or a matter of personal choice. The champions of the latter view argued that there was no canon requiring their observance. Others accused them of laxity but found it difficult to argue their case. Since proof texts were few and far between and not as informative as they would have wished the defenders of the fasts came to quite different conclusions.",
+              "date": "2024"
+            },
+            {
+              "id": "W7221622290",
+              "title": "Linguistic analysis of artistic space in the story “The Christmas Tree and the Wedding” by Fyodor Dostoevsky",
+              "text": "The paper proposes a classification of language clues that help to understand the author’s vision, themes, and ideas of a work and are divided into two main groups (universal and individual-authorial). Based on individual-authorial clues (compositional, thematic (title, keywords, concepts, etc.), and functional-linguistic clues), we analyse and interpret the artistic space in Fyodor Dostoevsky’s story “The Christmas Tree and the Wedding (From the Notes of a Nameless Narrator)”. A crucial role is played by the thematic clues and our analysis of the concepts, using the methods of component and etymological analysis of the keywords. From these associative-verbal clusters, we identify the main concepts: “childhood“, “juvenility“, “suffering“, and “evil force“. The first two concepts (childhood and juvenility) stand in opposition to the third one (evil force), yet they merge through the key psychological mediating concept of suffering (as a result of frustrating feelings and emotions such as resentment, pain, fear, deprivation, injustice, etc.). The main spatial loci presented in each of the concepts are later examined in detail, taking into account the two primary compositional parts of the text (the description of the New Year celebration and the wedding). Thus, the world of “childhood” is associatively linked with an open space filled with children (the hall where the New Year is celebrated), whereas the “world of adults” is associated with a series of limited voids tied by transitions. Narrow passages and semi-restricted narrow spaces within individual loci (for example, corners) become the realisation site of the concept of “suffering” where both children and adults endure anguish. The key and conclusive locus for understanding becomes the street, while emptiness is the main image that fills the overall space.",
+              "date": "2026"
+            },
+            {
+              "id": "W4388583625",
+              "title": "Here comes Christmas: Using celebrations as a tool for learning in early years education",
+              "text": "Emma Davies, founder and director of the early years resource website Is it Time to Play?, explores how to use celebrations and festivals as a learning tool to support children in settings. She discusses how this can foster a sense of belonging and nurture respect for other cultures, highlighting different activities to aid and enhance learning.",
+              "date": "2023"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 20,
+            "n": 30,
+            "p": 0.67,
+            "ci95": [
+              0.49,
+              0.81
+            ]
+          },
+          "est_relevant_total": 207,
+          "irrelevant_examples": [
+            {
+              "title": "The Times of Ceylon Christmas Number Periodicals as Archaeological Artifacts for Examining the Colonial Era in Sri Lanka.",
+              "why": "Christmas Number publications of a Ceylon newspaper are studied as colonial artifacts; Christmas is a label for the periodical rather than the holiday's subject."
+            },
+            {
+              "title": "A Christmas Pastoral Visit during the Pandemic in Poland: Changing Discursive Strategies and Communicative Scripts",
+              "why": "Pastoral visits during the pandemic in Poland; the excerpt does not clearly show Christmas as the focus despite the title naming Christmas."
+            },
+            {
+              "title": "Anti-Religious Agitation in Tula Province in 1922-1923: \"Komsomol Christmas\"",
+              "why": "Anti-religious campaign in 1922-23 Tula, 'Komsomol Christmas' is a counter-Christmas event; the holiday is a subject but the focus is Soviet anti-religious propaganda."
+            },
+            {
+              "title": "Air Quality Monitoring with Low-Cost Sensors: A Record of the Increase of PM2.5 during Christmas and New Year’s Eve Celebrations in the City of Queretaro, Mexico",
+              "why": "Air quality study tied to Christmas and New Year's Eve fireworks; the holiday is a context for pollution rather than a subject of holiday practice."
+            },
+            {
+              "title": "Air pollution in five Indian megacities during the Christmas and New Year celebration amidst COVID-19 pandemic",
+              "why": "Air pollution during Christmas and New Year celebrations in Indian cities; the holiday is a context for pollution, and the excerpt is empty."
+            },
+            {
+              "title": "Oddities of Love and Salvation in W.S. Maugham’s ‘Christmas Holiday’",
+              "why": "Maugham novel titled 'Christmas Holiday'; under the boundary rule novels set during Christmas count, but the excerpt focuses on love and salvation, not the holiday."
+            }
+          ],
+          "judgments": {
+            "W4412724009": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Article on Christmas markets' history, tourism and branding in Europe, centrally about a Christmas holiday commercial/cultural practice."
+            },
+            "W7202162311": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines the image of Christmas in Swedish children's books, a cultural study of the holiday."
+            },
+            "W7117893565": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Christmas Number publications of a Ceylon newspaper are studied as colonial artifacts; Christmas is a label for the periodical rather than the holiday's subject."
+            },
+            "W4223503592": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Pastoral visits during the pandemic in Poland; the excerpt does not clearly show Christmas as the focus despite the title naming Christmas."
+            },
+            "W7160766565": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies Christmas carols and the Christmas procession in Russian folk tradition."
+            },
+            "W4391327177": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Anti-religious campaign in 1922-23 Tula, 'Komsomol Christmas' is a counter-Christmas event; the holiday is a subject but the focus is Soviet anti-religious propaganda."
+            },
+            "W4400940009": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Air quality study tied to Christmas and New Year's Eve fireworks; the holiday is a context for pollution rather than a subject of holiday practice."
+            },
+            "W7160557233": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Title indicates a study of Christmas and conspicuous consumption, a commercial holiday practice; excerpt is empty so some doubt remains."
+            },
+            "W7153328007": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies holiday traditions in Dickens' Christmas prose, a literary treatment of Christmas customs."
+            },
+            "W4223429928": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Air pollution during Christmas and New Year celebrations in Indian cities; the holiday is a context for pollution, and the excerpt is empty."
+            },
+            "W4411445279": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Consumer experience study of Manchester's Christmas Market, a Christmas-specific public event and commercial practice."
+            },
+            "W7125824744": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Maugham novel titled 'Christmas Holiday'; under the boundary rule novels set during Christmas count, but the excerpt focuses on love and salvation, not the holiday."
+            },
+            "W4280575885": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Title concerns the Christmas holiday cycle in Lemkivshchyna, a folk customs topic; excerpt is empty."
+            },
+            "W4404487768": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies Christmas and Epiphany household magic rites among Boykos, a folk custom study of the holiday."
+            },
+            "W4310380707": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Consumer advice on cutting Christmas costs, a seasonal holiday spending topic."
+            },
+            "W7118429895": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Christmas Eye is a medical eye condition named by a pun; the holiday is not the subject."
+            },
+            "W7161401645": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Literary study of Paul Laurence Dunbar's treatment of Christmas sentiment and charity, centered on the holiday's rhetoric."
+            },
+            "W4408687970": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "History of European Christmas markets with a Craiova case study, centered on the holiday's commercial practice."
+            },
+            "W4414338314": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Study of children's belief in Santa Claus and prosocial behavior during Christmas, a holiday tradition study."
+            },
+            "W4389738045": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes Roma children's drawings and visualizations of Christmas and its traditional figures."
+            },
+            "W4364355389": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies Christmas images and customs in Korean picture books as a seasonal custom."
+            },
+            "W7171288088": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes a Greek Christmas commercial as advertising for the holiday season."
+            },
+            "W4410561143": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Biblical study of the meaning of Christmas and how believers observe and proclaim it, a religious observance topic."
+            },
+            "W7124231058": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Screenplay of a Christmas movie set on a tree farm, presented as holiday programming."
+            },
+            "W4401400191": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Neural network prediction of egg supply on Christmas Day; the holiday is a time frame for a market-supply forecast rather than its subject."
+            },
+            "W4405353935": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Clinical trial methodology framed as a festive Christmas parody; Christmas is a light framing device rather than the subject."
+            },
+            "W4313261127": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Study of Lysenko's Christmas kontakion, a liturgical Christmas musical work."
+            },
+            "W4392523211": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Byzantine debate on whether Christmas fasting was obligatory, a religious observance topic."
+            },
+            "W7221622290": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Literary analysis of Dostoevsky's 'The Christmas Tree and the Wedding'; Christmas is in the title but the analysis is about narrative space."
+            },
+            "W4388583625": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Guide to using Christmas celebrations as a learning tool in early years education, centered on the holiday."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 87.4
+}

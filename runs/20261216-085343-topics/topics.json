@@ -1,0 +1,433 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 125,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.216,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "무조건 현금지원의 건강·복지 효과",
+    "keywords": [
+      "cash",
+      "unconditional cash",
+      "cash transfers",
+      "transfers",
+      "cash transfer",
+      "transfer",
+      "unconditional",
+      "mothers",
+      "program",
+      "health"
+    ],
+    "size": 146,
+    "representative_doc_ids": [
+      "W4318833602",
+      "W4409357837",
+      "W4229050462",
+      "W4285090263",
+      "W4387167677",
+      "W4401760009"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.521,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 1,
+    "name": "AI 자동화 실업 대응 기본소득",
+    "keywords": [
+      "ai",
+      "automation",
+      "technological",
+      "intelligence",
+      "artificial intelligence",
+      "artificial",
+      "jobs",
+      "job",
+      "elites",
+      "technology"
+    ],
+    "size": 52,
+    "representative_doc_ids": [
+      "8a5b35c644a6579684a0f29914ca8c366619af8e986662bbd6dcfbfba154ed67",
+      "W7171724791",
+      "W7154108254",
+      "W4407895515",
+      "W4303986852",
+      "W7116289602"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.231,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 2,
+    "name": "기본소득의 재원과 세금 모형",
+    "keywords": [
+      "tax",
+      "fiscal",
+      "cost",
+      "rate",
+      "model",
+      "taxes",
+      "universal",
+      "capital",
+      "poverty",
+      "universal basic"
+    ],
+    "size": 49,
+    "representative_doc_ids": [
+      "W3194769388",
+      "W3168615572",
+      "W4408188947",
+      "W4401872697",
+      "W7214667492",
+      "W7126781548"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.122,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 3,
+    "name": "기본소득의 정의와 철학적 정당화",
+    "keywords": [
+      "basic income",
+      "basic",
+      "definition",
+      "property",
+      "income",
+      "reciprocity",
+      "justification",
+      "equal",
+      "justification basic",
+      "idea"
+    ],
+    "size": 44,
+    "representative_doc_ids": [
+      "W4206980394",
+      "W4391986473",
+      "W4390190688",
+      "W4406770684",
+      "W4285180208",
+      "W7140410899"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.136,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 4,
+    "name": "기본소득 지지 여론과 정치적 태도",
+    "keywords": [
+      "support",
+      "political",
+      "support ubi",
+      "attitudes",
+      "ubi",
+      "media",
+      "social mobility",
+      "welfare",
+      "framing",
+      "mobility"
+    ],
+    "size": 44,
+    "representative_doc_ids": [
+      "W7215133586",
+      "W4413636010",
+      "W7156339285",
+      "W7154325451",
+      "W4387607389",
+      "W4327947805"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.023,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 5,
+    "name": "팬데믹 위기와 기본소득 긴급지원",
+    "keywords": [
+      "pandemic",
+      "covid19",
+      "grant",
+      "crisis",
+      "covid19 pandemic",
+      "south",
+      "emergency",
+      "south africa",
+      "african",
+      "africa"
+    ],
+    "size": 43,
+    "representative_doc_ids": [
+      "W4403854688",
+      "W7162068902",
+      "W4393232696",
+      "W4396225677",
+      "W7109195887",
+      "W7162069979"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.186,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 6,
+    "name": "핀란드·온타리오 등 기본소득 실험",
+    "keywords": [
+      "experiment",
+      "ontario",
+      "finnish",
+      "income experiment",
+      "scottish",
+      "income pilot",
+      "finnish basic",
+      "obip",
+      "bi",
+      "dental"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "57d0409bedcaecdf679faf7a5b9530c86c485c40349b93322833a6e51c5e65e5",
+      "W4402683235",
+      "W4410613670",
+      "W3167377507",
+      "W7112000748",
+      "W4281664821"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.135,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 7,
+    "name": "기본소득의 철학·법·윤리 담론",
+    "keywords": [
+      "dr",
+      "book",
+      "justice",
+      "ubi",
+      "concept",
+      "economic",
+      "ethical",
+      "philosophical",
+      "social law",
+      "law"
+    ],
+    "size": 33,
+    "representative_doc_ids": [
+      "W4389402011",
+      "W4306410257",
+      "W7128730041",
+      "W7170955830",
+      "W7161476544",
+      "W7163510109"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.03,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 8,
+    "name": "웨일스 보호아동 기본소득과 건강",
+    "keywords": [
+      "health",
+      "food",
+      "leavers",
+      "care leavers",
+      "wales",
+      "mental",
+      "95",
+      "mental health",
+      "scheme",
+      "welsh"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "5c84726cb10b45c368c46faf9bd512e8a84b6ae9157178fd64594acdb828a195",
+      "W4405524027",
+      "W4403534260",
+      "W4401275946",
+      "W4412843709",
+      "W4407588463"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 9,
+    "name": "생태·기후 전환과 기본소득",
+    "keywords": [
+      "ecological",
+      "conservation",
+      "environmental",
+      "green",
+      "carbon",
+      "sustainable",
+      "transition",
+      "transformation",
+      "climate",
+      "ubs"
+    ],
+    "size": 30,
+    "representative_doc_ids": [
+      "W4402313141",
+      "W4313447960",
+      "W7163008211",
+      "W4402404793",
+      "W4307372409",
+      "W7163320033"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.167,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 10,
+    "name": "기본소득의 빈곤 완화와 실현가능성",
+    "keywords": [
+      "ubi",
+      "poverty",
+      "minimum",
+      "universal basic",
+      "universal",
+      "urban",
+      "urban poverty",
+      "implementation",
+      "migrants",
+      "states"
+    ],
+    "size": 22,
+    "representative_doc_ids": [
+      "W4409186547",
+      "W4408142700",
+      "W4390191279",
+      "W7212392118",
+      "W4411665566",
+      "W4286696852"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.045,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 11,
+    "name": "한국 청년과 기본소득 인식",
+    "keywords": [
+      "korea",
+      "generation",
+      "korean",
+      "gyeonggi province",
+      "discourse",
+      "attitudes",
+      "tax increases",
+      "gyeonggi",
+      "attitude",
+      "tax"
+    ],
+    "size": 22,
+    "representative_doc_ids": [
+      "W4284897416",
+      "W4396744448",
+      "W4284965863",
+      "W4391353668",
+      "W4317399013",
+      "W4408186630"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.091,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 12,
+    "name": "예술가 기본소득 시범사업",
+    "keywords": [
+      "artists",
+      "arts",
+      "cultural",
+      "creative",
+      "ireland",
+      "scheme",
+      "nonprofits",
+      "irish",
+      "york",
+      "new york"
+    ],
+    "size": 20,
+    "representative_doc_ids": [
+      "199525230398018b93d8c517b8e764086e92037470b1f0a1811e56c17659e9ea",
+      "W7211955308",
+      "W4412047172",
+      "W7128487971",
+      "W7215372519",
+      "W7162778723"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.15,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 13,
+    "name": "우크라이나·러시아 기본소득 도입 논의",
+    "keywords": [
+      "ukraine",
+      "russian",
+      "unconditional basic",
+      "social protection",
+      "protection",
+      "population",
+      "russia",
+      "introduction",
+      "citizens",
+      "problems"
+    ],
+    "size": 18,
+    "representative_doc_ids": [
+      "W4313224277",
+      "W4386588650",
+      "W4285174656",
+      "W4407808916",
+      "W4368239039",
+      "W4306154095"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  }
+]

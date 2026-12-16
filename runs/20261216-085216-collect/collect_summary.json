@@ -1,0 +1,167 @@
+{
+  "approval_run": "20261216-085050-agent-collect",
+  "queries": {
+    "news_query": "(\"basic income\" OR \"universal basic income\" OR \"citizen's income\" OR \"guaranteed income\" OR \"universal basic dividend\" OR \"basic income dividend\" OR \"기본소득\")",
+    "news_tag": "society/universal-basic-income",
+    "news_tag_query": "\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"cash payments\" OR \"universal cash\" OR \"기본소득\"",
+    "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash transfer\" OR \"universal basic dividend\")",
+    "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash\")"
+  },
+  "news": {
+    "raw": 251,
+    "roundup": 1,
+    "dedup": 231,
+    "by_year": {
+      "2022": 48,
+      "2023": 52,
+      "2024": 44,
+      "2025": 36,
+      "2026": 51
+    },
+    "matched_by": {
+      "news_full": 212,
+      "news_tag": 0,
+      "both": 19
+    }
+  },
+  "papers": {
+    "sampled": 706,
+    "non_english": 19,
+    "kept": 687,
+    "seed": 42,
+    "by_year": {
+      "2022": 124,
+      "2023": 119,
+      "2024": 136,
+      "2025": 141,
+      "2026": 167
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 232,
+        "total": 232,
+        "drawn": 232,
+        "calls": 7,
+        "by_year": {
+          "2022": {
+            "total": 48,
+            "allocated": 48,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 48,
+            "rate": 1.0
+          },
+          "2023": {
+            "total": 52,
+            "allocated": 52,
+            "pages": 2,
+            "pages_drawn": [
+              1,
+              2
+            ],
+            "kept": 52,
+            "rate": 1.0
+          },
+          "2024": {
+            "total": 44,
+            "allocated": 44,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 44,
+            "rate": 1.0
+          },
+          "2025": {
+            "total": 37,
+            "allocated": 37,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 37,
+            "rate": 1.0
+          },
+          "2026": {
+            "total": 51,
+            "allocated": 51,
+            "pages": 2,
+            "pages_drawn": [
+              1,
+              2
+            ],
+            "kept": 51,
+            "rate": 1.0
+          }
+        }
+      },
+      "news_tag": {
+        "target": 19,
+        "total": 19,
+        "drawn": 19,
+        "calls": 5,
+        "by_year": {
+          "2022": {
+            "total": 3,
+            "allocated": 3,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 3,
+            "rate": 1.0
+          },
+          "2023": {
+            "total": 3,
+            "allocated": 3,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 3,
+            "rate": 1.0
+          },
+          "2024": {
+            "total": 5,
+            "allocated": 5,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 5,
+            "rate": 1.0
+          },
+          "2025": {
+            "total": 4,
+            "allocated": 4,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 4,
+            "rate": 1.0
+          },
+          "2026": {
+            "total": 4,
+            "allocated": 4,
+            "pages": 1,
+            "pages_drawn": [
+              1
+            ],
+            "kept": 4,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{"time": "2026-12-16T08:42:02", "step": "주제 정의 초안", "tool": "llm", "input": "record_definition_draft (시도 1)", "output": {"형식 검사": "실패: 1 validation error for Draft\nquestions\n  Input should be a valid list [type=list_type, input_value='[{\"id\":\"q1\",\"questio"}, "ms": 11387, "api_calls": 1, "cost_usd": 0.001295, "tokens": {"in": 1511, "out": 2287}}
+{"time": "2026-12-16T08:42:08", "step": "주제 정의 초안", "tool": "llm", "input": "record_definition_draft (시도 2)", "output": {"형식 검사": "통과"}, "ms": 6538, "api_calls": 1, "cost_usd": 0.001525, "tokens": {"in": 3955, "out": 2260}}

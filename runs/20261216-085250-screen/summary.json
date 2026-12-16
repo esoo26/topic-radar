@@ -1,0 +1,8 @@
+{
+  "run_id": "20261216-085250-screen",
+  "total_sec": 41.1,
+  "api_calls": {
+    "llm": 24
+  },
+  "cost_usd": 0.049389
+}

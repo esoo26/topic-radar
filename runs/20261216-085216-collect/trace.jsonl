@@ -1,0 +1,3 @@
+{"time": "2026-12-16T08:52:36", "step": "수집", "tool": "guardian", "input": "news_full 무작위 쪽 추출 (목표 232건, 쪽당 50건)", "output": {"기사": 232, "전체": 232, "남은 호출": 376}, "ms": 20407, "api_calls": 7, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-16T08:52:36", "step": "수집", "tool": "guardian", "input": "news_tag 무작위 쪽 추출 (목표 19건, 쪽당 50건)", "output": {"기사": 19, "전체": 19, "남은 호출": null}, "ms": 0, "api_calls": 5, "cost_usd": 0.0, "tokens": null}
+{"time": "2026-12-16T08:52:50", "step": "수집", "tool": "openalex", "input": "무작위 800건 (시드 42)", "output": {"받음": 706, "비영어 제외": 19, "남음": 687}, "ms": 13454, "api_calls": 5, "cost_usd": 0.005, "tokens": null}

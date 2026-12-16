@@ -1,0 +1,90 @@
+{
+  "topic": "기본소득과 취미생활",
+  "topic_en": "Basic income and hobbies (leisure and recreational pursuits under unconditional income)",
+  "core": "Documents that study or discuss how unconditional basic income (UBI or similar unconditional cash transfers) affects people's hobbies, leisure, creative or recreational activities, and time use outside paid work. The central object is the link between a guaranteed income and non-work leisure pursuits.",
+  "include": [
+    "Empirical studies or pilot reports on how basic income recipients spend time on hobbies, leisure, sports, arts, or other recreational activities",
+    "Theoretical or policy analyses arguing that basic income will expand or change leisure, hobbies, or creative pursuits (e.g., 'freedom to pursue hobbies' arguments)",
+    "News or commentary on basic income pilots (e.g., Finland, Stockton, Kenya GiveDirectly) that report outcomes on leisure, hobbies, or free time",
+    "Surveys of how people would spend a basic income, including their hobby or leisure choices",
+    "Studies on the relationship between unconditional cash, leisure time, and volunteering, creative work, or amateur pursuits"
+  ],
+  "exclude": [
+    "General basic income papers that only mention leisure in passing, with no finding or argument about hobbies or recreational activity",
+    "Studies of hobbies or leisure with no income-guarantee component (e.g., hobby economics, leisure industry market reports)",
+    "Conditional cash transfers or workfare programs (e.g., EITC, conditional welfare) analyzed for work incentives only",
+    "Papers on the labour-market effects of basic income (employment rates, wages) with no discussion of non-work time or hobbies",
+    "Articles on 'hobby' as a career or side-business income (e.g., monetizing hobbies) unless tied to basic income"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "'기본소득 실험에서 참가자가 취미 활동에 쓰는 시간이 늘었다'처럼 취미가 결과 변수 중 하나인 문서는 주제에 포함할까요? 제목과 요약에서 취미가 주요 결과인지, 부차적 언급인지 구분하기 어려울 때가 많습니다.",
+      "why": "기본소득 실험 보고서 대부분은 고용·소득·건강을 주로 다루고 취미는 한두 문장만 언급하므로, 이 기준에 따라 해당 문서 다수의 라벨이 바뀝니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "취미·여가가 명시된 주요 결과 또는 논점이면 포함 (부차적 언급은 제외)",
+          "clause": "INCLUDE documents where hobbies, leisure, or recreational activity is a stated main outcome or main argument (listed in the title or abstract/excerpt as a focus); EXCLUDE documents where leisure is mentioned only in passing among many other outcomes."
+        },
+        {
+          "id": "b",
+          "label": "기본소득 문서 중 여가·취미에 대한 결과나 논의가 조금이라도 있으면 모두 포함",
+          "clause": "INCLUDE any basic income document whose title or excerpt reports any finding or argument about hobbies, leisure, or free time, even if it is one of many outcomes."
+        },
+        {
+          "id": "c",
+          "label": "취미가 제목이나 요약의 핵심 키워드일 때만 포함",
+          "clause": "INCLUDE only documents whose title or excerpt names hobbies or recreational activity explicitly as a keyword; EXCLUDE documents that discuss leisure only in general terms such as 'free time' or 'well-being'."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "'기본소득이 도입되면 사람들이 여유를 얻어 예술·취미 활동을 할 것이다'라는 규범적·철학적 주장만 있는 글(실증 데이터 없음)은 포함할까요?",
+      "why": "기본소득 옹호론 상당수가 '자아실현·취미 자유'를 근거로 들어, 실증 연구와 규범 논쟁 중 어디까지 포함할지가 많은 문서의 라벨을 바꿉니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "실증 연구와 규범·정책 논쟁 모두 포함",
+          "clause": "INCLUDE both empirical studies and normative or policy arguments about basic income and hobbies or leisure, whether or not they cite data."
+        },
+        {
+          "id": "b",
+          "label": "실증 연구·데이터 기반 분석만 포함",
+          "clause": "INCLUDE only documents that report empirical data, surveys, or pilot results on hobbies or leisure; EXCLUDE purely normative or philosophical arguments without data."
+        },
+        {
+          "id": "c",
+          "label": "실증 연구와 정책 제안서만 포함, 철학적 에세이는 제외",
+          "clause": "INCLUDE empirical studies and concrete policy proposals on basic income and leisure; EXCLUDE philosophical essays on freedom or self-realization that do not address a specific policy or data."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "기본소득 수급자가 아닌 일반 시민의 여가·취미 생활 연구(예: '한국인의 주말 취미 활동 실태')에서 기본소득을 가정하는 문구가 하나라도 있으면 포함할까요?",
+      "why": "여가·취미 일반 연구는 많지만 기본소득과 직접 연결되는 것은 일부이므로, 연결 방식을 어떻게 볼지에 따라 포함 범위가 크게 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "기본소득을 명시적으로 다루고 여가·취미가 주제인 경우만 포함 (일반 여가 연구는 제외)",
+          "clause": "INCLUDE leisure or hobby studies only when the title or excerpt explicitly links them to basic income or unconditional cash; EXCLUDE general leisure or hobby studies that do not mention basic income."
+        },
+        {
+          "id": "b",
+          "label": "기본소득을 가정·시나리오로 쓴 여가 연구도 포함",
+          "clause": "INCLUDE leisure or hobby studies that explicitly use a basic income scenario, simulation, or hypothetical guaranteed income as a central variable, even if basic income is not the main topic."
+        },
+        {
+          "id": "c",
+          "label": "모든 여가·취미 연구를 포함",
+          "clause": "INCLUDE all studies of hobbies and leisure regardless of whether basic income is mentioned."
+        }
+      ]
+    }
+  ]
+}

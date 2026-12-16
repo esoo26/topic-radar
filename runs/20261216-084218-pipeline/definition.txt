@@ -1,0 +1,20 @@
+Topic: Basic income and hobbies (leisure and recreational pursuits under unconditional income).
+Documents that study or discuss how unconditional basic income (UBI or similar unconditional cash transfers) affects people's hobbies, leisure, creative or recreational activities, and time use outside paid work. The central object is the link between a guaranteed income and non-work leisure pursuits.
+INCLUDE documents about:
+- Empirical studies or pilot reports on how basic income recipients spend time on hobbies, leisure, sports, arts, or other recreational activities
+- Theoretical or policy analyses arguing that basic income will expand or change leisure, hobbies, or creative pursuits (e.g., 'freedom to pursue hobbies' arguments)
+- News or commentary on basic income pilots (e.g., Finland, Stockton, Kenya GiveDirectly) that report outcomes on leisure, hobbies, or free time
+- Surveys of how people would spend a basic income, including their hobby or leisure choices
+- Studies on the relationship between unconditional cash, leisure time, and volunteering, creative work, or amateur pursuits
+EXCLUDE documents about:
+- General basic income papers that only mention leisure in passing, with no finding or argument about hobbies or recreational activity
+- Studies of hobbies or leisure with no income-guarantee component (e.g., hobby economics, leisure industry market reports)
+- Conditional cash transfers or workfare programs (e.g., EITC, conditional welfare) analyzed for work incentives only
+- Papers on the labour-market effects of basic income (employment rates, wages) with no discussion of non-work time or hobbies
+- Articles on 'hobby' as a career or side-business income (e.g., monetizing hobbies) unless tied to basic income
+Boundary decisions (set by the researcher):
+- INCLUDE documents where hobbies, leisure, or recreational activity is a stated main outcome or main argument (listed in the title or abstract/excerpt as a focus); EXCLUDE documents where leisure is mentioned only in passing among many other outcomes.
+- INCLUDE both empirical studies and normative or policy arguments about basic income and hobbies or leisure, whether or not they cite data.
+- INCLUDE leisure or hobby studies only when the title or excerpt explicitly links them to basic income or unconditional cash; EXCLUDE general leisure or hobby studies that do not mention basic income.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

@@ -1,0 +1,49 @@
+{
+  "topic": "기본소득과 취미생활",
+  "topic_en": "Basic income and hobbies (leisure and recreational pursuits under unconditional income)",
+  "core": "Documents that study or discuss how unconditional basic income (UBI or similar unconditional cash transfers) affects people's hobbies, leisure, creative or recreational activities, and time use outside paid work. The central object is the link between a guaranteed income and non-work leisure pursuits.",
+  "include": [
+    "Empirical studies or pilot reports on how basic income recipients spend time on hobbies, leisure, sports, arts, or other recreational activities",
+    "Theoretical or policy analyses arguing that basic income will expand or change leisure, hobbies, or creative pursuits (e.g., 'freedom to pursue hobbies' arguments)",
+    "News or commentary on basic income pilots (e.g., Finland, Stockton, Kenya GiveDirectly) that report outcomes on leisure, hobbies, or free time",
+    "Surveys of how people would spend a basic income, including their hobby or leisure choices",
+    "Studies on the relationship between unconditional cash, leisure time, and volunteering, creative work, or amateur pursuits"
+  ],
+  "exclude": [
+    "General basic income papers that only mention leisure in passing, with no finding or argument about hobbies or recreational activity",
+    "Studies of hobbies or leisure with no income-guarantee component (e.g., hobby economics, leisure industry market reports)",
+    "Conditional cash transfers or workfare programs (e.g., EITC, conditional welfare) analyzed for work incentives only",
+    "Papers on the labour-market effects of basic income (employment rates, wages) with no discussion of non-work time or hobbies",
+    "Articles on 'hobby' as a career or side-business income (e.g., monetizing hobbies) unless tied to basic income"
+  ],
+  "boundary": [
+    "INCLUDE documents where hobbies, leisure, or recreational activity is a stated main outcome or main argument (listed in the title or abstract/excerpt as a focus); EXCLUDE documents where leisure is mentioned only in passing among many other outcomes.",
+    "INCLUDE both empirical studies and normative or policy arguments about basic income and hobbies or leisure, whether or not they cite data.",
+    "INCLUDE leisure or hobby studies only when the title or excerpt explicitly links them to basic income or unconditional cash; EXCLUDE general leisure or hobby studies that do not mention basic income."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "'기본소득 실험에서 참가자가 취미 활동에 쓰는 시간이 늘었다'처럼 취미가 결과 변수 중 하나인 문서는 주제에 포함할까요? 제목과 요약에서 취미가 주요 결과인지, 부차적 언급인지 구분하기 어려울 때가 많습니다.",
+      "option": "a",
+      "label": "취미·여가가 명시된 주요 결과 또는 논점이면 포함 (부차적 언급은 제외)",
+      "default": false
+    },
+    "q2": {
+      "question": "'기본소득이 도입되면 사람들이 여유를 얻어 예술·취미 활동을 할 것이다'라는 규범적·철학적 주장만 있는 글(실증 데이터 없음)은 포함할까요?",
+      "option": "a",
+      "label": "실증 연구와 규범·정책 논쟁 모두 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "기본소득 수급자가 아닌 일반 시민의 여가·취미 생활 연구(예: '한국인의 주말 취미 활동 실태')에서 기본소득을 가정하는 문구가 하나라도 있으면 포함할까요?",
+      "option": "a",
+      "label": "기본소득을 명시적으로 다루고 여가·취미가 주제인 경우만 포함 (일반 여가 연구는 제외)",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Basic income and hobbies (leisure and recreational pursuits under unconditional income).\nDocuments that study or discuss how unconditional basic income (UBI or similar unconditional cash transfers) affects people's hobbies, leisure, creative or recreational activities, and time use outside paid work. The central object is the link between a guaranteed income and non-work leisure pursuits.\nINCLUDE documents about:\n- Empirical studies or pilot reports on how basic income recipients spend time on hobbies, leisure, sports, arts, or other recreational activities\n- Theoretical or policy analyses arguing that basic income will expand or change leisure, hobbies, or creative pursuits (e.g., 'freedom to pursue hobbies' arguments)\n- News or commentary on basic income pilots (e.g., Finland, Stockton, Kenya GiveDirectly) that report outcomes on leisure, hobbies, or free time\n- Surveys of how people would spend a basic income, including their hobby or leisure choices\n- Studies on the relationship between unconditional cash, leisure time, and volunteering, creative work, or amateur pursuits\nEXCLUDE documents about:\n- General basic income papers that only mention leisure in passing, with no finding or argument about hobbies or recreational activity\n- Studies of hobbies or leisure with no income-guarantee component (e.g., hobby economics, leisure industry market reports)\n- Conditional cash transfers or workfare programs (e.g., EITC, conditional welfare) analyzed for work incentives only\n- Papers on the labour-market effects of basic income (employment rates, wages) with no discussion of non-work time or hobbies\n- Articles on 'hobby' as a career or side-business income (e.g., monetizing hobbies) unless tied to basic income\nBoundary decisions (set by the researcher):\n- INCLUDE documents where hobbies, leisure, or recreational activity is a stated main outcome or main argument (listed in the title or abstract/excerpt as a focus); EXCLUDE documents where leisure is mentioned only in passing among many other outcomes.\n- INCLUDE both empirical studies and normative or policy arguments about basic income and hobbies or leisure, whether or not they cite data.\n- INCLUDE leisure or hobby studies only when the title or excerpt explicitly links them to basic income or unconditional cash; EXCLUDE general leisure or hobby studies that do not mention basic income.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "38d459474bb3"
+}

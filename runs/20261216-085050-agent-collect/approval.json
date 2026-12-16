@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "기본소득",
+  "definition_ref": "runs/20261216-084844-definition/definition.json",
+  "news_round": "2",
+  "paper_round": "2",
+  "queries": {
+    "news_query": "(\"basic income\" OR \"universal basic income\" OR \"citizen's income\" OR \"guaranteed income\" OR \"universal basic dividend\" OR \"basic income dividend\" OR \"기본소득\")",
+    "news_tag": "society/universal-basic-income",
+    "news_tag_query": "\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"cash payments\" OR \"universal cash\" OR \"기본소득\"",
+    "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash transfer\" OR \"universal basic dividend\")",
+    "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash\")"
+  }
+}

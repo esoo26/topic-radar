@@ -1,0 +1,1312 @@
+{
+  "topic": "기본소득과 취미생활",
+  "definition": "Topic: Basic income and hobbies (leisure and recreational pursuits under unconditional income).\nDocuments that study or discuss how unconditional basic income (UBI or similar unconditional cash transfers) affects people's hobbies, leisure, creative or recreational activities, and time use outside paid work. The central object is the link between a guaranteed income and non-work leisure pursuits.\nINCLUDE documents about:\n- Empirical studies or pilot reports on how basic income recipients spend time on hobbies, leisure, sports, arts, or other recreational activities\n- Theoretical or policy analyses arguing that basic income will expand or change leisure, hobbies, or creative pursuits (e.g., 'freedom to pursue hobbies' arguments)\n- News or commentary on basic income pilots (e.g., Finland, Stockton, Kenya GiveDirectly) that report outcomes on leisure, hobbies, or free time\n- Surveys of how people would spend a basic income, including their hobby or leisure choices\n- Studies on the relationship between unconditional cash, leisure time, and volunteering, creative work, or amateur pursuits\nEXCLUDE documents about:\n- General basic income papers that only mention leisure in passing, with no finding or argument about hobbies or recreational activity\n- Studies of hobbies or leisure with no income-guarantee component (e.g., hobby economics, leisure industry market reports)\n- Conditional cash transfers or workfare programs (e.g., EITC, conditional welfare) analyzed for work incentives only\n- Papers on the labour-market effects of basic income (employment rates, wages) with no discussion of non-work time or hobbies\n- Articles on 'hobby' as a career or side-business income (e.g., monetizing hobbies) unless tied to basic income\nBoundary decisions (set by the researcher):\n- INCLUDE documents where hobbies, leisure, or recreational activity is a stated main outcome or main argument (listed in the title or abstract/excerpt as a focus); EXCLUDE documents where leisure is mentioned only in passing among many other outcomes.\n- INCLUDE both empirical studies and normative or policy arguments about basic income and hobbies or leisure, whether or not they cite data.\n- INCLUDE leisure or hobby studies only when the title or excerpt explicitly links them to basic income or unconditional cash; EXCLUDE general leisure or hobby studies that do not mention basic income.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261216-084150-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "society/universal-basic-income",
+      "name": "Universal basic income"
+    },
+    {
+      "id": "inequality/income-inequality",
+      "name": "Income inequality"
+    },
+    {
+      "id": "money/incometax",
+      "name": "Income tax"
+    },
+    {
+      "id": "us-news/us-income-inequality",
+      "name": "US income inequality"
+    },
+    {
+      "id": "business/murrayincometrustord",
+      "name": "Murray Income Trust"
+    },
+    {
+      "id": "business/perpetualincomeandgrowthinvestmenttrust",
+      "name": "Perpetual Income and Growth Investment Trust"
+    },
+    {
+      "id": "business/dunedinincomegrowthinvestmenttrust",
+      "name": "Dunedin Income Growth Investment Trust"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash\") AND (hobby OR hobbies OR leisure OR \"free time\" OR recreation OR \"spare time\" OR sport OR arts OR creative)",
+        "news_tag": "",
+        "news_tag_query": "\"basic income\"",
+        "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash transfer\") AND (hobby OR hobbies OR leisure OR \"free time\" OR recreation OR \"leisure time\" OR \"time use\" OR creative OR volunteering)",
+        "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 7,
+            "2023": 10,
+            "2024": 10,
+            "2025": 11,
+            "2026": 12
+          },
+          "sample": [
+            {
+              "id": "australia-news/2026/nov/18/artist-living-grant-sydney-australian-first-creative-arts",
+              "title": "‘We don’t want our city to lose its storytellers’: Sydney artists given $25k in Australian first – no strings attached",
+              "text": "City of Sydney’s inaugural ‘living grants’ program aimed at retaining city’s ‘creative soul’ ",
+              "date": "2026-11-17"
+            },
+            {
+              "id": "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power",
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "text": "‘The push against datacenters speaks to the frustration of people who don’t feel they are making the choices in their lives’",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "technology/ng-interactive/2026/jul/12/software-developers-engineers-ai",
+              "title": "Chasing new skills, going back to basics and pushing for collective action: how software engineers are adapting to AI",
+              "text": "Software engineering was one of the best-paying professions in the US in 2022, but the advent of AI has disrupted it, leading to several layoffs and underemployment",
+              "date": "2026-07-22"
+            },
+            {
+              "id": "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi",
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "text": "The Magnolia Mother’s Trust is the first to target low-income families led by Black mothers in Jackson, Mississippi",
+              "date": "2026-07-10"
+            },
+            {
+              "id": "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time",
+              "title": "What would our lives look like if we no longer had to work? As a thought experiment I tried to imagine | Brigid Delaney",
+              "text": "The abundance that AI promises to deliver represents an enormous and radical opportunity – a chance to reconnect with the ancient project of how to live<br>",
+              "date": "2026-07-03"
+            },
+            {
+              "id": "technology/2026/jun/18/ai-threatens-gig-work-rise",
+              "title": "Gig workers are endlessly exploited. AI could make more of us share their fate",
+              "text": "As companies integrate AI and hire fewer employees, a shift toward a ‘gig economy’ will commence",
+              "date": "2026-06-18"
+            },
+            {
+              "id": "education/2026/jun/08/bill-jordan-obituary",
+              "title": "Bill Jordan obituary",
+              "text": "<strong>Other lives:</strong> Social worker and lecturer on social policy",
+              "date": "2026-06-08"
+            },
+            {
+              "id": "commentisfree/2026/apr/30/tax-ai-slop",
+              "title": "It’s time to tax AI slop | Mike Pepi",
+              "text": "We are stuck in a deluge of meaningless content that threatens human creativity. Here’s a simple way to mitigate its harms",
+              "date": "2026-04-30"
+            },
+            {
+              "id": "politics/2026/apr/08/scottish-labour-anas-sarwar-pledges-millions-artists-income-living-wage-you-now",
+              "title": "Scottish Labour pledges £30m to top up artists’ income to a living wage",
+              "text": "Anas Sarwar says scheme would be part of overhaul of arts funding in Scotland",
+              "date": "2026-04-08"
+            },
+            {
+              "id": "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot",
+              "title": "Ireland's basic income for artists changed my life. Other people deserve the same luck | Caelainn Hogan",
+              "text": "A pilot scheme offering some artists €300-plus a week for three years is being made permanent. But should something so fundamental be run like a lottery, asks writer Caelainn Hogan",
+              "date": "2026-03-13"
+            },
+            {
+              "id": "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent",
+              "title": "Ireland’s basic income for the arts scheme becomes permanent ",
+              "text": "When piloted, initiative that provided €325 a week to eligible artists recouped more than its net cost, study shows",
+              "date": "2026-02-10"
+            },
+            {
+              "id": "lifeandstyle/2026/feb/04/i-think-we-feel-stuck-kate-pickett-on-how-to-build-a-better-fairer-less-stressed-society",
+              "title": "‘I think we feel stuck’: Kate Pickett on how to build a better, fairer, less stressed society",
+              "text": "In her new book, the co-author of The Spirit Level gathers jaw-dropping facts about the inequality crisis in the UK – and explores creative ways to address it",
+              "date": "2026-02-04"
+            },
+            {
+              "id": "football/2025/dec/19/anger-spreads-over-afcon-schedule-as-morocco-seek-to-end-half-century-wait",
+              "title": "Anger spreads over Afcon schedule as Morocco seek to end half-century wait",
+              "text": "Fifa’s lack of concern for African football’s key money-spinner has led to a derisory amount of preparation time for the teams",
+              "date": "2025-12-19"
+            },
+            {
+              "id": "music/2025/nov/21/ireland-worlds-best-alternative-music-scene",
+              "title": "‘We’ve got to release the dead hand of the past’: how Ireland created the world’s best alternative music scene",
+              "text": "Irish indie acts used to be ignored, even on Irish radio. But songs confronting the Troubles, poverty and oppression are now going global – and changing how Ireland sees itself",
+              "date": "2025-11-21"
+            },
+            {
+              "id": "world/2025/oct/29/exit-poll-suggests-progressive-d66-party-will-become-largest-in-dutch-parliament",
+              "title": "Centrist D66 party makes huge gains in Dutch election",
+              "text": "Result opens a path for D66 leader Rob Jetten to form a government as the youngest ever prime minister of the Netherlands",
+              "date": "2025-10-30"
+            },
+            {
+              "id": "world/2025/oct/29/voting-opens-in-netherlands-as-polls-suggest-second-gert-wilders-win",
+              "title": "Voting opens in Netherlands as narrowing polls suggest second Geert Wilders win",
+              "text": "Major parties rule out coalition with rightwinger, giving his party little chance of being part of government",
+              "date": "2025-10-29"
+            },
+            {
+              "id": "world/2025/oct/21/dutch-election-key-players-and-main-issues-snap-poll",
+              "title": "The Dutch election: key players and main issues in the snap poll",
+              "text": "Voters could swap a rightwing government for a more moderate coalition – but the fragmentary political system makes many outcomes possible",
+              "date": "2025-10-26"
+            },
+            {
+              "id": "world/2025/oct/20/i-was-doing-nothing-at-home-the-chinese-nationals-fighting-for-ukraine",
+              "title": "‘I wanted to do something more meaningful’: the Chinese nationals fighting for Ukraine",
+              "text": "Volunteers defy their government and public opinion in China to risk their lives for an adversary of Beijing’s main geopolitical partner",
+              "date": "2025-10-20"
+            },
+            {
+              "id": "money/2025/aug/04/how-to-retire-in-your-50s-plan",
+              "title": "Want to retire in your 50s? Here’s how to plan for it",
+              "text": "Start by working out how much income you will need for a comfortable life, to turn what can seem like a pipe dream into a reality",
+              "date": "2025-08-04"
+            },
+            {
+              "id": "commentisfree/2025/aug/01/millennial-women-work-broke-rich-boomer",
+              "title": "Millennial women were told to chase our dreams. That’s left us burnt out, broke and dreaming of a rich patron | Carolin Würfel",
+              "text": "In creative industries, my generation of women are expected to be grateful to be there at all. That gratitude has kept us compliant – and broke, says writer Carolin Würfel",
+              "date": "2025-08-01"
+            },
+            {
+              "id": "technology/2023/feb/18/the-ai-industrial-revolution-puts-middle-class-workers-under-threat-this-time",
+              "title": "The AI industrial revolution puts middle-class workers under threat this time",
+              "text": "In the past, leaps in technology replaced low-paid jobs with a greater number of higher-paid jobs. This time, it may be different",
+              "date": "2023-02-18"
+            },
+            {
+              "id": "commentisfree/2023/jan/27/hs2-north-andy-burnham-greater-manchester-london",
+              "title": "Bright lights, big cities: cash and HS2 are not the only keys to renewing the north, Andy Burnham | Simon Jenkins",
+              "text": "Civic magnetism also depends on creativity, glamour and tourist appeal, says Guardian columnist Simon Jenkins",
+              "date": "2023-01-27"
+            },
+            {
+              "id": "commentisfree/2023/jan/24/chatgpt-artificial-intelligence-jobs-economy",
+              "title": "I’m a copywriter. I’m pretty sure artificial intelligence is going to take my job | Henry Williams",
+              "text": "My amusement turned to horror: it took ChatGPT 30 seconds to create, for free, an article that would take me hours to write",
+              "date": "2023-01-24"
+            },
+            {
+              "id": "society/2022/sep/14/ive-always-thrown-myself-into-work-now-it-keeps-me-alive-the-over-65s-forced-to-join-the-great-unretirement",
+              "title": "‘I’ve always thrown myself into work – now it keeps me alive’: the over-65s forced to join the ‘great unretirement’",
+              "text": "Unable to survive on their pensions, many older people have no choice but to return to work. What’s it like heading into your 70s in the showroom, canteen or classroom?",
+              "date": "2022-09-14"
+            },
+            {
+              "id": "politics/2022/jul/06/the-country-is-in-a-dangerous-place-people-are-frightened-andy-burnham-on-power-progress-and-finding-his-place",
+              "title": "‘The country is in a dangerous place – people are frightened’: Andy Burnham on power, progress and finding his place",
+              "text": "Five years into his job, the mayor of Greater Manchester is calling for a radical reinvention of the political system. He talks about his big ideas, confronting self-doubt – and the chances of him running for the Labour leadership",
+              "date": "2022-07-06"
+            },
+            {
+              "id": "culture/2022/may/16/want-to-make-art-you-better-be-rich-how-australian-culture-locked-out-the-working-class",
+              "title": "Want to make art? You better be rich: how Australian culture locked out the working class",
+              "text": "Wages are low, work insecure and funding has been gutted. Amid a cost-of-living crisis and a pandemic, are we about to lose a swathe of artists to obscurity?",
+              "date": "2022-05-15"
+            },
+            {
+              "id": "politics/2022/mar/29/nadine-dorries-is-terrible-thats-made-my-job-easier-labours-lucy-powell-on-the-tories-culture-war-and-bbc",
+              "title": "‘Nadine Dorries is terrible! That’s made my job easier’: Labour’s Lucy Powell on the Tories, culture war and BBC",
+              "text": "As a teenager, the shadow culture secretary was always up for a party. Now she is expected to have a view on everything from the legacy of colonialism to the future of the licence fee. How is she handling the never-ending controversy?<br>",
+              "date": "2022-03-29"
+            },
+            {
+              "id": "environment/2022/mar/15/covid-coronavirus-us-food-system-pandemic-cracks",
+              "title": "Covid exposed the cracks in the US food system – meet the people trying to fix them ",
+              "text": "Food banks were inundated, restaurants folded, farmers had to dump produce – but the pandemic also created space for fresh thinking",
+              "date": "2022-03-15"
+            },
+            {
+              "id": "books/2022/mar/07/brittle-with-relics-by-richard-king-welsh-plural-essays-on-the-future-of-wales-reviews",
+              "title": "Brittle With Relics by Richard King; Welsh (Plural): Essays on the Future of Wales – reviews",
+              "text": "A gritty oral history and a vibrant set of essays examine Wales’s past and its renewed sense of purpose, sparked by a new generation of Welsh speakers",
+              "date": "2022-03-07"
+            },
+            {
+              "id": "commentisfree/2022/feb/18/universal-basic-income-free-money-schemes-wales-care-leavers",
+              "title": "Universal basic income can be the worst of all worlds - but ‘free money’ schemes do work  | Gaby Hinsliff",
+              "text": "A trial in Wales for care leavers is brave and imaginative, but a benefits system must work for all, says Guardian columnist Gaby Hinsliff",
+              "date": "2022-02-18"
+            }
+          ],
+          "precision": {
+            "k": 0,
+            "n": 30,
+            "p": 0.0,
+            "ci95": [
+              0,
+              0.11
+            ]
+          },
+          "est_relevant_total": 0,
+          "irrelevant_examples": [
+            {
+              "title": "‘We don’t want our city to lose its storytellers’: Sydney artists given $25k in Australian first – no strings attached",
+              "why": "무조건 지급 성격의 예술가 생활지원금이나 여가·취미보다는 창작 지원에 초점이 있어 취미 연결이 불명확하다."
+            },
+            {
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "why": "AI 데이터센터와 민주주의에 관한 글로 기본소득이나 여가와 무관하다."
+            },
+            {
+              "title": "Chasing new skills, going back to basics and pushing for collective action: how software engineers are adapting to AI",
+              "why": "AI로 인한 소프트웨어 엔지니어의 직업 변화를 다루며 기본소득 및 여가와 관련이 없다."
+            },
+            {
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "why": "보장소득 프로그램 결과를 다루지만 제목과 발췌만으로는 여가나 취미 결과가 주요 주제인지 알 수 없다."
+            },
+            {
+              "title": "What would our lives look like if we no longer had to work? As a thought experiment I tried to imagine | Brigid Delaney",
+              "why": "노동이 필요 없는 삶과 자유 시간을 상상하지만 기본소득과의 명시적 연결과 취미 논의가 발췌에서 확인되지 않는다."
+            },
+            {
+              "title": "Gig workers are endlessly exploited. AI could make more of us share their fate",
+              "why": "AI와 긱 노동 착취에 관한 글로 기본소득이나 여가 주제가 없다."
+            }
+          ],
+          "judgments": {
+            "australia-news/2026/nov/18/artist-living-grant-sydney-australian-first-creative-arts": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "무조건 지급 성격의 예술가 생활지원금이나 여가·취미보다는 창작 지원에 초점이 있어 취미 연결이 불명확하다."
+            },
+            "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 데이터센터와 민주주의에 관한 글로 기본소득이나 여가와 무관하다."
+            },
+            "technology/ng-interactive/2026/jul/12/software-developers-engineers-ai": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI로 인한 소프트웨어 엔지니어의 직업 변화를 다루며 기본소득 및 여가와 관련이 없다."
+            },
+            "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "보장소득 프로그램 결과를 다루지만 제목과 발췌만으로는 여가나 취미 결과가 주요 주제인지 알 수 없다."
+            },
+            "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "노동이 필요 없는 삶과 자유 시간을 상상하지만 기본소득과의 명시적 연결과 취미 논의가 발췌에서 확인되지 않는다."
+            },
+            "technology/2026/jun/18/ai-threatens-gig-work-rise": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI와 긱 노동 착취에 관한 글로 기본소득이나 여가 주제가 없다."
+            },
+            "education/2026/jun/08/bill-jordan-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "사회정책 연구자의 부고로 기본소득이나 취미와 관련된 내용이 없다."
+            },
+            "commentisfree/2026/apr/30/tax-ai-slop": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 생성 콘텐츠에 대한 과세 제안으로 기본소득이나 여가 연구와 관계가 없다."
+            },
+            "politics/2026/apr/08/scottish-labour-anas-sarwar-pledges-millions-artists-income-living-wage-you-now": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "예술가 소득 보장 공약이나 무조건 지급 여부와 창작 활동 효과에 대한 논의가 제목으로는 불분명하다."
+            },
+            "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "예술가 기본소득 파일럿에 관한 글이나 창작 활동과 여가에 대한 결과가 주제인지 발췌로는 확인되지 않는다."
+            },
+            "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "아일랜드 예술가 기본소득 제도의 영구화를 다루지만 여가나 취미 결과보다 비용 회수 효과가 중심으로 보인다."
+            },
+            "lifeandstyle/2026/feb/04/i-think-we-feel-stuck-kate-pickett-on-how-to-build-a-better-fairer-less-stressed-society": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "불평등과 사회 개혁에 관한 책 소개로 기본소득과 취미 주제가 드러나지 않는다."
+            },
+            "football/2025/dec/19/anger-spreads-over-afcon-schedule-as-morocco-seek-to-end-half-century-wait": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "아프리카축구 일정에 관한 기사로 기본소득과 관련이 없다."
+            },
+            "music/2025/nov/21/ireland-worlds-best-alternative-music-scene": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "아일랜드 대안음악 씬에 관한 글로 기본소득과 연결되지 않는다."
+            },
+            "world/2025/oct/29/exit-poll-suggests-progressive-d66-party-will-become-largest-in-dutch-parliament": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "네덜란드 선거 결과 기사로 기본소득이나 여가와 무관하다."
+            },
+            "world/2025/oct/29/voting-opens-in-netherlands-as-polls-suggest-second-gert-wilders-win": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "네덜란드 선거 투표 기사로 기본소득이나 여가와 무관하다."
+            },
+            "world/2025/oct/21/dutch-election-key-players-and-main-issues-snap-poll": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "네덜란드 선거 쟁점 정리로 기본소득이나 여가와 관계가 없다."
+            },
+            "world/2025/oct/20/i-was-doing-nothing-at-home-the-chinese-nationals-fighting-for-ukraine": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "우크라이나에서 싸우는 중국인 자원병에 관한 기사로 주제와 무관하다."
+            },
+            "money/2025/aug/04/how-to-retire-in-your-50s-plan": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "조기 은퇴 재정 계획에 관한 글로 기본소득과 취미 연결이 없다."
+            },
+            "commentisfree/2025/aug/01/millennial-women-work-broke-rich-boomer": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "창작 산업 종사 여성의 저임금과 번아웃에 관한 글로 기본소득이나 여가 논의가 없다."
+            },
+            "technology/2023/feb/18/the-ai-industrial-revolution-puts-middle-class-workers-under-threat-this-time": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI의 중산층 일자리 위협에 관한 글로 기본소득과 여가 주제가 없다."
+            },
+            "commentisfree/2023/jan/27/hs2-north-andy-burnham-greater-manchester-london": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "북부 잉글랜드 도시 재생과 HS2에 관한 칼럼으로 기본소득 주제와 무관하다."
+            },
+            "commentisfree/2023/jan/24/chatgpt-artificial-intelligence-jobs-economy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "ChatGPT가 카피라이터 일자리를 위협한다는 개인 칼럼으로 기본소득이나 여가와 무관하다."
+            },
+            "society/2022/sep/14/ive-always-thrown-myself-into-work-now-it-keeps-me-alive-the-over-65s-forced-to-join-the-great-unretirement": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노년층의 생계형 재취업을 다뤄 기본소득이나 취미와 연결되지 않는다."
+            },
+            "politics/2022/jul/06/the-country-is-in-a-dangerous-place-people-are-frightened-andy-burnham-on-power-progress-and-finding-his-place": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "정치인 인터뷰로 기본소득이나 여가 주제가 드러나지 않는다."
+            },
+            "culture/2022/may/16/want-to-make-art-you-better-be-rich-how-australian-culture-locked-out-the-working-class": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "예술 활동의 계층적 진입장벽을 다루며 소득 보장 논의가 있을 수 있으나 기본소득과 취미 연결은 확인되지 않는다."
+            },
+            "politics/2022/mar/29/nadine-dorries-is-terrible-thats-made-my-job-easier-labours-lucy-powell-on-the-tories-culture-war-and-bbc": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노동당 정치인 인터뷰로 기본소득이나 여가와 무관하다."
+            },
+            "environment/2022/mar/15/covid-coronavirus-us-food-system-pandemic-cracks": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "코로나19 이후 식품 체계 개혁에 관한 글로 기본소득이나 여가와 무관하다."
+            },
+            "books/2022/mar/07/brittle-with-relics-by-richard-king-welsh-plural-essays-on-the-future-of-wales-reviews": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "웨일스 역사와 정체성에 관한 서평으로 기본소득과 무관하다."
+            },
+            "commentisfree/2022/feb/18/universal-basic-income-free-money-schemes-wales-care-leavers": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득과 웨일스 보호종료아동 현금지원을 다루지만 여가나 취미 결과가 주제인지는 발췌에서 드러나지 않는다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 3,
+            "2023": 4,
+            "2024": 7,
+            "2025": 8,
+            "2026": 9
+          },
+          "abstract_rate": 0.839,
+          "sample": [
+            {
+              "id": "W7214990875",
+              "title": "Unconditional basic income as a socio-philosophical problem",
+              "text": "Idea of unconditional basic income (UBI) has become in recent decades an arena of confrontation between liberals and socialists. Experiments to implement of the UBI have not been so widespread to be considered sufficient the empirical material that provide by them. This makes a socio-philosophical analysis of the problem at hand. In order to correctly compare the arguments “for” and “against” on the issue of introduction of unconditional basic income, it is necessary to analyze the possible impact of such an introduction on the prospects of the interformational transition from capitalism to postcapitalism. In order for the free time acquired from the UBI to be a factor in the transition to postcapitalism, there is one condition is that this free time must be used to create a non-capitalist mode of production. Without supplementing the UBI payments “from above” with public initiatives “from below”, aimed at self-managed production of the means of life and of the of the human being, the UBI will remain, though socially useful, but only “palliative” social measure that does not take us beyond the limits of capitalist social formation. UBI can become one of the effective tools for managing the inter-formational transition only in conjunction with noncapitalist production projects of ordinary citizens.",
+              "date": "2023"
+            },
+            {
+              "id": "W4285191398",
+              "title": "Impact of Universal Basic Income on Employment According to Russian Experts",
+              "text": "The issue of universal basic income (UBI) has been gaining importance due to the growth of precarious employment, unemployment and inequality in the context of the development of digital technologies, especially considering the COVID-19 pandemic and its consequences. The article first presents the generalised and systemised reasoned opinions of Russian experts on UBI in order to examine its potential impact on employment. The initial research data resulted from a survey of different groups of Russian experts conducted by the authors. This information was supplemented by the results of various mass surveys. It was revealed that a significant part of Russian experts have concerns that UBI can negatively affect work incentives and labour supply. The systematisation of expert assessments allowed the research to create scenarios of the potential impact of UBI on population employment and work incentives, formal and informal employment, the ratio between paid and unpaid work, working and free time, the quality of leisure time. The study findings can be used as information and analytical support for the state policies aimed at improving the level and quality of life of the population, as well as making decisions on the appropriateness of UBI tools (including in Russia). Future research will examine in detail the impact of universal basic income on the labour market parameters, taking into account socio-demographic factors.",
+              "date": "2022"
+            },
+            {
+              "id": "W4411152611",
+              "title": "Basic Income and Job Guarantee: A Joint Platform for Labour under High Tech Production",
+              "text": "The introduction of modern production methods of automation and the application of artificial intelligence have led to significantly higher levels of productivity, the promise of better living standards and more leisure time. Concurrently, the transition to high tech production has reduced the demand for labour, consequently, labour has been threatened by loss of jobs, underemployment and unemployment. Moreover, the private ownership of machines and technology replacing labour increases profit and thereby reallocates the national product from labour to capital. The paper outlines, and distinguishes between, different forms of ‘basic income’ predicated on their distinctive social and economic objectives. All seek to provide a secure income independently of market fluctuations. Some advocate the decommodification of the labour process in a non-monetarized and post-capitalist economy, others the substitution of a single income for multiple social supports (and absence of current support). The paper endorses job guarantee as a means of providing work for the population concurrent with a basic income. Having a guaranteed job not only provides an income but also is a positive form of human self-fulfillment. The author contends that a full employment economy with job guarantee should be the primary objective – complimented by a basic income. Provision of universal employment ensures not only higher levels of equality and social welfare; it also gives meaning to life and secures participation in the economy.",
+              "date": "2025"
+            },
+            {
+              "id": "W4402929624",
+              "title": "Basic income for creative justice: Weathering inequity in the creative industries during COVID-19",
+              "text": "The idea of a basic income has produced both staunch advocates and detractors in economic policy debates. This article explores the potential for a basic income to produce more just outcomes for workers in cultural sectors by focusing on a case study of music industries in Melbourne, Australia. We draw on data from a 2020 study of the impact of the COVID-19 pandemic and the associated public health response on the Melbourne music industries to explore how music industry workers experienced loss of income as individualised harms and uncertainties about their roles within the music industry. We argue that Mark Banks’ concept of ‘creative justice’ offers a means of evaluating the utility and limitations of a basic income for achieving more equitable outcomes in music industries.",
+              "date": "2024"
+            },
+            {
+              "id": "W4389278955",
+              "title": "Unconditional cash transfers and safe transitions to adulthood in Malawi",
+              "text": "As national social safety nets are expanding in Africa and globally, evidence on the impact of programs on youth transitions can help guide future investment and program design decisions. This paper examines the effects of Malawi’s flagship cash transfer program on safe transitions to adulthood among youth living in households experiencing ultra-poverty. The evaluation was a cluster-randomized control trial implemented over three years using panel data on youth aged 13 to 19 at baseline. Household receipt of bi-monthly transfers led to improvements in four out of six outcome domains: 1) education, 2) physical health, 3) emotional wellbeing and mental health, and 4) sexual and reproductive health. There were limited or no impacts on outcomes related to HIV risk and time use. Results imply that similar programs in the region may also facilitate safe youth transitions. Nonetheless, more intentional gender- and youth-specific designs may have promise for more holistic impacts, and further evidence is needed on longer-term effects.",
+              "date": "2023"
+            },
+            {
+              "id": "W7162778723",
+              "title": "Testing the empirical validity of the work preference labor supply model: evidence from a guaranteed income program for artists in New York State",
+              "text": "This study investigates the impact of the Creatives Rebuild New York (CRNY) Guaranteed Income for Artists (GIA) program on labor supply and earnings among New York State artists. The program provided 2400 artists with $1000 monthly, unconditional payments for 18 months to address financial instability and promote artistic practices. Using a matched comparison of participant and control group data, the analysis reveals that guaranteed income increased time spent on arts work by 3.9 h weekly while reducing non-arts work by 2.4 h. Although participation in arts-work grew, earnings from both arts and non-arts sectors declined, indicating a shift in financial reliance enabled by guaranteed income. The findings help validate Throsby (1994) work-preference model, emphasizing the intrinsic value of artistic labor over monetary incentives, especially nonlabor income.",
+              "date": "2026"
+            },
+            {
+              "id": "W7128487971",
+              "title": "Towards equal creative freedom: Universal Basic Income and the socioeconomic conditions of artistic work",
+              "text": "This article explores the implications of Universal Basic Income (UBI) in the artistic sector. Firstly, it presents the tensions between artistic autonomy and the market. Secondly, it showcases some demands that have been put forward by artists responding to neoliberal precarization. Thirdly, it focuses on competing understandings of human action, artistic creation and what effectively contributing to society is, and explores the potentiality of public policy in terms of promotion of freer forms of creativity. Finally, it embraces an idea of “equal creative freedom” and makes the case for UBI as a means to universalize substantively equal socioeconomic conditions for free artistic creation.",
+              "date": "2026"
+            },
+            {
+              "id": "W7134109969",
+              "title": "Universal Basic Income, Degrowth, and the Transformation of Work: Insights from Dynamic Macro-simulation",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4226050150",
+              "title": "Philosophical Reflections on the Idea of a Universal Basic Income",
+              "text": "A universal basic income is an unconditional allowance, sufficient to live on, paid in cash to every citizen regardless of income. It has been a Green Party policy for years. But the idea raises many interesting philosophical questions, about fairness, entitlement, desert, stigma and sanctions, the value of unpaid work, the proper ambitions of a good society, and our preconceptions about whether leisure (time for recreation and free creativity) or jobs (working to give the proceeds of our labour and the luxury of free time to someone else) are the thing we should prize above all for free citizens. Coming from the perspective of ancient philosophy, I consider the answers offered in the ancient world to some of these questions, and how we might learn from rethinking our notions of how to create a good society in which people can be free and realise their creative and intellectual potential.",
+              "date": "2022"
+            },
+            {
+              "id": "W4413878231",
+              "title": "Unconditional basic income and the post-labor world: On the capitalist road to communism",
+              "text": "The thesis of a capitalist road to communism asserts that Marx's realm of freedom can be reached from within welfare capitalism, skipping socialism, by using a tax-financed unconditional basic income until it is close to disposable income per head and the very distinction between paid work and free time is cancelled as a result. We update this thesis for two reasons: the recent prospect of a post-labor world following the automation revolution in technology, and that welfare capitalism has become more inegalitarian and less hospitable to basic income. We use a model with a production function in which automation capital is fully substitutable with labor, and both factors are complementary to fixed capital. A baseline simulation shows the economic feasibility of a capitalist transition to communism. Two versions of a scenario incorporating interplay of labor-saving technical change and egalitarian institutional reforms are set out which can make the transition politically viable to some extent, depending on the social distribution of power over technology. The one in which the productivity coefficients of labor and automation capital grow at similar rates best approximates the ideal of communism.",
+              "date": "2025"
+            },
+            {
+              "id": "W7143023960",
+              "title": "Empowering artistic labor: how guaranteed income enhances intrinsic motivation and fosters human flourishing",
+              "text": "Debates over universal basic income (UBI) have often focused on whether cash transfers reduce labour supply, yet less attention has been given to how they may reshape labour agency, motivation, and the conditions of work. Theories of human flourishing and labour agency—including the capability approach, self-determination theory, and positive psychology—emphasize that material stability creates the conditions under which autonomy, intrinsic motivation, and meaningful engagement become possible. This article examines these dynamics through the Creatives Rebuild New York (CRNY) Guaranteed Income for Artists program, which provided 2,400 artists with $1,000 per month in unconditional cash assistance for 18 months. Drawing on survey data and linked payment card transactions, we analyze how guaranteed income is associated with changes in artists’ financial stability, artistic practice, and the conditions that can support labour agency. Findings suggest that CRNY payments substantially improved artists’ financial stability: recipients were less likely to struggle with bills or debt and more likely to hold emergency savings. The program also created conditions that supported greater investment in artistic practice, with increases in time dedicated to art, experimentation, and reported satisfaction with artistic development, quality, and impact. Measures of intrinsic motivation and flourishing improved alongside these gains, including reductions in anxiety and depression, stronger sense of purpose, optimism, and supportive relationships. Importantly, payment card data indicate no reduction in other sources of income, alleviating concerns about crowd-out. Finally, recipients reported higher levels of community engagement, suggesting that guaranteed income may strengthen both individual well-being and participation.",
+              "date": "2026"
+            },
+            {
+              "id": "W4401877913",
+              "title": "The Utility and Legality of Municipal Guaranteed Income Programs",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4402769244",
+              "title": "Basic income, post-precarious outcome? How creative workers perceive participating in an experiment with basic income",
+              "text": "Precarity has long been a defining feature of the creative industries. Recently, the concept of a (universal) basic income (UBI) has received increased academic and policy interest as a way to mitigate the cultural and creative labour market’s precarious conditions. However, little is known about how artists experience receiving a basic income, and how this affects their work practices. Therefore, we explored such self-perceived effects of a basic income on artists’ professional and personal lives. We interviewed the recipients and the organisers of No Strings Attached – a 6-month experiment offering seven creative workers a basic income – at the beginning, middle, and end of this initiative (n = 22). Contrary to expectations of decreased productivity, our findings reveal three main ways in which respondents allocated their basic income: (1) “buying” time to improve their quality of work, (2) “buying” time to improve their quality of life, and (3) direct career investments.",
+              "date": "2024"
+            },
+            {
+              "id": "W4411928792",
+              "title": "Basic income for artists programs: who are the artists?",
+              "text": "This paper examines the complex question of “who is an artist” within the context of Basic Income for Artists (BIA) programs, drawing on data from the Creatives Rebuild New York (CRNY) Guaranteed Income for Artists (GIA) initiative. While traditional federal data sources, like the U.S. Census Bureau, rely on rigid occupational classifications, these often fail to capture the diverse realities of artistic labor. By analyzing data from over 20,000 GIA applicants and 2300 participants alongside Current Population Survey (CPS) data, we identify significant gaps in how artists are defined and recognized. The findings reveal that federal data underrepresents artists from marginalized communities and less commercially oriented disciplines. Through comparative analysis and Monte Carlo simulations, the study highlights the limitations of existing statistical frameworks and the inclusivity achieved by programs like CRNY's GIA program. The paper underscores the need for flexible, multidimensional criteria in policy design to support the broad spectrum of artistic identities and practices.",
+              "date": "2025"
+            },
+            {
+              "id": "W4413067370",
+              "title": "#WeAreViable, aren’t we? Music careers, state support, and the political feasibility of a Basic Income for the Arts",
+              "text": "During Covid-19 in the United Kingdom, many musicians failed to qualify for income support, leading the Government to announce it would only “support viable jobs”. This implication that creative work was not viable angered many, leading to the hashtag #WeAreViable on X (formerly Twitter) to defend the musical economy. However, given evidence concerning musicians’ incomes, are musical careers, in fact, viable? Have they ever been? This paper critically interrogates notions of artistic career sustainability by adopting a historical case-study approach to explore how being a musician in the UK has always required forms of subsidy given unpredictable and poor financial returns. Following the systematic destruction of many of these systems of support, this paper then asks whether or not a Basic Income for the Arts represents a suitable mechanism to fill this gap, systematically evaluating the concept through the typology of “political feasibility”, ultimately suggesting that it is not.",
+              "date": "2025"
+            },
+            {
+              "id": "W7126781548",
+              "title": "The implications of UBI on the utility function and tax revenue: Further calibrating of basic income effects",
+              "text": "Economic modeling of Universal Basic Income (UBI) often fails to consider how individuals' utility calculations shift with unconditional transfers. In this paper we further develop the model of our previous paper - The Implications of UBI on Utility Functions and Tax Revenue (Neumärker, B., Weinel, J., 2022). We contend that, while traditional fiscal models rely on an additively separable relationship between consumption and labor, the utility calculation for individuals influenced by UBI is better represented by a multiplicative relationship. This shift arises from the time sovereignty afforded by UBI, empowering individuals to become selfdetermined, creative, and intrinsically motivated. We explore the implications of the UBIadapted utility function on tax revenue. Specifically, we analyze the consumption tax revenue curve under UBI (multiplicative preferences) versus a means-tested welfare system (additive separable preferences).",
+              "date": "2024"
+            },
+            {
+              "id": "W7215372519",
+              "title": "A policy review of Basic Income for the Arts Pilot Scheme",
+              "text": "The launch of Basic Income for the Arts in April 2022 by the Irish Government marks a significant moment for the arts in Ireland. This article addresses the key assumptions underlying the policy and discusses whether what is primarily a welfare state redistributive intervention will address the social and economic complexities of life within the cultural and creative economy in Ireland.",
+              "date": "2022"
+            },
+            {
+              "id": "W4407895515",
+              "title": "AI, universal basic income, and power: symbolic violence in the tech elite's narrative",
+              "text": "In recent years, the concept of universal basic income (UBI) has gained significant attention, not from grassroots community organizations traditionally associated with social welfare advocacy (Jarow, 2023), but from some of the most powerful figures in the technology sector-AI tycoons elites (Shead, 2021). Prominent advocates like Elon Musk and Sam Altman argue that UBI is necessary to address the economic disruptions caused by artificial intelligence (AI) and automation (Crumley, 2024). They present UBI as a way to ensure that the benefits of AI are distributed across society, not just concentrated in the hands of a few. However, this seemingly benevolent narrative camouflages a deeper agenda: to seek out a social license to gain public acceptance for the omnipresence of AI in society, and the will to control under the guise of universal benefit. While economic, social, and normative analyses have been put forward in articles in Frontiers in Artificial Intelligence (Ernst, 2022;Huo et al., 2024;Merola, 2022), two key dimensions that remain underexplored in the UBI discussion are 1) the utilitarian calculation behind the AI-justified UBI narrative;, and 2) the associated concept of symbolic violence, as articulated by sociologist Pierre Bourdieu. I argue that UBI, while ostensibly a tool for social good, can may end up justifying even greater disparities in wealth and may entrench symbolic violence by reinforcing divisions between AI owners, those skilled or capacitated in using AI, and those who are merely recipients of its \"benefits.\" This symbolic violence is particularly perverse as it perpetuates a narrative of AI as universally beneficial, when in reality, it risks exacerbating socio-economic inequalities and creating profound epistemic and symbolic injustices. The advocacy for UBI by AI tycoons elites is a relatively new phenomenon. Figures like Elon Musk, the CEO of Tesla, SpaceX, and X, and Sam Altman, the CEO of OpenAI, have positioned themselves as champions of UBI. Musk (2024) recently indicated about the rise of AI that \"In a benign scenario, probably none of us will have a job. There would be universal high income. There would be no shortage of goods and services. The question will really be one of meaning: if a computer can do, and the robots can do, everything better than you, does your life have meaning? I do think there's perhaps still a role for humans in that we may give AI meaning.\" For his part, Altman (2016) indicated that \"[he's] fairly confident that at some point in the future, as technology continues to eliminate traditional jobs and massive new wealth gets created, we're going to see some version of this at a national scale.\" AI Tycoons elites argue that as AI and automation increasingly replace human labor, UBI will be essential to prevent widespread economic dislocation and social unrest. This argument may be compelling, especially in a world where technological advancements threaten to render large segments of the workforce obsolete (Islam, 2024). However, the promotion of UBI by these tech magnates is not simply a philanthropic gesture; it is deeply intertwined with their interests in the expansion and dominance of AI technologies. Crane et al (2019) argue that corporate strategies often align with maintaining and enhancing power structures that benefit corporate elites. The advocacy for UBI by AI leaders can be seen as a strategic move to preemptively address potential backlash against AI-induced risk and negative externalities, such as job losses or job polarization (i.e., reducing middle wages, shifting demand towards low and high wages, see Goos and Savona (2024)), thereby securing a favorable business environment for continued AI development and deployment. Without going so far as to say that AI may be an existential risk (or X-Risk, a risk to the very viability of humanity)-as other movements such as the members of the effective altruism movement and the associated cause of longtermism may do (Jecker et al., 2024)-AI may pose significant economic and social risks if job losses are not offset. The narrative presented by these AI leaders suggests that UBI is a necessary adaptation to the inevitable rise of AI-a tool to ensure that everyone benefits from technological progress. Yet, this narrative serves to legitimize and reinforce the power dynamics that already exist in the AI industry. By advocating for UBI, these tycoons AI elites position themselves as benevolent visionaries who are concerned about the well-being of humanity. However, as Sadowski (2016) argues, promoting UBI can be a strategic way for AI elites to deflect criticism, maintaining control over narratives about AI's future while avoiding challenges to their profit motives. This framing distracts from the fact that the same individuals who are pushing for UBI are also those who stand to gain the most from the proliferation of AI technologies (Spencer, 2024). Bourdieu's concept of symbolic violence offers valuable insight into the deeper implications of UBI in the context of AI; however, it is important first to examine UBI from its utilitarian foundation. It is here that Bourdieu's concept of symbolic violence becomes crucial for understanding the true implications of UBI in the age of AI.This narrative aligns with a utilitarian view for assessing the benefits and risks of AI in society. AI tycoons elites apply a utilitarian calculation , evaluating the moral justification of replacing humans with AIs by weighing the potential to maximize societal well-being against the associated harms. From this eudemonic standpoint-focused on balancing well-being and harm, or even more simply pleasures and pains-they envision a future where AI's dominance across human-dominated fields leads to a society characterized by widespread leisure and, for some, heightened performance. In their view, this transformation is morally defensible if measures (such as UBI) are implemented to mitigate the negative effects and ensure distribution of certain benefits for allas they cast the replacing humans with AIs from a eudemonic standpoint (i.e., weighing up pleasures and pains). This allows them to arrive at a vision of the world where, despite AI's pervasive advances in fields dominated by humans, considering that this will result in a society of leisure (and, for a minority, of performance), then the calculation is worth the candle if subsidies (in the form of UBI) can be distributed to all. UBI is thus used to justify the possibility, and to demonstrate, that AI can provide for humanity's basic needs, while at the same time justifying that some can be ultra-wealthy and possess these technological tools of humanity's (apparent) sustenance (Islam, 2024). While it has not been directly invoked up to now, this is a curious application of John Rawls' principle of difference, which in his \"Theory of Justice\" states that social and economic inequalities are to be arranged so that they are to the greatest benefit of the least advantaged members of society, consistent with the just savings principle and the principle of fair equality of opportunity (Rawls, 1971). Arguably, providing UBI to all does not solve everything; it creates more equality amongst the less well-off, without acting to address inequalities and wealth gaps. Yes, this would be a first for humanity-an economic safe net from which all could benefit (which appears to be of a fixedbenefit nature, with no indication of adjustment to economic trends)-but this cannot justify the kind of leanness in which it seems to place the non-owners of AI (i.e., virtually the entire world population) compared to the AI tycoonselites. It is hard to make a convincing utilitarian claim that this is for the benefit of the less well-off. Furthermore, as Sen (2009) argues, a focus on utility maximization may neglect the distribution of capabilities and freedoms, which are essential for genuine social justice; something very plausible if like Musk (2024) is thinking that if \"[computers and robots can be doing] everything better than [humans], does [human] life have meaning?\" With AI potentially representing a X-risk (Jecker et al., 2024) or at the very least risking to lead to a \"a shift in power towards actors with the capital and authority to deploy powerful AI systems, such as elites, corporations, and governments\" (Dafoe, 2018), it is very unclear that AI will actually maximize utility and be for everyone's benefits. Unfortunately for AI-justified UBI proponents, a study funded by Altman has found that UBI is not a comprehensive solution to the economic challenges posed by AI-driven job loss (Ropek, 2024). The research, conducted by OpenResearch (2024) between 2020 and 2023, provided $1,000 a month to 1,000 low-income individuals, with a control group receiving $50 monthly. While UBI helped participants cover essential expenses like housing and groceries, it did not lead to significant improvements in employment quality, education, or overall health. The study concluded that while UBI can alleviate some immediate financial stress, it falls short of addressing deeper systemic issues such as healthcare access, job stability, and upward mobility. Thus, UBI alone is unlikely to mitigate the broader economic impacts of AI on the workforce. So, unfortunately, proponents' utilitarian calculation does not seem to be working as well as they would like. As a result, the impetus for supporting UBI seems more ideological and self-serving than beneficial. Here, Pierre Bourdieu's concept of \"violence symbolique\" can help deceive that AI elites' benevolent narrative. Symbolic violence, as this refers to a form of domination that is subtle and often imperceptible, yet profoundly effective in maintaining social hierarchies (Bourdieu & Wacquant, 1992). Symbolic violence operates through the imposition of meanings that are accepted as legitimate, even by those who are subordinated by them (Bourdieu, 1993). This form of violence is not physical, but it is deeply embedded in the social structures and cultural norms that shape our understanding of the world. With society's increased digitalization, Couldry and Mejias (2020) denote how data practices can constitute a new form of colonialism, reinforcing existing power structures through symbolic means. It is throughSuch symbolic violence that allows dominant groups can perpetuate their power without overt coercion, by making their worldview appear natural and inevitable. In the context of UBI and AI, symbolic violence manifests in the way that the narrative of AI, as a universal good, is constructed and disseminated. The AI tycoons' elites' promotion of UBI suggests that the best way to address the disruptions caused by AI is to provide people with a guaranteed basic income, thereby ensuring that everyone benefits from technological progress. However, this narrative obscures the deeper structural inequalities that are being reinforced by the same technologies that UBI is supposed to mitigate. Symbolic violence, Bourdieu and Wacquant (1992, p. 172) notes, \"accomplishes itself through an act of cognition and of misrecognition that lies beyond-or beneath-the controls of consciousness and will.\" In the case of AI-justified UBI, public's acceptance of this proposal as a universal good would be a form of misrecognition that a symbolic violence is being perpetrated and instead considering that AI and UBI is are something normal and rather logical natural within the existing social order. This Such acceptance would be a legitimization of the power of the AI elite by presenting them UBI as the solution to the very problems their technologies create, thus reinforcing the existing social order.UBI, as promoted by AI tycoonselites, can be seen as a tool of symbolic violence in several ways. First, it reinforces the division between those who own and control AI technologies and those who are merely consumers of its benefits. The owners of AI-who are also the primary advocates of UBI-are positioned as the benevolent providers of a safety net for the masses. Meanwhile, the recipients of UBI are cast as passive beneficiaries of a system that they have little control over. This dynamic perpetuates the power of the AI elite, while simultaneously legitimizing their dominance by presenting them as the solution to the very problems that their technologies create. Moreover, UBI as a form of symbolic violence operates by masking the true nature of the inequalities that it purportedly seeks to address. By providing a basic income, the narrative suggests that the economic and social disruptions caused by AI can be managed and mitigated. However, this narrative ignores the fact that UBI does nothing to address the underlying power imbalances that give rise to these disruptions in the first place. Critics argue that UBI, without accompanying structural reforms, may fail to address underlying inequalities (Parijs & Vanderborght, 2017), just like the OpenResearch study hinted. As Jarow (2024) puts it, \"hitching the case for basic income to fears of rapid AI progress makes it far more vulnerable than it needs to be.\" By linking UBI to AI, its advocates risk creating a policy that merely manages the symptoms of economic inequality without addressing the root causes. This approach perpetuates a superficial solution that maintains the status quo, allowing the AI elite to continue accumulating wealth and power while the majority remains dependent on the systems that marginalize them. The symbolic violence inherent in the promotion of UBI by AI tycoons elites is particularly perverse because it creates the illusion of inclusivity and fairness; (in an interesting way, values that are quite central to AI ethics (Victor et al., 2024)). The narrative of UBI as a universal good suggests that everyone stands to gain from the increased presence of AI in our societies. However, this narrative obscures the fact that the benefits of AI are not distributed equally, and that UBI, as currently envisioned, may actually entrench existing inequalities rather than alleviate them. By framing UBI as a necessary response to AI-induced unemployment, the AI tycoons elites are effectively shifting the focus away from the need for more equitable distribution of power and resources. The symbolic violence here lies in the way that UBI is presented as a panacea for the problems caused by AI, when in reality, it serves to reinforce the existing social order. Those who control AI technologies continue to benefit disproportionately, while those who are displaced dispossessed by these technologies are offered only a minimal safety net in return. Moreover, this symbolic violence has epistemic implications (Bourdieu, 1993), as it shapes our understanding of what is possible and desirable in a world increasingly dominated by AI. Musk (2016), almost a decade ago, said that \"There's a pretty good chance we end up with a universal basic income, or something like that, due to automation. I'm not sure what else one would do. I think that is what would happen. People will have time to do other things, more complex things, more interesting things. Certainly more leisure time.\" The promotion of UBI by AI tycoons elites reinforces the idea that the best we can hope for is an AI-induced universal income, rather than a more radical rethinking of how wealth and power are distributed in society-nor seeing UBI as a way to enhancing people's capabilities (Endo & Choi, 2024). The loss of meaningful work can have profound psychological effects, as Jahoda (1982) highlights the role of employment in providing structure, social contacts, and a sense of purpose. Rubin (2024) presents it nicely in that AI is the of income and power to the owners of a new in and existential as Jarow 2024) puts it basic income movement be better with about AI the could focus on what basic income can actually an effective tool that would in a but just a world with less AI-justified narrative as symbolic violence and our making it to envision where technology actually serves the good rather than to place in a of compared to the of those who control as promoted by AI tycoonselites, is not the solution to the disruptions caused by AI that it is often to it can be as a form of symbolic violence that reinforces existing power dynamics and socio-economic as Bourdieu would put it, those in power to seek social (Bourdieu & and this can be through the imposition of narratives and meanings presented as while the power which are the of their (Bourdieu, By presenting UBI as a benevolent response to AI-induced unemployment, the AI elite their own role in creating the very problems that UBI is supposed to In they perpetuate a narrative that benefits them while those who are most by the rise of AI. what is being distributed is a basic economic safety without to providing basic and to AI by that AI may not be here to The idea is a with to better the development and 2024). et (2024) that AI to over the AI, effectively the of these to AI is not a solution to more the benefits of AI or This is especially true making such may not ensure equitable access, particularly when those who can them than However, what is as benefits falls short of addressing structural or which to AI. equitable access, and in AI, ensuring that of status or not only AI but also in its development and It addressing in power supporting and ensuring Such an approach could and provide tools to systemic these economic appear more on AI's pervasive presence in potentially corporate profit over the potential of AI to a more equitable society for all and in making the AI tools for all. By these the risks existing inequalities rather than about the AI-driven future will be one of or this will lead to a where people will a UBI as a justification for the increased presence of AIs in society and to for the this then will have to for the or to the basic address the societal disruptions posed by AI, structural are that equitable distribution of wealth and power address the societal disruptions posed by AI, This framing of UBI as a panacea for AI-induced challenges a broader by AI elites to deflect and control over narratives about AI's As argues, the embedded in AI policy often short in their to due to challenges like and By on symbolic like UBI, which align with their profit AI elites can for deeper structural that would wealth or while are often or when into and a for over This of not only meaningful progress but also the of AI ethics where are from and and & 2024). AI-driven UBI serves as a key of how symbolic AI elites to from their in creating structural It them to a narrative of while avoiding that would their profit or is particularly in this context because it systemic under normative into AI systems, and fail to for the most vulnerable to with the impacts of these technologies. The promotion of UBI thus reinforces a where the of AI-induced disruptions are those least to address all while AI elites continue to benefit from an status Furthermore, UBI as a remains to the more to key where AI development and control are concentrated AI to its to the This framing is that AI systems are on data from and have effects not only on as a but also on the environment 2021). the benefits of AI within the of the of the and et al., particularly from the of an UBI. Such an focus not only of individuals who to the AI but also a in the utilitarian the justification for AI The of the of like UBI, about the moral of AI's benefits and the structural they offered by UBI not be as to the deeper structural inequalities that increasingly world. the issues AI into that the broader context of technological et al., move symbolic such as and instead focus on and measures seek to the structural inequalities by AI ensuring that technological progress is by of and rather than being as a tool for power and The of tech elites in and by figures like Elon in and Sam into highlights a to control AI's development and its societal This aligns with over an 2024) in which are to elite their This pervasive across and a to shape society's future in that power over public In this UBI risks a superficial for the public while masking deeper systemic As it can as a form of symbolic violence that reinforces structural rather than addressing them. merely as a of UBI has the potential to as a of the underlying and by AI expansion and injustices. or the of AI to elites primary is to entrench their they comprehensive strategies that at providing social that individuals and to et al., which to in and workforce to individuals for an AI-driven to from in and ensure that AI is a rather than to socio-economic a be a to the of tech elites on public policy 2022), ensuring that are to well-being rather than elite like UBI not be as for systemic focus on addressing the root of these a society where technological and rather than existing power",
+              "date": "2025"
+            },
+            {
+              "id": "W4406944974",
+              "title": "Complex Adaptation and Permissionless Innovation: An Evolutionary Approach to Universal Basic Income",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7214565159",
+              "title": "Expanding agency in precarious careers: Evidence from a guaranteed income program for artists",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4403534260",
+              "title": "The basic income for care leavers in Wales pilot evaluation: Protocol of a quasi-experimental evaluation",
+              "text": "BACKGROUND: This study will evaluate the Basic Income for Care Leavers in Wales pilot (BIP), which is the most generous basic income scheme in the world. A cohort of care-experienced young people who become aged 18 during a 12-month enrolment period (July 2022-June 2023) are receiving £1,600 (before tax) per month for two years, and the Welsh Government intends this to have a range of benefits. This evaluation will examine the impact of BIP, the implementation of the pilot and how it is experienced, and its value for money. METHODS: The study is a theory-based quasi-experimental evaluation, and the design and methods are informed by ongoing co-production with care-experienced young people. We will estimate the impact of BIP on participants using self-reported survey data and routinely collected administrative data. This will include outcomes across a range of domains, including psychological wellbeing, physical and mental health, financial impact, education, training and volunteering. Comparisons between temporal (Welsh) and geographical (English, using administrative data) controls will be done using coarsened exact matching and difference in differences analysis. The process evaluation will examine how BIP is implemented and experienced, primarily through monitoring data (quantitative) and interview, observational, and focus group data (qualitative). The economic evaluation will take a public sector and a societal perspective to identify, measure and value the costs and outcomes of BIP, and to synthesise the evidence to inform a social cost-benefit analysis at 24 months post-intervention. DISCUSSION: BIP is unusual in that it targets a wide range of outcomes and is available to an entire national cohort of participants. The evaluation also has several practical constraints. Therefore, the study will use a range of methods and triangulate between different analyses to assess how successful it is. Findings will inform policy in relation to care leavers, social security and basic income studies worldwide.",
+              "date": "2024"
+            },
+            {
+              "id": "W4396219598",
+              "title": "Miracle friends and miracle money in California: a mixed-methods experiment of social support and guaranteed income for people experiencing homelessness",
+              "text": "BACKGROUND: This paper describes the protocols for a randomized controlled trial using a parallel-group trial design that includes an intervention designed to address social isolation and loneliness among people experiencing homelessness known as Miracle Friends and an intervention that combines Miracles Friends with an economic poverty-reduction intervention known as Miracle Money. Miracle Friends pairs an unhoused person with a volunteer \"phone buddy.\" Miracle Money provides guaranteed basic income of $750 per month for 1 year to Miracle Friends participants. The study will examine whether either intervention reduces social isolation or homelessness compared to a waitlist control group. METHODS: Unhoused individuals who expressed interest in the Miracle Friends program were randomized to either receive the intervention or be placed on a waitlist for Miracle Friends. Among those randomized to receive the Miracle Friends intervention, randomization also determined whether they would be offered Miracle Money. The possibility of receiving basic income was only disclosed to study participants if they were randomly selected and participated in the Miracle Friends program. All study participants, regardless of assignment, were surveyed every 3 months for 15 months. RESULTS: Of 760 unhoused individuals enrolled in the study, 256 were randomized to receive Miracle Friends, 267 were randomized to receive Miracle Money, and 237 were randomized to the waitlist control group. In the two intervention groups, 360 of 523 unhoused individuals were initially matched to a phone buddy. Of the 191 study participants in the Miracle Money group who had been initially matched to a volunteer phone buddy, 103 were deemed to be participating in the program and began receiving monthly income. DISCUSSION: This randomized controlled trial will determine whether innovative interventions involving volunteer phone support and basic income reduce social isolation and improve housing outcomes for people experiencing homelessness. Although we enrolled unhoused individuals who initially expressed interest in the Miracle Friends program, the study team could not reach approximately 30% of individuals referred to the study. This may reflect the general lack of stability in the lives of people who are unhoused or limitations in the appeal of such a program to some portion of the unhoused population. TRIAL REGISTRATION: ClinicalTrials.gov NCT05408884 (first submitted on May 26, 2022).",
+              "date": "2024"
+            },
+            {
+              "id": "W7125553033",
+              "title": "Toward a Left Postliberalism: Universal Basic Income as Emancipatory Commoning Against Liberal Atomization",
+              "text": "Building on the philosophical synergy between postliberalism and Gianni Vattimo’s weak thought outlined in Postliberalism and Weak Thought (2025), this essay extends the analysis into the economic domain. While postliberal thinkers like Patrick J. Deneen diagnose liberalism’s triumph as eroding organic community bonds through market and state dominance—fueling isolation, precarity, and populist resentment—top-down postliberal remedies risk reproducing the very metaphysical impositions they critique. This piece proposes a left postliberalism: a non-authoritarian alternative that incorporates Vattimo’s hermeneutic, pious weakening of institutional tutelage (pietas) to enable bottom-up self-organization. Universal basic income (UBI), framed as Guy Standing’s “common dividends” from plundered commons and justified by Philippe Van Parijs’s luck-egalitarian rationale, serves as the practical economic instrument: it neutralizes market coercion without moralistic state paternalism, freeing time and resources for voluntary commoning—cooperatives, mutual aid, and local solidarity—thus allowing the common good to emerge organically and pluralistically.",
+              "date": "2026"
+            },
+            {
+              "id": "W4387873735",
+              "title": "Do unconditional cash transfers increase fertility? Lessons from a large‐scale program",
+              "text": "We examine the impact of unconditional cash transfers (UCTs) on fertility. We develop a theoretical model that demonstrates how UCTs affect fertility decisions, time allocations for leisure, labor and childrearing, and child health through health spending. We then empirically examine the impact of UCTs on fertility in Pakistan. Our theoretical model suggests that under certain conditions, UCTs are likely to increase fertility if UCTs increase child health regardless of how they affect parental leisure, labor and childrearing time. The empirical results suggest that UCTs have a positive effect on fertility.",
+              "date": "2023"
+            },
+            {
+              "id": "W4323314434",
+              "title": "Making UBI radical: On the potential for a universal basic income to underwrite transformative and anti-kyriarchal change",
+              "text": "Cash transfers as a response to poverty and unemployment have moved to mainstream political practice. From global south developmental policy to pandemic payments, there is growing concern with relying on employment for income. Many on the left have been sceptical of, and at times opposed to, such transfers, instead urging direct state provisioning, improved employment, or economic transformation beyond the state. Here, we develop an alternative position, rooted in cautious optimism about the open-ended implications of cash transfers. We consider the possibility that providing a durable, redistributive universal basic income might enable escape from unjust economic relations, underwrite diverse economies, and free time to expand democratic practice. We frame this not as an assured outcome but as a possibility, one those concerned with radical, anti-kyriarchal politics might engage in creating.",
+              "date": "2023"
+            },
+            {
+              "id": "W4415518536",
+              "title": "Dual-Currency Systems and Inflation Control: A Novel Approach to Universal Basic Income Implementation",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4414420759",
+              "title": "Basic Income and Human Needs Satisfaction: Evidence from the HudsonUP Experiment",
+              "text": "This article analyses qualitative data from the HudsonUP unconditional basic income (UBI) experiment to examine changes to participants' human needs satisfaction. Human needs theories offer a holistic perspective on wellbeing and are widely employed in the sustainable welfare and post-growth literatures. However, they are under utilised in empirical UBI research. Through an inductive/deductive hybrid thematic analysis of interviews conducted at the baseline and three-year mark, the article examines changes in participants' ability to satisfy their needs of subsistence, protection, freedom, participation, affection, leisure, understanding, creativity, and identity over the course of the experiment. In doing so, it demonstrates the viability of applying needs-based approaches to UBI research. Findings indicate that the participants' ability to satisfy their material and non-material needs did increase over the course of the experiment. However, they continued to face barriers to full needs satisfaction. The findings suggest that cash alone is insufficient and proposals for an eco-social UBI - one which contributes to satisfying human needs within ecological limits - must also be accompanied by appropriate supply-side reforms. The article contributes to bridging the gap between theory and practice when it comes to the potential role of UBI in promoting socially just and sustainable welfare in line with post-growth perspectives.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400871359",
+              "title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+              "text": "We study the causal effects of income on a rich array of employment outcomes, leveraging an experiment in which 1,000 low-income individuals were randomized into receiving $1,000 per month unconditionally for three years, with a control group of 2,000 participants receiving $50/month. We gather detailed survey data, administrative records, and data from a mobile phone app. The transfer caused total individual income excluding the transfers to fall by about $1,900/year relative to the control group and a 4.2 percentage point decrease in labor market participation. Participants reduced their work hours as a result of the transfers by 1–2 hours/week and participants’ partners reduced their work hours by a comparable amount. Among other categories of time use, the greatest increase generated by the transfer was in time spent on leisure. Despite asking detailed questions about amenities, we find no effect on quality of employment, and our confidence intervals can rule out even small improvements. Treated participants broadly increase expenditures, led by spending on nondurable goods and services, with smaller increases in spending on durable goods and human capital. We observe no significant effects on degree attainment, though the magnitudes of the estimated effects generally appear larger among younger participants. Measures of subjective well-being are higher among treated participants in the first year of the transfers but then revert to control-group levels. Overall, our results suggest a moderate labor supply effect that does not appear offset by other productive activities.",
+              "date": "2026"
+            },
+            {
+              "id": "W4392859475",
+              "title": "Unconditional cash transfers, health and savings",
+              "text": "This paper examines the relationship between a national unconditional cash transfers (UCTs) program, health and savings. We theoretically and empirically show that motives to save can be strong when cash transfers promote health outcomes. We first present a theoretical model that considers lifecycle-consumption savings decisions, where households derive utility from consumption and leisure time at working age, as well as old-age consumption and old-age longevity that positively depend on health spending. We then empirically examine the impact of Pakistan's Benazir Income Support Programme on various indicators of savings and provide suggestive evidence on how UCTs influence savings via health. We find that in the short and medium term, UCTs increase the probability that a household decides to save and have significant positive effects on the rates and amounts of household savings. The effects of UCTs are more pronounced on informal compared to formal savings. The results present exploratory and suggestive evidence that health is a mechanism through which UCTs transmit to savings. These findings are consistent with our theoretical predictions.",
+              "date": "2024"
+            },
+            {
+              "id": "W7127038019",
+              "title": "Universal Basic Income and the Labour Market: A Microeconomic Analysis with Evidence from International Experiments",
+              "text": "Universal Basic Income (UBI) has gained increasing attention as a potential policy response to labour market risks arising from automation, precarious employment and rising income inequality. Despite growing interest, its labour market effects remain highly contested, particularly regarding work incentives and employment outcomes. This paper examines the impact of UBI on labour market behaviour from a microeconomic perspective, integrating labour—leisure choice, life-cycle consumption and occupational choice into a unified analytical framework. Using evidence from major international UBI-related experiments and programmes—including the Finnish basic income experiment, the Alaska Permanent Fund Dividend, long-term cash transfer programmes in Kenya, and the Stockton Economic Empowerment Demonstration in the United States—we employ a Difference-in-Differences (DID) approach to identify the causal effects of UBI on labour supply, entrepreneurship, income and employment quality. The empirical results indicate that UBI leads to a small and short-run reduction in labour supply, consistent with income effects predicted by the labour—leisure model. At the same time, UBI significantly increases entrepreneurial activity and improves income outcomes, reflecting its role as a risk-buffering mechanism. Moreover, evidence suggests that stable income support facilitates human capital investment and enhances long-run labour market quality. Overall, the findings imply that UBI does not simply weaken work incentives but may contribute to a more dynamic and resilient labour market through structural and intertemporal channels.",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 3,
+            "n": 30,
+            "p": 0.1,
+            "ci95": [
+              0.03,
+              0.26
+            ]
+          },
+          "est_relevant_total": 3,
+          "irrelevant_examples": [
+            {
+              "title": "Unconditional basic income as a socio-philosophical problem",
+              "why": "사회철학적 UBI 논의로 취미·여가 연결이 제목과 발췌에 드러나지 않는다."
+            },
+            {
+              "title": "Impact of Universal Basic Income on Employment According to Russian Experts",
+              "why": "UBI의 고용 영향에 관한 러시아 전문가 설문으로 여가나 취미를 다루지 않는다."
+            },
+            {
+              "title": "Basic Income and Job Guarantee: A Joint Platform for Labour under High Tech Production",
+              "why": "고기술 생산에서 더 많은 여가 시간을 언급하지만 여가 활용이 주제인지 발췌로는 불분명하다."
+            },
+            {
+              "title": "Basic income for creative justice: Weathering inequity in the creative industries during COVID-19",
+              "why": "창작 산업 종사자의 소득 상실에 초점을 두며 창작 활동 자체의 여가적 측면은 발췌에서 확인되지 않는다."
+            },
+            {
+              "title": "Unconditional cash transfers and safe transitions to adulthood in Malawi",
+              "why": "말라위 현금지원의 청소년 전환 결과를 다루며 여가나 취미가 주제가 아니다."
+            },
+            {
+              "title": "Towards equal creative freedom: Universal Basic Income and the socioeconomic conditions of artistic work",
+              "why": "UBI와 예술적 창작의 자유를 논하지만 취미나 여가 시간 자체를 다루는지는 발췌로 불분명하다."
+            }
+          ],
+          "judgments": {
+            "W7214990875": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "사회철학적 UBI 논의로 취미·여가 연결이 제목과 발췌에 드러나지 않는다."
+            },
+            "W4285191398": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "UBI의 고용 영향에 관한 러시아 전문가 설문으로 여가나 취미를 다루지 않는다."
+            },
+            "W4411152611": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "고기술 생산에서 더 많은 여가 시간을 언급하지만 여가 활용이 주제인지 발췌로는 불분명하다."
+            },
+            "W4402929624": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "창작 산업 종사자의 소득 상실에 초점을 두며 창작 활동 자체의 여가적 측면은 발췌에서 확인되지 않는다."
+            },
+            "W4389278955": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "말라위 현금지원의 청소년 전환 결과를 다루며 여가나 취미가 주제가 아니다."
+            },
+            "W7162778723": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "보장소득이 예술가의 예술 작업 시간과 비예술 노동 시간에 미친 영향을 실증 분석한다."
+            },
+            "W7128487971": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "UBI와 예술적 창작의 자유를 논하지만 취미나 여가 시간 자체를 다루는지는 발췌로 불분명하다."
+            },
+            "W7134109969": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "UBI와 노동 변화를 다루는 거시 시뮬레이션이나 발췌가 없어 여가 관련성을 판단하기 어렵다."
+            },
+            "W4226050150": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "UBI와 여가(레크리에이션과 자유로운 창작)의 가치를 철학적으로 비교하여 여가가 주요 논점으로 보인다."
+            },
+            "W4413878231": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "UBI로 노동과 자유시간의 구분이 사라진다는 논지를 담지만 여가 활동 자체의 다룸은 불분명하다."
+            },
+            "W7143023960": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "보장소득이 예술 노동자의 내적 동기와 자율성, 번영에 미치는 영향을 다룬다."
+            },
+            "W4401877913": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "지방정부 보장소득 프로그램의 효용과 합법성을 다루며 여가와 무관하다."
+            },
+            "W4402769244": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득 실험 참여 예술가들이 자신의 직업적·개인적 삶에 미친 영향을 인터뷰로 분석한다."
+            },
+            "W4411928792": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "예술가 정의와 통계 방법을 다루며 기본소득의 여가·취미 효과를 다루지 않는다."
+            },
+            "W4413067370": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "영국 음악가의 경력 지속성과 예술 기본소득의 정치적 타당성을 다루며 여가가 아니다."
+            },
+            "W7126781548": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "UBI가 시간 주권을 주어 효용함수를 바꾼다는 모델이나, 여가 활동이 중심 주제인지 발췌로 불분명하다."
+            },
+            "W7215372519": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "아일랜드 예술 기본소득 정책 검토로 여가나 취미 효과를 다루지 않는다."
+            },
+            "W4407895515": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 시대 기본소득 담론의 권력 구조를 다루며 여가와 취미 주제가 없다."
+            },
+            "W4406944974": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득의 진화적 혁신 접근으로 여가나 취미와 관련된 내용이 없다."
+            },
+            "W7214565159": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "보장소득이 예술가의 불안정한 경력에서 주체성을 넓힌다는 제목이나 여가·창작 시간 연결은 발췌로 불명확하다."
+            },
+            "W4403534260": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "웨일스 보호아동 기본소득 평가 프로토콜로 여가나 취미를 주요 결과로 드러내지 않는다."
+            },
+            "W4396219598": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노숙인 대상 사회적 지지와 보장소득 실험으로 여가나 취미 결과가 주제가 아니다."
+            },
+            "W7125553033": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "후자유주의 철학에서 UBI를 공동체 관점으로 논하며 여가나 취미와 무관하다."
+            },
+            "W4387873735": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "무조건 현금이전이 출산율에 미치는 영향을 다루며 여가는 모델의 일부일 뿐이다."
+            },
+            "W4323314434": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득의 급진적 변화 가능성을 논하며 여가나 취미 주제가 드러나지 않는다."
+            },
+            "W4415518536": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "이중통화 제도와 인플레이션 통제를 다루며 여가와 무관하다."
+            },
+            "W4414420759": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "HudsonUP 실험의 욕구 충족을 다루며 자유와 여가 관련 항목이 포함될 수 있으나 발췌에서 주요 결과로 드러나지 않는다."
+            },
+            "W4400871359": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "보장소득의 고용 효과를 분석하며 비노동 시간이나 취미 결과를 다루지 않는다."
+            },
+            "W4392859475": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "현금이전과 건강·저축의 관계를 다루며 여가는 모델 변수일 뿐 주제가 아니다."
+            },
+            "W7127038019": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득의 노동시장 효과를 다루며 여가 선택은 노동-여가 모형 수준에 그친다."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash\") AND (hobby OR hobbies OR leisure OR \"free time\" OR recreation OR \"spare time\" OR \"time use\")",
+        "news_tag": "society/universal-basic-income",
+        "news_tag_query": "(hobby OR hobbies OR leisure OR \"free time\" OR recreation OR \"spare time\" OR sport OR arts OR creative OR volunteering OR \"time use\")",
+        "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash transfer\") AND (hobby OR hobbies OR leisure OR \"free time\" OR recreation OR \"leisure time\" OR \"time use\")",
+        "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"unconditional cash\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 1,
+            "2023": 5,
+            "2024": 2,
+            "2025": 5,
+            "2026": 4
+          },
+          "sample": [
+            {
+              "id": "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi",
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "text": "The Magnolia Mother’s Trust is the first to target low-income families led by Black mothers in Jackson, Mississippi",
+              "date": "2026-07-10"
+            },
+            {
+              "id": "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time",
+              "title": "What would our lives look like if we no longer had to work? As a thought experiment I tried to imagine | Brigid Delaney",
+              "text": "The abundance that AI promises to deliver represents an enormous and radical opportunity – a chance to reconnect with the ancient project of how to live<br>",
+              "date": "2026-07-03"
+            },
+            {
+              "id": "technology/2026/jun/18/ai-threatens-gig-work-rise",
+              "title": "Gig workers are endlessly exploited. AI could make more of us share their fate",
+              "text": "As companies integrate AI and hire fewer employees, a shift toward a ‘gig economy’ will commence",
+              "date": "2026-06-18"
+            },
+            {
+              "id": "education/2026/jun/08/bill-jordan-obituary",
+              "title": "Bill Jordan obituary",
+              "text": "<strong>Other lives:</strong> Social worker and lecturer on social policy",
+              "date": "2026-06-08"
+            },
+            {
+              "id": "world/2025/oct/20/i-was-doing-nothing-at-home-the-chinese-nationals-fighting-for-ukraine",
+              "title": "‘I wanted to do something more meaningful’: the Chinese nationals fighting for Ukraine",
+              "text": "Volunteers defy their government and public opinion in China to risk their lives for an adversary of Beijing’s main geopolitical partner",
+              "date": "2025-10-20"
+            },
+            {
+              "id": "money/2025/aug/04/how-to-retire-in-your-50s-plan",
+              "title": "Want to retire in your 50s? Here’s how to plan for it",
+              "text": "Start by working out how much income you will need for a comfortable life, to turn what can seem like a pipe dream into a reality",
+              "date": "2025-08-04"
+            },
+            {
+              "id": "commentisfree/2025/jun/18/britons-free-time-labour-saving-technology-ai-work",
+              "title": "Britons have just 23 hours of ‘genuinely free’ time a week – so much for labour-saving technology | Elle Hunt",
+              "text": "AI really could shift the locus of life and meaning away from work, but we must have vision and daring to make it happen, says journalist Elle Hunt",
+              "date": "2025-06-18"
+            },
+            {
+              "id": "football/2025/mar/11/ratcliffes-straight-talking-gunslinger-act-dissolves-into-double-speak",
+              "title": "Ratcliffe’s straight-talking gunslinger act dissolves into double-speak | Barney Ronay",
+              "text": "On Manchester United’s job losses, financial state and their new stadium, it takes hawk-like focus to work out what the co-owner is actually saying",
+              "date": "2025-03-11"
+            },
+            {
+              "id": "society/2025/feb/07/wages-for-housework-movement-still-controversial-40-years-on",
+              "title": "‘It infuriates me’: why the ‘wages for housework’ movement is still controversial 40 years on",
+              "text": "The 1970s campaign aimed to smash capitalism by recognising the value of childcare and chores. A new book looks back on how it fell apart – and how it’s relevant today",
+              "date": "2025-02-07"
+            },
+            {
+              "id": "politics/ng-interactive/2024/jun/25/how-tory-neglect-flooded-britains-rivers-with-sewage",
+              "title": "How Tory neglect flooded Britain’s rivers with sewage",
+              "text": "On a journey along the Thames – where fury at pollution has spawned a wave of local activism – it is clear that the decline of rivers is among this government’s worst legacies",
+              "date": "2024-06-25"
+            }
+          ],
+          "precision": {
+            "k": 0,
+            "n": 10,
+            "p": 0.0,
+            "ci95": [
+              0,
+              0.28
+            ]
+          },
+          "est_relevant_total": 0,
+          "irrelevant_examples": [
+            {
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "why": "Guaranteed income pilot results are reported, but the excerpt does not show leisure or hobbies as a focus."
+            },
+            {
+              "title": "What would our lives look like if we no longer had to work? As a thought experiment I tried to imagine | Brigid Delaney",
+              "why": "Discusses life without work and free time, but the excerpt does not mention a basic income or unconditional cash link."
+            },
+            {
+              "title": "Gig workers are endlessly exploited. AI could make more of us share their fate",
+              "why": "Concerns gig work exploitation and AI employment effects, with no basic income or leisure focus."
+            },
+            {
+              "title": "Bill Jordan obituary",
+              "why": "Obituary of a social policy lecturer with no visible basic income or leisure content in the excerpt."
+            },
+            {
+              "title": "‘I wanted to do something more meaningful’: the Chinese nationals fighting for Ukraine",
+              "why": "Concerns volunteers fighting in Ukraine, unrelated to basic income or leisure."
+            },
+            {
+              "title": "Want to retire in your 50s? Here’s how to plan for it",
+              "why": "Personal retirement planning advice with no basic income or hobby focus."
+            }
+          ],
+          "judgments": {
+            "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Guaranteed income pilot results are reported, but the excerpt does not show leisure or hobbies as a focus."
+            },
+            "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Discusses life without work and free time, but the excerpt does not mention a basic income or unconditional cash link."
+            },
+            "technology/2026/jun/18/ai-threatens-gig-work-rise": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Concerns gig work exploitation and AI employment effects, with no basic income or leisure focus."
+            },
+            "education/2026/jun/08/bill-jordan-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Obituary of a social policy lecturer with no visible basic income or leisure content in the excerpt."
+            },
+            "world/2025/oct/20/i-was-doing-nothing-at-home-the-chinese-nationals-fighting-for-ukraine": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Concerns volunteers fighting in Ukraine, unrelated to basic income or leisure."
+            },
+            "money/2025/aug/04/how-to-retire-in-your-50s-plan": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Personal retirement planning advice with no basic income or hobby focus."
+            },
+            "commentisfree/2025/jun/18/britons-free-time-labour-saving-technology-ai-work": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Addresses free time and shifting life away from work, but the excerpt does not explicitly link this to basic income."
+            },
+            "football/2025/mar/11/ratcliffes-straight-talking-gunslinger-act-dissolves-into-double-speak": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Football club ownership commentary with no connection to basic income or leisure."
+            },
+            "society/2025/feb/07/wages-for-housework-movement-still-controversial-40-years-on": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Covers wages for housework campaign; unconditional income is not evidently linked to hobbies or leisure in the excerpt."
+            },
+            "politics/ng-interactive/2024/jun/25/how-tory-neglect-flooded-britains-rivers-with-sewage": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Concerns river sewage pollution, unrelated to basic income or leisure."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 1,
+            "2023": 0,
+            "2024": 2,
+            "2025": 0,
+            "2026": 2
+          },
+          "sample": [
+            {
+              "id": "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot",
+              "title": "Ireland's basic income for artists changed my life. Other people deserve the same luck | Caelainn Hogan",
+              "text": "A pilot scheme offering some artists €300-plus a week for three years is being made permanent. But should something so fundamental be run like a lottery, asks writer Caelainn Hogan",
+              "date": "2026-03-13"
+            },
+            {
+              "id": "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent",
+              "title": "Ireland’s basic income for the arts scheme becomes permanent ",
+              "text": "When piloted, initiative that provided €325 a week to eligible artists recouped more than its net cost, study shows",
+              "date": "2026-02-10"
+            },
+            {
+              "id": "society/article/2024/jul/14/money-for-nothing-is-universal-basic-income-about-to-transform-society",
+              "title": "Money for nothing: is universal basic income about to transform society?",
+              "text": "The concept of a guaranteed income is gaining traction as a solution to the impact of AI and way to encourage more rewarding and socially valuable work",
+              "date": "2024-07-14"
+            },
+            {
+              "id": "books/article/2024/jun/10/great-britain-how-we-get-our-future-back-by-torsten-bell-review-a-roadmap-to-the-new-normal",
+              "title": "Great Britain?: How We Get Our Future Back by Torsten Bell review – a roadmap to the new normal",
+              "text": "The economist and Labour candidate for Swansea West offers a hopeful vision of the nation’s future – spurning leftwing utopianism as well as tackling 14 years of creeping decline",
+              "date": "2024-06-10"
+            },
+            {
+              "id": "commentisfree/2022/feb/18/universal-basic-income-free-money-schemes-wales-care-leavers",
+              "title": "Universal basic income can be the worst of all worlds - but ‘free money’ schemes do work  | Gaby Hinsliff",
+              "text": "A trial in Wales for care leavers is brave and imaginative, but a benefits system must work for all, says Guardian columnist Gaby Hinsliff",
+              "date": "2022-02-18"
+            }
+          ],
+          "precision": {
+            "k": 0,
+            "n": 5,
+            "p": 0.0,
+            "ci95": [
+              0,
+              0.43
+            ]
+          },
+          "est_relevant_total": 0,
+          "irrelevant_examples": [
+            {
+              "title": "Ireland's basic income for artists changed my life. Other people deserve the same luck | Caelainn Hogan",
+              "why": "아일랜드 예술가 기본소득 파일럿에 대한 칼럼이지만 발췌에 여가나 취미 성과가 드러나지 않는다."
+            },
+            {
+              "title": "Ireland’s basic income for the arts scheme becomes permanent ",
+              "why": "예술가 대상 소득보장 제도의 영구화를 다루지만 발췌는 재정 성과만 언급하고 창작·여가 활동 결과는 보이지 않는다."
+            },
+            {
+              "title": "Money for nothing: is universal basic income about to transform society?",
+              "why": "기본소득이 더 가치 있는 노동을 촉진한다는 주장이나, 발췌에 취미나 여가에 대한 논점은 없다."
+            },
+            {
+              "title": "Great Britain?: How We Get Our Future Back by Torsten Bell review – a roadmap to the new normal",
+              "why": "영국의 미래 비전을 다룬 책 서평으로 기본소득과 여가·취미의 연관이 드러나지 않는다."
+            },
+            {
+              "title": "Universal basic income can be the worst of all worlds - but ‘free money’ schemes do work  | Gaby Hinsliff",
+              "why": "웨일스 보호종료아동 대상 현금 지원 실험에 대한 논평이나 여가·취미 결과에 대한 언급이 없다."
+            }
+          ],
+          "judgments": {
+            "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "아일랜드 예술가 기본소득 파일럿에 대한 칼럼이지만 발췌에 여가나 취미 성과가 드러나지 않는다."
+            },
+            "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "예술가 대상 소득보장 제도의 영구화를 다루지만 발췌는 재정 성과만 언급하고 창작·여가 활동 결과는 보이지 않는다."
+            },
+            "society/article/2024/jul/14/money-for-nothing-is-universal-basic-income-about-to-transform-society": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득이 더 가치 있는 노동을 촉진한다는 주장이나, 발췌에 취미나 여가에 대한 논점은 없다."
+            },
+            "books/article/2024/jun/10/great-britain-how-we-get-our-future-back-by-torsten-bell-review-a-roadmap-to-the-new-normal": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "영국의 미래 비전을 다룬 책 서평으로 기본소득과 여가·취미의 연관이 드러나지 않는다."
+            },
+            "commentisfree/2022/feb/18/universal-basic-income-free-money-schemes-wales-care-leavers": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "웨일스 보호종료아동 대상 현금 지원 실험에 대한 논평이나 여가·취미 결과에 대한 언급이 없다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 2,
+            "2023": 4,
+            "2024": 2,
+            "2025": 4,
+            "2026": 4
+          },
+          "abstract_rate": 0.875,
+          "sample": [
+            {
+              "id": "W4323314434",
+              "title": "Making UBI radical: On the potential for a universal basic income to underwrite transformative and anti-kyriarchal change",
+              "text": "Cash transfers as a response to poverty and unemployment have moved to mainstream political practice. From global south developmental policy to pandemic payments, there is growing concern with relying on employment for income. Many on the left have been sceptical of, and at times opposed to, such transfers, instead urging direct state provisioning, improved employment, or economic transformation beyond the state. Here, we develop an alternative position, rooted in cautious optimism about the open-ended implications of cash transfers. We consider the possibility that providing a durable, redistributive universal basic income might enable escape from unjust economic relations, underwrite diverse economies, and free time to expand democratic practice. We frame this not as an assured outcome but as a possibility, one those concerned with radical, anti-kyriarchal politics might engage in creating.",
+              "date": "2023"
+            },
+            {
+              "id": "W4414420759",
+              "title": "Basic Income and Human Needs Satisfaction: Evidence from the HudsonUP Experiment",
+              "text": "This article analyses qualitative data from the HudsonUP unconditional basic income (UBI) experiment to examine changes to participants' human needs satisfaction. Human needs theories offer a holistic perspective on wellbeing and are widely employed in the sustainable welfare and post-growth literatures. However, they are under utilised in empirical UBI research. Through an inductive/deductive hybrid thematic analysis of interviews conducted at the baseline and three-year mark, the article examines changes in participants' ability to satisfy their needs of subsistence, protection, freedom, participation, affection, leisure, understanding, creativity, and identity over the course of the experiment. In doing so, it demonstrates the viability of applying needs-based approaches to UBI research. Findings indicate that the participants' ability to satisfy their material and non-material needs did increase over the course of the experiment. However, they continued to face barriers to full needs satisfaction. The findings suggest that cash alone is insufficient and proposals for an eco-social UBI - one which contributes to satisfying human needs within ecological limits - must also be accompanied by appropriate supply-side reforms. The article contributes to bridging the gap between theory and practice when it comes to the potential role of UBI in promoting socially just and sustainable welfare in line with post-growth perspectives.",
+              "date": "2025"
+            },
+            {
+              "id": "W4392859475",
+              "title": "Unconditional cash transfers, health and savings",
+              "text": "This paper examines the relationship between a national unconditional cash transfers (UCTs) program, health and savings. We theoretically and empirically show that motives to save can be strong when cash transfers promote health outcomes. We first present a theoretical model that considers lifecycle-consumption savings decisions, where households derive utility from consumption and leisure time at working age, as well as old-age consumption and old-age longevity that positively depend on health spending. We then empirically examine the impact of Pakistan's Benazir Income Support Programme on various indicators of savings and provide suggestive evidence on how UCTs influence savings via health. We find that in the short and medium term, UCTs increase the probability that a household decides to save and have significant positive effects on the rates and amounts of household savings. The effects of UCTs are more pronounced on informal compared to formal savings. The results present exploratory and suggestive evidence that health is a mechanism through which UCTs transmit to savings. These findings are consistent with our theoretical predictions.",
+              "date": "2024"
+            },
+            {
+              "id": "W4387873735",
+              "title": "Do unconditional cash transfers increase fertility? Lessons from a large‐scale program",
+              "text": "We examine the impact of unconditional cash transfers (UCTs) on fertility. We develop a theoretical model that demonstrates how UCTs affect fertility decisions, time allocations for leisure, labor and childrearing, and child health through health spending. We then empirically examine the impact of UCTs on fertility in Pakistan. Our theoretical model suggests that under certain conditions, UCTs are likely to increase fertility if UCTs increase child health regardless of how they affect parental leisure, labor and childrearing time. The empirical results suggest that UCTs have a positive effect on fertility.",
+              "date": "2023"
+            },
+            {
+              "id": "W7127038019",
+              "title": "Universal Basic Income and the Labour Market: A Microeconomic Analysis with Evidence from International Experiments",
+              "text": "Universal Basic Income (UBI) has gained increasing attention as a potential policy response to labour market risks arising from automation, precarious employment and rising income inequality. Despite growing interest, its labour market effects remain highly contested, particularly regarding work incentives and employment outcomes. This paper examines the impact of UBI on labour market behaviour from a microeconomic perspective, integrating labour—leisure choice, life-cycle consumption and occupational choice into a unified analytical framework. Using evidence from major international UBI-related experiments and programmes—including the Finnish basic income experiment, the Alaska Permanent Fund Dividend, long-term cash transfer programmes in Kenya, and the Stockton Economic Empowerment Demonstration in the United States—we employ a Difference-in-Differences (DID) approach to identify the causal effects of UBI on labour supply, entrepreneurship, income and employment quality. The empirical results indicate that UBI leads to a small and short-run reduction in labour supply, consistent with income effects predicted by the labour—leisure model. At the same time, UBI significantly increases entrepreneurial activity and improves income outcomes, reflecting its role as a risk-buffering mechanism. Moreover, evidence suggests that stable income support facilitates human capital investment and enhances long-run labour market quality. Overall, the findings imply that UBI does not simply weaken work incentives but may contribute to a more dynamic and resilient labour market through structural and intertemporal channels.",
+              "date": "2026"
+            },
+            {
+              "id": "W4401877913",
+              "title": "The Utility and Legality of Municipal Guaranteed Income Programs",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4226050150",
+              "title": "Philosophical Reflections on the Idea of a Universal Basic Income",
+              "text": "A universal basic income is an unconditional allowance, sufficient to live on, paid in cash to every citizen regardless of income. It has been a Green Party policy for years. But the idea raises many interesting philosophical questions, about fairness, entitlement, desert, stigma and sanctions, the value of unpaid work, the proper ambitions of a good society, and our preconceptions about whether leisure (time for recreation and free creativity) or jobs (working to give the proceeds of our labour and the luxury of free time to someone else) are the thing we should prize above all for free citizens. Coming from the perspective of ancient philosophy, I consider the answers offered in the ancient world to some of these questions, and how we might learn from rethinking our notions of how to create a good society in which people can be free and realise their creative and intellectual potential.",
+              "date": "2022"
+            },
+            {
+              "id": "W7125553033",
+              "title": "Toward a Left Postliberalism: Universal Basic Income as Emancipatory Commoning Against Liberal Atomization",
+              "text": "Building on the philosophical synergy between postliberalism and Gianni Vattimo’s weak thought outlined in Postliberalism and Weak Thought (2025), this essay extends the analysis into the economic domain. While postliberal thinkers like Patrick J. Deneen diagnose liberalism’s triumph as eroding organic community bonds through market and state dominance—fueling isolation, precarity, and populist resentment—top-down postliberal remedies risk reproducing the very metaphysical impositions they critique. This piece proposes a left postliberalism: a non-authoritarian alternative that incorporates Vattimo’s hermeneutic, pious weakening of institutional tutelage (pietas) to enable bottom-up self-organization. Universal basic income (UBI), framed as Guy Standing’s “common dividends” from plundered commons and justified by Philippe Van Parijs’s luck-egalitarian rationale, serves as the practical economic instrument: it neutralizes market coercion without moralistic state paternalism, freeing time and resources for voluntary commoning—cooperatives, mutual aid, and local solidarity—thus allowing the common good to emerge organically and pluralistically.",
+              "date": "2026"
+            },
+            {
+              "id": "W7134109969",
+              "title": "Universal Basic Income, Degrowth, and the Transformation of Work: Insights from Dynamic Macro-simulation",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4411152611",
+              "title": "Basic Income and Job Guarantee: A Joint Platform for Labour under High Tech Production",
+              "text": "The introduction of modern production methods of automation and the application of artificial intelligence have led to significantly higher levels of productivity, the promise of better living standards and more leisure time. Concurrently, the transition to high tech production has reduced the demand for labour, consequently, labour has been threatened by loss of jobs, underemployment and unemployment. Moreover, the private ownership of machines and technology replacing labour increases profit and thereby reallocates the national product from labour to capital. The paper outlines, and distinguishes between, different forms of ‘basic income’ predicated on their distinctive social and economic objectives. All seek to provide a secure income independently of market fluctuations. Some advocate the decommodification of the labour process in a non-monetarized and post-capitalist economy, others the substitution of a single income for multiple social supports (and absence of current support). The paper endorses job guarantee as a means of providing work for the population concurrent with a basic income. Having a guaranteed job not only provides an income but also is a positive form of human self-fulfillment. The author contends that a full employment economy with job guarantee should be the primary objective – complimented by a basic income. Provision of universal employment ensures not only higher levels of equality and social welfare; it also gives meaning to life and secures participation in the economy.",
+              "date": "2025"
+            },
+            {
+              "id": "W4407895515",
+              "title": "AI, universal basic income, and power: symbolic violence in the tech elite's narrative",
+              "text": "In recent years, the concept of universal basic income (UBI) has gained significant attention, not from grassroots community organizations traditionally associated with social welfare advocacy (Jarow, 2023), but from some of the most powerful figures in the technology sector-AI tycoons elites (Shead, 2021). Prominent advocates like Elon Musk and Sam Altman argue that UBI is necessary to address the economic disruptions caused by artificial intelligence (AI) and automation (Crumley, 2024). They present UBI as a way to ensure that the benefits of AI are distributed across society, not just concentrated in the hands of a few. However, this seemingly benevolent narrative camouflages a deeper agenda: to seek out a social license to gain public acceptance for the omnipresence of AI in society, and the will to control under the guise of universal benefit. While economic, social, and normative analyses have been put forward in articles in Frontiers in Artificial Intelligence (Ernst, 2022;Huo et al., 2024;Merola, 2022), two key dimensions that remain underexplored in the UBI discussion are 1) the utilitarian calculation behind the AI-justified UBI narrative;, and 2) the associated concept of symbolic violence, as articulated by sociologist Pierre Bourdieu. I argue that UBI, while ostensibly a tool for social good, can may end up justifying even greater disparities in wealth and may entrench symbolic violence by reinforcing divisions between AI owners, those skilled or capacitated in using AI, and those who are merely recipients of its \"benefits.\" This symbolic violence is particularly perverse as it perpetuates a narrative of AI as universally beneficial, when in reality, it risks exacerbating socio-economic inequalities and creating profound epistemic and symbolic injustices. The advocacy for UBI by AI tycoons elites is a relatively new phenomenon. Figures like Elon Musk, the CEO of Tesla, SpaceX, and X, and Sam Altman, the CEO of OpenAI, have positioned themselves as champions of UBI. Musk (2024) recently indicated about the rise of AI that \"In a benign scenario, probably none of us will have a job. There would be universal high income. There would be no shortage of goods and services. The question will really be one of meaning: if a computer can do, and the robots can do, everything better than you, does your life have meaning? I do think there's perhaps still a role for humans in that we may give AI meaning.\" For his part, Altman (2016) indicated that \"[he's] fairly confident that at some point in the future, as technology continues to eliminate traditional jobs and massive new wealth gets created, we're going to see some version of this at a national scale.\" AI Tycoons elites argue that as AI and automation increasingly replace human labor, UBI will be essential to prevent widespread economic dislocation and social unrest. This argument may be compelling, especially in a world where technological advancements threaten to render large segments of the workforce obsolete (Islam, 2024). However, the promotion of UBI by these tech magnates is not simply a philanthropic gesture; it is deeply intertwined with their interests in the expansion and dominance of AI technologies. Crane et al (2019) argue that corporate strategies often align with maintaining and enhancing power structures that benefit corporate elites. The advocacy for UBI by AI leaders can be seen as a strategic move to preemptively address potential backlash against AI-induced risk and negative externalities, such as job losses or job polarization (i.e., reducing middle wages, shifting demand towards low and high wages, see Goos and Savona (2024)), thereby securing a favorable business environment for continued AI development and deployment. Without going so far as to say that AI may be an existential risk (or X-Risk, a risk to the very viability of humanity)-as other movements such as the members of the effective altruism movement and the associated cause of longtermism may do (Jecker et al., 2024)-AI may pose significant economic and social risks if job losses are not offset. The narrative presented by these AI leaders suggests that UBI is a necessary adaptation to the inevitable rise of AI-a tool to ensure that everyone benefits from technological progress. Yet, this narrative serves to legitimize and reinforce the power dynamics that already exist in the AI industry. By advocating for UBI, these tycoons AI elites position themselves as benevolent visionaries who are concerned about the well-being of humanity. However, as Sadowski (2016) argues, promoting UBI can be a strategic way for AI elites to deflect criticism, maintaining control over narratives about AI's future while avoiding challenges to their profit motives. This framing distracts from the fact that the same individuals who are pushing for UBI are also those who stand to gain the most from the proliferation of AI technologies (Spencer, 2024). Bourdieu's concept of symbolic violence offers valuable insight into the deeper implications of UBI in the context of AI; however, it is important first to examine UBI from its utilitarian foundation. It is here that Bourdieu's concept of symbolic violence becomes crucial for understanding the true implications of UBI in the age of AI.This narrative aligns with a utilitarian view for assessing the benefits and risks of AI in society. AI tycoons elites apply a utilitarian calculation , evaluating the moral justification of replacing humans with AIs by weighing the potential to maximize societal well-being against the associated harms. From this eudemonic standpoint-focused on balancing well-being and harm, or even more simply pleasures and pains-they envision a future where AI's dominance across human-dominated fields leads to a society characterized by widespread leisure and, for some, heightened performance. In their view, this transformation is morally defensible if measures (such as UBI) are implemented to mitigate the negative effects and ensure distribution of certain benefits for allas they cast the replacing humans with AIs from a eudemonic standpoint (i.e., weighing up pleasures and pains). This allows them to arrive at a vision of the world where, despite AI's pervasive advances in fields dominated by humans, considering that this will result in a society of leisure (and, for a minority, of performance), then the calculation is worth the candle if subsidies (in the form of UBI) can be distributed to all. UBI is thus used to justify the possibility, and to demonstrate, that AI can provide for humanity's basic needs, while at the same time justifying that some can be ultra-wealthy and possess these technological tools of humanity's (apparent) sustenance (Islam, 2024). While it has not been directly invoked up to now, this is a curious application of John Rawls' principle of difference, which in his \"Theory of Justice\" states that social and economic inequalities are to be arranged so that they are to the greatest benefit of the least advantaged members of society, consistent with the just savings principle and the principle of fair equality of opportunity (Rawls, 1971). Arguably, providing UBI to all does not solve everything; it creates more equality amongst the less well-off, without acting to address inequalities and wealth gaps. Yes, this would be a first for humanity-an economic safe net from which all could benefit (which appears to be of a fixedbenefit nature, with no indication of adjustment to economic trends)-but this cannot justify the kind of leanness in which it seems to place the non-owners of AI (i.e., virtually the entire world population) compared to the AI tycoonselites. It is hard to make a convincing utilitarian claim that this is for the benefit of the less well-off. Furthermore, as Sen (2009) argues, a focus on utility maximization may neglect the distribution of capabilities and freedoms, which are essential for genuine social justice; something very plausible if like Musk (2024) is thinking that if \"[computers and robots can be doing] everything better than [humans], does [human] life have meaning?\" With AI potentially representing a X-risk (Jecker et al., 2024) or at the very least risking to lead to a \"a shift in power towards actors with the capital and authority to deploy powerful AI systems, such as elites, corporations, and governments\" (Dafoe, 2018), it is very unclear that AI will actually maximize utility and be for everyone's benefits. Unfortunately for AI-justified UBI proponents, a study funded by Altman has found that UBI is not a comprehensive solution to the economic challenges posed by AI-driven job loss (Ropek, 2024). The research, conducted by OpenResearch (2024) between 2020 and 2023, provided $1,000 a month to 1,000 low-income individuals, with a control group receiving $50 monthly. While UBI helped participants cover essential expenses like housing and groceries, it did not lead to significant improvements in employment quality, education, or overall health. The study concluded that while UBI can alleviate some immediate financial stress, it falls short of addressing deeper systemic issues such as healthcare access, job stability, and upward mobility. Thus, UBI alone is unlikely to mitigate the broader economic impacts of AI on the workforce. So, unfortunately, proponents' utilitarian calculation does not seem to be working as well as they would like. As a result, the impetus for supporting UBI seems more ideological and self-serving than beneficial. Here, Pierre Bourdieu's concept of \"violence symbolique\" can help deceive that AI elites' benevolent narrative. Symbolic violence, as this refers to a form of domination that is subtle and often imperceptible, yet profoundly effective in maintaining social hierarchies (Bourdieu & Wacquant, 1992). Symbolic violence operates through the imposition of meanings that are accepted as legitimate, even by those who are subordinated by them (Bourdieu, 1993). This form of violence is not physical, but it is deeply embedded in the social structures and cultural norms that shape our understanding of the world. With society's increased digitalization, Couldry and Mejias (2020) denote how data practices can constitute a new form of colonialism, reinforcing existing power structures through symbolic means. It is throughSuch symbolic violence that allows dominant groups can perpetuate their power without overt coercion, by making their worldview appear natural and inevitable. In the context of UBI and AI, symbolic violence manifests in the way that the narrative of AI, as a universal good, is constructed and disseminated. The AI tycoons' elites' promotion of UBI suggests that the best way to address the disruptions caused by AI is to provide people with a guaranteed basic income, thereby ensuring that everyone benefits from technological progress. However, this narrative obscures the deeper structural inequalities that are being reinforced by the same technologies that UBI is supposed to mitigate. Symbolic violence, Bourdieu and Wacquant (1992, p. 172) notes, \"accomplishes itself through an act of cognition and of misrecognition that lies beyond-or beneath-the controls of consciousness and will.\" In the case of AI-justified UBI, public's acceptance of this proposal as a universal good would be a form of misrecognition that a symbolic violence is being perpetrated and instead considering that AI and UBI is are something normal and rather logical natural within the existing social order. This Such acceptance would be a legitimization of the power of the AI elite by presenting them UBI as the solution to the very problems their technologies create, thus reinforcing the existing social order.UBI, as promoted by AI tycoonselites, can be seen as a tool of symbolic violence in several ways. First, it reinforces the division between those who own and control AI technologies and those who are merely consumers of its benefits. The owners of AI-who are also the primary advocates of UBI-are positioned as the benevolent providers of a safety net for the masses. Meanwhile, the recipients of UBI are cast as passive beneficiaries of a system that they have little control over. This dynamic perpetuates the power of the AI elite, while simultaneously legitimizing their dominance by presenting them as the solution to the very problems that their technologies create. Moreover, UBI as a form of symbolic violence operates by masking the true nature of the inequalities that it purportedly seeks to address. By providing a basic income, the narrative suggests that the economic and social disruptions caused by AI can be managed and mitigated. However, this narrative ignores the fact that UBI does nothing to address the underlying power imbalances that give rise to these disruptions in the first place. Critics argue that UBI, without accompanying structural reforms, may fail to address underlying inequalities (Parijs & Vanderborght, 2017), just like the OpenResearch study hinted. As Jarow (2024) puts it, \"hitching the case for basic income to fears of rapid AI progress makes it far more vulnerable than it needs to be.\" By linking UBI to AI, its advocates risk creating a policy that merely manages the symptoms of economic inequality without addressing the root causes. This approach perpetuates a superficial solution that maintains the status quo, allowing the AI elite to continue accumulating wealth and power while the majority remains dependent on the systems that marginalize them. The symbolic violence inherent in the promotion of UBI by AI tycoons elites is particularly perverse because it creates the illusion of inclusivity and fairness; (in an interesting way, values that are quite central to AI ethics (Victor et al., 2024)). The narrative of UBI as a universal good suggests that everyone stands to gain from the increased presence of AI in our societies. However, this narrative obscures the fact that the benefits of AI are not distributed equally, and that UBI, as currently envisioned, may actually entrench existing inequalities rather than alleviate them. By framing UBI as a necessary response to AI-induced unemployment, the AI tycoons elites are effectively shifting the focus away from the need for more equitable distribution of power and resources. The symbolic violence here lies in the way that UBI is presented as a panacea for the problems caused by AI, when in reality, it serves to reinforce the existing social order. Those who control AI technologies continue to benefit disproportionately, while those who are displaced dispossessed by these technologies are offered only a minimal safety net in return. Moreover, this symbolic violence has epistemic implications (Bourdieu, 1993), as it shapes our understanding of what is possible and desirable in a world increasingly dominated by AI. Musk (2016), almost a decade ago, said that \"There's a pretty good chance we end up with a universal basic income, or something like that, due to automation. I'm not sure what else one would do. I think that is what would happen. People will have time to do other things, more complex things, more interesting things. Certainly more leisure time.\" The promotion of UBI by AI tycoons elites reinforces the idea that the best we can hope for is an AI-induced universal income, rather than a more radical rethinking of how wealth and power are distributed in society-nor seeing UBI as a way to enhancing people's capabilities (Endo & Choi, 2024). The loss of meaningful work can have profound psychological effects, as Jahoda (1982) highlights the role of employment in providing structure, social contacts, and a sense of purpose. Rubin (2024) presents it nicely in that AI is the of income and power to the owners of a new in and existential as Jarow 2024) puts it basic income movement be better with about AI the could focus on what basic income can actually an effective tool that would in a but just a world with less AI-justified narrative as symbolic violence and our making it to envision where technology actually serves the good rather than to place in a of compared to the of those who control as promoted by AI tycoonselites, is not the solution to the disruptions caused by AI that it is often to it can be as a form of symbolic violence that reinforces existing power dynamics and socio-economic as Bourdieu would put it, those in power to seek social (Bourdieu & and this can be through the imposition of narratives and meanings presented as while the power which are the of their (Bourdieu, By presenting UBI as a benevolent response to AI-induced unemployment, the AI elite their own role in creating the very problems that UBI is supposed to In they perpetuate a narrative that benefits them while those who are most by the rise of AI. what is being distributed is a basic economic safety without to providing basic and to AI by that AI may not be here to The idea is a with to better the development and 2024). et (2024) that AI to over the AI, effectively the of these to AI is not a solution to more the benefits of AI or This is especially true making such may not ensure equitable access, particularly when those who can them than However, what is as benefits falls short of addressing structural or which to AI. equitable access, and in AI, ensuring that of status or not only AI but also in its development and It addressing in power supporting and ensuring Such an approach could and provide tools to systemic these economic appear more on AI's pervasive presence in potentially corporate profit over the potential of AI to a more equitable society for all and in making the AI tools for all. By these the risks existing inequalities rather than about the AI-driven future will be one of or this will lead to a where people will a UBI as a justification for the increased presence of AIs in society and to for the this then will have to for the or to the basic address the societal disruptions posed by AI, structural are that equitable distribution of wealth and power address the societal disruptions posed by AI, This framing of UBI as a panacea for AI-induced challenges a broader by AI elites to deflect and control over narratives about AI's As argues, the embedded in AI policy often short in their to due to challenges like and By on symbolic like UBI, which align with their profit AI elites can for deeper structural that would wealth or while are often or when into and a for over This of not only meaningful progress but also the of AI ethics where are from and and & 2024). AI-driven UBI serves as a key of how symbolic AI elites to from their in creating structural It them to a narrative of while avoiding that would their profit or is particularly in this context because it systemic under normative into AI systems, and fail to for the most vulnerable to with the impacts of these technologies. The promotion of UBI thus reinforces a where the of AI-induced disruptions are those least to address all while AI elites continue to benefit from an status Furthermore, UBI as a remains to the more to key where AI development and control are concentrated AI to its to the This framing is that AI systems are on data from and have effects not only on as a but also on the environment 2021). the benefits of AI within the of the of the and et al., particularly from the of an UBI. Such an focus not only of individuals who to the AI but also a in the utilitarian the justification for AI The of the of like UBI, about the moral of AI's benefits and the structural they offered by UBI not be as to the deeper structural inequalities that increasingly world. the issues AI into that the broader context of technological et al., move symbolic such as and instead focus on and measures seek to the structural inequalities by AI ensuring that technological progress is by of and rather than being as a tool for power and The of tech elites in and by figures like Elon in and Sam into highlights a to control AI's development and its societal This aligns with over an 2024) in which are to elite their This pervasive across and a to shape society's future in that power over public In this UBI risks a superficial for the public while masking deeper systemic As it can as a form of symbolic violence that reinforces structural rather than addressing them. merely as a of UBI has the potential to as a of the underlying and by AI expansion and injustices. or the of AI to elites primary is to entrench their they comprehensive strategies that at providing social that individuals and to et al., which to in and workforce to individuals for an AI-driven to from in and ensure that AI is a rather than to socio-economic a be a to the of tech elites on public policy 2022), ensuring that are to well-being rather than elite like UBI not be as for systemic focus on addressing the root of these a society where technological and rather than existing power",
+              "date": "2025"
+            },
+            {
+              "id": "W7214990875",
+              "title": "Unconditional basic income as a socio-philosophical problem",
+              "text": "Idea of unconditional basic income (UBI) has become in recent decades an arena of confrontation between liberals and socialists. Experiments to implement of the UBI have not been so widespread to be considered sufficient the empirical material that provide by them. This makes a socio-philosophical analysis of the problem at hand. In order to correctly compare the arguments “for” and “against” on the issue of introduction of unconditional basic income, it is necessary to analyze the possible impact of such an introduction on the prospects of the interformational transition from capitalism to postcapitalism. In order for the free time acquired from the UBI to be a factor in the transition to postcapitalism, there is one condition is that this free time must be used to create a non-capitalist mode of production. Without supplementing the UBI payments “from above” with public initiatives “from below”, aimed at self-managed production of the means of life and of the of the human being, the UBI will remain, though socially useful, but only “palliative” social measure that does not take us beyond the limits of capitalist social formation. UBI can become one of the effective tools for managing the inter-formational transition only in conjunction with noncapitalist production projects of ordinary citizens.",
+              "date": "2023"
+            },
+            {
+              "id": "W4389278955",
+              "title": "Unconditional cash transfers and safe transitions to adulthood in Malawi",
+              "text": "As national social safety nets are expanding in Africa and globally, evidence on the impact of programs on youth transitions can help guide future investment and program design decisions. This paper examines the effects of Malawi’s flagship cash transfer program on safe transitions to adulthood among youth living in households experiencing ultra-poverty. The evaluation was a cluster-randomized control trial implemented over three years using panel data on youth aged 13 to 19 at baseline. Household receipt of bi-monthly transfers led to improvements in four out of six outcome domains: 1) education, 2) physical health, 3) emotional wellbeing and mental health, and 4) sexual and reproductive health. There were limited or no impacts on outcomes related to HIV risk and time use. Results imply that similar programs in the region may also facilitate safe youth transitions. Nonetheless, more intentional gender- and youth-specific designs may have promise for more holistic impacts, and further evidence is needed on longer-term effects.",
+              "date": "2023"
+            },
+            {
+              "id": "W4400871359",
+              "title": "The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States",
+              "text": "We study the causal effects of income on a rich array of employment outcomes, leveraging an experiment in which 1,000 low-income individuals were randomized into receiving $1,000 per month unconditionally for three years, with a control group of 2,000 participants receiving $50/month. We gather detailed survey data, administrative records, and data from a mobile phone app. The transfer caused total individual income excluding the transfers to fall by about $1,900/year relative to the control group and a 4.2 percentage point decrease in labor market participation. Participants reduced their work hours as a result of the transfers by 1–2 hours/week and participants’ partners reduced their work hours by a comparable amount. Among other categories of time use, the greatest increase generated by the transfer was in time spent on leisure. Despite asking detailed questions about amenities, we find no effect on quality of employment, and our confidence intervals can rule out even small improvements. Treated participants broadly increase expenditures, led by spending on nondurable goods and services, with smaller increases in spending on durable goods and human capital. We observe no significant effects on degree attainment, though the magnitudes of the estimated effects generally appear larger among younger participants. Measures of subjective well-being are higher among treated participants in the first year of the transfers but then revert to control-group levels. Overall, our results suggest a moderate labor supply effect that does not appear offset by other productive activities.",
+              "date": "2026"
+            },
+            {
+              "id": "W4285191398",
+              "title": "Impact of Universal Basic Income on Employment According to Russian Experts",
+              "text": "The issue of universal basic income (UBI) has been gaining importance due to the growth of precarious employment, unemployment and inequality in the context of the development of digital technologies, especially considering the COVID-19 pandemic and its consequences. The article first presents the generalised and systemised reasoned opinions of Russian experts on UBI in order to examine its potential impact on employment. The initial research data resulted from a survey of different groups of Russian experts conducted by the authors. This information was supplemented by the results of various mass surveys. It was revealed that a significant part of Russian experts have concerns that UBI can negatively affect work incentives and labour supply. The systematisation of expert assessments allowed the research to create scenarios of the potential impact of UBI on population employment and work incentives, formal and informal employment, the ratio between paid and unpaid work, working and free time, the quality of leisure time. The study findings can be used as information and analytical support for the state policies aimed at improving the level and quality of life of the population, as well as making decisions on the appropriateness of UBI tools (including in Russia). Future research will examine in detail the impact of universal basic income on the labour market parameters, taking into account socio-demographic factors.",
+              "date": "2022"
+            },
+            {
+              "id": "W4413878231",
+              "title": "Unconditional basic income and the post-labor world: On the capitalist road to communism",
+              "text": "The thesis of a capitalist road to communism asserts that Marx's realm of freedom can be reached from within welfare capitalism, skipping socialism, by using a tax-financed unconditional basic income until it is close to disposable income per head and the very distinction between paid work and free time is cancelled as a result. We update this thesis for two reasons: the recent prospect of a post-labor world following the automation revolution in technology, and that welfare capitalism has become more inegalitarian and less hospitable to basic income. We use a model with a production function in which automation capital is fully substitutable with labor, and both factors are complementary to fixed capital. A baseline simulation shows the economic feasibility of a capitalist transition to communism. Two versions of a scenario incorporating interplay of labor-saving technical change and egalitarian institutional reforms are set out which can make the transition politically viable to some extent, depending on the social distribution of power over technology. The one in which the productivity coefficients of labor and automation capital grow at similar rates best approximates the ideal of communism.",
+              "date": "2025"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 16,
+          "precision": {
+            "k": 0,
+            "n": 16,
+            "p": 0.0,
+            "ci95": [
+              0,
+              0.19
+            ]
+          },
+          "est_relevant_total": 0,
+          "irrelevant_examples": [
+            {
+              "title": "Making UBI radical: On the potential for a universal basic income to underwrite transformative and anti-kyriarchal change",
+              "why": "기본소득을 급진적·반(反)종속적 변화의 관점에서 다루며 여가나 취미에 대한 논의가 제목과 발췌에 드러나지 않는다."
+            },
+            {
+              "title": "Basic Income and Human Needs Satisfaction: Evidence from the HudsonUP Experiment",
+              "why": "HudsonUP 기본소득 실험의 욕구 충족(자유, 참여 등)을 다루지만 여가나 취미가 주요 결과로 명시되지 않아 불확실하다."
+            },
+            {
+              "title": "Unconditional cash transfers, health and savings",
+              "why": "무조건 현금이전의 건강과 저축 효과를 다루며 여가는 이론 모형의 변수로만 등장하고 취미 주제가 아니다."
+            },
+            {
+              "title": "Do unconditional cash transfers increase fertility? Lessons from a large‐scale program",
+              "why": "무조건 현금이전과 출산율을 다루며 여가 시간은 모형의 일부일 뿐 취미나 여가 활동이 주요 주제가 아니다."
+            },
+            {
+              "title": "Universal Basic Income and the Labour Market: A Microeconomic Analysis with Evidence from International Experiments",
+              "why": "기본소득의 노동시장 효과(고용, 임금)를 다루며 여가 선택은 분석 틀의 일부로 비업무 시간 활동이 핵심이 아니다."
+            },
+            {
+              "title": "The Utility and Legality of Municipal Guaranteed Income Programs",
+              "why": "지방정부 보장소득 프로그램의 효용과 법적 타당성을 다루며 여가나 취미와의 연관이 제시되지 않는다."
+            }
+          ],
+          "judgments": {
+            "W4323314434": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득을 급진적·반(反)종속적 변화의 관점에서 다루며 여가나 취미에 대한 논의가 제목과 발췌에 드러나지 않는다."
+            },
+            "W4414420759": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "HudsonUP 기본소득 실험의 욕구 충족(자유, 참여 등)을 다루지만 여가나 취미가 주요 결과로 명시되지 않아 불확실하다."
+            },
+            "W4392859475": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "무조건 현금이전의 건강과 저축 효과를 다루며 여가는 이론 모형의 변수로만 등장하고 취미 주제가 아니다."
+            },
+            "W4387873735": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "무조건 현금이전과 출산율을 다루며 여가 시간은 모형의 일부일 뿐 취미나 여가 활동이 주요 주제가 아니다."
+            },
+            "W7127038019": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득의 노동시장 효과(고용, 임금)를 다루며 여가 선택은 분석 틀의 일부로 비업무 시간 활동이 핵심이 아니다."
+            },
+            "W4401877913": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "지방정부 보장소득 프로그램의 효용과 법적 타당성을 다루며 여가나 취미와의 연관이 제시되지 않는다."
+            },
+            "W4226050150": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득을 철학적으로 논하며 여가(recreation, free creativity)와 일자리 중 무엇을 중시할지를 쟁점으로 제시해 여가가 주요 논점 중 하나로 보이나 취미 자체는 명시되지 않는다."
+            },
+            "W7125553033": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득을 포스트자유주의와 공동체 관점에서 논하며 여가나 취미 주제가 드러나지 않는다."
+            },
+            "W7134109969": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득과 탈성장, 노동 전환을 시뮬레이션하는 논문으로 자유시간 증가가 다뤄질 수 있으나 제목과 발췌만으로는 여가 주제가 분명하지 않다."
+            },
+            "W4411152611": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득과 일자리 보장을 결합한 노동 플랫폼을 논하며 더 많은 여가 시간을 언급하지만 여가가 주요 논점인지 불명확하다."
+            },
+            "W4407895515": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기술 엘리트의 기본소득 담론이 가진 권력과 상징 폭력을 분석하며 여가나 취미와 무관하다."
+            },
+            "W7214990875": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "기본소득을 자본주의에서 공산주의로의 이행이라는 사회철학 관점에서 다루며 여가·취미 논의가 드러나지 않는다."
+            },
+            "W4389278955": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "말라위 현금이전이 청소년의 성인기 이행에 미치는 영향을 다루며 여가나 취미는 주요 결과가 아니다."
+            },
+            "W4400871359": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "보장소득의 고용 효과를 실험으로 분석하며 비업무 시간이나 취미 활동은 주제가 아니다."
+            },
+            "W4285191398": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "러시아 전문가들의 기본소득이 고용에 미치는 영향에 관한 의견 조사로 여가나 취미와 무관하다."
+            },
+            "W4413878231": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득으로 유급노동과 자유시간의 구분이 사라지는 과정을 다루어 자유시간이 쟁점이지만 취미·여가 활동 자체를 다루는지는 불명확하다."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 73.0
+}

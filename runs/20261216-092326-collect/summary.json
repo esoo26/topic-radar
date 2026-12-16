@@ -1,0 +1,9 @@
+{
+  "run_id": "20261216-092326-collect",
+  "total_sec": 99.6,
+  "api_calls": {
+    "guardian": 42,
+    "openalex": 3
+  },
+  "cost_usd": 0.003
+}

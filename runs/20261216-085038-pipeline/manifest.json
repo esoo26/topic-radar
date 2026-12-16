@@ -1,0 +1,68 @@
+{
+  "run_id": "20261216-085038-pipeline",
+  "topic": "기본소득",
+  "created": "2026-12-16T08:50:38",
+  "updated": "2026-12-16T08:54:22",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "runs/20261216-084844-definition/definition.json",
+  "stages": {
+    "definition": "20261216-084844-definition",
+    "agent_collect": "20261216-085050-agent-collect",
+    "collect": "20261216-085216-collect",
+    "screen": "20261216-085250-screen",
+    "topics": "20261216-085343-topics"
+  },
+  "stage_sec": {
+    "preflight": 12.3,
+    "definition": 0.0,
+    "agent_collect": 84.6,
+    "check": 1.2,
+    "collect": 33.9,
+    "screen": 41.1,
+    "topics": 50.8
+  },
+  "error": null,
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 56360,
+  "dirs": {
+    "agent-collect": "20261216-085050-agent-collect",
+    "collect": "20261216-085216-collect",
+    "screen": "20261216-085250-screen",
+    "topics-embed": "20261216-085331-topics-embed",
+    "topics": "20261216-085343-topics",
+    "topics-name": "20261216-085352-topics-name",
+    "topics-shares": "20261216-085416-topics-shares",
+    "insight": "20261216-085417-insight"
+  },
+  "approved_rounds": {
+    "news": "2",
+    "papers": "2"
+  },
+  "approval_reason": "뉴스 2회차 = 추정 관련 문서 25건으로 최대; 논문 2회차 = 정밀도 0.71(0.6 이상) 중 800건 추출 시 관련 약 568건으로 최대 (D-034·D-020)",
+  "expected": {
+    "news_est": 24,
+    "paper_est": 568,
+    "est": 592,
+    "hi": 738,
+    "min_docs": 150
+  },
+  "guardian": {
+    "뉴스 예상 건수": 251,
+    "예상 호출": 3,
+    "오늘 남은 호출": 380,
+    "상한": 120
+  },
+  "corpus_size": {
+    "n_docs": 918,
+    "n_news": 231,
+    "n_paper": 687
+  }
+}

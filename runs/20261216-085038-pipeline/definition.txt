@@ -1,0 +1,21 @@
+Topic: Basic income (기본소득) — policy proposals, pilots, and debate on unconditional regular cash payments.
+Basic income is a policy in which a government or organisation pays every member of a defined population a regular cash amount without a means test or work requirement. The topic covers proposals, pilots, evaluations, and public debate about such unconditional universal cash transfers.
+INCLUDE documents about:
+- Proposals, platforms, or legislation to introduce a universal basic income or basic income dividend, including national, regional, or municipal versions (e.g., a candidate's pledge for monthly payments to all adults)
+- Pilot programmes or experiments that give unconditional regular cash to all residents of a area or to a defined group without means testing (e.g., Finland's 2017–2018 pilot, Stockton's guaranteed income trial, Korea's regional 기본소득 trials)
+- Empirical evaluations of basic income pilots or universal cash transfers, covering employment, health, poverty, or wellbeing outcomes
+- Economic or fiscal analysis of how a universal basic income would be financed, its distributional effects, or its cost
+- Debate pieces on the ethics, justification, or political feasibility of basic income, including arguments about automation-driven job loss
+- Coverage of 기본소득 as a political issue in Korea, including party positions, local government ordinances, and the difference between 기본소득 and 재난지원금 or 기본대출
+EXCLUDE documents about:
+- Means-tested or conditional transfers such as 기초생활보장, 생계급여, earned income tax credits, or negative income tax schemes that require income checks, unless the document explicitly frames them as a basic income
+- One-off emergency relief payments (e.g., COVID-19 relief checks, 재난지원금) with no stated plan for regular recurring payments, unless the document links them to a basic income proposal
+- Generic articles about universal basic services (free healthcare, education, housing) without a cash payment component
+- Papers that mention basic income only in a reference list, a single sentence of background, or a list of policy options, with no discussion of it
+- Articles about job guarantees, minimum wage, or wage subsidies that do not propose unconditional cash to all
+Boundary decisions (set by the researcher):
+- EXCLUDE one-off emergency relief payments (e.g., 재난지원금) unless the document explicitly links them to a proposal for regular recurring basic income.
+- EXCLUDE means-tested or work-conditioned cash transfers even if they are labelled 기본소득 or 'basic income', unless the document describes the scheme as universal and unconditional.
+- INCLUDE documents where basic income is one of several discussed topics if the excerpt gives a substantive argument, evaluation, or design detail about it, not just a passing mention.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

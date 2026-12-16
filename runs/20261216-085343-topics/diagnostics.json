@@ -1,0 +1,156 @@
+{
+  "n_topics": 14,
+  "outlier_share": 0.175,
+  "outlier_share_by_source": {
+    "news": 0.196,
+    "paper": 0.173
+  },
+  "single_source_topic_share": 0.714,
+  "news_share_by_topic": {
+    "0": 0.055,
+    "1": 0.231,
+    "2": 0.0,
+    "3": 0.068,
+    "4": 0.0,
+    "5": 0.047,
+    "6": 0.162,
+    "7": 0.0,
+    "8": 0.133,
+    "9": 0.067,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.2,
+    "13": 0.0
+  },
+  "borderline": {
+    "-1": {
+      "borderline_share": 0.216,
+      "expected": 0.218,
+      "heavy": false
+    },
+    "0": {
+      "borderline_share": 0.521,
+      "expected": 0.206,
+      "heavy": false
+    },
+    "1": {
+      "borderline_share": 0.231,
+      "expected": 0.288,
+      "heavy": false
+    },
+    "2": {
+      "borderline_share": 0.122,
+      "expected": 0.181,
+      "heavy": false
+    },
+    "3": {
+      "borderline_share": 0.136,
+      "expected": 0.213,
+      "heavy": false
+    },
+    "4": {
+      "borderline_share": 0.023,
+      "expected": 0.181,
+      "heavy": false
+    },
+    "5": {
+      "borderline_share": 0.186,
+      "expected": 0.202,
+      "heavy": false
+    },
+    "6": {
+      "borderline_share": 0.135,
+      "expected": 0.256,
+      "heavy": false
+    },
+    "7": {
+      "borderline_share": 0.03,
+      "expected": 0.181,
+      "heavy": false
+    },
+    "8": {
+      "borderline_share": 0.0,
+      "expected": 0.243,
+      "heavy": false
+    },
+    "9": {
+      "borderline_share": 0.167,
+      "expected": 0.212,
+      "heavy": false
+    },
+    "10": {
+      "borderline_share": 0.045,
+      "expected": 0.181,
+      "heavy": false
+    },
+    "11": {
+      "borderline_share": 0.091,
+      "expected": 0.181,
+      "heavy": false
+    },
+    "12": {
+      "borderline_share": 0.15,
+      "expected": 0.274,
+      "heavy": false
+    },
+    "13": {
+      "borderline_share": 0.0,
+      "expected": 0.181,
+      "heavy": false
+    }
+  },
+  "sensitivity": [
+    {
+      "min_cluster_size": 15,
+      "method": "eom",
+      "n_topics": 14,
+      "outlier_share": 0.175,
+      "outlier_share_by_source": {
+        "news": 0.196,
+        "paper": 0.173
+      },
+      "largest": 146,
+      "largest_share": 0.204
+    },
+    {
+      "min_cluster_size": 16,
+      "method": "eom",
+      "n_topics": 14,
+      "outlier_share": 0.175,
+      "outlier_share_by_source": {
+        "news": 0.196,
+        "paper": 0.173
+      },
+      "largest": 146,
+      "largest_share": 0.204
+    },
+    {
+      "min_cluster_size": 18,
+      "method": "eom",
+      "n_topics": 14,
+      "outlier_share": 0.175,
+      "outlier_share_by_source": {
+        "news": 0.196,
+        "paper": 0.173
+      },
+      "largest": 146,
+      "largest_share": 0.204
+    }
+  ],
+  "cluster_choice": {
+    "rule": "가장 큰 하위 주제 40% 이하 점검",
+    "triggered": false,
+    "initial": {
+      "min_cluster_size": 15,
+      "method": "eom",
+      "n_topics": 14,
+      "outlier_share": 0.175,
+      "outlier_share_by_source": {
+        "news": 0.196,
+        "paper": 0.173
+      },
+      "largest": 146,
+      "largest_share": 0.204
+    }
+  }
+}

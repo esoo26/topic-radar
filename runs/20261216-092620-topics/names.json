@@ -1,0 +1,434 @@
+{
+  "subject": "크리스마스",
+  "topics": {
+    "0": {
+      "name": "크리스마스 영화와 방송 콘텐츠",
+      "verified": true,
+      "problems": [],
+      "description": "넷플릭스 크리스마스 로맨틱코미디, 영화 가이드, TV·라디오 편성 등 연말 영상과 방송 작품을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "50ae399306f2ae449cfff1c4a127a52a75b2f21cb5174bc035a89230b514b6fe",
+        "a2ba6b1555418a1cdb2e9135a3871afe1a81ae21c7efa7372699f87155af5341",
+        "b534dfb33cfef5dfbb3942ff62df3cca9cf378da877c78a7f8dd7ed489db89d2"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "0d9f2678656ba854313bea3d05093dc03b58dfce5c37b32d022c96e71d13196d",
+        "0d2c5114f2b6995339d52e1bf5c293d0b7dafa3ce430e0af0bcd7327716867dd",
+        "90723693cabf2ed9c1f27b501fdc110b5073f28f20d9b118dad99b111da4bf1e",
+        "3e3161a2a2f2259196066b9a7582d5289890bcb5c2c850481a86ff1441c3d6e6",
+        "b0f65886629a569d2c5f9f288e04d3555881ec7cc26eab89a269e33befd18510",
+        "b9c12e29507312c32cf0e05bebb1a58be2365d6bbe8de7775437cd6239d9de48",
+        "1b676a57cdce30ef3c2ea9d9a829ffa05cd16ad2e45f7c9381ff8c2b1c3285ea",
+        "W4389356852",
+        "197b908bf658c09aba13f4b808d67f95e3cf995c00ae1e798a70a86316aafa56",
+        "6fdcbfdddafdd1fb3365ff32e8eeb3c7f024eb7268b0c173661fa351ac81b642",
+        "ba3487f44e3a34f5ed869472635c6126e0a2f4222c92347de3dfcb2922062ce2",
+        "497120b15790e9f4bb6a71ef416cbf22d0c277bac1ebc7a36dacc73a242f043e"
+      ],
+      "name_source": "llm"
+    },
+    "1": {
+      "name": "크리스마스 선물 추천과 쇼핑",
+      "verified": true,
+      "problems": [],
+      "description": "아이·어른을 위한 크리스마스 선물 가이드와 선물 고르기 조언을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "8d418179b259e6035baaf24ee2f20efc902ed505849d3260544969c1cde669c7",
+        "d0e17768ca0b0dea8bb889d10316b2fa46b663b3f2a013cc6b4d196129af0ba7",
+        "410a142e9062c134f6dcf4c9a4ed18f4a17c5fc66076bf552c3fd49927f363ee"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "984506c0dafc110926d9c7fc0030513ea6d71c7927c8683c23b7cd75e44055f6",
+        "a778540b16823734a7db41f505fe4e1883a578157a012722633e195b5357cd2f",
+        "bd1b2983adf72a264c3522310c9e7e8e3fc406c3e10b816545597e0858dc7184",
+        "98eb010c64260d5b60b0b0904de87594a8562755f248a101a33fdd9cf9b61125",
+        "1a9819f1d63c5d70ecc3a7fdaaac88688a4b6009d8608c15c97224de1d58149a",
+        "e17a965362611aeec30e666490241165b900c4b69f149a24bd4ea31591e0dade",
+        "2aa33a9cab920a80f2cd97547fe367ec3ef08edc6205d2cbcf900cce4baf0906",
+        "c49d5eabe176cce1451a3b2b2676d28ce14ab58f5b102a35b0ecb917076127fe",
+        "W7241583996",
+        "6c05819a9cdac513093378a392bbd5746497e21ff472215f791b36350ba812a0",
+        "c9ab5ccdcae43d12d9e502aff9dd267adcdd23fc1bedd7727e7aab73f00998b6",
+        "1e1919b81dc043db7049a12d692e9900745d62fe5aaf69a0b99655495240513b"
+      ],
+      "name_source": "llm"
+    },
+    "2": {
+      "name": "우크라이나 등 동유럽 성탄 전통",
+      "verified": true,
+      "problems": [],
+      "description": "우크라이나, 러시아, 동유럽의 성탄 의례·민속·종교음악과 전통 연극을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "036a79e594c8c00599886535f72f78a4611ea65324abc0e03acb842e80de6337",
+        "W4313412031",
+        "W4399426052"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7160766565",
+        "553bf24e0a7bef587d72984be02fa6af3098de3e09489dfd0796f0a824ffebd0",
+        "W7170201248",
+        "05f8c39b5f591abb4590389aba2edacc444c43b667f59ea36ce96d3623dccf50",
+        "W4390869429",
+        "W4315786576",
+        "5e24d3575926523af9aa40d443e4abee95d0964acee805292af782efb2f3c3c1",
+        "W4401121079",
+        "W4416214591",
+        "W4388538381",
+        "W4200601606",
+        "23917cc5932d9d9bd257e501a32671b6a2d84cb8348e5b39c049bbaed881ebcb"
+      ],
+      "name_source": "llm"
+    },
+    "3": {
+      "name": "연말 소비와 유통 매출 동향",
+      "verified": true,
+      "problems": [],
+      "description": "블랙프라이데이, 크리스마스 기간 소매 판매, 물가와 쇼핑 지출 통계를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "1364cd70d9276e9de5cf17cde13b0b755b258c3ca018432b14d274844deb0086",
+        "9f6483509f8e4190a6160ce60e84906627f992047a0326b7f44aa68f43b0b40c",
+        "ef14d5a471e60be4743a753ca3c5a96e67e15f929d8be4e52d032b6479cd495d"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "e3e679cc8987dc99f4e5d38c197a1193e34316991189fa534e9f285dceeb1e9e",
+        "W4415133643",
+        "f24207121a2797f14be2b980852d24307694691a86be183a146b2660da297847",
+        "e90811b5e6761862bdec71897dd6ad63cfa75bec1c29712a3a7d2db3a0985cc9",
+        "2e788594cb21ee5415bdbaf7e2f18a4bfdac58e35aa60cd6089835a4a30f1d78",
+        "W7205011309",
+        "57988aed0ac154f5cc56747e8de0ba827453d50e7db97112f26f1773ecd6e3a4",
+        "a25085887fca0c6b7a80908674632b1dad58d6830ae7af1a05c5d9439cc93e49",
+        "W7217585709",
+        "5b425fd9517bb6a7accb92afffbbaf65295e850b3236f9f7c00303b1a87d57a2",
+        "acae78028f8005bf5677ad9a38180f90979e90a49b2aea514176ea1b37011d90",
+        "afd0cf4e5a807d059daa0b2334e573066910c128e25e9db4191ac4d4e5132416"
+      ],
+      "name_source": "llm"
+    },
+    "4": {
+      "name": "명절 건강·감염병·사회적 부담",
+      "verified": true,
+      "problems": [],
+      "description": "연말 모임과 코로나19 확산, 체중 관리, 취약계층의 어려움 등 건강과 사회 문제를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "7c034259e25587d9fd30c7357d00a12894ef675c74cab9246fb97099362808fe",
+        "W4308151542",
+        "W4281636230"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "79fc43896a7a7f640a85c6be07c44bc876f2aaac84f512989c397c031fa375ff",
+        "c334360abc5167edeee8eecff24f8142e95e799ae1d73369acbc0ef77b8bb0cd",
+        "W4313703137",
+        "053d7a4bedfa8229625bccfbea6c5f0daac73043eb44abcdcacdef4686dc49f1",
+        "ee84d3033aa288925e1b3cc8fce5d5a5ca6cecd29ade650e55638cea3fc563da",
+        "W4409570407",
+        "W4405353935",
+        "W4310297564",
+        "16f878bf023335683209d4a765568c98e01ffec1b2e723ec45074e493b4866dc",
+        "W4398173381",
+        "66bb1ed34840f4c1bcb335a94527592c03b69e213cb2daff1e12df8d06fb358f",
+        "W4406950142"
+      ],
+      "name_source": "llm"
+    },
+    "5": {
+      "name": "가족과 개인의 크리스마스 경험담",
+      "verified": true,
+      "problems": [],
+      "description": "부모, 가족, 상실과 같은 개인적 크리스마스 체험과 회고 에세이를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "e8b76e39f5dcefba94f1f5568e30e8c91f19e9e4304691cc34998b347f41d289",
+        "f22cc01f696b05f4138ade7bdc904663c1de964e5aee74bd8deddfcdd4b12b86",
+        "26005077a337b9c4bf3aedbb6044aff208cf05b72c28315da4dee9aa158ff60a"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4285101708",
+        "363fc63997fd499768067343e02e69deafe0097c5acf4ac188907f377991953f",
+        "9638d24f97dca01f92074ce9d9692e795e3ccebb9a704de39ead15bcfcd57643",
+        "7d0bc97036306737b652289d1232edce27aca36db86b28e94f257feb3ac7eb72",
+        "8224d3e0d6c67e5282050622591a65044308dbc535898cdb3949c3de630e348b",
+        "8cae2dbc21e521de5e46a8061c51eac43c8f7c8a6485b652e41ee2ee2150de55",
+        "W4414338314",
+        "482bda650d10fe29013b602afa500643312cb87ad7b848c009807c964fb94864",
+        "23d8fb2ee735ad1cf6d7a0b663bc5d680cbad8318d3206f2977b7b65a5c599b5",
+        "6326ea9daf4ee7e4c538c239203db5bd8fdf886a211a43f3da382a81341e9ef8",
+        "e0370a05c17746ba099087276aa11fe428e3ace3a624e08c432eab8828e98c9b",
+        "4e290d1c2f5f9d4d26ecc6bd2e41b7bdf9af911cea19184c089952c86e9cf0e3"
+      ],
+      "name_source": "llm"
+    },
+    "6": {
+      "name": "크리스마스 디저트와 간식 레시피",
+      "verified": true,
+      "problems": [],
+      "description": "케이크, 비스킷, 푸딩, 초콜릿 등 연말 디저트와 선물용 간식 레시피를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "86a2ddea3e47b4d48764eede0917deaf229014cc4b3add09c95cf3d8cb3dbbb6",
+        "138d50e70eef6bab7f6e5d6adc1a05a97a4c36c26729abd757fae799cbc4c055",
+        "1a844593d4416bbc08d2aa9d5ccae4bdaed52e3ed0fd2274928fa4b268139019"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "5ea49594f1b217b734c21d51412c7583631f93cb434ad6b7182b78128c45604f",
+        "f629c797321fca3735aa17eae7b1dc50c89da640bc97f0a25cdc012b685b5d1f",
+        "9fa575966aa95a52d69c539b38892b81797e114473eb0b7120ac2aa026e550b2",
+        "a2433587305f3a218b4495923eb816c0a323e5c8325da69e145a1b074c76007a",
+        "3350abea6f8dff307536309521d5ce1ae54c44a489117b4d3cf025563e34e222",
+        "1f852989305791bf4489ed512332e0b119ae55f17999a4de2f3fa2a66a7b0d6d",
+        "3b8be032c8141cbd4d8dd4d84c778c7c4b405916ad2fb97daead069f07d5d830",
+        "6d763c69dcd0a287e27f011476407e21f4b9c757306b0ed961926bc2db3230bc",
+        "35870817b48ab4d13d905780096cde6fd292cb789f6b2b0a7fdb91e6c9c3e580",
+        "55d0d631a149473a44d305298edff2e7acda858a2cab9858081e220161fafc80",
+        "8aa88d0b4e9ad37630a3088648b486e77814a9ea59036f260d1b2372c60274b0",
+        "483b872ed7b221722623e4afe196926ebb8d1c75f5bba7476dc7ca9f7b1b56a9"
+      ],
+      "name_source": "llm"
+    },
+    "7": {
+      "name": "찰스 디킨스와 캐럴 이야기",
+      "verified": true,
+      "problems": [],
+      "description": "디킨스의 『크리스마스 캐럴』과 연말 문학·공연 작품을 분석하거나 소개하는 문서들이다.",
+      "evidence_doc_ids": [
+        "e3bc9d28688dd7698c60d699b7209530be7d26198d908f9ff5c0c2bae580b14c",
+        "a357c04685bd42a4179e99f221ccc143b820d06bdfbe2b67860b982339b4df83",
+        "W4408924227"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4400779235",
+        "W4377043079",
+        "W4312441291",
+        "W4287511302",
+        "59b4c5df13a3b6dd4be2efc4fed8526a30e1afbf8dbb1c0b512b044da2dd48e4",
+        "48e2cb988760b8edcf2067a4dec55348660347b109c5cccf9d1bab89a12dd154",
+        "W7247717208",
+        "acdabfc2b97b8e79ac4037cc38465cb1d7d34f736304ac95b063bfe24df18f71",
+        "W4392114999",
+        "W7125824744",
+        "W4417518410",
+        "eb8da2c313985d548a1270a9686a19d9290b0223937162796c1534933e681aa4"
+      ],
+      "name_source": "llm"
+    },
+    "8": {
+      "name": "크리스마스 음악과 캐럴 차트",
+      "verified": true,
+      "problems": [],
+      "description": "크리스마스 노래, 앨범, 음악 스트리밍과 연말 싱글 1위 경쟁을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "d988a2ae853e328dbaad912ca838a3216b19841af6195392c13c156b6ca14d0c",
+        "be009f686591cc7911a28c77a0c5b6572045d6d169aa24ccb09135a4ce75a786",
+        "bf8e46ba67c9fc97d0ccaca7928775916b901320c2335af23c1c40be265463c2"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "1c97479171f8d8769fee3adb0efed5182281bd4588b4cd87ecd9dcffe90bf54a",
+        "1624246c831aa70656a798156d9c18f3a3739759e6b6da981541dd77bd5e3508",
+        "a18bee70c4949cedd4b2918d0ea928c3cfaf02e864015992e1a3bc8715a44775",
+        "W4404731386",
+        "bd2049ffe27a3df405186b0095548b178eb61106a52153ea36b6ef42654f06ba",
+        "53c33745128613374ff194cabb3e435e0d10e12cb2bf8e3335b65d495e997a8c",
+        "52c97b0826a67da74be81456f0157ad8ec473bfe5ddc03470b00ee88332979a0",
+        "4fa52492d67d61d0fc0181378257e8c7da5965dcb4beab9c43ac27caef8eba15",
+        "f0a627598392dd19bed3c6b15e3ea1cd4af779443285644adf99d7971e074101",
+        "5efe0fcf9ae052ccf437a645cf1fed6f0528807de6d92a8dd121c609e9e4bdd1",
+        "22804be1d24f04896f9878d5344adbb49ce7bf64c34e02bf6908f3e0bdc4f9f9",
+        "dee054a10588be6c3eba54178012812cb42f2dad4e261b47243489112cdcdc8b"
+      ],
+      "name_source": "llm"
+    },
+    "9": {
+      "name": "성탄 종교 메시지와 정치적 논쟁",
+      "verified": true,
+      "problems": [],
+      "description": "교회의 성탄 메시지, 가자 등 분쟁 지역의 성탄, 종교 간 인사 논쟁을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "b04c9dfb1e63c3783748395dd2ef4f0e3f6f23c45c00868550bfeea66765657b",
+        "4cb04eeadca9169f2772f908163f0b5db78b8bbaa394796f671ef29d41548dfb",
+        "W7138004803"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "693673be4dce7f22137cd55cf4d6386ca040b43ff38095dae32fa44937c17345",
+        "b83f8da4aca1bb64fede45db1a989f55e21c7fd751926351fcab79cef40468f1",
+        "W4400324240",
+        "95f62b1e10b265471fbca13c2f83041f1724a9e683071b4c84360b9c2cfb1255",
+        "0d07b9b5a9e84a4ea3569244e368a4667cf3ecb6cc53356bd0aa96eeb4de5584",
+        "W7219387187",
+        "b4dcaf07b8bd43ac7d2a396f53719e0e616848b8f0d65d8e9326e88f428ea5c7",
+        "W4389981045",
+        "W4317353588",
+        "W7252175886",
+        "076f333eadc84b63ce9729317b3a4a67abbac890262a38e9390d97ca3f334e03",
+        "76f726381a4b31f1b92f4dc0cb040f21ab1ac4015c10dc371d760797edcb8cd3"
+      ],
+      "name_source": "llm"
+    },
+    "10": {
+      "name": "크리스마스 트리 재배와 환경",
+      "verified": true,
+      "problems": [],
+      "description": "크리스마스 트리의 생산, 가격, 인공 트리와 진짜 트리 비교, 식물 재배 연구를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "ee2c70902ba8f0910cda1fc4a755f16f8b591b988a6f62e4a9acfc16ef535b4f",
+        "f3c2c8c0bd456280c27e7014946eb7e3a1aa76276f89e9ee42b574df1859b2eb",
+        "W7125797867"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "6e117cf4b81e6d40e99e2b4f7e2729616c5f3d4cc67f07fe9730162165e7e0f5",
+        "6df157022f31e8a5064d9cc8644433c0f0907f3771e4ae13046489345134f485",
+        "W4400940009",
+        "W4405926407",
+        "W4380632279",
+        "W4401400191",
+        "W7115819091",
+        "W7125603268",
+        "01345ad1128ba51c2407d10b67e6ea278305cc4403d6a44b72feb98ba69ed4f6",
+        "W4312187869",
+        "112389c6d676866d717f800c31acf57f00e4dd466c2731f561e4ae5ce720c885",
+        "W4402788922"
+      ],
+      "name_source": "llm"
+    },
+    "11": {
+      "name": "크리스마스 마켓과 연말 마케팅",
+      "verified": true,
+      "problems": [],
+      "description": "크리스마스 마켓의 관광과 문화 경관, 연말 광고·브랜드 마케팅과 감성 전략을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "75bd2aad0910bb9c18d315eba60c4119c78142babbc2bf241679460947eba3e7",
+        "W4416902365",
+        "W7117568720"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "3e55ce585ac5cd5f8faf278182ce9599f339fc9fbd1e4e4486a084a3009e9fac",
+        "W7239766558",
+        "W4411126396",
+        "W4408687970",
+        "W7203774204",
+        "W7223043438",
+        "W7171288088",
+        "W4410570122",
+        "W7117568720",
+        "W7215442786",
+        "W7130822283",
+        "W7204096178"
+      ],
+      "name_source": "llm"
+    },
+    "12": {
+      "name": "크리스마스 식탁과 요리 문화",
+      "verified": true,
+      "problems": [],
+      "description": "성탄 저녁식사 메뉴, 칠면조와 명절 음식, 가족 식사 전통을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "831b9942f36894701d54129e59dddc055dd69d69b53af8efda91887c1e104a7f",
+        "3dcf7c72716b6af484155e490bfb3968e17202cdd2f2961eb197ddcc8ba9ce7e",
+        "W4414153990"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4389277031",
+        "ddeebc6f12b77e9132b1bc041fab823f244e0727c93e391458cec76fb6cc2017",
+        "cf8209762a2de63e79dccbdc1ce14c7ace7d6943eba71a794aafb649d4558001",
+        "d44a9a55f8c3e29844e7c34c306a95d275ae8cb9444dc8af0b8909bd7381d63c",
+        "bcc4631ec8374828af91b123cfff95a6fbfc32ac896f1b8d6da17102bc5aeae1",
+        "64f1a1cd65431915289c71eef5d8740ad95f6cbf3fabe33b581bb250c65a3b3a",
+        "deba73f41d34391dfdec0cdadd03e42d01e6108d6409a1e641d644019b3fc99b",
+        "W4417286424",
+        "2c3034e5c66026fd32c07cec757efde6bff26fc808a3c9e9a301fe60d61ac120",
+        "b1700bb62c2dc77bcb64b255ee7341c569ff0d903125d0b06d15004f25811e2a",
+        "819cb606b6e58c0a3484368e277f2bb649a38ec06d8136977fc85ab0238a6bcb",
+        "77dc590b4039f8c20a1d5ec40a0fa37598d1e198fb1530bb28b11abea9228b53"
+      ],
+      "name_source": "llm"
+    },
+    "13": {
+      "name": "산타클로스와 연말 가면·축제",
+      "verified": true,
+      "problems": [],
+      "description": "산타 행사, 산타클로스 이미지, 연말 가면 축제와 지역별 겨울 민속을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "5874b97f8de63c1b5df0152bc9364deacbe6ab01d79462c9edb08e883553cb98",
+        "2182f4c38cdc38965dd527fb48a05e4313ccb419226cc1650ef81436c5c38b92",
+        "W7223921266"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W4394570055",
+        "4b6d053289c74e2188ae9dfce609f479633d75669b1e7334e5a3424f9e46805d",
+        "6400caeb6fafffb28f143c8d945d2c2517f2c060151c39df8ea4853368abc9e3",
+        "3a4689b54041bc87f6a7c9c7615a545506941995645a61f710686db02f42d127",
+        "76d920d9d7db9bfd7edd4c105e0d2bfb8658cb6ca9c7b840ed6b8ab92a2c06e9",
+        "703e46372f67a4f0038459da6cbf067ad02082bf01ff83d7b9b4cba119ebaffc",
+        "a9cd7bf533e739bc694d7cd506289f24cf94b1459f00a1b91fa2e83a67b033a3",
+        "W7250300764",
+        "6130bcde254414c3be8b3c91ef71fb89bfbddd5be6096afeed53aa4de5c3847d",
+        "ca2e148b0a0b7666ded2c5fecfe1fb1b654597e1b589a7da1abf9f03aca50420",
+        "f5d1532ff268e2e8211a068a9f41f49e7f798d7d5f3379003589fea45fdea558",
+        "87493cb52af945f7208342d052385bd514061d870d142d18aa690bf8728e1b3c"
+      ],
+      "name_source": "llm"
+    },
+    "14": {
+      "name": "크리스마스 와인과 음료",
+      "verified": true,
+      "problems": [],
+      "description": "연말 식사에 어울리는 와인, 스파클링, 위스키, 머그드 와인 등 음료 추천을 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "37a19db92ceea2032965e405f6575673eeccbab3ecedf9cb54a3e5d3ab865515",
+        "935bf087641519ed095d2cbf59a78e9d18e7341a6fd1788d097ab90d6d303096",
+        "6f3d26234cfdc55256d73a16dce0c499cff1b72fbaaf6ce4ac7c0e64ca01ef53"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "b1a5e47120ff8929e250cf2e245b08ada5bf8505bcde704b6586111edcd7060f",
+        "b2aca1f8e22579192364fedb1c73b18a369e80be05859bf567af7accdba6a426",
+        "bb0aefe9a27520f00870729edd11f71f6cd93a5988d5fe98203091e3ecbbcb0c",
+        "W7112073288",
+        "13f04769e555c576858dcf250f2d71e0f0b2447bd547452ef815210e749d740c",
+        "0723b6c3c63382e8641030e0d9a14b5e30ec5661cbdd689afd6c230ce65a62b5",
+        "fe26f7b4089b4df050d2b0dcc77a3cfdc412445edfab82cd10a018158d6bc698",
+        "96be545c283302c04f0e7b4ff35d3e4ed16191647e7b45d490fe37b72c02e0a4",
+        "9550bf9fd8dc45ded9f2779c76c00c9bd1c789b7917ff5d7459c826b0f2b75df",
+        "2d91a63167d05f021e3eaad42b8493ccfcd0e1fc8994fbffbe9061366930b37a",
+        "0fe039c9dafb1df8be0ce70fbeb59dc30f05d31cf22865dc745aef142a6ce54e"
+      ],
+      "name_source": "llm"
+    },
+    "15": {
+      "name": "반려동물과 연말 나들이",
+      "verified": true,
+      "problems": [],
+      "description": "개와 반려동물 관련 크리스마스 프로그램과 행사, 펍과 겨울 산책 등 연말 여가를 다루는 문서들이다.",
+      "evidence_doc_ids": [
+        "e7bdcb1c29d3ab9b252702e9f77f55ea46e1639e1329c2a479e4602c87ae8aa6",
+        "0536823fe4365e941cb1f604bdc13b20b751f7c28d973738300d8a9257f3fe14",
+        "821264e953e543095d1689e469eea3b195068ccce46c5a5e09e1ab3f7db5d553"
+      ],
+      "coherent": true,
+      "sample_doc_ids": [
+        "W7225086199",
+        "3f515bceb12f5b8d245b82a9c72272431bbbc04fd0045a904f2a7c003866e474",
+        "56f59892f3b12b81a2a118c4ff75c2103ef210123d8ff27c0407880edff5ab02",
+        "c581ec89ced654e20453f5c841cc220c120e885ab224a7296f386a63bb4ea510",
+        "4a6844973c4a5b9272bf86226aab1a30f70c9a6e04df31313252041bfbecea1d",
+        "12e4f8780a9ef77da51befffffc20d0086927fe223d2f2f81852177d614cc1da",
+        "W4389673041",
+        "b40744354e466c742ddf5130a390c6d899cb15e07ef24f7842753ebee2731cee",
+        "5605923f6d1c4a0ac25a41fcd3ce83c3dd242dd52bf55cad47856964e4771146",
+        "eb51f088cbde86885731563205348259f7728b06f60ac9b0dd0734d10c3af3e7"
+      ],
+      "name_source": "llm"
+    }
+  }
+}

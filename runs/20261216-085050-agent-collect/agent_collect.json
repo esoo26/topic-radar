@@ -1,0 +1,1703 @@
+{
+  "topic": "기본소득",
+  "definition": "Topic: Basic income (기본소득) — policy proposals, pilots, and debate on unconditional regular cash payments.\nBasic income is a policy in which a government or organisation pays every member of a defined population a regular cash amount without a means test or work requirement. The topic covers proposals, pilots, evaluations, and public debate about such unconditional universal cash transfers.\nINCLUDE documents about:\n- Proposals, platforms, or legislation to introduce a universal basic income or basic income dividend, including national, regional, or municipal versions (e.g., a candidate's pledge for monthly payments to all adults)\n- Pilot programmes or experiments that give unconditional regular cash to all residents of a area or to a defined group without means testing (e.g., Finland's 2017–2018 pilot, Stockton's guaranteed income trial, Korea's regional 기본소득 trials)\n- Empirical evaluations of basic income pilots or universal cash transfers, covering employment, health, poverty, or wellbeing outcomes\n- Economic or fiscal analysis of how a universal basic income would be financed, its distributional effects, or its cost\n- Debate pieces on the ethics, justification, or political feasibility of basic income, including arguments about automation-driven job loss\n- Coverage of 기본소득 as a political issue in Korea, including party positions, local government ordinances, and the difference between 기본소득 and 재난지원금 or 기본대출\nEXCLUDE documents about:\n- Means-tested or conditional transfers such as 기초생활보장, 생계급여, earned income tax credits, or negative income tax schemes that require income checks, unless the document explicitly frames them as a basic income\n- One-off emergency relief payments (e.g., COVID-19 relief checks, 재난지원금) with no stated plan for regular recurring payments, unless the document links them to a basic income proposal\n- Generic articles about universal basic services (free healthcare, education, housing) without a cash payment component\n- Papers that mention basic income only in a reference list, a single sentence of background, or a list of policy options, with no discussion of it\n- Articles about job guarantees, minimum wage, or wage subsidies that do not propose unconditional cash to all\nBoundary decisions (set by the researcher):\n- EXCLUDE one-off emergency relief payments (e.g., 재난지원금) unless the document explicitly links them to a proposal for regular recurring basic income.\n- EXCLUDE means-tested or work-conditioned cash transfers even if they are labelled 기본소득 or 'basic income', unless the document describes the scheme as universal and unconditional.\n- INCLUDE documents where basic income is one of several discussed topics if the excerpt gives a substantive argument, evaluation, or design detail about it, not just a passing mention.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261216-084844-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "society/universal-basic-income",
+      "name": "Universal basic income"
+    },
+    {
+      "id": "inequality/income-inequality",
+      "name": "Income inequality"
+    },
+    {
+      "id": "money/incometax",
+      "name": "Income tax"
+    },
+    {
+      "id": "us-news/us-income-inequality",
+      "name": "US income inequality"
+    },
+    {
+      "id": "business/murrayincometrustord",
+      "name": "Murray Income Trust"
+    },
+    {
+      "id": "business/perpetualincomeandgrowthinvestmenttrust",
+      "name": "Perpetual Income and Growth Investment Trust"
+    },
+    {
+      "id": "business/dunedinincomegrowthinvestmenttrust",
+      "name": "Dunedin Income Growth Investment Trust"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"basic income\" OR \"universal basic income\" OR \"citizen's income\" OR \"guaranteed income\" OR \"basic income pilot\" OR \"universal basic dividend\" OR \"basic income dividend\") AND NOT \"basic income\" AND NOT \"unconditional\" OR \"기본소득\"",
+        "news_tag": "",
+        "news_tag_query": "\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"basic income pilot\"",
+        "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash transfer\" OR \"universal basic dividend\")",
+        "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 12,
+            "2023": 19,
+            "2024": 13,
+            "2025": 8,
+            "2026": 18
+          },
+          "sample": [
+            {
+              "id": "money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+              "title": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+              "text": "From April pension savings will be within the scope of IHT – and the effective tax rate could be as high as 69%",
+              "date": "2026-12-05"
+            },
+            {
+              "id": "money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living",
+              "title": "‘Like an invisible stealth tax’: ways to shield your cash from UK inflation",
+              "text": "With living costs set to rise higher in 2027, here’s how you can help your savings and pension keep up with soaring prices",
+              "date": "2026-11-21"
+            },
+            {
+              "id": "us-news/2026/nov/16/hiv-scientist-nih-grant-making-process",
+              "title": "‘Orwellian’: HIV scientist’s ordeal lays bare Trump officials’ interference in grant-making",
+              "text": "Researchers forced to scrap original studies as NIH rethinks grants not in ‘alignment’ with administration’s priorities",
+              "date": "2026-11-16"
+            },
+            {
+              "id": "commentisfree/2026/oct/30/the-guardian-view-on-labours-fiscal-devolution-the-future-of-burnhamism-will-play-out-in-municipal-england",
+              "title": "The Guardian view on Labour’s fiscal devolution: the future of Burnhamism will play out in municipal England | Editorial",
+              "text": "<strong>Editorial:</strong> Replacing government grants with revenue streams from taxation will not in itself reduce regional inequalities. But the political implications are radical",
+              "date": "2026-10-30"
+            },
+            {
+              "id": "environment/2026/oct/20/unconditional-basic-income-amazon-rainforest-peru-study",
+              "title": "Giving £2 a day to people in the Amazon helps protect rainforest, pilot project finds",
+              "text": "Researchers say almost 90% of participants in unconditional basic income scheme in Peru adopted environmentally beneficial practices",
+              "date": "2026-10-20"
+            },
+            {
+              "id": "money/2026/oct/17/uk-pensions-retire-early-fixed-term-annuities",
+              "title": "UK sees growing demand for help bridging gap between end of work and start of pension",
+              "text": "Fixed-term annuities give income for a set period – such as five or 10 years – and an agreed lump sum at the end",
+              "date": "2026-10-17"
+            },
+            {
+              "id": "money/2026/oct/10/uk-savings-interest-rate-deals-nsi-bonds",
+              "title": "UK savings: 5% interest rate deals may not last, say experts",
+              "text": "Competition is hotting up, with National Savings &amp; Investments lifting rates to the highest in years",
+              "date": "2026-10-10"
+            },
+            {
+              "id": "technology/ng-interactive/2026/oct/08/ai-gig-work-refugees-kenya",
+              "title": "‘Someone else will do it for less’: refugees in Kenya are powering tech for dwindling pay",
+              "text": "Refugee gig workers for tech companies don’t know how much they’ll be paid – if AI hasn’t already taken their jobs",
+              "date": "2026-10-08"
+            },
+            {
+              "id": "money/2026/sep/04/how-will-bond-market-turbulence-affect-uk-consumer-finances",
+              "title": "How will bond market turmoil affect your mortgage, pension and savings in UK?",
+              "text": "Sell-off raises concerns of higher borrowing costs for households. Here’s what it could mean",
+              "date": "2026-09-04"
+            },
+            {
+              "id": "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi",
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "text": "The Magnolia Mother’s Trust is the first to target low-income families led by Black mothers in Jackson, Mississippi",
+              "date": "2026-07-10"
+            },
+            {
+              "id": "education/2026/jun/08/bill-jordan-obituary",
+              "title": "Bill Jordan obituary",
+              "text": "<strong>Other lives:</strong> Social worker and lecturer on social policy",
+              "date": "2026-06-08"
+            },
+            {
+              "id": "us-news/2026/may/02/solar-midwest-energy-crisis",
+              "title": "Solar booms in industrial US midwest as energy crisis persists",
+              "text": "Electricity has become one of the most important commodities in the region thanks to demand from datacenters, Iran war and rising utility charges",
+              "date": "2026-05-02"
+            },
+            {
+              "id": "money/2026/apr/25/uk-pension-inheritance-tax-holiday-student-loans-tax-free-gifts",
+              "title": "Your UK pension is no longer safe from inheritance tax: what should you do?",
+              "text": "Many people are taking action now, from taking family on holiday to paying off grandchildren’s student loans or giving tax-free gifts",
+              "date": "2026-04-25"
+            },
+            {
+              "id": "australia-news/2026/apr/25/fast-tracking-or-ploughing-through-renewable-energy-shaping-up-as-defining-issue-for-victorian-election",
+              "title": "Fast-tracking or ploughing through? Renewable energy shaping up as defining issue for Victorian election",
+              "text": "Most landholders in regional Victoria support renewable energy – if they get a say. But planning approvals are riding roughshod over community concerns",
+              "date": "2026-04-24"
+            },
+            {
+              "id": "world/2026/apr/16/south-korea-solar-power-renewables-revolution",
+              "title": " How South Korea plans to use the Iran crisis to spur a renewables revolution",
+              "text": "Energy crisis unfolding in Middle East has added political urgency, and more funding, to transform South Korea’s solar industry",
+              "date": "2026-04-16"
+            },
+            {
+              "id": "football/2026/apr/02/chelsea-precarious-project-rocked-marc-cucurella-enzo-fernandez",
+              "title": "Chelsea’s precarious project further rocked by Cucurella and Fernández comments | Jacob Steinberg",
+              "text": "Difficult spell for Liam Rosenior’s side has not been helped by interventions from two of their senior players",
+              "date": "2026-04-02"
+            },
+            {
+              "id": "money/2026/feb/14/uk-pension-annuities-sales-rachel-reeves-inheritance-tax-invest",
+              "title": "Pension annuity sales hit record as average pot exceeds £80,000",
+              "text": "Rachel Reeves’s inheritance tax changes encourage more people to invest in previously unloved product",
+              "date": "2026-02-14"
+            },
+            {
+              "id": "politics/2026/feb/07/am-i-at-peak-popularity-i-hope-not-on-the-road-with-zack-polanski-from-protest-to-podcast-to-heaven-nightclub",
+              "title": "‘Am I at peak popularity? I hope not’: on the road with Zack Polanski, from protest to podcast to Heaven nightclub",
+              "text": "With polls and membership at an all-time high, the Green party are having a moment – and it’s largely down to their charismatic (if slightly cheesy) new leader. Can he really pull off a socialist revolution?",
+              "date": "2026-02-07"
+            },
+            {
+              "id": "football/2025/dec/19/anger-spreads-over-afcon-schedule-as-morocco-seek-to-end-half-century-wait",
+              "title": "Anger spreads over Afcon schedule as Morocco seek to end half-century wait",
+              "text": "Fifa’s lack of concern for African football’s key money-spinner has led to a derisory amount of preparation time for the teams",
+              "date": "2025-12-19"
+            },
+            {
+              "id": "money/2025/sep/19/newly-retired-uk-teachers-delays-teachers-pension",
+              "title": "Newly retired UK teachers ‘sick with worry’ after delays in pension payments",
+              "text": "Current and retired staff complain about delays, backlogs and poor communication at Teachers’ Pensions",
+              "date": "2025-09-19"
+            },
+            {
+              "id": "global-development/2023/oct/13/perus-melting-glaciers-bring-new-harvests-and-fears-for-the-future",
+              "title": "Peru’s melting glaciers bring new harvests – and fears for the future",
+              "text": "Water surplus has opened up short-term opportunities for a struggling community in the Cordillera Blanca – but what happens when it runs out?",
+              "date": "2023-10-13"
+            },
+            {
+              "id": "us-news/2023/sep/27/canada-study-homelessness-money",
+              "title": "What do homeless people do with cash aid? A new study found out",
+              "text": "Canadian researchers show unhoused people don’t waste money on ‘temptation goods’ – and hope to alter public opinion",
+              "date": "2023-09-27"
+            },
+            {
+              "id": "business/2023/sep/21/what-does-the-bank-of-england-keeping-rates-on-hold-mean-for-homeowners-and-savers",
+              "title": "What does keeping UK interest rates on hold mean for homeowners and savers?",
+              "text": "Decision not to increase rates from 5.25% will be relief for many but some mortgage holders are already paying more",
+              "date": "2023-09-21"
+            },
+            {
+              "id": "money/2023/sep/21/nationwide-launches-8-account-as-battle-for-uks-savings-intensifies",
+              "title": "Nationwide launches 8% account as battle for UK’s savings intensifies",
+              "text": "Building society’s regular saver for current account holders is one of a growing number paying 6% interest or more",
+              "date": "2023-09-20"
+            },
+            {
+              "id": "world/2023/aug/30/canada-study-homeless-money-spending",
+              "title": "Canada study debunks stereotypes of homeless people’s spending habits",
+              "text": "Researchers find homeless people more likely to spend lump sum on housing and food and not ‘temptation goods’ such as alcohol",
+              "date": "2023-08-30"
+            },
+            {
+              "id": "money/2023/aug/30/uk-savings-rates-nsi-deal-bank-growth-bonds",
+              "title": "UK savings rates: NS&I launches one-year deal offering record 6.2%",
+              "text": "Government-backed bank throws down gauntlet to high street lenders with new growth bonds",
+              "date": "2023-08-30"
+            },
+            {
+              "id": "money/2023/jul/15/uk-savings-accounts-interest-nsi-building-societies-banks-deals",
+              "title": "UK savings: more accounts now offering 6%-plus interest",
+              "text": "Government-backed NS&amp;I increases its rates, as building societies and banks launch better deals",
+              "date": "2023-07-15"
+            },
+            {
+              "id": "money/2023/jul/10/with-interest-rates-soaring-can-an-annuity-secure-a-happy-retirement",
+              "title": "With interest rates soaring, can an annuity secure a happy retirement?",
+              "text": "Once written off as poor value, sales are on the up with better returns. But many retirees remain sceptical. So are they a good option?",
+              "date": "2023-07-10"
+            },
+            {
+              "id": "global-development/2023/jun/18/death-from-overwork-young-koreans-rebel-against-culture-of-long-hours",
+              "title": "Death from overwork: young Koreans rebel against culture of long hours",
+              "text": "Hard graft is ingrained in South Korean society, but when the state proposed a 69-hour week, it was had to back down as millennials and gen-Zers opt out of traditional working practices<br>",
+              "date": "2023-06-18"
+            },
+            {
+              "id": "society/2023/jun/04/universal-basic-income-of-1600-pounds-a-month-to-be-trialled-in-england",
+              "title": "Universal basic income of £1,600 a month to be trialled in two places in England",
+              "text": "Scheme to run for two years and participants will be monitored to see what effect it has on mental and physical health",
+              "date": "2023-06-04"
+            }
+          ],
+          "precision": {
+            "k": 2,
+            "n": 30,
+            "p": 0.07,
+            "ci95": [
+              0.02,
+              0.21
+            ]
+          },
+          "est_relevant_total": 5,
+          "irrelevant_examples": [
+            {
+              "title": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+              "why": "상속세 변경과 가족 지출에 관한 내용으로 기본소득과 무관하다."
+            },
+            {
+              "title": "‘Like an invisible stealth tax’: ways to shield your cash from UK inflation",
+              "why": "인플레이션 대비 저축 방법에 관한 글로 기본소득과 무관하다."
+            },
+            {
+              "title": "‘Orwellian’: HIV scientist’s ordeal lays bare Trump officials’ interference in grant-making",
+              "why": "NIH 연구비 정책에 관한 글로 기본소득과 관련이 없다."
+            },
+            {
+              "title": "The Guardian view on Labour’s fiscal devolution: the future of Burnhamism will play out in municipal England | Editorial",
+              "why": "지방 재정 분권에 관한 사설로 보편적 현금 지급 논의가 드러나지 않는다."
+            },
+            {
+              "title": "UK sees growing demand for help bridging gap between end of work and start of pension",
+              "why": "연금 상품 설명으로 기본소득과 관련이 없다."
+            },
+            {
+              "title": "UK savings: 5% interest rate deals may not last, say experts",
+              "why": "저축 금리 상품에 관한 글로 기본소득과 무관하다."
+            }
+          ],
+          "judgments": {
+            "money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "상속세 변경과 가족 지출에 관한 내용으로 기본소득과 무관하다."
+            },
+            "money/2026/nov/21/ways-to-shield-savings-pensions-from-uk-inflation-cost-of-living": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "인플레이션 대비 저축 방법에 관한 글로 기본소득과 무관하다."
+            },
+            "us-news/2026/nov/16/hiv-scientist-nih-grant-making-process": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "NIH 연구비 정책에 관한 글로 기본소득과 관련이 없다."
+            },
+            "commentisfree/2026/oct/30/the-guardian-view-on-labours-fiscal-devolution-the-future-of-burnhamism-will-play-out-in-municipal-england": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "지방 재정 분권에 관한 사설로 보편적 현금 지급 논의가 드러나지 않는다."
+            },
+            "environment/2026/oct/20/unconditional-basic-income-amazon-rainforest-peru-study": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "페루 아마존에서 무조건적 기본소득 시범사업의 환경 및 행동 결과를 평가한 연구다."
+            },
+            "money/2026/oct/17/uk-pensions-retire-early-fixed-term-annuities": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "연금 상품 설명으로 기본소득과 관련이 없다."
+            },
+            "money/2026/oct/10/uk-savings-interest-rate-deals-nsi-bonds": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축 금리 상품에 관한 글로 기본소득과 무관하다."
+            },
+            "technology/ng-interactive/2026/oct/08/ai-gig-work-refugees-kenya": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI로 인한 일자리 상실을 다루지만 기본소득 제안이나 논의가 제목·발췌에서 확인되지 않는다."
+            },
+            "money/2026/sep/04/how-will-bond-market-turbulence-affect-uk-consumer-finances": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "채권시장 변동이 가계 재정에 미치는 영향에 관한 글이다."
+            },
+            "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "월 1,000달러 보장소득 시범사업을 다루나 저소득 대상 선별 지급이라 보편성 여부가 불분명하다."
+            },
+            "education/2026/jun/08/bill-jordan-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "사회정책 강사의 부고로 기본소득 논의 내용이 드러나지 않는다."
+            },
+            "us-news/2026/may/02/solar-midwest-energy-crisis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "중서부 태양광과 에너지 위기에 관한 글로 기본소득과 무관하다."
+            },
+            "money/2026/apr/25/uk-pension-inheritance-tax-holiday-student-loans-tax-free-gifts": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "상속세 회피 방법에 관한 글로 기본소득과 무관하다."
+            },
+            "australia-news/2026/apr/25/fast-tracking-or-ploughing-through-renewable-energy-shaping-up-as-defining-issue-for-victorian-election": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "재생에너지 계획 승인에 관한 글로 기본소득과 무관하다."
+            },
+            "world/2026/apr/16/south-korea-solar-power-renewables-revolution": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "한국의 태양광 산업 정책에 관한 글로 기본소득과 무관하다."
+            },
+            "football/2026/apr/02/chelsea-precarious-project-rocked-marc-cucurella-enzo-fernandez": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "축구 기사로 기본소득과 무관하다."
+            },
+            "money/2026/feb/14/uk-pension-annuities-sales-rachel-reeves-inheritance-tax-invest": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "연금 연금보험 판매 동향에 관한 글로 기본소득과 무관하다."
+            },
+            "politics/2026/feb/07/am-i-at-peak-popularity-i-hope-not-on-the-road-with-zack-polanski-from-protest-to-podcast-to-heaven-nightclub": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "영국 녹색당 지도자 프로필로 기본소득 정책 논의가 제목·발췌에 드러나지 않는다."
+            },
+            "football/2025/dec/19/anger-spreads-over-afcon-schedule-as-morocco-seek-to-end-half-century-wait": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "축구 일정에 관한 기사로 기본소득과 무관하다."
+            },
+            "money/2025/sep/19/newly-retired-uk-teachers-delays-teachers-pension": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "교사 연금 지급 지연에 관한 글로 기본소득과 무관하다."
+            },
+            "global-development/2023/oct/13/perus-melting-glaciers-bring-new-harvests-and-fears-for-the-future": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "페루 빙하 융해와 농업에 관한 글로 기본소득과 무관하다."
+            },
+            "us-news/2023/sep/27/canada-study-homelessness-money": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "노숙인에게 현금 지원을 준 연구를 다루나 무조건적 보편 기본소득인지 제목·발췌로는 불분명하다."
+            },
+            "business/2023/sep/21/what-does-the-bank-of-england-keeping-rates-on-hold-mean-for-homeowners-and-savers": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "금리 동결이 주택 소유자와 저축자에게 주는 의미를 다루는 글이다."
+            },
+            "money/2023/sep/21/nationwide-launches-8-account-as-battle-for-uks-savings-intensifies": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축 계좌 금리 경쟁에 관한 글로 기본소득과 무관하다."
+            },
+            "world/2023/aug/30/canada-study-homeless-money-spending": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "노숙인에게 목돈을 지급한 연구의 지출 행태를 다루나 기본소득 설계나 논의는 드러나지 않는다."
+            },
+            "money/2023/aug/30/uk-savings-rates-nsi-deal-bank-growth-bonds": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축 상품 금리에 관한 글로 기본소득과 무관하다."
+            },
+            "money/2023/jul/15/uk-savings-accounts-interest-nsi-building-societies-banks-deals": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축 계좌 금리에 관한 글로 기본소득과 무관하다."
+            },
+            "money/2023/jul/10/with-interest-rates-soaring-can-an-annuity-secure-a-happy-retirement": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "연금 상품 선택에 관한 글로 기본소득과 무관하다."
+            },
+            "global-development/2023/jun/18/death-from-overwork-young-koreans-rebel-against-culture-of-long-hours": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "한국의 장시간 노동 문화에 관한 글로 기본소득과 무관하다."
+            },
+            "society/2023/jun/04/universal-basic-income-of-1600-pounds-a-month-to-be-trialled-in-england": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "영국에서 월 1,600파운드 보편적 기본소득 시범사업을 시행하고 건강 영향을 모니터링한다는 내용이다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 152,
+            "2023": 140,
+            "2024": 166,
+            "2025": 190,
+            "2026": 237
+          },
+          "abstract_rate": 0.798,
+          "sample": [
+            {
+              "id": "W7169875402",
+              "title": "2. Basic income: unconditional cash as policy innovation",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4386249627",
+              "title": "Unconditional cash transfers reduce homelessness",
+              "text": "Homelessness is an economic and social crisis. In a cluster-randomized controlled trial, we address a core cause of homelessness-lack of money-by providing a one-time unconditional cash transfer of CAD$7,500 to each of 50 individuals experiencing homelessness, with another 65 as controls in Vancouver, BC. Exploratory analyses showed that over 1 y, cash recipients spent fewer days homeless, increased savings and spending with no increase in temptation goods spending, and generated societal net savings of $777 per recipient via reduced time in shelters. Additional experiments revealed public mistrust toward the ability of homeless individuals to manage money and demonstrated interventions to increase public support for a cash transfer policy using counter-stereotypical or utilitarian messaging. Together, this research offers a new approach to address homelessness and provides insights into homelessness reduction policies.",
+              "date": "2023"
+            },
+            {
+              "id": "W7154976529",
+              "title": "Basic Income as Investment in Children",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7162951431",
+              "title": "One-year treatment effects of the Yolo County Basic Income Program",
+              "text": "The family stress model provides a framework for understanding how poverty harms children through its impact on parental mental health, parenting practices, and parent–child relationships. Informed by this model, the current study estimated one-year treatment effects of the Yolo County Basic Income Program, a pilot intervention in Yolo County, California that provided monthly payments to households with children under six years old ( N = 75 intervention group families, N = 90 control group families interviewed during the study months). The program lifted all treatment families $1 above the California poverty level (average monthly payment: $1,289) for two years (spring 2022 to spring 2024). This study builds on previous literature by examining changes one year into the program (spring 2022 to spring 2023) in parent-reported economic hardship, housing status, parental depressive symptoms, parent–child activities, and child externalizing behavior. As hypothesized, parents reported a significant decrease in economic hardship and an increase in renting or owning their homes following one year of payments compared to control families. However, changes in parental depressive symptoms, positive parent–child activities, and child externalizing behavior were similar to or less pronounced than the changes observed in the control group. These findings offer several lessons for family-based intervention and policy, including the potential for guaranteed income to reduce poverty and mitigate the effects of poverty in the short term.",
+              "date": "2026"
+            },
+            {
+              "id": "W4323043020",
+              "title": "Planning and Market in a Mixed Economy. Ensuring Basic Income and Employment",
+              "text": "Based on the justified criticism of the planned economy (PE) by Ludwig von Mises, the author concludes that the planned economic activity organization will be more effective compared to the market economy if used in combination with the market form in stationary areas of the economy oriented towards irreducible demand while manufactured goods will be distributed equally and free of charge. Criteria are proposed to determine which products are more efficient to produce in a planned manner in a mixed planned-market economy. The author shows that the introduction of a mixed economy makes it possible to best solve the problem of providing citizens with a universal basic income (UBI), simultaneously finding the answer to the issue of ensuring universal employment.",
+              "date": "2023"
+            },
+            {
+              "id": "W4399429096",
+              "title": "Planning With a Basic Income: Achieving Equity Planning Goals With No-Strings-Attached Cash",
+              "text": "Problem, research strategy, and findings The rapid growth of basic income programs in U.S. cities raises questions about the contributions of no-strings-attached cash payments to common equity planning goals. Drawing on a database of more than 100 basic income trials and interviews with 75 program designers and administrators, we evaluated basic income’s potential uses in planning. First, we analyzed evaluations of completed basic income trials, linking the policy’s effects to common equity planning goals. Second, we identified pathways from basic income trials to permanent policy and program reform. We found that large-scale, public basic income trials are likely to lead to reform in state-level social policy and that private and hybrid programs have multiple pathways for renewal, expansion, and replication. Takeaways for practice Planners can maximize the contributions of basic income programs to equity planning goals by distinguishing among the different capacities and scale-up options for public, private and hybrid programs. Practitioners focused on policy change and securing additional state resources for low-income households should prioritize publicly financed basic income trials and seek to translate basic income demonstrations into state-level policy change. Practitioners focused on “wicked” problems within narrowly defined subcommunities should focus on hybrid and private programs, which expand the capacities of community organizations and secure funding renewal from foundations. Important though these distinctions between programs are, all types of basic income programs contribute directly household resources, stability and capabilities, and all three types have led to either expanded basic income programs or the addition of no-strings-attached cash to other programs.",
+              "date": "2024"
+            },
+            {
+              "id": "W4410035607",
+              "title": "Challenging the Justice of a Basic Income Policy When Focusing on the Homeless Population: A Case Study on Germany",
+              "text": "In a given society, those who are least advantaged would allegedly benefit the most from receiving a basic income. However, the merits of such a policy are generally debated according to the effects on society as a whole, not specifically on the most marginalized; thus, the potential benefits of a basic income for marginalized groups is unclear. To address this gap, I identify homeless people in Germany as the least advantaged and assess how this group would be impacted by a basic income based on real libertarian, liberal egalitarian, and republican theories of justice. Specifically, I show how introducing a basic income would affect the homeless population in Germany in terms of income, self-respect, and power. While a basic income could increase most of the homeless population’s income and improve communal relations, the stigma attached to homelessness will only decrease insofar as the basic income policy helps people exit homelessness. Moreover, a basic income would decrease power imbalances between the homeless population and state agencies, but the policy’s effects on relations between homeless persons and fellow citizens, particularly landlords, are ambiguous. This article contributes to the theoretical discussion on a basic income, providing a new concern about whether such a policy is fair to the homeless population. Moreover, this article is relevant in practice, as the discussed effects may prompt avenues for designing future social policies that address the homeless population as the most vulnerable group in modern welfare states.",
+              "date": "2025"
+            },
+            {
+              "id": "W4385421192",
+              "title": "Minimum Support Price under the Aegis of Universal Basic Income: Understanding the Implications and Way Forward: A Review",
+              "text": "For several decades, the Indian government has established a minimum support price (MSP) program for agricultural commodities to alleviate farmers’ price risks. Concerns have been expressed regarding the MSP approach, which can potentially disrupt market integration of agricultural commodities, change pricing incentives and alter the resource allocation and production among commodities. This review article addresses the current situation of agricultural commodity support pricing, how it can be more successful and whether it can be guaranteed. Following the Indian government’s decision to repeal the three agricultural legislations, it has become increasingly clear that the MSP system needs a significant revision and that a change in discourse is must. MSP poses serious ramifications for soil health and water levels, particularly in rainfed regions that are quickly being converted to irrigated areas. A course correction is required, beginning with the demand and supply balance, while protecting farmers’ interests through remunerative prices and assistance as and when needed. In addition to the use of data-driven technologies for the digitization of land records, issuing unique farm IDs and cropping system analysis, the necessity of pricing differential schemes in India has been explored.",
+              "date": "2023"
+            },
+            {
+              "id": "W4396225380",
+              "title": "Introduction: Emergency basic income: Distraction or opportunity?",
+              "text": "This themed issue, guest‐edited by Jurgen De Wispelaere and Troy Henderson, is devoted to examining, first, whether the widespread use of immediate and unconditional cash transfers as a policy response to the socioeconomic impacts of the COVID‐19 crisis has provided a boost to cash transfer programmes generally and to emergency basic income (EBI) policies more specifically. The set of articles then charts the reception of EBI‐type policies as a pandemic response in specific country or regional contexts, and reflects on their relevance for the future development of universal social protection and, especially, universal basic income (UBI). While the contribution to be made by basic income to realizing resilient and agile social protection policy responses merits serious consideration, in particular in a context where existing social protection systems are patchy and fragmented, important questions remain as to how to evaluate the time‐limited EBI crisis response in light of the more durable needs which a permanent UBI purports to address.",
+              "date": "2024"
+            },
+            {
+              "id": "W4405691809",
+              "title": "“I Was Trusted for Once”: Imagining More Humane Income Supports Through the Ontario Basic Income Pilot",
+              "text": "Current social assistance programmes in Canada and beyond have been criticised for normalising the dehumanisation of recipients through policy design and implementation. In this article we look at how exposure to a form of basic income through the Ontario Basic Income Pilot (OBIP) allowed recipients to imagine a different kind of support. We report on the findings from a study in OBIP from Hamilton, Canada, thematically analysing a subset of interviews with forty OBIP participants. We find that the higher levels of support, fewer behavioural conditions compared to social assistance, and reduced surveillance under OBIP-nurtured feelings of trust and confidence. Participants felt rehumanised as full members of society in reciprocal relationships with community and government that had been strained under previous forms of social assistance. We consider how the OBIP model provided a transformative framework for participants’ expectations for income support programmes and discuss implications for future research.",
+              "date": "2024"
+            },
+            {
+              "id": "W4304701077",
+              "title": "An Unconditional Cash Transfer Program for Low-Income New Yorkers Affected by COVID-19",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4377103291",
+              "title": "Guaranteed Income and Financial Treatment Trial (GIFT Trial or GIFTT): a 12-month, randomized controlled trial to compare the effectiveness of monthly unconditional cash transfers to treatment as usual in reducing financial toxicity in people with cancer who have low incomes",
+              "text": "Cancer-related financial hardship (i.e., financial toxicity) has been associated with anxiety and depression, greater pain and symptom burden, treatment nonadherence, and mortality. Out-of-pocket healthcare costs and lost income are primary drivers of financial toxicity, however, income loss is a pronounced risk factor for cancer patients with low incomes. There has been little progress in developing an income intervention to alleviate financial toxicity cancer patients with low incomes. Unconditional cash transfers (UCT), or guaranteed income, have produced positive health effects in experiments with general low-income populations, but have not yet been evaluated in people with cancer. The Guaranteed Income and Financial Treatment (GIFT) Trial will use a two-arm randomized controlled trial to compare the efficacy of a 12-month UCT intervention providing $1000/month to treatment as usual on financial toxicity, health-related quality of life and treatment adherence in people with cancer who have low-incomes. The study will recruit 250 Medicaid beneficiaries with advanced cancer from two comprehensive cancer centers in Philadelphia, obtain informed consent, and randomize patients to one of two conditions: (1) $1,000/month UCT or (2) treatment as usual. Both arms will receive information on financial toxicity and the contact information for their hospital social worker or financial advocate upon enrollment. Participants will complete online surveys at baseline, 3, 6, 9, and 12 months from enrollment to collect patient-reported data on primary (i.e., financial toxicity, health-related quality of life, and treatment adherence) and secondary outcomes (i.e., anxiety, depression, food insecurity, housing stability). Social security records will be used to explore the effect on mortality at 2, 3, and 5 years post-enrollment. Linear mixed-models will be used to analyze all primary and secondary continuous outcomes over time and general estimating equations with a logit link and binary distribution for all binary outcomes over time. Differences between treatment and control groups and treatment effects will be determined using models that control for age, gender, race, baseline food security, baseline housing stability, and baseline ECOG. Findings from this study will have significant implications for the development and implementation of programs and policies that address the financial burden of cancer and other serious illnesses.",
+              "date": "2023"
+            },
+            {
+              "id": "W4394903967",
+              "title": "The impact of antiretroviral treatment and child-focused unconditional cash transfers on child mortality",
+              "text": "Although there is sufficient evidence in the epidemiological literature that antiretroviral treatment (ART) reduces child mortality, there is limited evidence of its effect in the socio-economic determinants of child mortality literature. Furthermore, evidence on the effect of child focused unconditional cash transfers (UCTs) on child mortality is limited, especially in the African context. Using South Africa's provincial level data over the period 2001 to 2019, we evaluate the effect of ART and child focused UCTs on child mortality. We use the two-stage instrumental variable mean group estimator. We find that ART reduces child mortality. Moreover, we find an inverted U-shaped non-linear relationship between UCTs and child mortality that is contingent to the level of cash transfer coverage. Our analyses also reveal that UCTs improve the effect of ART on child mortality by enhancing access and adherence to treatment. While the focus of our analyses was on the child mortality effects of ART and UCTs, our findings reaffirm the well-documented impacts of factors such as public health expenditure, HIV/AIDS, female education, and health worker density on child mortality. Collectively, the combination of high ART and UCTs coverage, increased public health expenditure, enhanced female education, and improved health worker density, represents value for money for policymakers and funders. These areas should be prioritised to improve child well-being.",
+              "date": "2024"
+            },
+            {
+              "id": "W4407253349",
+              "title": "From Universal Basic Income to Guaranteed Basic Income: An Experiment for Cities on the Brink",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4363652130",
+              "title": "Impact of Guaranteed Income on Health, Finances, and Agency: Findings from the Stockton Randomized Controlled Trial",
+              "text": "The purpose of this experiment was to test the effects of a $500 per month guaranteed income for 2 years on health and financial outcomes. A mixed-methods randomized controlled trial in Stockton, CA, USA enrolled 131 individuals to the treatment condition and 200 to control to receive a guaranteed income from February 2019 to January 2021. Quantitative data collection began 3 months prior to allocation at 6-month intervals concluding 6 months after withdrawal of the intervention. Qualitative data collection included 105 interviews across 3 stages. The primary outcomes were income volatility, physical and mental health, agency, and financial wellbeing. The treatment condition reported lower rates of income volatility than control, lower mental distress, better energy and physical functioning, greater agency to explore new opportunities related to employment and caregiving, and better ability to weather pandemic-related financial volatility. Thus, this study provides causal evidence of positive health and financial outcomes for recipients of guaranteed income. As income volatility is related to poor health outcomes, provision of a guaranteed income is a potentially powerful public health intervention.",
+              "date": "2023"
+            },
+            {
+              "id": "W7220790499",
+              "title": "Basic Income, Wellness and Changing Forms of Productivity",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7214990875",
+              "title": "Unconditional basic income as a socio-philosophical problem",
+              "text": "Idea of unconditional basic income (UBI) has become in recent decades an arena of confrontation between liberals and socialists. Experiments to implement of the UBI have not been so widespread to be considered sufficient the empirical material that provide by them. This makes a socio-philosophical analysis of the problem at hand. In order to correctly compare the arguments “for” and “against” on the issue of introduction of unconditional basic income, it is necessary to analyze the possible impact of such an introduction on the prospects of the interformational transition from capitalism to postcapitalism. In order for the free time acquired from the UBI to be a factor in the transition to postcapitalism, there is one condition is that this free time must be used to create a non-capitalist mode of production. Without supplementing the UBI payments “from above” with public initiatives “from below”, aimed at self-managed production of the means of life and of the of the human being, the UBI will remain, though socially useful, but only “palliative” social measure that does not take us beyond the limits of capitalist social formation. UBI can become one of the effective tools for managing the inter-formational transition only in conjunction with noncapitalist production projects of ordinary citizens.",
+              "date": "2023"
+            },
+            {
+              "id": "W4388293540",
+              "title": "Three Policy Alternatives for Advancing Active Citizenship: Universal Basic Income, Universal Basic Services, and Social Economy",
+              "text": "This article discusses three policy ideas that address the limitations of the traditional welfare state: universal basic income (UBI), universal basic services (UBS), and the social economy. As a lens from which to evaluate these policy alternatives, we develop a concept of active citizenship as an interactive and recursive process between people’s equal political influence and the institutional conditions in which they are placed. While the social policy discourse on active citizenship has centred on the debate between increasing individual responsibilities or enhancing people’s capabilities, our conception recentres the political dimension of active citizenship as people’s capacity, not only to exercise individual self-determination, but also collective self-determination over shared conditions. We conclude that, in addition to the conditions for security and autonomy, opportunities for organised social cooperation are necessary to achieve a virtuous cycle between people’s political influence and the institutions that support it.",
+              "date": "2023"
+            },
+            {
+              "id": "W7133575371",
+              "title": "Cabo Frío : Introducing a municipal currency to implement a basic income program",
+              "text": "The case presents the Itajuru, a complementary municipal currency in the City of Cabo Frío used in the State of Rio de Janeiro, Brazil. The reader gains insight into the political and economic context in which the Brazilian municipal currencies are introduced, as well as the trade-offs of the various options for designing and governing a municipal currency. The case concludes by presenting students with the design decisions that the new elected major of Cabo Frío, José Bonifacio, faces in his efforts to introduce the currency to the city.",
+              "date": "2026"
+            },
+            {
+              "id": "W4406318100",
+              "title": "A Christian Economic Ethical Study on Basic Income and Assured Income",
+              "text": "Over the past decade, discussions on “basic income” have gained significant momentum. Particularly, the structural and employment shifts brought about by the Fourth Industrial Revolution and the age of artificial intelligence have led to a surge in the number of “precarious workers” (precariat). Consequently, basic income, as a fundamental element of citizenship and a means to enhance real freedom, has become a key topic of debate. The justification for basic income from a Christian ethical perspective lies in the idea of creating a system that allows God’s grace to benefit all people. Unlike traditional welfare systems that target heads of low-income households through means testing, this concept entails unconditional payments to individuals. However, the basic income proposed here does not signify an amount sufficient for living without work but rather the minimum necessary for subsistence. As for funding basic income, the author opposes increasing taxes such as income tax or value-added tax (VAT). Instead, imposing taxes on “land ownership”, “carbon emissions”, “commons” and “big data” is both feasible and justifiable. “Assured income” is a welfare system designed to address the disincentive to work that arises when welfare benefits decrease or are withdrawn as recipients’ income increases. However, the introduction of Assured Income does not render basic income unnecessary. Basic income can coexist with the current welfare system and remains compatible even if the existing welfare framework transitions to “assured income”.",
+              "date": "2024"
+            },
+            {
+              "id": "W4309222453",
+              "title": "Minimum Wage, Unemployment Insurance and Universal Basic Income in a Wealth Concentration Process: A Theoretical Approach",
+              "text": "Ortiz and Castillo (2020) built a multisector economic model where concentration of capital ownership diminishes the society´s purchasing power capacity. After some concentration threshold is overcome, labour unemployment rises due to the lack of effective demand, the wage rate must be set to the minimum, and distribution of income shifts in favour of capital. Based on that approach, this paper analyses two alternative policies: an unemployment insurance and a universal basic income. The unemployment insurance program is fairer than the competitive outcome but it is not efficient, whilst the optimal universal basic income is fairer and efficient. An minimum wage rate that minimizes the unemployment rate is also found.",
+              "date": "2022"
+            },
+            {
+              "id": "W4312256117",
+              "title": "Can a Basic Income Grant Improve the Quality of Life for the Poor in South Africa: An Analytical Review",
+              "text": "The relevance of this scientific problem is that there are numerous calls and arguments from civil society organisations, labour unions, progressive economists, and policy experts to the South African government regarding the introduction of basic income grant. This will help protect the unemployed from poverty and stimulate economic growth. Systematization of the literary sources and approaches for solving the problem of improving the quality of life of the poor indicates that the government (led by the African National Congress) since 1994 implemented a social security policy (the child support grant for women). At the same time, the government’s position regarding the feasibility of introducing of basic income grant as a tool for economic stimulation has changed. The African National Congress disagrees with the need for basic income grant as a tool for poverty alleviation and economic growth. The main purpose of the research is the analysis of the prerequisites for the change in the position of the African National Congress regarding the feasibility of introducing basic income grant: basic income grant is a tool for stimulating economic growth and overcoming poverty for most of the disadvantaged population of South Africa, or a means for the government to preserve its positions, which are weakening among the South African electorate. The paper presents the results of an empirical analysis, which proved that basic income grant will contribute to the increase of the national tax base as those not earning an income can start buying and selling goods and be taxed. At the same time, at the initial stage, the introduction of basic income grant will lead to an increase in the level of income taxation of the employed population. Analytical methods of scientific literature analysis became the methodical tools of the conducted research. The research empirically confirms and theoretically proves that the introduction of basic income grant could stimulate the economy by ensuring that the unemployed become economic participants by having disposable cash to spend and start business activities.",
+              "date": "2022"
+            },
+            {
+              "id": "W7223331264",
+              "title": "Optimal fiscal policy in the presence of consumption externalities: The case for a Universal Basic Income?",
+              "text": "We analyse optimal fiscal policy in an overlapping-generations model with endogenous labour supply and savings in the presence of consumption externalities. Specifically, we consider aspirations, whereby the consumption of one generation affects the utility of the next. To implement the social optimum, the government employs three instruments: a tax on wage earnings, a subsidy to capital income, and age-specific lump-sum transfers. The tax-subsidy scheme internalises the aspirations externality and redistributes from the young to the old. The optimal lump-sum transfers depend on the relationship between the marginal product of capital and the population growth rate. We show that capital over-accumulation in the benchmark economy without externalities is a necessary, though not sufficient, condition for the optimality of a universal basic income (UBI). Capital over-accumulation calls for intergenerational redistribution in the same direction as the corrective wage tax and capital-income subsidy, but not necessarily to the same extent. If the wage tax is sufficiently large and the capital-income subsidy sufficiently small, it may be optimal to provide positive transfers to all individuals and, in some cases, identical transfers across generations. Numerical examples illustrate the parameter configurations under which positive lump-sum transfers are optimal, providing a novel efficiency-based rationale for UBI.",
+              "date": "2026"
+            },
+            {
+              "id": "W4306316229",
+              "title": "Universal Basic Income and its Feasibility of Closing the Wealth Gap in the United States",
+              "text": "Abstract: Universal basic income is a government program that provides every adult citizen a guaranteed set amount of money on a regular basis. UBI was first introduced by Thomas Paine, but gained media attraction during COVID-19 as a possible solution to the increasing poverty rate and to replace pre-existing social welfare programs that are in need of greater bureaucratic involvement. During his 2020 presidential campaign, former Democratic candidate Andrew Yang utilized UBI as the cornerstone of his campaign and claimed that the Freedom Dividend would provide money for citizens to cover basic necessities, leading to a division of opinions. Supporters of UBI believe that a guaranteed payment from the government could support individuals throughout economic transformations and individuals who have difficulties being qualified for other governmental programs. Those that oppose UBI believe that the program is unrealistic and would result in shrinking the size of other social programs, which many believed was unnecessary. It is strongly believed, however, that the implementation of UBI as a new policy would compensate individuals suffering within the United States’ broken welfare system and a new wave of automation. Overall, promoting the idea that Universal Basic Income is a likely solution to the feasibility of closing the wealth gap in the United States. Keywords: UBI, universal basic income, welfare, economy, sociopolitics, government, money. Title: Universal Basic Income and its Feasibility of Closing the Wealth Gap in the United States Author: Chloe Mun International Journal of Social Science and Humanities Research ISSN 2348-3156 (Print), ISSN 2348-3164 (online) Vol. 10, Issue 4, October 2022 - December 2022 Page No: 189-195 Research Publish Journals Website: www.researchpublish.com Published Date: 13-October-2022 DOI: https://doi.org/10.5281/zenodo.7198867 Paper Download Link (Source) https://www.researchpublish.com/papers/universal-basic-income-and-its-feasibility-of-closing-the-wealth-gap-in-the-united-states",
+              "date": "2022"
+            },
+            {
+              "id": "W7110668082",
+              "title": "Henry George: A Forgotten Forefather of Modern Basic Income",
+              "text": "Within the history of Basic Income, Henry George is often viewed as a peripheral figure. Although his works like Progress and Poverty (1879) didn’t focus on cash transfers, a closer reading at his personal correspondences show a surprising support for unconditional cash transfers. As an active political figure in both the UK and the US, his impact on the movement lies in more than just his published works. His efforts in establishing the English Land Restoration League and running for Mayor of New York in 1886 were, at the time, the most impactful and successful attempt at a real implementation of basic income policy and likely inspired the next generation of basic income writers. By comparing George’s works to those of mid 20th century basic income proponents, this paper seeks to recontextualize George as an essential catalyst to the basic income proposals that are often considered in the modern world.",
+              "date": "2025"
+            },
+            {
+              "id": "W4206980394",
+              "title": "A justification of basic income beyond a theory of justice",
+              "text": "Most theoretical positions in support of basic income draw on a “fair society” model. Even in a post-Marxist context, basic income is conceived as a formal recognition of a social relationship, aimed at validating a liberation process that has already taken place. The present work begins from an alternative perspective. In line with a dialectical and conflicting concept of basic income, it proposes a mechanism for the reappropriation of the decision-making process, which opens up spaces for deconstruction and conflict. However, the concept must be calibrated for the conditions in which the right to a basic income is claimed; it must also take account of prevailing power relations. The paper presents a theory of a basic income as a liberation mechanism that facilitates the disarticulation of the mercantile organization of social relations and favours the possibility of autonomously deciding one’s future and the conditions of communal life.",
+              "date": "2022"
+            },
+            {
+              "id": "W7129017025",
+              "title": "Unmet needs of young adults following first-episode psychosis in KwaZulu-Natal, South Africa: Baseline findings from a pilot randomised controlled trial of basic income support",
+              "text": "Background: People with psychosis have multiple and complex needs. The first episode of psychosis (FEP), as a distinct health challenge that occurs frequently during adolescence or early adult years, is a serious threat because of high levels of poverty among the youth in South Africa. Aim: This study quantifies the needs among unemployed FEP adults aged 18-29 years in South Africa for potential early intervention targeting. Setting: The study was conducted at government psychiatric facilities in Msunduzi Municipality, KwaZulu-Natal province, South Africa. Methods: As part of a pilot randomised controlled trial of an unconditional cash transfer (UCT) intervention, also known as basic income support (BIS), 60 FEP participants were enrolled, and we assessed their needs using the Camberwell Assessment of Needs, the Household Food Insecurity Access Scale and the Water Insecurity Experience Scale. Descriptive cross-sectional analyses were summarised for various domains of needs. Results: Most participants were black people (n = 58, 96.7%), male (n = 47, 78.3%), with a median age of 23 years (interquartile range [IQR] = 20.0-25.5), with half being diagnosed with schizophrenia (n = 30, 50%). The most significant severe unmet need was the inability to access government benefits to which one is entitled. Despite the limited availability of mental health services in South Africa, the majority reported that their need for managing psychotic symptoms was met or partially met. Conclusion: The needs of youth must go beyond the temporary management of psychotic symptoms. Contribution: This study highlights the unmet needs of young adults with FEP in resource-constrained environments and underscores the need for integrated interventions.",
+              "date": "2026"
+            },
+            {
+              "id": "W4390271114",
+              "title": "The macroeconomics of establishing a basic income grant in South Africa",
+              "text": "This paper quantifies the effect of fiscal transfers on the trade‐off between social relief and debt accumulation and discusses the economic growth and fiscal implications of different combinations of expanded social support and funding choices. Given South Africa's already high level of public debt, the opportunity to fund a basic income grant through higher debt is limited. Using a general equilibrium model, the paper shows that extending the social relief of distress grant could be fiscally feasible provided taxes rise to fund such a programme. Implementing such a policy would, however, have a contractionary impact on the economy. A larger basic income grant (even at the level of the food poverty line) would threaten fiscal sustainability as it would require large tax increases that would crowd‐out consumption and investment. The model results show that sustainably expanding social transfers requires structurally higher growth, which necessitates growth‐enhancing reforms that crowd‐in the private sector through, for example, relieving the energy constraint, increasing government infrastructure investment and expanding employment programmes.",
+              "date": "2023"
+            },
+            {
+              "id": "W7160736879",
+              "title": "The causal effects of sustained unconditional cash transfers: Experimental evidence from two U.S. states",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4366148838",
+              "title": "Is UBI (Universal Basic Income) An Effective Poverty-Reduction Strategy for Highly Developed Countries?",
+              "text": "",
+              "date": "2023"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 21,
+            "n": 30,
+            "p": 0.7,
+            "ci95": [
+              0.52,
+              0.83
+            ]
+          },
+          "est_relevant_total": 620,
+          "irrelevant_examples": [
+            {
+              "title": "2. Basic income: unconditional cash as policy innovation",
+              "why": "제목은 기본소득(무조건 현금)을 다루지만 발췌문이 없어 내용을 확인할 수 없다."
+            },
+            {
+              "title": "Basic Income as Investment in Children",
+              "why": "제목은 기본소득의 아동 투자 논리를 다루지만 발췌문이 없어 실질적 논의 여부를 판단하기 어렵다."
+            },
+            {
+              "title": "Planning and Market in a Mixed Economy. Ensuring Basic Income and Employment",
+              "why": "계획경제와 시장 혼합 경제에서 기본소득과 고용 보장을 다루지만 기본소득이 핵심 주제인지 발췌로는 불명확하다."
+            },
+            {
+              "title": "Minimum Support Price under the Aegis of Universal Basic Income: Understanding the Implications and Way Forward: A Review",
+              "why": "보편적 기본소득 체계 아래 최저지지가격 제도를 검토하지만 기본소득 논의 비중이 발췌로는 불확실하다."
+            },
+            {
+              "title": "An Unconditional Cash Transfer Program for Low-Income New Yorkers Affected by COVID-19",
+              "why": "뉴욕 COVID-19 무조건 현금 지원 프로그램으로, 일회성 구호인지 정기 지급인지 발췌로는 불분명하다."
+            },
+            {
+              "title": "The impact of antiretroviral treatment and child-focused unconditional cash transfers on child mortality",
+              "why": "아동 대상 무조건 현금이전이 아동 사망률에 미치는 효과를 분석하나, 실제로는 자격 조건이 있는 아동 지원금일 가능성이 있다."
+            }
+          ],
+          "judgments": {
+            "W7169875402": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "제목은 기본소득(무조건 현금)을 다루지만 발췌문이 없어 내용을 확인할 수 없다."
+            },
+            "W4386249627": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "무조건 현금 이전(일회성이나 실험 설계)의 노숙 감소 효과를 평가한 RCT로 실증 평가에 해당한다."
+            },
+            "W7154976529": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "제목은 기본소득의 아동 투자 논리를 다루지만 발췌문이 없어 실질적 논의 여부를 판단하기 어렵다."
+            },
+            "W7162951431": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Yolo County 기본소득 파일럿의 1년 효과를 추정한 실증 평가이다."
+            },
+            "W4323043020": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "계획경제와 시장 혼합 경제에서 기본소득과 고용 보장을 다루지만 기본소득이 핵심 주제인지 발췌로는 불명확하다."
+            },
+            "W4399429096": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득 실험 100여 건의 평가를 바탕으로 도시 계획 목표와 정책 전환 경로를 분석한다."
+            },
+            "W4410035607": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "노숙인에 대한 기본소득의 정의론적 정당성과 효과를 독일 사례로 논한다."
+            },
+            "W4385421192": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "보편적 기본소득 체계 아래 최저지지가격 제도를 검토하지만 기본소득 논의 비중이 발췌로는 불확실하다."
+            },
+            "W4396225380": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "코로나 대응 긴급 기본소득(EBI) 정책의 수용과 보편적 사회보호 함의를 다룬 특집호 서론이다."
+            },
+            "W4405691809": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "온타리오 기본소득 파일럿 참여자 인터뷰를 통해 기본소득 설계와 경험을 분석한다."
+            },
+            "W4304701077": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "뉴욕 COVID-19 무조건 현금 지원 프로그램으로, 일회성 구호인지 정기 지급인지 발췌로는 불분명하다."
+            },
+            "W4377103291": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "저소득 암환자에게 매달 무조건 현금을 지급하는 12개월 RCT 설계를 다룬다."
+            },
+            "W4394903967": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "아동 대상 무조건 현금이전이 아동 사망률에 미치는 효과를 분석하나, 실제로는 자격 조건이 있는 아동 지원금일 가능성이 있다."
+            },
+            "W4407253349": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "보편적 기본소득에서 보장 기본소득으로의 전환을 도시 실험 관점에서 다루는 것으로 보인다."
+            },
+            "W4363652130": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "스톡턴 보장소득 RCT의 건강·재정 결과를 보고하는 실증 평가이다."
+            },
+            "W7220790499": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기본소득과 웰니스, 생산성 형태 변화를 연결하지만 발췌문이 없어 논의 깊이를 확인하기 어렵다."
+            },
+            "W7214990875": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "무조건 기본소득 도입의 찬반 논거와 사회철학적 함의를 분석한다."
+            },
+            "W4388293540": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득, 보편적 기본서비스, 사회적 경제를 시민권 관점에서 비교 평가한다."
+            },
+            "W7133575371": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "브라질 지방 통화를 기본소득 프로그램 도입에 활용하는 사례로, 기본소득 설계 여부가 제목에서 명확하다."
+            },
+            "W4406318100": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기독교 윤리 관점에서 기본소득과 보장소득을 논한 윤리적 정당화 연구이다."
+            },
+            "W4309222453": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "보편적 기본소득과 실업보험의 소득분배 효과를 이론 모형으로 비교한다."
+            },
+            "W4312256117": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "남아프리카 기본소득 보조금이 빈곤층 삶의 질에 미치는 효과를 검토한다."
+            },
+            "W7223331264": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "최적 재정정책 모형에서 연령별 정액 이전을 다루며 기본소득 도입 논거를 제목에 담고 있으나 실질 비중은 불명확하다."
+            },
+            "W4306316229": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "미국에서 보편적 기본소득의 재원과 부의 격차 완화 가능성을 다룬다."
+            },
+            "W7110668082": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "헨리 조지의 무조건 현금이전 지지 등 기본소득 사상사를 다룬다."
+            },
+            "W4206980394": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득의 정당화 방식을 정의론을 넘어서 제안하는 이론 논문이다."
+            },
+            "W7129017025": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "남아프리카 기본소득 지원 파일럿 RCT의 기저 조사 결과를 보고한다."
+            },
+            "W4390271114": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "남아프리카 기본소득 보조금의 재정 및 거시경제 효과를 일반균형 모형으로 분석한다."
+            },
+            "W7160736879": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "미국 두 주에서 지속적인 무조건 현금이전의 인과 효과를 실험으로 평가한다."
+            },
+            "W4366148838": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "선진국에서 UBI가 빈곤 감소 전략으로 효과적인지 평가하는 논문이다."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"basic income\" OR \"universal basic income\" OR \"citizen's income\" OR \"guaranteed income\" OR \"universal basic dividend\" OR \"basic income dividend\" OR \"기본소득\")",
+        "news_tag": "society/universal-basic-income",
+        "news_tag_query": "\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"cash payments\" OR \"universal cash\" OR \"기본소득\"",
+        "paper_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash transfer\" OR \"universal basic dividend\")",
+        "paper_title_query": "(\"basic income\" OR \"universal basic income\" OR \"guaranteed income\" OR \"citizen's income\" OR \"unconditional cash\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 48,
+            "2023": 52,
+            "2024": 44,
+            "2025": 37,
+            "2026": 51
+          },
+          "sample": [
+            {
+              "id": "money/2026/oct/17/uk-pensions-retire-early-fixed-term-annuities",
+              "title": "UK sees growing demand for help bridging gap between end of work and start of pension",
+              "text": "Fixed-term annuities give income for a set period – such as five or 10 years – and an agreed lump sum at the end",
+              "date": "2026-10-17"
+            },
+            {
+              "id": "money/2026/oct/10/uk-savings-interest-rate-deals-nsi-bonds",
+              "title": "UK savings: 5% interest rate deals may not last, say experts",
+              "text": "Competition is hotting up, with National Savings &amp; Investments lifting rates to the highest in years",
+              "date": "2026-10-10"
+            },
+            {
+              "id": "technology/ng-interactive/2026/oct/08/ai-gig-work-refugees-kenya",
+              "title": "‘Someone else will do it for less’: refugees in Kenya are powering tech for dwindling pay",
+              "text": "Refugee gig workers for tech companies don’t know how much they’ll be paid – if AI hasn’t already taken their jobs",
+              "date": "2026-10-08"
+            },
+            {
+              "id": "commentisfree/2026/oct/04/hegseth-testosterone-replacement-therapy",
+              "title": "Hegseth is obsessed with increasing testosterone. If anything, the US could use less | Dave Schilling",
+              "text": "Maybe the key to life is being able to bench press 300lb at 75. But do we need more muscle-bound, angry guys around?",
+              "date": "2026-10-05"
+            },
+            {
+              "id": "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power",
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "text": "‘The push against datacenters speaks to the frustration of people who don’t feel they are making the choices in their lives’",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "politics/2026/sep/09/zack-polanski-calls-report-ecosystem-collapse-published-greens",
+              "title": "Polanski calls for report on ecosystem collapse to be published in full ",
+              "text": "Green leader says ministers must stop ‘hiding the truth’ about threat to UK security from climate and nature crisis",
+              "date": "2026-09-09"
+            },
+            {
+              "id": "lifeandstyle/2026/sep/06/readers-reply-would-equal-pay-create-a-better-society",
+              "title": "Readers reply: would equal pay create a better society?",
+              "text": "The long-running series in which readers answer other readers’ questions considers the possibility of one wage for all",
+              "date": "2026-09-06"
+            },
+            {
+              "id": "money/2026/sep/04/how-will-bond-market-turbulence-affect-uk-consumer-finances",
+              "title": "How will bond market turmoil affect your mortgage, pension and savings in UK?",
+              "text": "Sell-off raises concerns of higher borrowing costs for households. Here’s what it could mean",
+              "date": "2026-09-04"
+            },
+            {
+              "id": "world/2026/aug/26/new-zealand-election-voters-despair-main-parties-and-opportunity-knocks",
+              "title": "‘So hacked off’: as election nears, New Zealanders despair at the main parties – and Opportunity knocks",
+              "text": "National and Labour have passed government back and forth for years but many voters are no longer content with politics as usual",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "technology/ng-interactive/2026/jul/12/software-developers-engineers-ai",
+              "title": "Chasing new skills, going back to basics and pushing for collective action: how software engineers are adapting to AI",
+              "text": "Software engineering was one of the best-paying professions in the US in 2022, but the advent of AI has disrupted it, leading to several layoffs and underemployment",
+              "date": "2026-07-22"
+            },
+            {
+              "id": "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi",
+              "title": "This program gives Black single moms $1,000 a month for a year. The results are undeniable",
+              "text": "The Magnolia Mother’s Trust is the first to target low-income families led by Black mothers in Jackson, Mississippi",
+              "date": "2026-07-10"
+            },
+            {
+              "id": "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time",
+              "title": "What would our lives look like if we no longer had to work? As a thought experiment I tried to imagine | Brigid Delaney",
+              "text": "The abundance that AI promises to deliver represents an enormous and radical opportunity – a chance to reconnect with the ancient project of how to live<br>",
+              "date": "2026-07-03"
+            },
+            {
+              "id": "technology/2026/jun/18/ai-threatens-gig-work-rise",
+              "title": "Gig workers are endlessly exploited. AI could make more of us share their fate",
+              "text": "As companies integrate AI and hire fewer employees, a shift toward a ‘gig economy’ will commence",
+              "date": "2026-06-18"
+            },
+            {
+              "id": "education/2026/jun/08/bill-jordan-obituary",
+              "title": "Bill Jordan obituary",
+              "text": "<strong>Other lives:</strong> Social worker and lecturer on social policy",
+              "date": "2026-06-08"
+            },
+            {
+              "id": "commentisfree/2026/jun/04/doomspending-economy-financial-crisis",
+              "title": "Why is ‘doomspending’ on the rise? | Sean Monahan",
+              "text": "If everyone is spending like there won’t be a tomorrow, there probably won’t be a tomorrow",
+              "date": "2026-06-04"
+            },
+            {
+              "id": "business/2026/may/24/horror-price-caps-fix-broken-food-system-analysis",
+              "title": "Squeals of horror over price caps – but how are we going to fix our broken food system?",
+              "text": "Global events and the climate crisis have left Britain’s food system dangerously exposed and in desperate need of an overhaul",
+              "date": "2026-05-24"
+            },
+            {
+              "id": "us-news/2026/may/20/progressive-chris-rabb-wins-pennsylvania",
+              "title": "Progressive Chris Rabb wins closely watched Democratic primary in Pennsylvania: ‘We are indomitable’",
+              "text": "Tight primary in Philadelphia district, seen as key test of ‘Mamdani moment’ across US, bolsters Democrats’ left flank",
+              "date": "2026-05-20"
+            },
+            {
+              "id": "commentisfree/2026/may/19/billionaires-ai-complacency-resistance",
+              "title": "Billionaires are trying to lull us into AI complacency. Don’t let them | Steven Greenhouse",
+              "text": "As resistance to datacenters grows, Musk and others are painting a rosy picture. But the US must institute protections",
+              "date": "2026-05-19"
+            },
+            {
+              "id": "us-news/2026/may/15/democrats-pennsylvania-third-district-elections",
+              "title": "Could voters in US’s bluest district deliver a ‘Mamdani moment’ in Philadelphia?",
+              "text": "Pennsylvania’s third district, a Democratic bastion, will see a face-off between party’s traditional wing and insurgents",
+              "date": "2026-05-15"
+            },
+            {
+              "id": "politics/2026/may/12/are-working-class-voters-lost-to-labour-for-good",
+              "title": "Are working-class voters lost to Labour for good? | Letters",
+              "text": "<strong>Letters: </strong>Readers on what the party can do to win back disaffected supporters and why so many have been driven to vote Reform",
+              "date": "2026-05-12"
+            },
+            {
+              "id": "us-news/2024/apr/25/flint-michigan-child-poverty",
+              "title": "Michigan doctor who revealed Flint water crisis now takes on child poverty",
+              "text": "Mona Hanna-Attisha launched a program to provide funds during a newborn’s first year – and wants to replicate it across the country",
+              "date": "2024-04-25"
+            },
+            {
+              "id": "politics/2024/apr/22/theyre-patronising-arrogant-caroline-lucas-on-fighting-the-tories-leading-the-greens-and-leaving-parliament",
+              "title": "‘They’re patronising, arrogant …’ Caroline Lucas on fighting the Tories, leading the Greens and leaving parliament",
+              "text": "After 14 years, the Green party’s sole MP will stand down at the next election. She talks about her successes, her failures, her hopes for England – and her new career as an end-of-life doula",
+              "date": "2024-04-22"
+            },
+            {
+              "id": "books/2024/apr/14/another-england-how-to-reclaim-our-national-story-caroline-lucas-review-green-mp-alternative-vision",
+              "title": "Another England: How to Reclaim Our National Story by Caroline Lucas review – the Green MP’s alternative vision",
+              "text": "The Green party politician offers ways in which we might express an English identity that would lead to a more inclusive and progressive land",
+              "date": "2024-04-14"
+            },
+            {
+              "id": "money/2024/apr/06/british-savings-bonds-after-the-fanfare-interest-rates-hit-a-flat-note",
+              "title": "British Savings Bonds: after the fanfare, interest rates hit a flat note",
+              "text": "NS&amp;I’s new product offers up to 4.15% – but some experts dismiss it as just ‘a fancy bit of marketing’",
+              "date": "2024-04-06"
+            },
+            {
+              "id": "money/2024/apr/05/millennials-are-exhausted-by-working-more-for-less",
+              "title": "Millennials are exhausted by working more for less | Letters",
+              "text": "<strong>Letters: </strong>Readers respond to an article about quitting the rat race, with some saying their generation was handed an untenable position and others saying the struggle is nothing new",
+              "date": "2024-04-05"
+            },
+            {
+              "id": "books/2024/apr/04/another-england-by-caroline-lucas-review-seeing-green",
+              "title": "Another England by Caroline Lucas review – seeing green",
+              "text": "A progressive vision of the country’s literary and cultural history from the trailblazing MP",
+              "date": "2024-04-04"
+            },
+            {
+              "id": "environment/2024/apr/04/british-farmers-want-basic-income-to-cope-with-post-brexit-struggles",
+              "title": "British farmers want basic income to cope with post-Brexit struggles",
+              "text": "Schemes to replace EU subsidies will not plug gap left by loss of EU subsidies for most farmers",
+              "date": "2024-04-04"
+            },
+            {
+              "id": "theobserver/2024/mar/31/time-to-lift-children-out-of-poverty-observer-letters",
+              "title": "Time to lift children out of poverty | Letters",
+              "text": "Labour’s priority must be to restore Sure Start and financial support to low-income families",
+              "date": "2024-03-31"
+            },
+            {
+              "id": "uk-news/2024/mar/22/digested-week-cough-has-lasted-for-ever",
+              "title": "Digested week: This cough has lasted for ever – our amazing GP knows just what to do | Zoe Williams",
+              "text": "Emergency swab tests follow my disputed report of the kids’ symptoms. Plus: a tradition of duff political predictions",
+              "date": "2024-03-22"
+            },
+            {
+              "id": "world/2024/mar/07/how-covid-changed-politics",
+              "title": "How Covid changed politics | David Runciman",
+              "text": "<strong>The long read</strong>: Four years on from the start of the pandemic, the drama may have subsided but the lingering effects go on. Are we suffering from political long Covid?",
+              "date": "2024-03-07"
+            }
+          ],
+          "precision": {
+            "k": 1,
+            "n": 29,
+            "p": 0.03,
+            "ci95": [
+              0.01,
+              0.17
+            ]
+          },
+          "est_relevant_total": 8,
+          "irrelevant_examples": [
+            {
+              "title": "UK sees growing demand for help bridging gap between end of work and start of pension",
+              "why": "고정기간 연금 상품에 관한 내용으로 기본소득과 무관하다."
+            },
+            {
+              "title": "UK savings: 5% interest rate deals may not last, say experts",
+              "why": "저축 금리 상품에 관한 기사로 기본소득과 관련이 없다."
+            },
+            {
+              "title": "‘Someone else will do it for less’: refugees in Kenya are powering tech for dwindling pay",
+              "why": "케냐 난민 긱워커의 임금 문제를 다루며 무조건적 현금 지급 논의가 없다."
+            },
+            {
+              "title": "Hegseth is obsessed with increasing testosterone. If anything, the US could use less | Dave Schilling",
+              "why": "헤그세스의 테스토스테론 치료에 관한 글로 기본소득과 무관하다."
+            },
+            {
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "why": "AI 데이터센터와 민주주의에 관한 글로 기본소득 논의가 드러나지 않는다."
+            },
+            {
+              "title": "Polanski calls for report on ecosystem collapse to be published in full ",
+              "why": "생태계 붕괴 보고서 공개 요구에 관한 기사로 기본소득과 무관하다."
+            }
+          ],
+          "judgments": {
+            "money/2026/oct/17/uk-pensions-retire-early-fixed-term-annuities": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "고정기간 연금 상품에 관한 내용으로 기본소득과 무관하다."
+            },
+            "money/2026/oct/10/uk-savings-interest-rate-deals-nsi-bonds": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축 금리 상품에 관한 기사로 기본소득과 관련이 없다."
+            },
+            "technology/ng-interactive/2026/oct/08/ai-gig-work-refugees-kenya": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "케냐 난민 긱워커의 임금 문제를 다루며 무조건적 현금 지급 논의가 없다."
+            },
+            "commentisfree/2026/oct/04/hegseth-testosterone-replacement-therapy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "헤그세스의 테스토스테론 치료에 관한 글로 기본소득과 무관하다."
+            },
+            "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 데이터센터와 민주주의에 관한 글로 기본소득 논의가 드러나지 않는다."
+            },
+            "politics/2026/sep/09/zack-polanski-calls-report-ecosystem-collapse-published-greens": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "생태계 붕괴 보고서 공개 요구에 관한 기사로 기본소득과 무관하다."
+            },
+            "lifeandstyle/2026/sep/06/readers-reply-would-equal-pay-create-a-better-society": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "단일 임금 개념을 다루지만 무조건적 현금 지급 논의인지 발췌만으로는 불분명하다."
+            },
+            "money/2026/sep/04/how-will-bond-market-turbulence-affect-uk-consumer-finances": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "채권시장 격변이 가계 금융에 미치는 영향에 관한 글로 기본소득과 무관하다."
+            },
+            "world/2026/aug/26/new-zealand-election-voters-despair-main-parties-and-opportunity-knocks": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "뉴질랜드 선거와 주요 정당에 관한 기사로 기본소득 언급이 보이지 않는다."
+            },
+            "technology/ng-interactive/2026/jul/12/software-developers-engineers-ai": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "소프트웨어 엔지니어의 AI 적응에 관한 글로 기본소득 논의가 드러나지 않는다."
+            },
+            "us-news/2026/jul/10/guaranteed-income-black-single-moms-mississippi": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "월 1,000달러 보장소득 실험으로 기본소득 파일럿에 가까우나 대상이 저소득 가구로 한정되어 보편성 여부가 불분명하다."
+            },
+            "commentisfree/2026/jul/04/ai-disruption-dystopia-dont-need-to-work-capitalism-free-time": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI로 노동이 필요 없어진 사회를 상상하는 글이나 기본소득 명시 여부가 발췌에 없다."
+            },
+            "technology/2026/jun/18/ai-threatens-gig-work-rise": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI로 인한 긱경제 확대를 다루며 무조건적 현금 지급 논의가 보이지 않는다."
+            },
+            "education/2026/jun/08/bill-jordan-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "사회정책 강사의 부고로 기본소득 논의가 발췌에 없다."
+            },
+            "commentisfree/2026/jun/04/doomspending-economy-financial-crisis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "과소비 현상에 관한 글로 기본소득과 무관하다."
+            },
+            "business/2026/may/24/horror-price-caps-fix-broken-food-system-analysis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "식품 체계와 가격 상한에 관한 글로 기본소득과 무관하다."
+            },
+            "us-news/2026/may/20/progressive-chris-rabb-wins-pennsylvania": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "펜실베이니아 예비선거 결과 기사로 기본소득 언급이 없다."
+            },
+            "commentisfree/2026/may/19/billionaires-ai-complacency-resistance": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI 데이터센터 반대와 규제 요구를 다루며 기본소득 논의가 보이지 않는다."
+            },
+            "us-news/2026/may/15/democrats-pennsylvania-third-district-elections": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "펜실베이니아 3선거구 민주당 경선 소식으로 기본소득과 무관하다."
+            },
+            "politics/2026/may/12/are-working-class-voters-lost-to-labour-for-good": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "노동당 지지층 이탈에 관한 독자 편지로 기본소득 논의가 없다."
+            },
+            "us-news/2024/apr/25/flint-michigan-child-poverty": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "신생아 첫해 현금 지원 프로그램을 다루나 보편적 무조건 지급인지 발췌로 확인되지 않는다."
+            },
+            "politics/2024/apr/22/theyre-patronising-arrogant-caroline-lucas-on-fighting-the-tories-leading-the-greens-and-leaving-parliament": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "녹색당 국회의원의 인터뷰로 기본소득 논의가 발췌에 없다."
+            },
+            "books/2024/apr/14/another-england-how-to-reclaim-our-national-story-caroline-lucas-review-green-mp-alternative-vision": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "잉글랜드 정체성에 관한 도서 서평으로 기본소득과 무관하다."
+            },
+            "money/2024/apr/06/british-savings-bonds-after-the-fanfare-interest-rates-hit-a-flat-note": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "저축채권 금리에 관한 기사로 기본소득과 무관하다."
+            },
+            "money/2024/apr/05/millennials-are-exhausted-by-working-more-for-less": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "밀레니얼 세대의 노동 피로에 관한 독자 편지로 기본소득 논의가 보이지 않는다."
+            },
+            "books/2024/apr/04/another-england-by-caroline-lucas-review-seeing-green": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "문학·문화사 도서 서평으로 기본소득과 무관하다."
+            },
+            "environment/2024/apr/04/british-farmers-want-basic-income-to-cope-with-post-brexit-struggles": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "브렉시트 이후 농민을 위한 기본소득 도입 요구를 다루고 있어 기본소득 정책 논의에 해당한다."
+            },
+            "theobserver/2024/mar/31/time-to-lift-children-out-of-poverty-observer-letters": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "아동 빈곤과 Sure Start 복원을 다루며 기본소득 논의가 보이지 않는다."
+            },
+            "uk-news/2024/mar/22/digested-week-cough-has-lasted-for-ever": {
+              "label": null,
+              "relevant": null,
+              "reason": "미판정(출력 누락)"
+            },
+            "world/2024/mar/07/how-covid-changed-politics": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "코로나19 이후 정치 변화에 관한 글로 기본소득 논의가 발췌에 없다."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 3,
+            "2023": 3,
+            "2024": 5,
+            "2025": 4,
+            "2026": 4
+          },
+          "sample": [
+            {
+              "id": "uk-news/2026/apr/14/scottish-greens-pledge-free-bus-travel-and-basic-income-in-election-manifesto",
+              "title": "Scottish Greens pledge free bus travel and basic income in election manifesto",
+              "text": "Party says plan for ‘radical change’ will be funded in part through higher taxes on aviation, gambling and landlords",
+              "date": "2026-04-14"
+            },
+            {
+              "id": "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot",
+              "title": "Ireland's basic income for artists changed my life. Other people deserve the same luck | Caelainn Hogan",
+              "text": "A pilot scheme offering some artists €300-plus a week for three years is being made permanent. But should something so fundamental be run like a lottery, asks writer Caelainn Hogan",
+              "date": "2026-03-13"
+            },
+            {
+              "id": "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent",
+              "title": "Ireland’s basic income for the arts scheme becomes permanent ",
+              "text": "When piloted, initiative that provided €325 a week to eligible artists recouped more than its net cost, study shows",
+              "date": "2026-02-10"
+            },
+            {
+              "id": "technology/2026/jan/29/universal-basic-income-used-cover-ai-job-losses-minister-says",
+              "title": "Universal basic income could be used to soften hit from AI job losses in UK, minister says",
+              "text": "Lord Stockwood says people in government ‘definitely’ talking about idea as technology disrupts industries",
+              "date": "2026-01-29"
+            },
+            {
+              "id": "world/2025/dec/17/marshall-islands-launches-universal-basic-income-scheme-offering-cryptocurrency-in-world-first",
+              "title": "Marshall Islands launches world’s first universal basic income scheme offering cryptocurrency",
+              "text": "Quarterly payments of $200 to be offered via stablecoin or traditional currency in a scheme designed to ease cost of living pressures in the Pacific nation",
+              "date": "2025-12-17"
+            },
+            {
+              "id": "business/2025/dec/15/universal-basic-income-ai-andrew-yang",
+              "title": "Why universal basic income still can’t meet the challenges of an AI economy",
+              "text": "Andrew Yang’s revived pitch suits the automation debate, but UBI can’t fix inequalities concentrated tech wealth drives",
+              "date": "2025-12-15"
+            },
+            {
+              "id": "politics/2025/aug/29/newly-elected-scottish-green-leaders-ross-greer-gillian-mackay-campaign-universal-income-free-bus-travel",
+              "title": "Newly elected Scottish Green leaders to campaign on universal income and free bus travel",
+              "text": "Ross Greer and Gillian Mackay, elected after 12.7% turnout, also vow to campaign on higher taxation of rich",
+              "date": "2025-08-29"
+            },
+            {
+              "id": "money/2025/jul/09/intelligent-machines-are-already-reshaping-careers",
+              "title": "Intelligent machines are already reshaping careers | Letters",
+              "text": "<strong>Letters: </strong>Young people are not obsolete – but we do need to reimagine employment for the future, writes <strong>Ben Woodford</strong>, while<strong> Clare Coley </strong>says graduates are uniquely placed to work with new technologies, and <strong>Joseph P Lapinski</strong> urges us to learn fast ",
+              "date": "2025-07-09"
+            },
+            {
+              "id": "environment/article/2024/aug/22/indigenous-people-basic-income-protecting-rainforests-amazon-peru",
+              "title": "Could a £2-a-day basic income be the key to protecting rainforests?",
+              "text": "Pilot scheme in Amazon communities of central Peru aims to help people choose a more sustainable way of living",
+              "date": "2024-08-22"
+            },
+            {
+              "id": "society/article/2024/jul/14/money-for-nothing-is-universal-basic-income-about-to-transform-society",
+              "title": "Money for nothing: is universal basic income about to transform society?",
+              "text": "The concept of a guaranteed income is gaining traction as a solution to the impact of AI and way to encourage more rewarding and socially valuable work",
+              "date": "2024-07-14"
+            }
+          ],
+          "precision": {
+            "k": 9,
+            "n": 10,
+            "p": 0.9,
+            "ci95": [
+              0.6,
+              0.98
+            ]
+          },
+          "est_relevant_total": 17,
+          "irrelevant_examples": [
+            {
+              "title": "Intelligent machines are already reshaping careers | Letters",
+              "why": "AI와 고용 변화에 관한 독자 편지 모음으로 기본소득을 다루지 않는다."
+            }
+          ],
+          "judgments": {
+            "uk-news/2026/apr/14/scottish-greens-pledge-free-bus-travel-and-basic-income-in-election-manifesto": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "스코틀랜드 녹색당 선거 공약에 기본소득 도입 계획이 포함되어 있어 정책 제안에 해당한다."
+            },
+            "commentisfree/2026/mar/13/ireland-basic-income-artist-scheme-pilot": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "아일랜드 예술가 기본소득 파일럿과 그 영구화 및 추첨식 운영에 대한 논쟁을 다룬다."
+            },
+            "world/2026/feb/10/ireland-basic-income-for-the-arts-scheme-becomes-permanent": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득 성격의 예술가 주간 지급 제도의 영구화와 파일럿 비용 편익 평가를 다룬다."
+            },
+            "technology/2026/jan/29/universal-basic-income-used-cover-ai-job-losses-minister-says": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "AI 실업 대응으로 보편적 기본소득을 검토한다는 정부 측 논의를 다룬다."
+            },
+            "world/2025/dec/17/marshall-islands-launches-universal-basic-income-scheme-offering-cryptocurrency-in-world-first": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "마셜제도의 전 국민 대상 정기 현금 지급 기본소득 제도 도입을 다룬다."
+            },
+            "business/2025/dec/15/universal-basic-income-ai-andrew-yang": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "AI 시대 보편적 기본소득의 타당성과 한계를 논하는 논쟁 기사다."
+            },
+            "politics/2025/aug/29/newly-elected-scottish-green-leaders-ross-greer-gillian-mackay-campaign-universal-income-free-bus-travel": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "당선된 녹색당 지도부가 보편적 소득 도입을 추진하겠다는 정치적 입장을 다룬다."
+            },
+            "money/2025/jul/09/intelligent-machines-are-already-reshaping-careers": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI와 고용 변화에 관한 독자 편지 모음으로 기본소득을 다루지 않는다."
+            },
+            "environment/article/2024/aug/22/indigenous-people-basic-income-protecting-rainforests-amazon-peru": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "페루 아마존 공동체에 2파운드 일일 기본소득을 지급하는 파일럿 실험을 다룬다."
+            },
+            "society/article/2024/jul/14/money-for-nothing-is-universal-basic-income-about-to-transform-society": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "보장소득(기본소득)이 AI 대응책으로 주목받는 흐름과 그 사회적 의미를 논한다."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 152,
+            "2023": 140,
+            "2024": 166,
+            "2025": 190,
+            "2026": 237
+          },
+          "abstract_rate": 0.798,
+          "sample": [
+            {
+              "id": "W4403975491",
+              "title": "Report on Universal Basic Income",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W7202188031",
+              "title": "‘Unconditionality is a very, very difficult question’ – views on benefit conditionality among Finnish basic income experiment participants",
+              "text": "A central principle of basic income (BI) is unconditionality, contrasting with the prevailing trend in developed welfare systems that emphasises conditionality based on ‘activation’. While literature exists on attitudes about benefit conditionality and various BI solutions, there is limited understanding of the reasoning by individuals who have experienced a shift from conditionality to unconditionality within a BI framework. This gap highlights the need for more research on individual experiences related to these changing benefit principles. Utilising eighty-one in-depth participant interviews from the Finnish BI experiment targeting the long-term unemployed, we asked: how do experiment participants view benefit (un)conditionality after having received an unconditional basic income? Our results on the views of benefit conditionality among BI recipients proved to be quite varied. Some of the interviewees strongly supported principles of unconditionality, some basing their views on personal experience, while others opposed unconditionality, referring to their political beliefs, associating universal BI with leftist ideas, despite the Finnish experiment having been initiated by a conservative government. Interviews indicate that institutionalised norms and personal ideologies – key factors in welfare state research – significantly influence reasoning on (un)conditionality among participants in BI experiments, reflecting the work ethos of both traditional and current Nordic welfare state models.",
+              "date": "2026"
+            },
+            {
+              "id": "W4388483944",
+              "title": "Does informing citizens about the non-meritocratic nature of inequality bolster support for a universal basic income? Evidence from a population-based survey experiment",
+              "text": "Despite citizens’ precarization and policymakers’ enthusiasm for a universal basic income (UBI), this alternative to targeted welfare has, curiously, received limited popular support. We theorize that this is due to people overestimating society’s meritocratic nature. Accordingly, we field a randomized survey experiment with a representative sample of the Dutch population (n = 1,630) to investigate the impact of information provision about the non-meritocratic nature of wealth and ethnic inequality on support for a UBI. Informed by extant research indicating that citizens respond differently to the same information because of material circumstances or different worldviews, we further estimate conditional average treatment effects to explore moderation by (1) income, (2) economic egalitarianism, (3) welfare chauvinism and (4) institutional trust. We find that support for a UBI is higher among individuals with lower incomes and those who are more egalitarian and less welfare chauvinistic. Nonetheless, while exposure to our factual treatment makes participants more concerned about inequality and supportive of economic redistribution in general, it neither directly nor conditionally affects their support for a UBI. Our findings suggest that a UBI may be deemed too radical an approach to addressing inequality. We discuss theoretical and policy implications and provide suggestions for future research.",
+              "date": "2023"
+            },
+            {
+              "id": "W7164750714",
+              "title": "Overlooked and Undersupported: How financial and time scarcity disempower Students' Agency and the prospect of unconditional basic income (UBI)",
+              "text": "The present study investigates how financial and time scarcity undermine university students' sense of agency and explores the potential of an unconditional basic income (UBI) as an educational policy intervention. Using a mixed-methods design, this study examines a comprehensive sample of 504 university students from Germany, through qualitative content analysis and quantitative correlation analysis to investigate to what extent, financial and time scarcity deplete students' motivational resources, restricts their capacity for agentic decision-making, and influences their perceptions of UBI as a means to enhance both academic and personal agency. Results indicate that students experiencing greater financial and time scarcity tend to experience a greater amount of mental load, manifested in frequent concerns about finances, worries about bills, and constant ruminating about expenses, burdens they believe could be alleviated with UBI. In contrast, students who do not experience financial and time scarcity, were more likely to regard UBI as unnecessary and offer fewer ideas for its potential impact on their lives and education. These findings suggest that students in our sample do not view UBI merely as material support or increased consumption, but as a profound psychological relief from scarcity-related pressures, with the potential to strengthen students' agency, enabling them to engage more in their education as well as support agentic decisions and self-directed futures. This study deepens the understanding of university students' needs and barriers through the lens of scarcity mindset research, while exploring the transformative potential of universal basic income to expand educational opportunities and empower young adults to make free and agentic decisions for their lives and learning.",
+              "date": "2026"
+            },
+            {
+              "id": "W4312089465",
+              "title": "Critical Discourse Analysis on Basic Income News Manner",
+              "text": "The reporting patterns of the Chosun Ilbo and the Hankyoreh on the basic income pledge of the 21st Democratic presidential candidate were conducted using the critical discourse analysis framework proposed by Fairclough. Ideological analysis bound to text and text was conducted by categorizing it into four categories: ‘local coherence relation’, ‘agency deletion’, ‘implication and presuppostions’, and ‘metaphorical discourse and collocation. The Chosun Ilbo and the Hankyoreh were similar in terms of use in four categories, but in terms of frequency and intensity, The Chosun Ilbo prevailed. In particular, The Chosun Ilbo tended to over-wording in ‘metaphorical discourse and collocation’ and ‘implication and presuppostions among the four categories. In the intertextuality analysis, the two media companies made a factual report new text in editorials or columns by transforming, refracting, and embedding existing text using the voices of superior reporters, professional, ghost reporters, various metaphorical discourse, and genre modulation. By both media, the basic income theory, a welfare discourse, which was an academic discussion and a practical task, was created as a new political discourse, basic income theory, through discourse struggle.",
+              "date": "2022"
+            },
+            {
+              "id": "W4393232696",
+              "title": "How did COVID-19 Social Security Measures Resemble Universal Basic Income? A Comparative Study of OECD Countries",
+              "text": "When the COVID-19 pandemic hit, governments were mainly relaying on pre-pandemic policies when introducing changes to social policies. However, the crisis did lead to transformative action as well. In this article, we explored the novel direct payments, delivered beyond existing social risk categories such as unemployment or sickness. Our exploration demonstrates that most Organisation for Economic Co-operation and Development (OECD) countries did not introduce novel payments. Exceptions were Australia, Chile, Colombia, Denmark, Israel, Italy, Japan, Spain, South Korea, the United Kingdom, and the United States. Seven countries also continued and modified payments while the crisis continued. All the novel direct payments met some of the characteristics of universal basic income (UBI). The idea of universality was realised in Japan and South Korea. The key findings of this study suggest that the COVID-19-related novel direct payments were primarily emergency benefits for people affected by the pandemic and interpreted as quasi-basic income in times of crisis.",
+              "date": "2024"
+            },
+            {
+              "id": "W7248824949",
+              "title": "The Return of Green Basic Income: Lessons from the Cancellation and Reinstatement of the Bolsa Verde Program in Brazil",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4379530175",
+              "title": "Dimensions of controversy: Investigating the structure of public support for universal basic income in the Netherlands",
+              "text": "As interest in universal basic income (UBI) policy has peaked in recent years, the study of public support for such a policy is rapidly developing. While recent studies recognise the multidimensionality of the UBI proposal, we still know little about to what extent support for UBI is unambiguously supported or rejected. We show that the public holds distinct but related opinions towards three dimensions of UBI: universalism, redistribution and unconditionality. The higher and lower educated are equally ambivalent towards the policy, suggesting a lack of political entrenchment towards UBI in Dutch society. Post hoc comparisons show that key demographics and constituencies support some dimensions while rejecting others, enabling both compromise and division on the issue. Despite these distinct controversies, however, the strong correlation between attitudinal dimensions suggests that survey experiments tend to overstate the degree of multidimensionality by ignoring the strong commonalities in support for policy aspects.",
+              "date": "2023"
+            },
+            {
+              "id": "W7125685060",
+              "title": "Basic Income and social cohesion: Exploring the effects of a BI pilot in informal settlements in Hyderabad",
+              "text": "While Basic Income (BI) experiments have expanded globally, most evidence has focused on wellbeing, health, labour, and other individual-level indicators. Community-wide effects, such as social cohesion, remain relatively underexplored. This paper draws on mixed-methods research on a community-wide BI pilot implemented in informal settlements in Hyderabad. The pilot consisted of a cash payment and a ‘Plus’ in the form of relational support. We find significant positive effects on various social cohesion indicators, with participants reporting boosts in dignity, inclusive decision-making, trust, solidarity, cooperation and mutual support linked to the intervention. Our findings confirm the BI and wider cash transfer literature on the potential of unconditional and universal cash as a tool for strengthening social cohesion.",
+              "date": "2026"
+            },
+            {
+              "id": "W7162944416",
+              "title": "Universal Basic Income in the Agentic Era: Roadmap for Latin America (v2 - Doctrina Meniw)",
+              "text": "I argue Universal Basic Income (UBI) stops being utopian proposal to become mandatory economic infrastructure in the Agentic Era. Massive task automation via AI agent swarms will destroy between 30% and 45% of Latin American formal employment in the decade 2026-2036. Without UBI calibrated to regional context, adjustment will be politically destabilizing and economically regressive. I present here operational design of Iberoamerican UBI financed by mandatory contributions from extra-regional agentic operators, articulated with Meniw Doctrine and Industry 6.0 / Labor Symbiosis 2.0 frameworks. Roadmap 2026-2032 includes pilots in four anchor countries. [Version corregida 2 - reemplaza Doctrina Qualitas por Doctrina Meniw, framework propio del autor]",
+              "date": "2026"
+            },
+            {
+              "id": "W7113312497",
+              "title": "Critique of McGovern's Welfare proposals (guaranteed income for the poor)",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7225774598",
+              "title": "Evaluating the Effects of Unconditional Cash Transfers on Birth Outcomes: Evidence from Flint's Rx Kids Program",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4411486085",
+              "title": "Simulating Universal Basic Income as a Mechanism to Deal with Market Failure",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W3168615572",
+              "title": "Universal Basic Income Programs: How Much Would Taxes Need to Rise? Evidence for Brazil, Chile, India, Russia, and South Africa",
+              "text": "Using microsimulations this paper analyzes the poverty and tax implications of replacing current transfers and subsidies by a budget-neutral (no change in the fiscal deficit) universal basic income program (UBI) in Brazil, Chile, India, Russia, and South Africa. We consider three UBI transfers with increasing levels of generosity and identify scenarios in which the poor are no worse off than in the baseline scenario of existing social transfers. We find that for poverty levels not to increase under a UBI reform, the level of spending must increase substantially with respect to the baseline. Accordingly, the required increase in tax burdens is high throughout. We find that the increase in the average tax rate that would be consistent with not hurting the poor is almost universally above 30%, limiting the feasibility of a UBI reform due to political resistance and efficiency costs.",
+              "date": "2023"
+            },
+            {
+              "id": "W4408328319",
+              "title": "Basic income trials and the politics of scale: A research agenda",
+              "text": "The growing popularity of basic income has led to extensive trials of the policy in numerous settings across the world. However, analysis of the politics of basic income, and in particular the political dynamics preceding and resulting from trial programs, lags. In response, we propose a research agenda that uses political scale to investigate where basic income trials emerge, how individual trials' design and implementation parameters vary, and how those trials influence subsequent policy development. By focusing on the previously omitted variable of political scale, our approach addresses a number of key challenges in evaluating basic income trials. First, we provide a means of identifying negative and partial cases to remedy the small‐N problem at the national and regional scales. Second, focusing on a given scale helps to identify specific incumbent programs and policy possibilities influenced by basic income trials. Third, our framework draws attention to the importance of distinct, scale‐based political dynamics in both securing basic income trials and converting trial programs into future policy changes.",
+              "date": "2025"
+            },
+            {
+              "id": "W4414708769",
+              "title": "Cost-Benefit Analysis of Guaranteed Income Disbursed to the Unhoused: Findings from the Denver Basic Income Project",
+              "text": "This paper examines guaranteed income (GI) and its potential as an effective and relatively inexpensive antipoverty program when targeted to individuals experiencing homelessness. Using longitudinal survey data from the Denver Basic Income Project (DBIP), we quantify changes in public spending associated with the provision of GI to people experiencing homelessness in Denver, Colorado from 2022–2024. GI recipients (N = 631) self-reported the number of times they interacted with costly public services including medical services, the criminal legal system, and shelter and shelter alternatives throughout the course of DBIP. We hypothesize that the introduction of GI may reduce participant interactions with these services, thereby reducing public expenditure. Over time, members of both treatment groups and the active control group demonstrated reductions in their usage of these services. However, we did not find statistically significant differences in usage between the treatment groups and the active control group and therefore failed to demonstrate that receiving larger sums of GI is associated with less public spending on the population studied and services explored in this study. Further research may explore the impact of modest to large GI payments disbursed to homeless individuals when compared to a true control group.",
+              "date": "2025"
+            },
+            {
+              "id": "W4390191071",
+              "title": "Do We Need Free Money? On the Debate about Universal Basic Income",
+              "text": "In this article, the author proposes that instead of asking whether a universal basic income is a chance for Russia, we should think about another question: do we need it? The idea of a universal basic income (UBI), understood as an unconditional monthly cash payment provided to everyone and proclaimed as a response to the problem of poverty and technological unemployment in the era of digitalisation and robotisation, is the subject of discussion of the results of a collective study conducted under the leadership of a prominent specialist in the field of labour economics, level and quality of life of the population V. N. Bobkova. Having considered the main theoretical and methodological provisions of UBI, its advantages and disadvantages, having analysed country experiments on the introduction of UBI, interviewing experts and the population about the prospects for introducing UBI in Russia, having analysed the macroeconomic consequences based on an expert simulation dynamic model, the researchers answered affirmatively to the question posed “Universal basic income: a chance for Russia?” and believe that the transition to UBI in the country can be carried out gradually, through various transitional forms. First, the main arguments made in favour of introducing a UBI are false. The prediction that jobs will disappear in the future due to technological change is wildly exaggerated. There are doubts that UBI will be fair and can combat poverty and inequality. There is little reason to believe that a UBI is a better alternative to the current welfare system. Secondly, no one can accurately answer what the consequences of implementing UBI will be. Conclusions about its benefits are based on the results of country experiments and microsimulation modelling. However, these approaches suffer from a number of shortcomings and remain suggestive rather than evidence-based. This article raises the question of whether it would be better to wait for other countries to try UBI first to better understand its advantages and disadvantages. Thirdly, the author argues that the introduction of a UBI is not the only way to solve problems in the social security system and the labour market, and suggests alternative directions for socio-economic policy.",
+              "date": "2023"
+            },
+            {
+              "id": "W4411192998",
+              "title": "Bread and Roses: Social re‐presentations for Unconditional Basic Income in the Basque Country",
+              "text": "The social debate on Unconditional Basic Income (UBI) has been growing in recent years. While the academic literature on social attitudes towards UBI has exploded, qualitative studies analysing the nuances and ideological conflicts that shape public debate remain scarce. Drawing on (action-oriented) social representations theory and conceptions of social order, this study aims to delve into the shared meanings and arguments through which UBI is socially re-presented, as well as the ideological objectives pursued by these arguments. To do so, we conducted a reflexive thematic analysis of 26 individual interviews conducted in the Basque Country. We generated four main themes: (1) Origins of social inequality; (2) The right to a good life; (3) Accessibility: Who should get a UBI; (4) Feasibility in the current system. Results indicated that the re-presentation for UBI is anchored in socially disputed values of equality and freedom, which are objectified into conceptions of distributive justice and group stereotypes. This meaning-making process seems to be conditioned by a social context marked by capitalist realism and political despair. We discuss these results from a theoretical and applied perspective, extending our understanding of how people collectively reason about UBI and what social-psychological processes underpin it.",
+              "date": "2025"
+            },
+            {
+              "id": "W4411506766",
+              "title": "Basic Income and Labor Supply: Evidence from an RCT in Germany",
+              "text": "How does basic income (a regular, unconditional, guaranteed cash transfer) impact labor supply? We show that in search models of the labor market with income effects, this impact is theoretically ambiguous: Employment and job durations might increase or decrease, match surplus might be shifted to workers or employers, and worker surplus might be reallocated between wages and job amenities. We thus turn to empirical evidence to study this impact. We conducted a pre-registered RCT in Germany, starting 2021, where recipients received 1200 Euro/month for three years. We draw on both administrative and survey data, and find no extensive margin (employment) response, and no impact on job transitions from either non-employment or employment. We do find a small statistically insignificant intensive margin shift to part-time employment, which implies an excess burden (reduction of government revenues) of ca 7.5% of the transfer. We furthermore observe a small increase of enrollment in training or education. (Stone Center on Socio-Economic Inequality Working Paper)",
+              "date": "2025"
+            },
+            {
+              "id": "W7135083693",
+              "title": "Feasibility of Universal Basic Income(UBI) in the Age of AI: A Comprehensive Simulation with a 16 -Parameter Model",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4402404793",
+              "title": "The Unconditional Basic Income Proposal as a Means to Promote Ecological and Socioeconomic Justice",
+              "text": "This paper elucidates the inseparable connection between the pursuit of a more ecologically sustainable society and the quest for socioeconomic justice. It also demonstrates why Unconditional Basic Income (UBI) is an effective policy to act on both fronts. First, the corresponding theory on environmental and socioeconomic oppression sheds light on the argument that both types of domination stem from the same historical process and are inherently interconnected. Addressing one without considering the other is essentially flawed; they are both features and consequences of present society. Acknowledging the historical debt owed to vulnerable economic classes and developing countries is imperative. Green republicanism could potentially establish a theoretical foundation for social-ecological thinking. Defining freedom as non-domination and applying this concept to nature are essential prerequisites for overcoming socioeconomic and environmental oppression. UBI is presented and discussed theoretically as a strong solution to address these two challenges. It serves not only as a means to facilitate the transition to a post-productivist society, transforming labor relations, but also as a catalyst for the development of circular economies and more sustainable occupations. Additionally, the basic income policy implemented in the city of Maricá, Brazil, is cited as empirical evidence showcasing the environmental and socioeconomic values of UBI.",
+              "date": "2025"
+            },
+            {
+              "id": "W4224225976",
+              "title": "Unconditional Basic Income in the Mirror of the New Socio-Economic and Epidemiological Reality",
+              "text": "The article is devoted to the issue of unconditional basic income as an institute in the field of social protection and a component of a new social contract in the coordinates of new socio-economic and epidemiological reality. The relevance of the study is due to the need to increase the level of social quality under conditions of exacerbation of risks and threats produced by new (digital) economy’s drivers and the coronavirus crisis’s scaling. New dangers and restrictions on social and labor development emerge under the influence of challenges posed by the “big bang-1” and the “big bang-2”, which stipulates the search for new “pillars” of distribution relations and social policy. The aim of the article is scientific argumentation of the institute of social and labor reality of the XXI century, unconditional basic income, in the context of building a new system of social protection on a post-industrial basis in accordance with principles of coherence, accessibility, transparency and fairness in order to ensure a socially acceptable standard and quality of life. Among the article’s elements of novelty is the author’s concept of unconditional basic income as one of the leading components of the new social contract; coverage of socio-economic essence and substantiation of scientific and applied meaning of unconditional basic income under conditions of new (digital) economy and network society development. The research goal is achieved through the use of systematic and interdisciplinary approaches; general scientific and special methods of scientific research: historical and logical, methods of analysis and synthesis, theoretical generalization, abstract-logical, induction and deduction, comparative analysis, system, synthesis, decomposition. The quintessence of the article is a scientific and applied substantiation of unconditional dimensions of basic income as an institute with a positive role in the field of distributive relations: the protection of income in the absence of employment guarantees on the one hand, and as a social project that should become the basis of a new paradigm of social protection in development of a “society without work” on the other. The basic principles of unconditional basic income introduction are revealed; the reasons that determine the necessity and expediency of unconditional basic income introduction are highlighted; new opportunities and potential risks in case of introduction of unconditional basic income are outlined; generalization of world practices of unconditional basic income’s elements introduction and the author’s vision of preconditions for a large-scale pilot project on unconditional basic income in Ukraine are provided.",
+              "date": "2022"
+            },
+            {
+              "id": "W4312748131",
+              "title": "How to Best Fight Poverty: the Uneven Ex-Post Effects of Conditional and Unconditional Cash Transfers on Labor Earnings",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4383536213",
+              "title": "A basic income for a complex society: Introduction",
+              "text": "Proposals for a Universal Basic Income (UBI) have a long history, but a surge of interest since the global financial crisis suggests a connection to growing inequality and insecurity. The pandemic intensified interest through the global explosion in the use of cash transfers. This special issue arose from pre-pandemic debates among Australian sociologists connecting global interest around UBI to emerging patterns of inequality and insecurity stemming from Australia's precarious labour market and expensive housing market. Those discussions broadened to reflect on Australia's colonial history and patriarchal economy, and the potential to recognise more diverse contributions and values. Evolving through the Covid crisis, the issue now incorporates the remarkable alternatives that were, briefly, made possible. The articles reflect both scepticism and optimism towards UBI, but all reveal how basic income can provide a useful lens for Australian sociology – a simple tool responding to an increasingly complex society.",
+              "date": "2023"
+            },
+            {
+              "id": "W4393074792",
+              "title": "‘Covering all the [welfare] basics’: a critical policy study of the Expert Panel on Basic Income report in British Columbia, Canada",
+              "text": "In 2018, British Columbia (BC), Canada’s third most populous province, announced the creation of an Expert Panel to explore the feasibility of introducing a basic income in BC. The Expert Panel on Basic Income prepared the policy report, Covering All the Basics: Reforms for a More Just Society, that responded to this task. Our research applies a critical policy studies approach to explore the ideologies, discursive strategies, and discourses embedded in and emanating from the report. In so doing, we find that the report reproduces problematic discourses about self-sufficiency, welfare dependency, and (poor) choice(s). Rather than discarding a basic income for the working-age population based on flawed assumptions and problematic beliefs, we invite policymakers to consider a more transformative vision that recognises the systemic roots of financial hardship, and embraces a basic income as a key building block of income security for BC and all of Canada.",
+              "date": "2024"
+            },
+            {
+              "id": "W4317399013",
+              "title": "Research Trends of Basic Income Studies in Korea: Semantic Networks Analysis of KCI Journal Articles on Basic Income",
+              "text": "This study has the following objectives. First, this study analyzes the types and characteristics of academic discourse on basic income in Korea. Second, through this analysis, we discover areas that Korea\"s basic income research did not pay attention to in the future and suggest follow-up research. To do this, we collected 347 papers related to basic income in journals registered in KCI. These texts are classified through semantic network analysis. Basic income-related research in Korea started in 2006 and has been proliferating since 2010. The types and characteristics of Korea\"s basic income research can be summarized as follows. First, the main topic of domestic basic income research is focused on introducing basic income as a social policy. Second, the policy discourse is mainly combined with topics related to the advent of a new market ideology, labor environment, and welfare policy to ensure basic living. However, in this process, it was also discovered that studies from the ecological and environmental perspectives were not well dealt with in the domestic basic income research.",
+              "date": "2022"
+            },
+            {
+              "id": "W7112229555",
+              "title": "Evaluation 2 of \"Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya\"",
+              "text": "Evaluation of \"Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya\" for The Unjournal. Evaluator: Anonymous",
+              "date": "2024"
+            },
+            {
+              "id": "W4311670416",
+              "title": "Universal Basic Income: A Synopsis for Social Work",
+              "text": "Whenever changes to “economic production and social reproduction” hamper effectiveness of existing ways to satisfying society’s needs, welfare states are expected to respond (Zutavern & Kohli, 2010). However, the welfare state in the United States has been characterized as reluctant and exceptional due to the extent that it leaves basic needs unmet. Recently, even welfare states in other leading global nations have shown signs of faltering; for instance, Shahidi and colleagues (2019) found that social welfare is associated with adverse health outcomes and that social assistance recipients exhibit worse health outcomes relative to similar nonrecipients in many countries. Like other systems, welfare states and even their flagship programs must evolve with macro socioeconomic changes. In this column, I introduce an intervention strategy gaining traction through a growing number of pilot projects across the United States, universal basic income (UBI). Then, I discuss early research that is linking UBI to beneficial health outcomes. Finally, I address the question, “How might social work think about UBI?”",
+              "date": "2022"
+            }
+          ],
+          "non_english_in_sample": 2,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 20,
+            "n": 28,
+            "p": 0.71,
+            "ci95": [
+              0.53,
+              0.85
+            ]
+          },
+          "est_relevant_total": 632,
+          "irrelevant_examples": [
+            {
+              "title": "Report on Universal Basic Income",
+              "why": "제목은 보편적 기본소득 보고서이나 발췌문이 없어 내용을 확인할 수 없다."
+            },
+            {
+              "title": "How did COVID-19 Social Security Measures Resemble Universal Basic Income? A Comparative Study of OECD Countries",
+              "why": "COVID-19 직접지급이 보편적 기본소득과 얼마나 유사한지 비교하나, 일회성 지원금이 중심일 수 있어 확실하지 않다."
+            },
+            {
+              "title": "The Return of Green Basic Income: Lessons from the Cancellation and Reinstatement of the Bolsa Verde Program in Brazil",
+              "why": "브라질 Bolsa Verde 프로그램의 폐지와 복원을 다루나, 발췌가 없고 조건부 프로그램일 가능성이 있어 기본소득 해당 여부가 불명확하다."
+            },
+            {
+              "title": "Critique of McGovern's Welfare proposals (guaranteed income for the poor)",
+              "why": "McGovern의 빈곤층 보장소득 제안에 대한 비판으로 보이나, 발췌가 없어 무조건 보편 여부를 확인하기 어렵다."
+            },
+            {
+              "title": "Evaluating the Effects of Unconditional Cash Transfers on Birth Outcomes: Evidence from Flint's Rx Kids Program",
+              "why": "Flint의 Rx Kids 무조건 현금지급이 출산 결과에 미치는 영향을 다루며, 이는 특정 집단 대상이라 기본소득 평가에 해당할지 불확실하다."
+            },
+            {
+              "title": "Simulating Universal Basic Income as a Mechanism to Deal with Market Failure",
+              "why": "시장 실패 대응으로서 UBI를 시뮬레이션한다고 하나 발췌가 없어 세부 내용을 확인할 수 없다."
+            }
+          ],
+          "judgments": {
+            "W4403975491": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "제목은 보편적 기본소득 보고서이나 발췌문이 없어 내용을 확인할 수 없다."
+            },
+            "W7202188031": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "핀란드 기본소득 실험 참가자들의 무조건성에 대한 인식을 다룬 실증 연구이다."
+            },
+            "W4388483944": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "UBI 지지에 대한 설문 실험으로, 기본소득의 정치적 지지 요인을 다룬다."
+            },
+            "W7164750714": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "무조건 기본소득을 대학생 교육 정책 개입으로 검토하는 실증 연구이다."
+            },
+            "W4312089465": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "한국 언론의 기본소득 공약 보도 방식을 분석한 연구로 한국 정치 이슈로서의 기본소득을 다룬다."
+            },
+            "W4393232696": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "COVID-19 직접지급이 보편적 기본소득과 얼마나 유사한지 비교하나, 일회성 지원금이 중심일 수 있어 확실하지 않다."
+            },
+            "W7248824949": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "브라질 Bolsa Verde 프로그램의 폐지와 복원을 다루나, 발췌가 없고 조건부 프로그램일 가능성이 있어 기본소득 해당 여부가 불명확하다."
+            },
+            "W4379530175": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "네덜란드에서 보편적 기본소득에 대한 대중 지지의 구조를 분석한다."
+            },
+            "W7125685060": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "하이데라바드 기본소득 파일럿의 사회적 응집성 효과를 평가한 실증 연구이다."
+            },
+            "W7162944416": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "AI 자동화 대응으로 중남미에 보편적 기본소득을 제안하는 정책 로드맵이다."
+            },
+            "W7113312497": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "McGovern의 빈곤층 보장소득 제안에 대한 비판으로 보이나, 발췌가 없어 무조건 보편 여부를 확인하기 어렵다."
+            },
+            "W7225774598": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Flint의 Rx Kids 무조건 현금지급이 출산 결과에 미치는 영향을 다루며, 이는 특정 집단 대상이라 기본소득 평가에 해당할지 불확실하다."
+            },
+            "W4411486085": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "시장 실패 대응으로서 UBI를 시뮬레이션한다고 하나 발췌가 없어 세부 내용을 확인할 수 없다."
+            },
+            "W3168615572": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "여러 국가에서 예산 중립 보편적 기본소득의 빈곤 및 세금 영향을 미시모의실험으로 분석한다."
+            },
+            "W4408328319": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득 실험의 정치적 확산과 규모 문제를 다루는 연구 의제 논문이다."
+            },
+            "W4414708769": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "덴버 보장소득(기본소득) 실험의 비용편익을 노숙인 대상으로 평가한다."
+            },
+            "W4390191071": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "러시아에서 보편적 기본소득의 필요성과 논쟁을 다루는 논문이다."
+            },
+            "W4411192998": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "바스크 지역의 무조건 기본소득에 대한 사회적 담론을 분석한다."
+            },
+            "W4411506766": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "독일 기본소득 RCT를 통해 노동공급 효과를 실증 분석한다."
+            },
+            "W7135083693": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI 시대 UBI 실현 가능성 시뮬레이션이라는 제목이나 발췌가 없어 내용 확인이 어렵다."
+            },
+            "W4402404793": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "생태적·사회경제적 정의를 위한 무조건 기본소득의 정당화 논변을 다룬다."
+            },
+            "W4224225976": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "무조건 기본소득을 새로운 사회계약의 제도로 논의하는 사회보장 논문이다."
+            },
+            "W4312748131": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "조건부와 무조건 현금이전의 노동소득 효과를 비교하나 발췌가 없어 기본소득 중심 여부가 불분명하다."
+            },
+            "W4383536213": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기본소득을 불평등과 불안정 맥락에서 다루는 특집호의 서론이다."
+            },
+            "W4393074792": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "브리티시컬럼비아 기본소득 전문가패널 보고서를 비판적으로 분석한다."
+            },
+            "W4317399013": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "한국의 기본소득 학술 담론을 의미연결망 분석으로 조망한다."
+            },
+            "W7112229555": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "케냐 보편적 기본소득 장기 실험 결과에 대한 평가 문서이다."
+            },
+            "W4311670416": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "사회복지 분야에서 보편적 기본소득을 개관하는 논문이다."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 84.6
+}

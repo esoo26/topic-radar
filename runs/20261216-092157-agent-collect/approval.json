@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "크리스마스",
+  "definition_ref": "runs/20261216-092052-definition/definition.json",
+  "news_round": "2",
+  "paper_round": "1",
+  "queries": {
+    "news_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Father Christmas\" OR \"Santa Claus\") AND (tradition OR shopping OR church OR celebrate OR celebration OR gifts OR carols OR dinner OR market OR festive OR advent OR nativity OR presents)",
+    "news_tag": "lifeandstyle/christmas",
+    "news_tag_query": "holiday OR festive OR shopping OR gifts OR celebrate OR tradition OR church OR dinner",
+    "paper_query": "(Christmas OR Xmas OR \"Christmas Day\" OR \"Christmas Eve\" OR \"Santa Claus\" OR \"Christmas tree\" OR \"Christmas market\") AND (holiday OR tradition OR celebration OR custom OR practice OR observance OR shopping OR festive OR season)",
+    "paper_title_query": "Christmas"
+  }
+}

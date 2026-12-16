@@ -1,0 +1,177 @@
+[
+  {
+    "text": "뉴스는 선물 추천이, 논문은 크리스마스 마켓이 늘었어요",
+    "details": [
+      "뉴스에서는 '크리스마스 선물 추천과 쇼핑'이 2022년 8.1%에서 2026년 16.7%로 늘었어요.",
+      "논문에서는 '크리스마스 마켓과 연말 마케팅'이 2022년 0.0%에서 2026년 10.3%로 늘었어요."
+    ],
+    "numbers": [
+      "2022",
+      "8.1%",
+      "2026",
+      "16.7%",
+      "2022",
+      "0.0%",
+      "2026",
+      "10.3%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "늘고 줄어든 주제",
+    "topics": [
+      1,
+      11
+    ],
+    "fact_ids": [
+      "P2"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "partial",
+    "interpretation_reason": "뉴스 '크리스마스 선물 추천과 쇼핑' 샘플은 선물 추천이 잘 맞지만, 논문 '크리스마스 마켓과 연말 마케팅' 샘플은 크리스마스 마켓과 광고·브랜딩이 섞여 있어 마케팅 주제는 맞고 마켓은 일부만 맞아요.",
+    "evidence_doc_ids": [
+      "284585b2071e66e88bc22d7816d378e5285e7d8ae987d00aaccbba25562f79dd",
+      "e24f5fd804dfb54f8451c432af6e797d3117c4c2219f44442ed6615f2503c5f5",
+      "6c05819a9cdac513093378a392bbd5746497e21ff472215f791b36350ba812a0",
+      "988d6d227703de0e22aba64028c84844afb3637802fdb5b5dff700bdde39c8f2",
+      "1c17da4d310ca423aa8b105cdde8d97b4595ce64f469c612026a6e1213301787",
+      "c49d5eabe176cce1451a3b2b2676d28ce14ab58f5b102a35b0ecb917076127fe",
+      "2072e66f6bde713a9826341e90a777ebc9f0dc49be089b657bb156509c93446f",
+      "fbd533b9386c5dad62f287904fb184e3090e8809c095dfd1607cabcc64e5235e",
+      "W7171288088",
+      "W4411126396",
+      "W4409111110",
+      "W7117568720",
+      "W7250653939",
+      "3e55ce585ac5cd5f8faf278182ce9599f339fc9fbd1e4e4486a084a3009e9fac",
+      "W7239766558",
+      "W4408687970"
+    ]
+  },
+  {
+    "text": "한 해만 몰린 주제는 없고, 선물 추천은 커졌어요",
+    "details": [
+      "한 해에 몰렸다가 줄어든 주제는 찾지 못했어요.",
+      "'크리스마스 선물 추천과 쇼핑'은 2022년 8.1%, 2025년 22.1%로 전체적으로 커졌어요."
+    ],
+    "numbers": [
+      "2022",
+      "8.1%",
+      "2025",
+      "22.1%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "반짝 주제와 꾸준한 주제",
+    "topics": [
+      1
+    ],
+    "fact_ids": [
+      "P3"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "supported",
+    "interpretation_reason": "'크리스마스 선물 추천과 쇼핑' 샘플 문서 8건이 모두 선물 고르기, 선물 가이드, 쇼핑 관련이라 설명과 잘 맞아요.",
+    "evidence_doc_ids": [
+      "284585b2071e66e88bc22d7816d378e5285e7d8ae987d00aaccbba25562f79dd",
+      "e24f5fd804dfb54f8451c432af6e797d3117c4c2219f44442ed6615f2503c5f5",
+      "6c05819a9cdac513093378a392bbd5746497e21ff472215f791b36350ba812a0",
+      "988d6d227703de0e22aba64028c84844afb3637802fdb5b5dff700bdde39c8f2",
+      "1c17da4d310ca423aa8b105cdde8d97b4595ce64f469c612026a6e1213301787",
+      "c49d5eabe176cce1451a3b2b2676d28ce14ab58f5b102a35b0ecb917076127fe",
+      "2072e66f6bde713a9826341e90a777ebc9f0dc49be089b657bb156509c93446f",
+      "fbd533b9386c5dad62f287904fb184e3090e8809c095dfd1607cabcc64e5235e"
+    ]
+  },
+  {
+    "text": "뉴스는 선물과 쇼핑을, 논문은 동유럽 전통을 많이 다뤄요",
+    "details": [
+      "뉴스에서는 '크리스마스 선물 추천과 쇼핑'이 14.0%로 가장 많고, 논문에서는 2.9%예요.",
+      "논문에서는 '우크라이나 등 동유럽 성탄 전통'이 22.9%로 가장 많고, 뉴스에서는 2.5%예요."
+    ],
+    "numbers": [
+      "14.0%",
+      "2.9%",
+      "22.9%",
+      "2.5%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "뉴스와 논문의 관심 차이",
+    "topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      9
+    ],
+    "fact_ids": [
+      "P1"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "partial",
+    "interpretation_reason": "'크리스마스 영화와 방송 콘텐츠' 샘플은 영화·방송 리뷰와 편성 기사로 잘 맞고, '우크라이나 등 동유럽 성탄 전통' 샘플은 에스토니아·세르비아·우크라이나 관련 전통을 다뤄 맞지만, 일부 문서(예: 크리스마스 나무 어휘 연구)는 전통과 거리가 있어요.",
+    "evidence_doc_ids": [
+      "5e0dc9ed7997534e9ae18031b7c8018cfe18a7a8d85c66308284e3eae918d0ee",
+      "ebaa8923c4e524ee8abd823ae65670b1cf03bb957c46ca0f7f247fa93c4744f7",
+      "f40970a3cb71cb3ebc108c8f03e2660711dbb0578621d3845378c5b22290c09d",
+      "b15880ba9751912756254c4a462cdd8dedbc64ce99bd7f673c1efb6d43d95ac0",
+      "42bf4d931684541b6569eea42b74b9603ed913f074ed8909f6b190de41d65d19",
+      "6fdcbfdddafdd1fb3365ff32e8eeb3c7f024eb7268b0c173661fa351ac81b642",
+      "3e6c37ebda3d30e1c7392840912371cd019badda516f2ae985d3a9fae9d71f2a",
+      "b7035e2e29e7ddee6ede10daf9218dc6dfdad7c176f828167b8ae837d6260b33",
+      "284585b2071e66e88bc22d7816d378e5285e7d8ae987d00aaccbba25562f79dd",
+      "e24f5fd804dfb54f8451c432af6e797d3117c4c2219f44442ed6615f2503c5f5",
+      "6c05819a9cdac513093378a392bbd5746497e21ff472215f791b36350ba812a0",
+      "988d6d227703de0e22aba64028c84844afb3637802fdb5b5dff700bdde39c8f2",
+      "1c17da4d310ca423aa8b105cdde8d97b4595ce64f469c612026a6e1213301787",
+      "c49d5eabe176cce1451a3b2b2676d28ce14ab58f5b102a35b0ecb917076127fe",
+      "2072e66f6bde713a9826341e90a777ebc9f0dc49be089b657bb156509c93446f",
+      "fbd533b9386c5dad62f287904fb184e3090e8809c095dfd1607cabcc64e5235e",
+      "W4315786576",
+      "9566680e53f1f0ad287e68d0a34a3ac36ba44504fa5851627a745faf008bc13d",
+      "W4399620034",
+      "W7114932317",
+      "W4411148486",
+      "W4321607851",
+      "W4401121079",
+      "W7222959567",
+      "fc05a71f292aaa132cf3e537f2b117a4e78e220f00e18931f9fe82ae994465fe",
+      "190c190a3feeed0e028b888eb4457c12f3b4d7c94c0e2cc421a34f8ec3eb0c62",
+      "f3ef6c4d3b215d63fa08e107fbf262f3c94d5ccabbfa8fe551aec626b435b9f9",
+      "633e501ff57ff16654988ef8d0bc1568a4c39cbb18c7131c881e723e34d5a034",
+      "c5222726e65500dd706e11d9f3fb0d6850a49109f16400cfaa03cec05de69a17",
+      "bac43b44a8a4ecbef44dc0493802ac44ea9bdcbde2e3bc45cb4b3901f755b63b",
+      "714e19d56931e349f160545b695f8ac878160a1500af1cc9b5c7814c8fc159aa",
+      "3382e3f0f8360dcc2c77f81c51aa7361d5741438dee9de33dff6b49658609448",
+      "W7241597616",
+      "3caf50a8f7f07b34332cd775e5c2f940c4706e0af20eb2b6314cd3fdfc3fb643",
+      "273b9f0d4ddf4c72870aa3bd3721615278bf83e04ab2bcb61ef8ce9a224f754d",
+      "064d5719186d92a2b269fdb875b574703523f83764666f38872b208fee93612b",
+      "415af66ebc4acb9c86ef4f2d07c0c5e1945153daffd1f895e9e1219831121737",
+      "031a4dfbaac100e506f32f1a62b30f16bb476d036abb98cae5aec20931318b6e",
+      "W4392728418",
+      "W7223474706",
+      "4f9025b7ae5ccd0b1423d480f9b3d5620c6ea2fff6fce15d6958f80dea5a4188",
+      "W7163581208",
+      "6cf6be0dbd45f7e561e0c311e790a3aa2ed2adab52b6d6ad0021c56689caaa03",
+      "48e2cb988760b8edcf2067a4dec55348660347b109c5cccf9d1bab89a12dd154",
+      "eb8da2c313985d548a1270a9686a19d9290b0223937162796c1534933e681aa4",
+      "10d6faa37392eefa572062a7abeae6adb0fbceb29948b674a9a40dcd6fa9b852",
+      "W7153328007",
+      "W7161401645",
+      "95f62b1e10b265471fbca13c2f83041f1724a9e683071b4c84360b9c2cfb1255",
+      "076f333eadc84b63ce9729317b3a4a67abbac890262a38e9390d97ca3f334e03",
+      "b83f8da4aca1bb64fede45db1a989f55e21c7fd751926351fcab79cef40468f1",
+      "W4409831986",
+      "693673be4dce7f22137cd55cf4d6386ca040b43ff38095dae32fa44937c17345",
+      "W7252175886",
+      "44644ac0529fb7eb93949fbe03ab14a9c522fc07ff409382bfe93a6264df4e29",
+      "W7219839008"
+    ]
+  }
+]

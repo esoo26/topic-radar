@@ -1,0 +1,493 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 135,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.267,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "크리스마스 영화와 방송 콘텐츠",
+    "keywords": [
+      "film",
+      "bbc",
+      "movie",
+      "netflix",
+      "films",
+      "movies",
+      "review",
+      "radio",
+      "horror",
+      "tv"
+    ],
+    "size": 87,
+    "representative_doc_ids": [
+      "50ae399306f2ae449cfff1c4a127a52a75b2f21cb5174bc035a89230b514b6fe",
+      "a2ba6b1555418a1cdb2e9135a3871afe1a81ae21c7efa7372699f87155af5341",
+      "b534dfb33cfef5dfbb3942ff62df3cca9cf378da877c78a7f8dd7ed489db89d2",
+      "bfb11cb91c36c8d0a0a7c76acf7b68b5657cacaaf13201a32f7480b13b322cee",
+      "184857f717f95b4bf8faee1433e164fa8016f819d90a3707f7e037249ddc21ce",
+      "W4408953645"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.379,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "크리스마스 선물 추천과 쇼핑",
+    "keywords": [
+      "gift",
+      "gifts",
+      "ideas",
+      "kids",
+      "present",
+      "best",
+      "guide",
+      "party",
+      "buy",
+      "waste"
+    ],
+    "size": 81,
+    "representative_doc_ids": [
+      "8d418179b259e6035baaf24ee2f20efc902ed505849d3260544969c1cde669c7",
+      "d0e17768ca0b0dea8bb889d10316b2fa46b663b3f2a013cc6b4d196129af0ba7",
+      "410a142e9062c134f6dcf4c9a4ed18f4a17c5fc66076bf552c3fd49927f363ee",
+      "503a0bc77c8259c542c14d9f18ebbbc25f567a2f960bc50cefef45ff9b1a8d4d",
+      "310b98098e927eea7fd15868af0c294d95b8c757e38d4cea3720457971f0719d",
+      "W7225407497"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.247,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "우크라이나 등 동유럽 성탄 전통",
+    "keywords": [
+      "ritual",
+      "ukrainian",
+      "russian",
+      "cultural",
+      "soviet",
+      "tradition",
+      "nativity",
+      "ukraine",
+      "traditions",
+      "songs"
+    ],
+    "size": 77,
+    "representative_doc_ids": [
+      "036a79e594c8c00599886535f72f78a4611ea65324abc0e03acb842e80de6337",
+      "W4313412031",
+      "W4399426052",
+      "W4411667918",
+      "W4313261127",
+      "W4313199815"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.182,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "연말 소비와 유통 매출 동향",
+    "keywords": [
+      "sales",
+      "shoppers",
+      "friday",
+      "retail",
+      "black friday",
+      "retailers",
+      "cost",
+      "black",
+      "prices",
+      "uk"
+    ],
+    "size": 72,
+    "representative_doc_ids": [
+      "1364cd70d9276e9de5cf17cde13b0b755b258c3ca018432b14d274844deb0086",
+      "9f6483509f8e4190a6160ce60e84906627f992047a0326b7f44aa68f43b0b40c",
+      "ef14d5a471e60be4743a753ca3c5a96e67e15f929d8be4e52d032b6479cd495d",
+      "a535d6f0bb71ee4a9dfbeb04d77990583a03b64f717f8ec93853d3ebd3f9c64a",
+      "81cca1673b9eba3fd8168f8cc5aa093f6dc5cd4faab20bf5ce019cac6680da1f",
+      "867ab7aad9a96676e6dc9bf54515f80607f0d51956f7b5cd2ac15c035a568e29"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.292,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "명절 건강·감염병·사회적 부담",
+    "keywords": [
+      "health",
+      "workers",
+      "people",
+      "weight",
+      "individuals",
+      "strike",
+      "participants",
+      "travel",
+      "period",
+      "emergency"
+    ],
+    "size": 67,
+    "representative_doc_ids": [
+      "6d7d33c9215371ffabbaa42f81955a2d0b01919965f8e31a5ed509a394ed107c",
+      "e695ad9ff03e5f2b7e70d01ab1617b40819b8700d04d38bc1e6c4883cf4419ad",
+      "7c034259e25587d9fd30c7357d00a12894ef675c74cab9246fb97099362808fe",
+      "W4308151542",
+      "W4286511942",
+      "W4281636230"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.343,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "가족과 개인의 크리스마스 경험담",
+    "keywords": [
+      "mum",
+      "parents",
+      "family",
+      "oven",
+      "mother",
+      "santa",
+      "remember",
+      "christmas changed",
+      "dad",
+      "tooth"
+    ],
+    "size": 38,
+    "representative_doc_ids": [
+      "e8b76e39f5dcefba94f1f5568e30e8c91f19e9e4304691cc34998b347f41d289",
+      "f22cc01f696b05f4138ade7bdc904663c1de964e5aee74bd8deddfcdd4b12b86",
+      "26005077a337b9c4bf3aedbb6044aff208cf05b72c28315da4dee9aa158ff60a",
+      "f2acdd516bb6b2b97a01d031584695dae997c5ce6125b7ea949717d127d52af8",
+      "c148519ed14383c6e78b8de7ea1e4767da8a7af3e07395c6219a59d434e4b03e",
+      "7fbbd898a4a7c3b534d9413dc86a9140c51d12fdb8ae5cd67790dd507de9d626"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.132,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "크리스마스 디저트와 간식 레시피",
+    "keywords": [
+      "chocolate",
+      "min",
+      "recipe",
+      "cake",
+      "coconut",
+      "butter",
+      "pudding",
+      "prep",
+      "cookies",
+      "cook"
+    ],
+    "size": 36,
+    "representative_doc_ids": [
+      "86a2ddea3e47b4d48764eede0917deaf229014cc4b3add09c95cf3d8cb3dbbb6",
+      "138d50e70eef6bab7f6e5d6adc1a05a97a4c36c26729abd757fae799cbc4c055",
+      "1a844593d4416bbc08d2aa9d5ccae4bdaed52e3ed0fd2274928fa4b268139019",
+      "b25a80328ff9b310eb6af098e20800983b2a6536c3846da69154f68cc0d7e9cf",
+      "8d29e11263aa8da5a52ad4000815fc64e83c2e92d9108dee533d5875fe53f8d2",
+      "7d104a3a6f890df915f5c978aef622976ac40fdacd64598f13e74e2906967bdf"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.333,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 7,
+    "name": "찰스 디킨스와 캐럴 이야기",
+    "keywords": [
+      "dickens",
+      "christmas carol",
+      "charles",
+      "carol",
+      "charles dickens",
+      "story",
+      "novel",
+      "scrooge",
+      "dickenss",
+      "long christmas"
+    ],
+    "size": 35,
+    "representative_doc_ids": [
+      "e3bc9d28688dd7698c60d699b7209530be7d26198d908f9ff5c0c2bae580b14c",
+      "a357c04685bd42a4179e99f221ccc143b820d06bdfbe2b67860b982339b4df83",
+      "W4408924227",
+      "W7217983132",
+      "W7225357712",
+      "W7212171439"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.2,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "크리스마스 음악과 캐럴 차트",
+    "keywords": [
+      "music",
+      "playlists",
+      "album",
+      "song",
+      "christmas music",
+      "spotify",
+      "songs",
+      "band",
+      "et al",
+      "et"
+    ],
+    "size": 32,
+    "representative_doc_ids": [
+      "d988a2ae853e328dbaad912ca838a3216b19841af6195392c13c156b6ca14d0c",
+      "be009f686591cc7911a28c77a0c5b6572045d6d169aa24ccb09135a4ce75a786",
+      "4987dad9084c101918119194f8d052c0c48572c879a4b62f43d4d6204a30df78",
+      "bf8e46ba67c9fc97d0ccaca7928775916b901320c2335af23c1c40be265463c2",
+      "5e40d441c45ab62e83af1b77e8e55896cbd5aa630bf0cd5b78b995dab63a4802",
+      "4d7dd5433ba8376d6888977671c726347b65ed0a96593bb02a1e2369b31951ec"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.156,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "성탄 종교 메시지와 정치적 논쟁",
+    "keywords": [
+      "church",
+      "gaza",
+      "islamic",
+      "churches",
+      "god",
+      "discourse",
+      "christian",
+      "christmas greetings",
+      "king",
+      "jesus"
+    ],
+    "size": 25,
+    "representative_doc_ids": [
+      "b04c9dfb1e63c3783748395dd2ef4f0e3f6f23c45c00868550bfeea66765657b",
+      "4cb04eeadca9169f2772f908163f0b5db78b8bbaa394796f671ef29d41548dfb",
+      "d20a0231c251b5a5110970128d379213ccdbefd610b8667e4a8678d27edd502f",
+      "W7138004803",
+      "W7213906534",
+      "W7124943911"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.08,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "크리스마스 트리 재배와 환경",
+    "keywords": [
+      "tree",
+      "trees",
+      "christmas tree",
+      "christmas trees",
+      "species",
+      "artificial",
+      "forests",
+      "growth",
+      "layer",
+      "farmers"
+    ],
+    "size": 22,
+    "representative_doc_ids": [
+      "ee2c70902ba8f0910cda1fc4a755f16f8b591b988a6f62e4a9acfc16ef535b4f",
+      "f3c2c8c0bd456280c27e7014946eb7e3a1aa76276f89e9ee42b574df1859b2eb",
+      "W7125797867",
+      "W7248772931",
+      "W7115814126",
+      "W4407601318"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.318,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "크리스마스 마켓과 연말 마케팅",
+    "keywords": [
+      "markets",
+      "christmas markets",
+      "tourism",
+      "marketing",
+      "emotional",
+      "advertisements",
+      "advertising",
+      "postage",
+      "stamps",
+      "cultural"
+    ],
+    "size": 22,
+    "representative_doc_ids": [
+      "75bd2aad0910bb9c18d315eba60c4119c78142babbc2bf241679460947eba3e7",
+      "W4415671741",
+      "W4416902365",
+      "W4404821469",
+      "W4412724009",
+      "W7168293866"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.0,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "크리스마스 식탁과 요리 문화",
+    "keywords": [
+      "roast",
+      "turkey",
+      "food",
+      "dinner",
+      "meat",
+      "nut",
+      "table",
+      "eve",
+      "christmas lunch",
+      "christmas eve"
+    ],
+    "size": 19,
+    "representative_doc_ids": [
+      "831b9942f36894701d54129e59dddc055dd69d69b53af8efda91887c1e104a7f",
+      "35d6c5521884429c8e0992a6b3ecbc2cde598dd02941a84fd593b79e8879bdef",
+      "3dcf7c72716b6af484155e490bfb3968e17202cdd2f2961eb197ddcc8ba9ce7e",
+      "39488eb6d965f479e3729dbdebbb393b597803110dc93224ca4cd74f27fa6cd9",
+      "448dcbedcdab322fd2bcb681dac4498e3fe42cdd05728ae743a2e7f2716f7bf6",
+      "W4414153990"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.105,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "산타클로스와 연말 가면·축제",
+    "keywords": [
+      "santa",
+      "italy",
+      "beard",
+      "claus",
+      "masquerade",
+      "masks",
+      "santa claus",
+      "bar",
+      "guy",
+      "darkness"
+    ],
+    "size": 19,
+    "representative_doc_ids": [
+      "356087fc9bf2ecccffba0dd68de6505979cc6e123c57590d25743762a8ff2bf7",
+      "03d5fbf2ab41c772dd5eb49567d24b27f5b80e1f2de5bd66388c106df0fe468f",
+      "2182f4c38cdc38965dd527fb48a05e4313ccb419226cc1650ef81436c5c38b92",
+      "37bca3e1dac41533f988fadafeac7dd1dda8d18996bbc213ad33a447b695d3a5",
+      "5874b97f8de63c1b5df0152bc9364deacbe6ab01d79462c9edb08e883553cb98",
+      "W7223921266"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.368,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "크리스마스 와인과 음료",
+    "keywords": [
+      "wine",
+      "drinks",
+      "sparkling",
+      "fizz",
+      "white",
+      "port",
+      "drink",
+      "comforting",
+      "sparkling wine",
+      "mulled"
+    ],
+    "size": 17,
+    "representative_doc_ids": [
+      "37a19db92ceea2032965e405f6575673eeccbab3ecedf9cb54a3e5d3ab865515",
+      "bb9dcebdd5b5e6c3f2444c84df042bea2ffb8b224086b295d8e7640d43cb099a",
+      "935bf087641519ed095d2cbf59a78e9d18e7341a6fd1788d097ab90d6d303096",
+      "6f3d26234cfdc55256d73a16dce0c499cff1b72fbaaf6ce4ac7c0e64ca01ef53",
+      "9fde3f0de7fd773146967cf0bc572ece0d3214dfc572ba11f6fcc8b55cb53502",
+      "5ff34ea04579c67d38915f3b9b422c1c9098ca03394887fe3cf2ded6a8bae650"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.353,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 15,
+    "name": "반려동물과 연말 나들이",
+    "keywords": [
+      "dog",
+      "park",
+      "dogs",
+      "animal",
+      "walk",
+      "crackling",
+      "house christmas",
+      "fireplace",
+      "pub",
+      "8pm"
+    ],
+    "size": 16,
+    "representative_doc_ids": [
+      "e7bdcb1c29d3ab9b252702e9f77f55ea46e1639e1329c2a479e4602c87ae8aa6",
+      "0536823fe4365e941cb1f604bdc13b20b751f7c28d973738300d8a9257f3fe14",
+      "809bd8b05960f4adca1e50b7afb66a2a54ad611cb1a143d6b5efb6c4396f84d3",
+      "821264e953e543095d1689e469eea3b195068ccce46c5a5e09e1ab3f7db5d553",
+      "58f74b048d38853bce09f26378e92c87c7802b2eded9c8eeb7a76001597a1e78",
+      "W7240095376"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.312,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]
