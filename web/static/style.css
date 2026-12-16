@@ -475,3 +475,18 @@ table.data th.c, table.data td.c { text-align: center; }
 .radar { max-width: min(430px, 56vh); justify-self: center; width: 100%; }
 .hero h2 { font-size: clamp(36px, 3.6vw, 50px); }
 .hero .lead { font-size: 19px; }
+
+/* 분석 방법: 위쪽을 줄여 본문(캡처·번호 설명)이 주인공이 되게 (12/16 13:30, 사용자 요청) */
+.method { padding: 0 40px 40px; }
+.m-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 16px; padding: 12px 0; margin: 0 auto 12px; max-width: 1280px;
+  background: var(--canvas); border-bottom: 1px solid var(--hairline); }
+.method .m-bar h2 { font-size: 15px; font-weight: 600; letter-spacing: 0; margin: 0; text-align: left; white-space: nowrap; color: var(--ink); }
+.m-bar .m-nav { flex: 1; flex-wrap: nowrap; justify-content: flex-start; gap: 6px; margin: 0; overflow-x: auto; scrollbar-width: none; }
+.m-bar .m-nav::-webkit-scrollbar { display: none; }
+.m-bar .m-pill { padding: 5px 11px; font-size: 13px; gap: 6px; white-space: nowrap; flex: none; }
+.m-bar .m-pill .num { font-size: 11px; }
+.m-card { padding: 20px 28px 24px; }
+.m-head { margin-bottom: 14px; gap: 12px; }
+.m-head h3 { font-size: 24px; }
+.m-split { margin-bottom: 12px; }
+.m-foot { margin-top: 12px; }
