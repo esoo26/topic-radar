@@ -136,9 +136,11 @@ function figureHtml(shots) {
   if (!shots || !shots.length) return "";
   const sh = shots[Math.min(M.shot, shots.length - 1)];
   const tabs = shots.length > 1 ? `<div class="seg m-shot-tabs">${shots.map((x, k) => `<button data-shot="${k}" aria-pressed="${k === M.shot}">화면 ${k + 1}</button>`).join("")}</div>` : "";
-  const boxes = (sh.markers || []).map((mk) => `<div class="m-box ${M.spot === mk.n ? "spot" : ""} ${M.spot && M.spot !== mk.n ? "dim" : ""}" data-n="${mk.n}" ` +
+  const spotMk = (sh.markers || []).find((x) => x.n === M.spot);
+  const spotting = spotMk && !spotMk.nobox;   // 화면에 자리가 없는 번호(nobox)는 그림을 어둡게 하지 않는다
+  const boxes = (sh.markers || []).filter((mk) => !mk.nobox).map((mk) => `<div class="m-box ${M.spot === mk.n ? "spot" : ""} ${M.spot && M.spot !== mk.n ? "dim" : ""}" data-n="${mk.n}" ` +
     `style="left:${mk.x * 100}%;top:${mk.y * 100}%;width:${mk.w * 100}%;height:${mk.h * 100}%"><span>${mk.n}</span></div>`).join("");
-  return `<figure class="m-fig">${tabs}<div class="m-shot ${M.spot ? "spotting" : ""}"><img src="/method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
+  return `<figure class="m-fig">${tabs}<div class="m-shot ${spotting ? "spotting" : ""}"><img src="/method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
     `<figcaption>${esc(sh.caption || "")}${sh.link ? ` · <a href="${esc(sh.link)}" target="_blank" rel="noopener">실제 화면에서 보기 ↗</a>` : ""}</figcaption></figure>`;
 }
 function renderMethod() {
@@ -190,10 +192,10 @@ function doesHtml(s, sh) {
   const mk = sh && M.spot ? (sh.markers || []).find((x) => x.n === M.spot) : null;
   const mark = mk ? (s.marks || []).find((x) => x.shot === sh.src && +x.n === mk.n) : null;
   if (!mark) return `<div class="m-does"><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div>`;
-  const facts = (mark.facts || []).map((f) => `<tr><td>${esc(f.label)}</td><td class="num">${esc(f.value)}</td>` +
-    `<td class="subtle m-src">${esc(f.source || "")}</td></tr>`).join("");
+  // 본문 아래 한 줄 띄우고 '종류 · 설명' (규칙·종료 조건·제약·도구·검증·추론·지침, 참고할 것만, method.json marks[].notes)
+  const notes = (mark.notes || []).map((x) => `<li><span class="m-kind">${esc(x.kind)}</span><span>${esc(x.text)}</span></li>`).join("");
   return `<div class="m-does m-mark"><p class="label"><span class="m-n sm">${mk.n}</span>${esc(mk.label)}</p>` +
-    `<p>${esc(mark.body || "")}</p>${facts ? `<table class="data m-nums m-facts"><tbody>${facts}</tbody></table>` : ""}` +
+    `<p class="m-body">${esc(mark.body || "")}</p>${notes ? `<ul class="m-notes">${notes}</ul>` : ""}` +
     `<button class="m-back" id="m-back">← 단계 전체 설명</button></div>`;
 }
 function spot(n) { M.spot = M.spot === n ? null : n; renderMethod(); }

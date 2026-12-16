@@ -348,6 +348,11 @@ table.data th.c, table.data td.c { text-align: center; }
 .m-head h3 { font-size: 30px; font-weight: 500; letter-spacing: -0.5px; margin: 0; }
 .m-head { flex-wrap: wrap; }
 .m-sum { font-size: 17px; color: var(--ink-muted); margin: 0; }
+.m-body { white-space: pre-line; }
+.m-notes { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+.m-notes li { display: grid; grid-template-columns: auto 1fr; gap: 10px; font-size: 15px; line-height: 1.6; }
+.m-kind { font-weight: 500; color: var(--violet); white-space: nowrap; }
+.m-kind::after { content: " ·"; color: var(--ink-subtle); }
 .m-two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 18px; }
 @media (max-width: 760px) { .m-two { grid-template-columns: 1fr; } .m-card { padding: 22px 18px; } }
 .m-two .label { font-size: 12px; color: var(--ink-subtle); margin: 0 0 6px; letter-spacing: 0.2px; }
