@@ -228,12 +228,12 @@ loadMethod();
 // 실제 분석 결과의 하위 주제 지도(coords.csv)를 레이더 화면에 깔고, 빔이 지나갈 때 하위 주제가 '잡히는' 모습.
 // 위치는 지도 좌표를 원판 안으로 옮긴 것이라 대략적이다(지도 탭과 같은 의미: 가까울수록 비슷한 내용).
 const RADAR = { blips: [], t0: performance.now(), period: 6000 };
-const RADAR_RUN = "20261216-092145-pipeline";
+const RADAR_RUN = "20261214-145719-pipeline";   // AI와 노동 (사례 주제, 12/16 사용자 선택)
 async function loadRadar() {
   try {
     const runs = (await (await fetch("/api/runs")).json()).runs || [];
     const ok = runs.filter((r) => r.status === "done" && r.has_result);
-    // 레이더에 쓸 결과: '크리스마스' 분석(12/16 사용자 선택) → 없으면 미리 돌린 결과 → 백업 → 가장 최근
+    // 레이더에 쓸 결과: AI와 노동 사례 묶음(RADAR_RUN) → 없으면 미리 돌린 결과 → 백업 → 가장 최근
     const pick = ok.find((r) => r.run_id === RADAR_RUN) || ok.find((r) => r.mode === "precomputed") || ok.find((r) => r.mode === "backup") || ok[0];
     if (!pick) return;
     const R = await (await fetch(`/api/result?src=news,paper&run=${encodeURIComponent(pick.run_id)}`)).json();
