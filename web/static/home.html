@@ -66,9 +66,11 @@
       <div class="start-result" id="start-result" hidden></div>
 
       <div id="saved">
-        <h3 class="list-title">저장된 분석</h3>
-        <p class="note">이미 돌린 분석은 바로 열어 볼 수 있어요.</p>
-        <div class="run-cards" id="run-cards"><p class="empty">불러오는 중…</p></div>
+        <button class="saved-toggle" id="saved-toggle" type="button" aria-expanded="false" aria-controls="saved-body">이전 분석 보기 <span class="saved-n" id="saved-n"></span><span class="saved-caret" aria-hidden="true">▾</span></button>
+        <div id="saved-body" hidden>
+          <p class="note">이미 돌린 분석은 바로 열어 볼 수 있어요.</p>
+          <div class="run-cards" id="run-cards"><p class="empty">불러오는 중…</p></div>
+        </div>
       </div>
     </section>
 

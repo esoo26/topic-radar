@@ -29,7 +29,14 @@ async function loadRuns() {
     if (r.status === "running") return `<a class="run-card" href="/run?run=${encodeURIComponent(r.run_id)}">${body}</a>`;
     return r.has_result ? `<a class="run-card" href="/analysis?run=${encodeURIComponent(r.run_id)}">${body}</a>` : `<div class="run-card off">${body}</div>`;
   }).join("") || `<p class="empty">아직 저장된 분석이 없어요.</p>`;
+  if ($("#saved-n")) $("#saved-n").textContent = RUNS.length ? `${RUNS.length}` : "";
 }
+// 저장된 분석은 '이전 분석 보기'를 눌렀을 때만 펼친다 (12/16 사용자 요청)
+if ($("#saved-toggle")) $("#saved-toggle").addEventListener("click", (e) => {
+  const b = e.currentTarget, open = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", String(open));
+  $("#saved-body").hidden = !open;
+});
 
 // 2페이지 → 실행 (#23, D-034): 주제 → 경계 질문 3개(추천 보기 미리 선택) → 분석 시작 → 실행 중 화면
 let DRAFT = null;

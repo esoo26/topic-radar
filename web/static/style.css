@@ -587,3 +587,16 @@ body.no-scroll { overflow: hidden; }
 /* 08 추가로 알약이 9개: 1280 폭에서 한 줄에 다 들어오게 살짝 좁힘 */
 .m-bar .m-nav { gap: 4px; }
 .m-bar .m-pill { padding: 5px 8px; gap: 4px; }
+
+/* 검색 화면(#start): 한 화면을 다 채우고 내용은 가운데 → 아래 분석 방법이 걸쳐 보이지 않게 (12/16) */
+.home .start { min-height: 100vh; min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; }
+.home .start > * { width: 100%; }
+/* 이전 분석 보기: 기본은 접힘 */
+#saved { max-width: 860px; margin: 32px auto 0; text-align: center; }
+.saved-toggle { font: inherit; font-size: 14px; color: var(--ink-muted); background: var(--surface); border: 1px solid var(--hairline); border-radius: 9999px; padding: 8px 18px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.saved-toggle:hover { color: var(--ink); border-color: var(--ink-subtle); }
+.saved-n:not(:empty) { font-size: 12px; color: var(--violet); background: var(--lavender); border-radius: 9999px; padding: 1px 7px; }
+.saved-caret { transition: transform .15s; }
+.saved-toggle[aria-expanded="true"] .saved-caret { transform: rotate(180deg); }
+#saved-body { text-align: left; margin-top: 16px; }
+#saved-body > .note { margin: 0 0 12px; }
