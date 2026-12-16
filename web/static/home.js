@@ -160,7 +160,7 @@ function renderMethod() {
     `<li data-n="${mk.n}" class="${M.spot === mk.n ? "on" : ""}"><span class="m-n">${mk.n}</span><span>${esc(mk.label)}</span></li>`).join("")}</ol>` : "";
   const chips = (s.concepts || []).length ? `<div class="m-chips"><span class="label">수업 개념</span>${s.concepts.map((c) => `<span class="m-chip">${esc(c.name)}</span>`).join("")}</div>` : "";
   $("#m-stage").innerHTML = `<article class="m-card">` +
-    `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3></div>` +
+    `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3>${s.summary ? `<p class="m-sum">${esc(s.summary)}</p>` : ""}</div>` +
     (shots.length ? `<div class="m-split">${figureHtml(shots)}<div class="m-side">${legend}` +
       doesHtml(s, sh) + `${chips}</div></div>`
       : `<div class="m-two"><div><p class="label">화면에서 보이는 것</p><p>${esc(s.screen || "")}</p></div><div><p class="label">뒤에서 하는 일</p><p>${esc(s.does || "")}</p></div></div>`) +

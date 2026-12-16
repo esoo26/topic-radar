@@ -346,6 +346,8 @@ table.data th.c, table.data td.c { text-align: center; }
 .m-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; }
 .m-no { font-size: 15px; color: var(--violet); font-weight: 500; }
 .m-head h3 { font-size: 30px; font-weight: 500; letter-spacing: -0.5px; margin: 0; }
+.m-head { flex-wrap: wrap; }
+.m-sum { font-size: 17px; color: var(--ink-muted); margin: 0; }
 .m-two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 18px; }
 @media (max-width: 760px) { .m-two { grid-template-columns: 1fr; } .m-card { padding: 22px 18px; } }
 .m-two .label { font-size: 12px; color: var(--ink-subtle); margin: 0 0 6px; letter-spacing: 0.2px; }

@@ -61,29 +61,29 @@ async def main():
         await pg.wait_for_selector("#go", timeout=60000)
         await pg.evaluate("document.querySelectorAll('fieldset.q').forEach((f,i)=>{ if(i>0) f.style.display='none' })")   # 질문 1개만 보이게 (화면 크기)
         m = await shoot(pg, "step-1", "#start-result", [
-            (".core", "에이전트가 쓴 판정 기준 초안"), ("fieldset.q", "경계 질문 — 애매한 글을 넣을지 뺄지 (3개)"),
-            ("fieldset.q .tag-code", "추천 보기가 미리 골라져 있음"), ("#go", "누르면 끝까지 사람 없이 실행")])
+            (".core", "에이전트가 판정 기준 초안을 씀"), ("fieldset.q", "판단이 갈리는 경계를 질문으로 만듦"),
+            ("fieldset.q .tag-code", "추천 보기를 미리 골라 둠"), ("#go", "기준을 고정하고 분석 시작")])
         steps["1"] = [{"src": "step-1.png", "caption": "2페이지 · 주제를 넣으면 나오는 경계 질문 (질문 3개 중 1개만 보임)", "link": "/#start", "markers": m}]
 
         # 2 수집 계획: 실행 중 화면 (수집 계획 직후)
         await pg.goto(f"{BASE}/run?run={MOCKS['check']}", wait_until="networkidle")
         m = await shoot(pg, "step-2", ".run-grid", [
-            (".stage-list .st.done:nth-child(3)", "수집 계획 단계 (ReAct, 최대 2회차)"), ("#activity", "생각 → 행동 → 관찰 기록"),
-            ("#reason", "어떤 회차를 쓸지 자동으로 고른 이유")])
+            ("#activity", "생각 → 행동 → 관찰"), (".stage-list .st.done:nth-child(3)", "관찰을 보고 고쳐 최대 2회차까지 반복"),
+            ("#reason", "기준으로 회차를 고르고 규모를 점검")])   # 번호 = 처리 순서 (D, 12/16)
         steps["2"] = [{"src": "step-2.png", "caption": "실행 중 화면 · 수집 계획이 끝난 직후", "link": None, "markers": m}]
 
         # 3 본수집
         await pg.goto(f"{BASE}/run?run={MOCKS['collect']}", wait_until="networkidle")
         m = await shoot(pg, "step-3", ".run-grid", [
-            (".stage-list .st.running", "본수집 단계"), ("#now", "지금 하는 일 — 기사 1,500건·논문 800건 받기"),
-            ("#activity li:first-child", "가디언·OpenAlex에서 실제로 받은 기록")])
+            ("#now", "받을 수 정하기 — 기사 1,500건·논문 800건"), ("#activity li:first-child", "가디언·OpenAlex API로 받기"),
+            (".stage-list .st.running", "받은 글 정리")])   # 번호 = 처리 순서 (D, 12/16)
         steps["3"] = [{"src": "step-3.png", "caption": "실행 중 화면 · 본수집", "link": None, "markers": m}]
 
         # 4 관련성 판정: 실행 중 화면 + 지도 옆 패널의 실제 글
         await pg.goto(f"{BASE}/run?run={MOCKS['screen']}", wait_until="networkidle")
         m1 = await shoot(pg, "step-4", ".run-grid", [
-            (".stage-list .st.running", "관련성 판정 단계"), ("#now", "글마다 판정 기준으로 관련·경계·무관"),
-            ("#activity", "40건씩 묶어 6개를 동시에 판정")])
+            ("#activity", "40건씩 묶어 6묶음을 동시에 보냄"), ("#now", "글마다 관련·경계·무관으로 판정"),
+            (".stage-list .st.running", "통과한 글만 다음 단계로")])   # 번호 = 처리 순서 (D, 12/16)
         await pg.goto(A + "#map", wait_until="networkidle")
         if await pg.locator("#explain-x").count():
             await pg.click("#explain-x")
@@ -93,7 +93,7 @@ async def main():
             await pg.wait_for_timeout(150)
             if await pg.locator(".doclist .tag-warn").count():
                 break
-        m2 = await shoot(pg, "step-4-2", "#map-side", [(".doclist", "판정을 통과한 실제 글 (원문 링크)"), (".doclist .tag-warn", "판정이 '경계'인 글은 표시")])
+        m2 = await shoot(pg, "step-4-2", "#map-side", [(".doclist", "대표 글 6건과 원문 링크"), (".doclist .tag-warn", "판정이 '경계'인 글 표시")])
         steps["4"] = [{"src": "step-4.png", "caption": "실행 중 화면 · 관련성 판정", "link": None, "markers": m1},
                       {"src": "step-4-2.png", "caption": "하위 주제 지도 · 원을 누르면 나오는 실제 글", "link": f"/analysis?run={RUN}#map", "markers": m2}]
 
@@ -103,26 +103,26 @@ async def main():
             await pg.click("#explain-x")
         await pg.locator('#map svg g[style="cursor:pointer"]').nth(0).dispatch_event("click")
         m = await shoot(pg, "step-5", "#map-layout", [
-            ("#map svg", "원 하나 = 하위 주제, 넓이 = 문서 수"), ("#map-side .side-head h3", "AI가 붙인 이름 (코드가 검사)"),
-            ("#map-side .kw", "묶음을 대표하는 키워드"), ("#map-side dl", "문서 수·최근 5년 변화")])
+            ("#map svg", "뜻이 가까운 글끼리 묶기 (원 = 하위 주제)"), ("#map-side .kw", "묶음마다 두드러진 키워드 계산"),
+            ("#map-side .side-head h3", "AI가 이름을 붙이고 코드가 검사"), ("#map-side dl", "문서 수·최근 5년 변화·출처 구성")])   # 번호 = 처리 순서 (D, 12/16)
         steps["5"] = [{"src": "step-5.png", "caption": "분석 화면 · 하위 주제 지도", "link": f"/analysis?run={RUN}#map", "markers": m}]
 
         # 6 흐름 계산·인사이트: 요약 + 시간에 따른 변화
         await pg.goto(A, wait_until="networkidle")
         await pg.click("[data-tab=summary]")
         m1 = await shoot(pg, "step-6", "[data-panel=summary]", [
-            ("#kpis .kpi:nth-child(4)", "최근 5년 [증가] — 코드의 추세 검정"), ("#insights .insight", "AI 인사이트 — 숫자는 코드가 대조"),
-            ("#insight-notes", "읽을 때 주의할 점")], pad=4)
+            ("#kpis .kpi:nth-child(4)", "비중과 5년 추세 계산 (코드)"), ("#insights .insight", "AI 인사이트 — 문장은 AI, 숫자는 코드가 대조"),
+            ("#insight-notes", "읽을 때 주의할 점 (코드가 씀)")], pad=4)
         await pg.click("[data-tab=trend]")
-        m2 = await shoot(pg, "step-6-2", "[data-panel=trend]", [("#trend-chips", "비교할 하위 주제 (최대 4개)"), ("#trend svg", "해마다 비중, 표본 작은 해는 빈 점")], pad=4)
+        m2 = await shoot(pg, "step-6-2", "[data-panel=trend]", [("#trend-chips", "비교할 하위 주제 고르기 (최대 4개)"), ("#trend svg", "해마다 비중, 표본 작은 해는 빈 점")], pad=4)
         steps["6"] = [{"src": "step-6.png", "caption": "분석 화면 · 요약", "link": f"/analysis?run={RUN}#summary", "markers": m1},
                       {"src": "step-6-2.png", "caption": "분석 화면 · 시간에 따른 변화", "link": f"/analysis?run={RUN}#trend", "markers": m2}]
 
         # 7 안전과 통제: 실행 기록
         await pg.click("[data-tab=summary]")
         await pg.click("#run-btn")
-        m = await shoot(pg, "step-7", "#run-panel", [("#run-stats", "걸린 시간·비용·LLM·가디언 호출"),
-                                           ("#run-steps", "단계마다 무엇을 얼마나 썼는지")], pad=0, max_h=760)
+        m = await shoot(pg, "step-7", "#run-panel", [("#run-steps", "단계마다 한 줄씩 기록"),
+                                           ("#run-stats", "모아서 본 시간·비용·호출")], pad=0, max_h=760)
         steps["7"] = [{"src": "step-7.png", "caption": "분석 화면 · 실행 기록", "link": f"/analysis?run={RUN}", "markers": m}]
         await b.close()
     (OUT / "shots.json").write_text(json.dumps({"run": RUN, "steps": steps}, ensure_ascii=False, indent=1), encoding="utf-8")
