@@ -368,7 +368,10 @@ def corpus_check(topic, corpus):
     with open(corpus, encoding="utf-8") as f:
         for line in f:
             if line.strip():
-                if json.loads(line).get("document_class") == "news":
+                d = json.loads(line)
+                if not d.get("relevant"):          # corpus.jsonl에는 판정한 글 전부가 있다 → 분석 대상(관련+경계)만 센다
+                    continue
+                if d.get("document_class") == "news":
                     n_news += 1
                 else:
                     n_paper += 1

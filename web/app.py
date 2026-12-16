@@ -19,6 +19,7 @@ from pathlib import Path
 from flask import Flask, Response, jsonify, request
 
 import compare
+import explore
 import report
 import runner
 
@@ -126,6 +127,20 @@ def load_data():
 @app.get("/")
 def home():
     return app.send_static_file("home.html")          # 1·2·4페이지 (첫 화면 → 검색어 입력 → 분석 방법)
+
+
+@app.get("/api/explore")
+def api_explore():
+    """데이터 살펴보기 탭 (R-04): 깔때기·표본 오차·기간·판정한 글 목록. 새 API 호출 없이 파일만 읽는다."""
+    m = current_manifest()
+    if not m or not (m.get("stages") or {}).get("screen"):
+        return jsonify(error="이 결과에는 실행 묶음 기록이 없어 데이터 과정을 보여 줄 수 없어요."), 404
+    try:
+        data = compare.load(result_dir(), None, ROOT)
+        names = {t["topic"]: t.get("name") or f"하위 주제 {t['topic']}" for t in data["topics"]}
+    except Exception:
+        names = {}
+    return jsonify(explore.build(ROOT, m, names))
 
 
 @app.get("/api/method")

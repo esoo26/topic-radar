@@ -67,6 +67,10 @@ async function render() {
     return;
   }
   renderCond();
+  if (S.tab === "data") {   // 데이터 살펴보기 (R-04): explore.js — 실패해도 다른 탭에 영향 없게 따로 감쌈
+    try { window.renderData && window.renderData(); } catch (e) { const el = $("#data-root"); if (el) el.innerHTML = `<p class="err">이 탭을 그리지 못했어요: ${esc(e.message)}</p>`; }
+    return;
+  }
   ({ summary: renderSummary, map: renderMap, trend: renderTrend, compare: renderCompare })[S.tab]();
 }
 
@@ -511,7 +515,7 @@ function main() {
   $("#show-band").addEventListener("change", (e) => { S.band = e.target.checked; renderTrend(); });
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
   const tab = location.hash.slice(1);
-  S.tab = ["summary", "map", "trend", "compare"].includes(tab) ? tab : "summary";
+  S.tab = ["summary", "map", "trend", "compare", "data"].includes(tab) ? tab : "summary";
   showTab(S.tab);
 }
 main();

@@ -32,6 +32,7 @@
       <button role="tab" data-tab="map">하위 주제 지도</button>
       <button role="tab" data-tab="trend">시간에 따른 변화</button>
       <button role="tab" data-tab="compare">출처별 비교</button>
+      <button role="tab" data-tab="data">데이터 살펴보기</button>
       <span class="spacer"></span>
       <button class="tab-aux" id="run-btn" aria-expanded="false">실행 기록</button>
     </nav>
@@ -110,6 +111,11 @@
     </section>
 
     <!-- 출처별 비교 -->
+    <!-- 데이터 살펴보기 (R-04): explore.js -->
+    <section class="panel" data-panel="data" role="tabpanel" hidden>
+      <div id="data-root"><p class="empty">불러오는 중…</p></div>
+    </section>
+
     <section class="panel" data-panel="compare" role="tabpanel" hidden>
       <div class="row-between">
         <p class="note" style="margin:0" id="compare-totals"></p>
@@ -122,5 +128,6 @@
   </main>
 
   <script src="app.js"></script>
+  <script src="explore.js"></script>
 </body>
 </html>
