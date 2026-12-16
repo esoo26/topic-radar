@@ -115,6 +115,11 @@ async function go() {
 
 $("#start-form").addEventListener("submit", onStart);
 $("#topic").addEventListener("input", () => ($("#topic-err").textContent = ""));
+// R-06 추천 주제 칩: 누르면 검색 칸에 채우기만 한다 (바로 시작하지 않음)
+$$("#suggest .chip").forEach((c) => c.addEventListener("click", () => {
+  const t = $("#topic"); t.value = c.dataset.topic; $("#topic-err").textContent = ""; t.focus();
+  t.setSelectionRange(t.value.length, t.value.length);
+}));
 loadRuns();
 
 

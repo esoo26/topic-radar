@@ -600,3 +600,14 @@ body.no-scroll { overflow: hidden; }
 .saved-toggle[aria-expanded="true"] .saved-caret { transform: rotate(180deg); }
 #saved-body { text-align: left; margin-top: 16px; }
 #saved-body > .note { margin: 0 0 12px; }
+
+/* R-06 추천 주제 칩 + 범위 안내 (12/16) */
+.suggest { max-width: 860px; margin: 14px auto 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.suggest-label { font-size: 12px; color: var(--ink-subtle); margin-right: 4px; }
+.suggest .chip { font: inherit; font-size: 13px; color: var(--ink); background: var(--surface); border: 1px solid var(--hairline); border-radius: 9999px; padding: 4px 12px; cursor: pointer; }
+.suggest .chip:hover { border-color: var(--violet); color: var(--violet); background: var(--lavender); }
+.scope { margin-left: auto; margin-right: auto; }
+.scope ul { margin: 2px 0 0; padding-left: 18px; }
+.scope li { margin: 1px 0; }
+#start .suggest + .src-detail { margin-top: 14px; }
+#start .src-detail.scope { margin-top: 6px; }
