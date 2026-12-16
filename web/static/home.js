@@ -121,6 +121,7 @@ async function loadMethod() {
     const j = await r.json();
     if (!r.ok) throw new Error(j.error || r.status);
     M.steps = (j.steps || []).slice().sort((a, b) => a.step - b.step);
+    if (!M.steps.some((x) => x.step === DEV_STEP.step)) M.steps.push(DEV_STEP);   // 08 개발 환경 (C, home.js 상수)
     if (rs.ok) M.shots = (await rs.json()).steps || {};
   } catch (e) {
     $("#m-stage").innerHTML = `<p class="err">분석 방법을 불러오지 못했어요: ${esc(e.message)}</p>`;
@@ -129,6 +130,21 @@ async function loadMethod() {
   const m = location.hash.match(/^#method-(\d+)$/);
   if (m) M.i = Math.max(0, Math.min(M.steps.length - 1, +m[1] - 1));
   renderMethod();
+}
+// 08 개발 환경 (12/16 사용자 요청): 코드 저장소 안내. method.json(PM·D)은 건드리지 않고 C가 여기 둔다.
+const REPO = "https://github.com/esoo26/topic-radar";
+const DEV_STEP = { step: 8, title: "개발 환경", dev: true, summary: "토픽 레이더의 코드와 개발 기록은 모두 GitHub 저장소에 있어요." };
+function devCardHtml(s) {
+  const col = (t, items) => `<div class="dev-col"><p class="label">${t}</p><ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul></div>`;
+  return `<article class="m-card">` +
+    `<div class="m-head"><span class="m-no num">${String(s.step).padStart(2, "0")}</span><h3>${esc(s.title)}</h3><p class="m-sum">${esc(s.summary)}</p></div>` +
+    `<a class="dev-repo" href="${REPO}" target="_blank" rel="noopener"><span class="dev-repo-url">github.com/esoo26/topic-radar ↗</span>` +
+    `<span class="dev-repo-sub">개발에 함께하고 싶거나, 다른 주제·다른 데이터로 나만의 버전을 만들어 보고 싶다면 저장소를 방문해 주세요.</span></a>` +
+    `<div class="dev-grid">` +
+    col("무엇으로 만들었나", ["Python, 웹 화면은 Flask", "판단과 문장: Claude (Anthropic API)", "수집: 가디언 API(뉴스), OpenAlex(논문)", "하위 주제: 문장 임베딩 + BERTopic"]) +
+    col("저장소에 있는 것", ["<code>src/</code> 수집·판정·하위 주제·인사이트·안전장치 코드", "<code>web/</code> 지금 보고 있는 화면", "<code>docs/</code> 결정 기록, 개발 일지, 수업 개념 지도"]) +
+    col("직접 돌려 보려면", ["저장소를 내려받고 <code>requirements.txt</code>로 설치", "<code>.env</code> 파일에 API 키(Anthropic·가디언·OpenAlex)를 넣기", "<code>python web/app.py</code> 실행 후 브라우저에서 열기", "수집한 원문은 저장소에 없어요(가디언 이용 조건). 직접 수집해야 해요."]) +
+    `</div></article>`;
 }
 // 화면과 맞추기 (D-C10): 단계마다 실제 화면 캡처 위에 번호 상자를 겹치고, 오른쪽에 같은 번호로 무엇인지 적는다.
 // 번호(또는 키보드 1~4)를 누르면 그 부분만 밝게 — 발표할 때 글을 읽지 않고 화면을 가리키며 말할 수 있게.
@@ -151,6 +167,15 @@ function renderMethod() {
   $("#m-nav").innerHTML = M.steps.map((x, k) => `<button class="m-pill ${k === M.i ? "on" : ""}" data-k="${k}" aria-current="${k === M.i}">` +
     `<span class="num">${String(x.step).padStart(2, "0")}</span>${esc(x.title)}</button>`).join("");
   $$("#m-nav .m-pill").forEach((b) => b.addEventListener("click", () => go2(+b.dataset.k)));
+  { const nav = $("#m-nav"), on = $("#m-nav .m-pill.on");   // 좁은 화면: 고른 알약이 가려지지 않게 가로로만 맞춤
+    if (on && (on.offsetLeft + on.offsetWidth > nav.scrollLeft + nav.clientWidth || on.offsetLeft < nav.scrollLeft)) nav.scrollLeft = on.offsetLeft - 8; }
+  if (s.dev) {
+    $("#m-stage").innerHTML = devCardHtml(s);
+    $("#m-count").textContent = `${M.i + 1} / ${M.steps.length}`;
+    $("#m-prev").disabled = M.i === 0;
+    $("#m-next").disabled = M.i === M.steps.length - 1;
+    return;
+  }
   const shots = M.shots[String(s.step)] || [];
   const sh = shots[Math.min(M.shot, Math.max(0, shots.length - 1))];
   const sec = (key, title, body) => body ? `<details class="m-more" data-key="${key}"><summary>${title}</summary>${body}</details>` : "";
