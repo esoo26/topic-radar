@@ -141,7 +141,9 @@ function figureHtml(shots) {
   const boxes = (sh.markers || []).filter((mk) => !mk.nobox).map((mk) => `<div class="m-box ${M.spot === mk.n ? "spot" : ""} ${M.spot && M.spot !== mk.n ? "dim" : ""}" data-n="${mk.n}" ` +
     `style="left:${mk.x * 100}%;top:${mk.y * 100}%;width:${mk.w * 100}%;height:${mk.h * 100}%"><span>${mk.n}</span></div>`).join("");
   return `<figure class="m-fig">${tabs}<div class="m-shot ${spotting ? "spotting" : ""}"><img src="/method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
-    `<figcaption>${esc(sh.caption || "")}${sh.link ? ` · <a href="${esc(sh.link)}" target="_blank" rel="noopener">실제 화면에서 보기 ↗</a>` : ""}</figcaption></figure>`;
+    `<figcaption>${esc(sh.caption || "")}${sh.link ? ` · <a href="${esc(sh.link)}" target="_blank" rel="noopener">실제 화면에서 보기 ↗</a>` : ""}</figcaption>` +
+    (sh.below ? `<img class="m-below" src="/method/${esc(sh.below.src)}" alt="${esc(sh.below.caption || "")}"><figcaption>${esc(sh.below.caption || "")}</figcaption>` : "") +   // 그림 아래에 붙는 그림 (번호 없음)
+    `</figure>`;
 }
 function renderMethod() {
   const s = M.steps[M.i];
