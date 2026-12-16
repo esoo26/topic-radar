@@ -299,6 +299,16 @@ loadRadar();
   if (!modal) return;
   const mark = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<mark>$1</mark>");
   const close = () => { modal.hidden = true; document.body.classList.remove("no-scroll"); };
+  let page = 0;
+  function showPage(k) {   // 옆으로 넘기기: 버튼 또는 ← → 키
+    const pages = [...modal.querySelectorAll(".intro-page")];
+    if (!pages.length) return;
+    page = Math.max(0, Math.min(pages.length - 1, k));
+    pages.forEach((p, i) => (p.hidden = i !== page));
+    modal.querySelectorAll(".intro-dots i").forEach((d, i) => d.classList.toggle("on", i === page));
+    document.getElementById("intro-prev").disabled = page === 0;
+    document.getElementById("intro-next").disabled = page === pages.length - 1;
+  }
   async function open() {
     modal.hidden = false; document.body.classList.add("no-scroll");
     const body = document.getElementById("intro-body");
@@ -306,12 +316,28 @@ loadRadar();
       const r = await fetch("/api/intro", { cache: "no-store" });
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || r.status);
+      // 2쪽: 오늘 발표 순서 (12/16 사용자 문장 그대로, 그림 = static/intro/talk-N.png)
+      const TALK = [
+        ["먼저 새로운 주제를 하나 넣어 분석을 시작하겠습니다. 분석은 5분쯤 걸려서,", "talk-1.png"],
+        ["기다리는 동안, 미리 돌려 둔 주제로 이 서비스가 어떻게 구성되어 있는지 소개 드린 다음", "talk-2.png"],
+        ["화면 뒤에서 분석이 어떻게 돌아가는지, 단계별로 자세히 보겠습니다.", "talk-3.png"],
+        ["마지막에 처음 넣은 주제의 결과가 나와 있는지 함께 보겠습니다.", "talk-4.png"],
+      ];
+      const page2 = `<p class="intro-kicker">토픽 레이더 프로젝트 소개</p><div class="talk-grid">` +
+        TALK.map(([t, img], i) => `<figure class="talk"><figcaption><span class="m-n">${i + 1}</span><span>${esc(t)}</span></figcaption>` +
+          `<div class="talk-img"><img src="/intro/${img}" alt=""></div></figure>`).join("") + `</div>`;
       const blocks = (d.blocks || []).map((b) => `<section class="intro-block"><h3>${mark(b.heading || "")}</h3>` +
         (b.paragraphs || []).map((p) => `<p>${mark(p)}</p>`).join("") +
         (b.highlight ? `<p class="intro-hl">${mark(b.highlight)}</p>` : "") + `</section>`).join("");
-      body.innerHTML = (d.kicker ? `<p class="intro-kicker">${mark(d.kicker)}</p>` : "") + `<div class="intro-grid">${blocks}</div>` +
+      const page1 = (d.kicker ? `<p class="intro-kicker">${mark(d.kicker)}</p>` : "") + `<div class="intro-grid">${blocks}</div>` +
         (d.cta ? `<div class="intro-cta"><div><h3>${mark(d.cta.heading || "")}</h3><p>${mark(d.cta.text || "")}</p></div>` +
           `<button class="btn btn-primary" id="intro-go" type="button">분석 시작하기</button></div>` : "");
+      body.innerHTML = `<div class="intro-page">${page1}</div><div class="intro-page" hidden>${page2}</div>` +
+        `<div class="intro-nav"><button class="m-btn" id="intro-prev" type="button">← 이전</button>` +
+        `<span class="intro-dots"><i class="on"></i><i></i></span><button class="m-btn" id="intro-next" type="button">다음 →</button></div>`;
+      showPage(0);
+      document.getElementById("intro-prev").addEventListener("click", () => showPage(0));
+      document.getElementById("intro-next").addEventListener("click", () => showPage(1));
       const go = document.getElementById("intro-go");
       if (go) go.addEventListener("click", () => { close(); document.getElementById("start").scrollIntoView({ behavior: "smooth" }); setTimeout(() => document.getElementById("topic").focus(), 400); });
     } catch (e) {
@@ -321,7 +347,12 @@ loadRadar();
   document.getElementById("intro-btn").addEventListener("click", open);
   document.getElementById("intro-x").addEventListener("click", close);
   modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
+  document.addEventListener("keydown", (e) => {
+    if (modal.hidden) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowRight") { showPage(page + 1); e.stopImmediatePropagation(); }
+    else if (e.key === "ArrowLeft") { showPage(page - 1); e.stopImmediatePropagation(); }
+  }, true);
 })();
 
 

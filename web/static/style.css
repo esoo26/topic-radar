@@ -560,3 +560,16 @@ body.no-scroll { overflow: hidden; }
 .explain-card { width: min(640px, 100%); }
 .explain-card .side-head h3 { font-size: 19px; line-height: 1.45; margin: 0; padding-right: 8px; }
 .explain-card .explain p { font-size: 15px; line-height: 1.7; }
+
+/* 서비스 소개 2쪽: 발표 순서 2×2 (12/16) */
+.intro-nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 14px; }
+.intro-dots { display: inline-flex; gap: 6px; }
+.intro-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--hairline); }
+.intro-dots i.on { background: var(--violet); }
+.talk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+.talk { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.talk figcaption { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.5; min-height: 2.9em; }
+.talk figcaption .m-n { flex: none; margin-top: 1px; }
+.talk-img { border: 1px solid var(--hairline); border-radius: 10px; overflow: hidden; height: clamp(120px, calc((100vh - 330px) / 2), 230px); background: var(--canvas); }
+.talk-img img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
+@media (max-width: 700px) { .talk-grid { grid-template-columns: 1fr; } }
