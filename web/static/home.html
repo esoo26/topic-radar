@@ -20,13 +20,27 @@
   <main class="frame">
     <!-- 1페이지: 첫 화면 (문구: #12 PM 코멘트 A안, 시각 디자인은 12/16 오전) -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
       <p class="eyebrow">뉴스와 논문으로 읽는 주제의 지형</p>
-      <h2 id="hero-title">내가 관심 있는 주제,<br>사람들은 <span class="hl">어떤 이야기를 하고 있을까요?</span></h2>
+      <h2 id="hero-title">내가 관심 있는 주제,<br>사람들은 <span class="hl">어떤 이야기를<br>하고 있을까요?</span></h2>
       <p class="lead">키워드 하나로 주제 속 새로운 관심사를 발견하고, 시간에 따른 변화의 흐름을 살펴보세요.</p>
       <div class="row">
         <a class="btn btn-primary" href="#start">분석 시작하기</a>
         <a class="btn btn-secondary" href="#method">분석 방법 보기</a>
       </div>
+      </div>
+      <figure class="radar" id="radar" aria-label="하위 주제를 잡아내는 레이더: 실제 분석의 하위 주제 지도">
+        <div class="radar-disk">
+          <svg class="radar-map" id="radar-map" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+          <div class="radar-sweep" id="radar-sweep" aria-hidden="true"></div>
+          <svg class="radar-grid" viewBox="-100 -100 200 200" aria-hidden="true">
+            <circle r="98"/><circle r="73"/><circle r="49"/><circle r="24"/>
+            <line x1="-98" y1="0" x2="98" y2="0"/><line x1="0" y1="-98" x2="0" y2="98"/>
+          </svg>
+          <div class="radar-labels" id="radar-labels" aria-hidden="true"></div>
+        </div>
+        <figcaption id="radar-cap"></figcaption>
+      </figure>
     </section>
     <section class="spec-band" aria-label="보게 될 것">
       <div><strong>하위 주제 지도</strong><span>주제 안에 어떤 갈래가 있고, 서로 얼마나 가까운지</span></div>

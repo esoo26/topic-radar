@@ -222,3 +222,66 @@ document.addEventListener("keydown", (e) => {
   }
 });
 loadMethod();
+
+
+// ---------- 1페이지: 레이더 (12/16 시각 디자인) ----------
+// 실제 분석 결과의 하위 주제 지도(coords.csv)를 레이더 화면에 깔고, 빔이 지나갈 때 하위 주제가 '잡히는' 모습.
+// 위치는 지도 좌표를 원판 안으로 옮긴 것이라 대략적이다(지도 탭과 같은 의미: 가까울수록 비슷한 내용).
+const RADAR = { blips: [], t0: performance.now(), period: 6000 };
+async function loadRadar() {
+  try {
+    const runs = (await (await fetch("/api/runs")).json()).runs || [];
+    const ok = runs.filter((r) => r.status === "done" && r.has_result);
+    const pick = ok.find((r) => r.mode === "precomputed") || ok.find((r) => r.mode === "backup") || ok[0];
+    if (!pick) return;
+    const R = await (await fetch(`/api/result?src=news,paper&run=${encodeURIComponent(pick.run_id)}`)).json();
+    const rows = (R.view && R.view.rows) || [];
+    const C = new Map((R.coords || []).map((c) => [c.topic, c]));
+    const pts = rows.filter((r) => C.has(r.topic));
+    if (pts.length < 3) return;
+    // 좌표를 중심 기준으로 펴서 원판(반지름 80) 안에 넣는다: 반지름은 순위로 고르게(가운데 몰림 방지), 각도는 그대로
+    const cx = pts.reduce((a, r) => a + C.get(r.topic).x, 0) / pts.length, cy = pts.reduce((a, r) => a + C.get(r.topic).y, 0) / pts.length;
+    const pol = pts.map((r) => { const c = C.get(r.topic), dx = c.x - cx, dy = c.y - cy; return { r, ang: Math.atan2(-dy, dx), d: Math.hypot(dx, dy) }; });
+    const byD = pol.slice().sort((a, b) => a.d - b.d);
+    byD.forEach((p, i) => (p.rad = 18 + 66 * Math.sqrt((i + 0.5) / byD.length)));
+    const maxN = Math.max(...pts.map((r) => r.n));
+    const svg = $("#radar-map"), NS = "http://www.w3.org/2000/svg";
+    svg.innerHTML = "";
+    const top = new Set(pts.slice().sort((a, b) => b.n - a.n).slice(0, 7).map((r) => r.topic));
+    RADAR.blips = pol.map((p) => {
+      const x = Math.cos(p.ang) * p.rad, y = Math.sin(p.ang) * p.rad, sz = 2.2 + 7.5 * Math.sqrt(p.r.n / maxN);
+      const c = document.createElementNS(NS, "circle");
+      c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", sz); c.setAttribute("class", "blip");
+      svg.appendChild(c);
+      let deg = (Math.atan2(y, x) * 180) / Math.PI; if (deg < 0) deg += 360;
+      return { el: c, x, y, deg, name: p.r.name, show: top.has(p.r.topic), hit: -1e9 };
+    });
+    $("#radar-cap").textContent = `'${R.topic_label}' 분석에서 찾은 하위 주제 ${pts.length}개 · 점 크기 = 문서 수`;
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(tickRadar);
+    else RADAR.blips.forEach((b) => b.el.classList.add("lit"));
+  } catch (e) { /* 레이더는 꾸밈이라 실패해도 첫 화면은 그대로 */ }
+}
+function tickRadar(now) {
+  const deg = (((now - RADAR.t0) % RADAR.period) / RADAR.period) * 360;   // 빔 앞머리 각도(시계 방향, 0 = 오른쪽)
+  $("#radar-sweep").style.transform = `rotate(${deg}deg)`;
+  const labels = $("#radar-labels");
+  for (const b of RADAR.blips) {
+    const lag = (deg - b.deg + 360) % 360;
+    if (lag < 4 && now - b.hit > RADAR.period / 2) {           // 빔이 막 지나감 → 잡힘
+      b.hit = now;
+      b.el.classList.remove("ping"); void b.el.getBBox(); b.el.classList.add("ping");
+      // 이름표: 지금 떠 있는 이름표와 겹치면 이번 바퀴는 건너뛴다
+      const busy = [...labels.children].some((o) => Math.abs(parseFloat(o.style.top) - (50 + b.y / 2)) < 7 && Math.abs(parseFloat(o.style.left) - (50 + b.x / 2)) < 32);
+      if (b.show && !busy) {
+        const t = document.createElement("span");
+        t.className = "radar-tag"; t.textContent = b.name;
+        t.style.left = `${50 + b.x / 2}%`; t.style.top = `${50 + b.y / 2}%`;
+        labels.appendChild(t);
+        setTimeout(() => t.remove(), 2600);
+      }
+    }
+    b.el.style.opacity = String(0.35 + 0.65 * Math.max(0, 1 - lag / 300));   // 잡힌 뒤 서서히 흐려짐
+  }
+  requestAnimationFrame(tickRadar);
+}
+loadRadar();
