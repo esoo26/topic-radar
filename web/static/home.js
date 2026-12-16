@@ -291,3 +291,35 @@ function tickRadar(now) {
   requestAnimationFrame(tickRadar);
 }
 loadRadar();
+
+
+// ---------- 서비스 소개 팝업 (R-05): 사용자 원문 그대로, **…** 는 굵게 + 보라 형광펜 ----------
+(function () {
+  const modal = document.getElementById("intro");
+  if (!modal) return;
+  const mark = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<mark>$1</mark>");
+  const close = () => { modal.hidden = true; document.body.classList.remove("no-scroll"); };
+  async function open() {
+    modal.hidden = false; document.body.classList.add("no-scroll");
+    const body = document.getElementById("intro-body");
+    try {
+      const r = await fetch("/api/intro", { cache: "no-store" });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || r.status);
+      const blocks = (d.blocks || []).map((b) => `<section class="intro-block"><h3>${mark(b.heading || "")}</h3>` +
+        (b.paragraphs || []).map((p) => `<p>${mark(p)}</p>`).join("") +
+        (b.highlight ? `<p class="intro-hl">${mark(b.highlight)}</p>` : "") + `</section>`).join("");
+      body.innerHTML = (d.kicker ? `<p class="intro-kicker">${mark(d.kicker)}</p>` : "") + `<div class="intro-grid">${blocks}</div>` +
+        (d.cta ? `<div class="intro-cta"><div><h3>${mark(d.cta.heading || "")}</h3><p>${mark(d.cta.text || "")}</p></div>` +
+          `<button class="btn btn-primary" id="intro-go" type="button">분석 시작하기</button></div>` : "");
+      const go = document.getElementById("intro-go");
+      if (go) go.addEventListener("click", () => { close(); document.getElementById("start").scrollIntoView({ behavior: "smooth" }); setTimeout(() => document.getElementById("topic").focus(), 400); });
+    } catch (e) {
+      body.innerHTML = `<p class="err">서비스 소개를 불러오지 못했어요: ${esc(e.message)}</p>`;
+    }
+  }
+  document.getElementById("intro-btn").addEventListener("click", open);
+  document.getElementById("intro-x").addEventListener("click", close);
+  modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
+})();

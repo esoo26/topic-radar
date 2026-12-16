@@ -535,3 +535,25 @@ table.data th.c, table.data td.c { text-align: center; }
 .dx-page { display: flex; gap: 12px; align-items: center; justify-content: center; margin-top: 12px; }
 .dx-limits ul { font-size: 12.5px; color: var(--ink-muted); line-height: 1.7; padding-left: 18px; margin: 0; }
 .dx-limits h3 { font-size: 14px; color: var(--ink-muted); }
+
+/* 서비스 소개 팝업 (R-05): 1280×720에서도 스크롤 없이 한 화면 */
+.intro-btn { font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--hairline); border-radius: 9999px; padding: 7px 16px; cursor: pointer; }
+.intro-btn:hover { border-color: var(--violet); color: var(--violet); }
+body.no-scroll { overflow: hidden; }
+.intro-modal { position: fixed; inset: 0; z-index: 100; background: rgba(21, 0, 64, 0.55); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.intro-card { position: relative; width: min(980px, 100%); max-height: calc(100vh - 40px); overflow: auto; background: var(--surface); border-radius: 18px;
+  padding: 30px 40px 26px; box-shadow: 0 30px 80px rgba(21, 0, 64, 0.35); word-break: keep-all; }
+.intro-x { position: absolute; top: 16px; right: 16px; }
+.intro-kicker { font-size: 13px; letter-spacing: 1px; color: var(--violet); margin: 0 0 14px; font-weight: 500; }
+.intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.intro-block h3 { font-size: 21px; font-weight: 600; letter-spacing: -0.3px; line-height: 1.4; margin: 0 0 12px; }
+.intro-block p { font-size: 15px; line-height: 1.6; color: var(--ink); margin: 0 0 11px; }
+.intro-card mark { background: linear-gradient(transparent 58%, #dad0ff 58%); color: inherit; font-weight: 600; padding: 0 1px; }
+.intro-hl { margin-top: 14px !important; padding: 9px 14px; border-radius: 10px; background: #f6f3ff; color: var(--indigo) !important; font-weight: 600; }
+.intro-cta { display: flex; align-items: center; gap: 24px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--hairline); }
+.intro-cta > div { flex: 1; }
+.intro-cta h3 { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+.intro-cta p { font-size: 14px; line-height: 1.55; color: var(--ink-muted); margin: 0; }
+.intro-cta .btn { flex: none; }
+@media (max-height: 760px) { .intro-card { padding: 22px 32px 18px; } .intro-block h3 { font-size: 19px; margin-bottom: 8px; } .intro-block p { font-size: 14px; line-height: 1.55; margin-bottom: 8px; } .intro-cta { margin-top: 12px; padding-top: 12px; } .intro-cta h3 { font-size: 17px; } .intro-cta p { font-size: 13px; } }
+@media (max-width: 700px) { .intro-grid { grid-template-columns: 1fr; gap: 16px; } .intro-cta { flex-direction: column; align-items: flex-start; } }

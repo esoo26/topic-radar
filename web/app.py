@@ -143,6 +143,21 @@ def api_explore():
     return jsonify(explore.build(ROOT, m, names))
 
 
+@app.get("/api/intro")
+def intro():
+    """첫 화면 '서비스 소개' 팝업 내용 (R-05): docs/service_intro.json을 요청마다 새로 읽는다."""
+    p = ROOT / "docs" / "service_intro.json"
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return jsonify(error="docs/service_intro.json이 아직 없습니다."), 404
+    except json.JSONDecodeError as e:
+        return jsonify(error=f"docs/service_intro.json 형식 오류: {e.lineno}번째 줄 ({e.msg})"), 500
+    r = jsonify(data)
+    r.headers["Cache-Control"] = "no-store"
+    return r
+
+
 @app.get("/api/method")
 def method():
     """분석 방법 페이지 내용 (데이터 약속 (6), D-035): docs/method.json을 요청마다 새로 읽는다 → 파일을 고치면 새로고침만으로 반영."""

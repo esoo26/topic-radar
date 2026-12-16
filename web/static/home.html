@@ -13,7 +13,7 @@
   <header class="nav">
     <div class="frame nav-inner">
       <div class="brand"><h1>토픽 레이더</h1><span class="meta">2026-2 기말 프로젝트</span></div>
-      <nav class="nav-links"><a href="#start">분석 시작</a><a href="#method">분석 방법</a></nav>
+      <nav class="nav-links"><button class="intro-btn" id="intro-btn" type="button">서비스 소개</button></nav>
     </div>
   </header>
 
@@ -88,6 +88,13 @@
     </section>
 
   </main>
+  <!-- 서비스 소개 팝업 (R-05): docs/service_intro.json -->
+  <div class="intro-modal" id="intro" hidden>
+    <div class="intro-card" role="dialog" aria-modal="true" aria-label="서비스 소개">
+      <button class="x-btn intro-x" id="intro-x" type="button" aria-label="닫기">✕</button>
+      <div id="intro-body"><p class="empty">불러오는 중…</p></div>
+    </div>
+  </div>
   <script src="home.js"></script>
 </body>
 </html>
