@@ -557,3 +557,6 @@ body.no-scroll { overflow: hidden; }
 .intro-cta .btn { flex: none; }
 @media (max-height: 760px) { .intro-card { padding: 22px 32px 18px; } .intro-block h3 { font-size: 19px; margin-bottom: 8px; } .intro-block p { font-size: 14px; line-height: 1.55; margin-bottom: 8px; } .intro-cta { margin-top: 12px; padding-top: 12px; } .intro-cta h3 { font-size: 17px; } .intro-cta p { font-size: 13px; } }
 @media (max-width: 700px) { .intro-grid { grid-template-columns: 1fr; gap: 16px; } .intro-cta { flex-direction: column; align-items: flex-start; } }
+.explain-card { width: min(640px, 100%); }
+.explain-card .side-head h3 { font-size: 19px; line-height: 1.45; margin: 0; padding-right: 8px; }
+.explain-card .explain p { font-size: 15px; line-height: 1.7; }

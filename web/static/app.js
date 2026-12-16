@@ -23,7 +23,7 @@ const S = {
   trend: [], slot: {},          // 비교 중인 하위 주제와 색 칸 (한번 받은 색은 유지)
   metric: "share", band: false, mapSel: null,
   view: "map", sizes: { big: true, mid: false, small: false },     // 지도: 보기 방식, 이름을 띄울 크기 그룹
-  explain: true,                                                   // 지도 읽는 법: 지도 탭을 처음 열 때 펼쳐 둠, ✕로 닫기
+  explain: false,                                                  // (쓰지 않음) 지도 읽는 법은 팝업
 };
 
 function el(tag, attrs = {}, parent) {
@@ -184,7 +184,7 @@ function renderMap() {
   $(".label-row").hidden = S.view !== "map";
   $("#map").hidden = S.view !== "map";
   $("#topic-list").hidden = S.view !== "list";
-  const sideOn = S.mapSel !== null || S.explain;
+  const sideOn = S.mapSel !== null;   // 지도 읽는 법은 팝업으로 (12/16)
   $("#map-side").hidden = !sideOn;
   $("#map-layout").classList.toggle("with-side", sideOn);
   renderSide();
@@ -333,9 +333,8 @@ function renderSide() {
   side.scrollTop = 0;
   const r = S.mapSel !== null ? row(S.mapSel) : null;
   if (!r) {
-    if (!S.explain) { side.innerHTML = ""; return; }
-    side.innerHTML = EXPLAIN();
-    $("#explain-x").addEventListener("click", () => { S.explain = false; renderMap(); });
+    side.innerHTML = "";
+    return;
     return;
   }
   const ss = r.single_source;
@@ -360,7 +359,7 @@ function renderSide() {
     `<button class="btn btn-secondary btn-sm" id="side-trend">시간에 따른 변화에서 보기</button>` +
     `<h4>실제 글 (대표 문서 ${ids.length}건${ids.length < r.representative_doc_ids.length ? ` · 고른 출처만, 전체 ${r.representative_doc_ids.length}건` : ""})</h4>` +
     `<ul class="doclist">${docs || `<li class="empty">고른 출처에는 이 하위 주제의 대표 문서가 없습니다.</li>`}</ul>`;
-  $("#side-x").addEventListener("click", () => { S.mapSel = null; S.explain = false; renderMap(); });
+  $("#side-x").addEventListener("click", () => { S.mapSel = null; renderMap(); });
   $("#side-trend").addEventListener("click", () => { addTrend(r.topic); showTab("trend"); });
 }
 
@@ -511,7 +510,11 @@ function main() {
   $$("[data-metric]").forEach((b) => b.addEventListener("click", () => { S.metric = b.dataset.metric; renderTrend(); }));
   $$("[data-view]").forEach((b) => b.addEventListener("click", () => { S.view = b.dataset.view; renderMap(); }));
   $$(".label-row input[data-size]").forEach((i) => i.addEventListener("change", (e) => { S.sizes[e.target.dataset.size] = e.target.checked; renderMap(); }));
-  $("#explain-btn").addEventListener("click", () => { S.explain = true; S.mapSel = null; renderMap(); });
+  // 지도 읽는 법: 버튼을 누를 때만 팝업 (기본은 닫힘, 12/16 사용자 요청). ✕·Esc·바깥 클릭으로 닫기
+  const em = $("#explain-modal"), closeEx = () => { em.hidden = true; };
+  $("#explain-btn").addEventListener("click", () => { $("#explain-body").innerHTML = EXPLAIN(); em.hidden = false; $("#explain-x").addEventListener("click", closeEx); });
+  em.addEventListener("click", (e) => { if (e.target === em) closeEx(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !em.hidden) closeEx(); });
   $("#show-band").addEventListener("change", (e) => { S.band = e.target.checked; renderTrend(); });
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(render, 150); });
   const tab = location.hash.slice(1);
