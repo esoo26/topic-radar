@@ -323,3 +323,26 @@ loadRadar();
   modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
 })();
+
+
+// ---------- 검색 칸 예시 주제: 글자가 하나씩 써졌다 지워지며 바뀜 (12/16 사용자 요청) ----------
+(function () {
+  const input = document.getElementById("topic");
+  if (!input) return;
+  const WORDS = ["Gen Z", "Future of Work", "Social Media", "Loneliness"];
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {   // 동작 줄이기: 2.5초마다 통째로 바꿈
+    let k = 0; input.placeholder = `예: ${WORDS[0]}`;
+    setInterval(() => { k = (k + 1) % WORDS.length; input.placeholder = `예: ${WORDS[k]}`; }, 2500);
+    return;
+  }
+  let w = 0, n = 0, back = false;
+  (function tick() {
+    const word = WORDS[w];
+    n += back ? -1 : 1;
+    input.placeholder = `예: ${word.slice(0, n)}`;
+    let wait = back ? 45 : 90;
+    if (!back && n === word.length) { back = true; wait = 1600; }         // 다 쓰면 잠시 멈춤
+    else if (back && n === 0) { back = false; w = (w + 1) % WORDS.length; wait = 350; }
+    setTimeout(tick, wait);
+  })();
+})();
