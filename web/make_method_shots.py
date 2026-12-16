@@ -29,7 +29,12 @@ async def shoot(pg, name, clip_sel, marks, pad=12, max_h=None):
     clip = {"x": max(0, box["x"] - pad), "y": max(0, box["y"] - pad), "width": min(W, box["width"] + 2 * pad), "height": min(box["height"] + 2 * pad, max_h or 10 ** 5)}
     out = []
     for i, (sel, label) in enumerate(marks, 1):
-        b = await pg.locator(sel).first.bounding_box() if await pg.locator(sel).count() else None
+        sels = sel if isinstance(sel, (list, tuple)) else [sel]          # 선택자 여러 개면 모두 감싸는 상자 (D, 12/16)
+        bs = [await pg.locator(x).first.bounding_box() for x in sels if await pg.locator(x).count()]
+        bs = [x for x in bs if x]
+        b = ({"x": min(x["x"] for x in bs), "y": min(x["y"] for x in bs),
+              "width": max(x["x"] + x["width"] for x in bs) - min(x["x"] for x in bs),
+              "height": max(x["y"] + x["height"] for x in bs) - min(x["y"] for x in bs)} if bs else None)
         if not b:
             print("  ! 찾지 못함:", sel)
             continue
@@ -68,7 +73,8 @@ async def main():
         # 2 수집 계획: 실행 중 화면 (수집 계획 직후)
         await pg.goto(f"{BASE}/run?run={MOCKS['check']}", wait_until="networkidle")
         m = await shoot(pg, "step-2", ".run-grid", [
-            ("#activity", "생각 → 행동 → 관찰"), (".stage-list .st.done:nth-child(3)", "관찰을 보고 고쳐 최대 2회차까지 반복"),
+            ("#activity", "생각 → 행동 → 관찰"),
+            (["#activity li:nth-child(5)", "#activity li:nth-child(6)", "#activity li:nth-child(7)"], "관찰을 보고 고쳐 최대 2회차까지 반복"),
             ("#reason", "최종 검색식 선정")])   # 번호 = 처리 순서 (D, 12/16)
         steps["2"] = [{"src": "step-2.png", "caption": "실행 중 화면 · 수집 계획이 끝난 직후", "link": None, "markers": m}]
 
