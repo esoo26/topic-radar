@@ -32,7 +32,7 @@ RUNS = [MAIN, "20261215-195958-pipeline",  # 기후변화 (12/15 웹 리허설)
 SRCS = ["news,paper", "news", "paper"]     # 화면의 출처 체크 조합 (app.js srcParam 순서)
 RUN_API = ["result", "report", "run", "query", "explore"]   # 실행마다 다른 응답
 
-PAGES = {"home.html": "index.html", "analysis.html": "analysis.html"}   # run.html(실행 중 화면)은 읽기 모드에 없음
+PAGES = {"home.html": "index.html", "analysis.html": "analysis.html"}   # GitHub Pages 하위 경로에서도 되게 모두 상대 경로 (R-09)   # run.html(실행 중 화면)은 읽기 모드에 없음
 SKIP = {"run.html", "run.js"}
 # 실행 결과(RUN_API 응답) 안 어디에도 있으면 안 되는 키. method.json·service_intro.json은 사람이 쓴 문장이라 검사하지 않는다.
 # ('text'는 인사이트 제목 insights[].text에도 쓰여서 여기서 빼고, 글 목록은 아래 허용 키 목록으로 따로 막는다.)
@@ -97,6 +97,42 @@ def check_docs(endpoint, j):
                 raise SystemExit(f"멈춤: '실제 글'에 허용하지 않은 필드 {sorted(extra)}")
 
 
+def static_run(run_id):
+    """dist에 없는 실행 ID → 같은 토픽 결과(stages.topics)를 쓰는 dist 실행, 없으면 대표 (R-09)."""
+    if run_id in RUNS:
+        return run_id
+    topics = ((server.manifest(run_id) or {}).get("stages") or {}).get("topics")
+    for r in RUNS:
+        if topics and ((server.manifest(r) or {}).get("stages") or {}).get("topics") == topics:
+            return r
+    return MAIN
+
+
+def static_link(link):
+    """서버 주소(/analysis?run=…#탭, /#start)를 dist 안의 상대 주소로 (R-09)."""
+    if not link or not link.startswith("/") or link.startswith("//"):
+        return link
+    path, _, frag = link.partition("#")
+    path, _, query = path.partition("?")
+    frag = "#" + frag if frag else ""
+    if path == "/analysis":
+        q = dict(x.split("=", 1) for x in query.split("&") if "=" in x)
+        return f"analysis.html?run={static_run(q.get('run', MAIN))}{frag}"
+    if path == "/":
+        return "index.html" + frag
+    raise SystemExit(f"멈춤: 읽기 모드로 옮길 수 없는 절대 주소 {link}")
+
+
+# 읽기 모드 화면에서는 쓰이지 않는 서버 전용 절대 주소 (끝 검사에서 봐주는 것): 파일 → 문자열
+SERVER_ONLY = {
+    "home.js": ["/run?run=",        # 실행 중 화면으로 가기 (새 분석 시작·저장된 목록 — 읽기 모드에선 숨김)
+                "/analysis?run=",   # 저장된 분석 목록·경계 질문 화면 (읽기 모드에선 숨김; 읽기 모드 버튼은 analysis.html?)
+                "/share"],          # 지금 주소가 공유용인지 비교만 함
+    "app.js": ["/run?run="],        # 실행 중인 묶음일 때만 (dist의 세 결과는 모두 완료)
+    "explore.js": ["/g"],           # 주소가 아니라 CSV용 정규식 replace(/"/g, …)
+}
+
+
 def main():
     client = server.app.test_client()
     written = set()
@@ -147,12 +183,22 @@ def main():
             html = p.read_text(encoding="utf-8")
             html = "\n".join(l for l in html.split("\n") if "fonts.googleapis.com" not in l)   # 외부 요청은 Pretendard만
             html = html.replace('href="/"', 'href="index.html"')
+            html = html.replace('href="api/report.md"', f'href="{file_name("report", MAIN, "news,paper", ".md")}"')   # JS 전에 눌려도 안전하게
             html = html.replace("<script src=", '<script src="static-mode.js"></script>\n  <script src=', 1)
             save(PAGES[rel], html)
+        elif rel == "method/shots.json":   # '실제 화면에서 보기' 링크를 dist 안 주소로
+            shots = json.loads(p.read_text(encoding="utf-8"))
+            for lst in shots.get("steps", {}).values():
+                for sh in lst:
+                    for x in (sh, sh.get("below") or {}):
+                        if x.get("link"):
+                            x["link"] = static_link(x["link"])
+            save(rel, json.dumps(shots, ensure_ascii=False, indent=1))
         else:
             save(rel, p.read_bytes(), binary=True)
     config = {"main": MAIN, "runs": [{"run_id": r["run_id"], "topic": r["topic"]} for r in runs]}
     save("static-mode.js", STATIC_JS.replace("__CONFIG__", json.dumps(config, ensure_ascii=False)))
+    save(".nojekyll", "")   # GitHub Pages가 파일을 가공하지 않게 (R-09)
 
     # 3) 지난번 내보내기에서 남은 파일 정리 (지울 수 없는 환경이면 알려만 준다)
     for p in sorted(OUT.rglob("*"), reverse=True):
@@ -179,6 +225,20 @@ def main():
             for url in re.findall(r'(?:href|src)="(https?://[^"]+)"', t):
                 if not url.startswith("https://cdn.jsdelivr.net/"):
                     problems.append(f"{p.relative_to(OUT)}: 외부 요청 {url}")
+        # R-09: 하위 경로(GitHub Pages)에서 깨지는 '/'로 시작하는 주소가 없어야 한다
+        rel = p.relative_to(OUT).as_posix()
+        if p.suffix == ".html":
+            for u in re.findall(r'(?:href|src|action)="(/[^"]*)"', t):
+                problems.append(f"{rel}: 절대 주소 {u}")
+        elif p.suffix == ".json":
+            for u in re.findall(r'"(?:link|href|src)":\s*"(/[^"]*)"', t):
+                problems.append(f"{rel}: 절대 주소 {u}")
+        elif p.suffix == ".js":
+            for line in t.split("\n"):
+                for u in re.findall(r"""[\"'`(](/(?!/)[A-Za-z?#][^\"'`) ]*)""", line):
+                    if u.startswith("/api/") or any(u.startswith(s) for s in SERVER_ONLY.get(rel, [])):
+                        continue   # /api/는 static-mode.js가 data/로 바꾼다
+                    problems.append(f"{rel}: 절대 주소 {u}")
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
     n = sum(1 for p in OUT.rglob("*") if p.is_file())
     print(f"dist: 파일 {n}개, {total / 1e6:.1f} MB → {OUT}")
@@ -189,7 +249,8 @@ def main():
         for x in problems[:30]:
             print("  " + x)
         raise SystemExit(1)
-    print(f"검사 통과: /Users/·api_key·sk-ant- 0건, .env 키 값 {len(secrets)}개 대조 0건, 외부 요청은 Pretendard 글꼴만")
+    print(f"검사 통과: /Users/·api_key·sk-ant- 0건, .env 키 값 {len(secrets)}개 대조 0건, 외부 요청은 Pretendard 글꼴만, "
+          f"'/'로 시작하는 주소 0건(서버 전용 제외)")
 
 
 STATIC_JS = r"""// 읽기 모드 (R-08, #28). web/export_static.py가 만든다 — 직접 고치지 말 것.
