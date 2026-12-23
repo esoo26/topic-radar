@@ -611,3 +611,13 @@ body.no-scroll { overflow: hidden; }
 .scope li { margin: 1px 0; }
 #start .suggest + .src-detail { margin-top: 14px; }
 #start .src-detail.scope { margin-top: 6px; }
+
+/* 읽기 모드 (R-08): 검색 칸·추천 칩·범위 안내·저장된 분석은 숨기고, 미리 분석한 결과로 가는 버튼 */
+body.read-mode #start-form, body.read-mode #suggest, body.read-mode .scope, body.read-mode #saved { display: none; }
+.readonly { max-width: 860px; margin: 8px auto 28px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.readonly .ro-main { font-size: 18px; padding: 16px 36px; }
+.ro-more { display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px; border: 1px solid var(--hairline); border-radius: 9999px; background: var(--surface); font-size: 14px; }
+.ro-label { color: var(--ink-subtle); font-size: 13px; }
+.ro-link { color: var(--violet); text-decoration: none; font-weight: 500; }
+.ro-link:hover { text-decoration: underline; }
+.ro-dot { color: var(--ink-subtle); }

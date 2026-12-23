@@ -9,6 +9,25 @@ let RUNS = [];
 const SHARE = location.pathname.replace(/\/+$/, "") === "/share";
 if (SHARE) document.addEventListener("DOMContentLoaded", () => { const s = document.getElementById("saved"); if (s) s.remove(); });
 
+// ---------- 읽기 모드 (R-08, #28): 서버 없이 dist/로 볼 때만. window.STATIC은 export_static.py가 만든 static-mode.js가 정한다 ----------
+// 새 주제 실행·경계 질문·실행 중 화면은 숨기고, 검색 칸 자리에 미리 분석한 결과로 가는 버튼을 둔다.
+const READ = window.STATIC || null;
+if (READ) {
+  document.body.classList.add("read-mode");
+  const runs = READ.runs || [], main = runs.find((r) => r.run_id === READ.main) || runs[0];
+  const link = (r) => `analysis.html?run=${encodeURIComponent(r.run_id)}`;
+  $("#start-title").textContent = "미리 분석한 결과 보기";
+  const lead = $("#start > .muted");
+  if (lead) lead.textContent = "읽기 모드예요. 미리 분석한 결과를 볼 수 있어요.";
+  const others = runs.filter((r) => r !== main);
+  $("#readonly").innerHTML = (main ? `<a class="btn btn-primary ro-main" href="${link(main)}">${esc(main.topic)} 결과 보기</a>` : "") +
+    (others.length ? `<div class="ro-more"><span class="ro-label">다른 결과 확인하기</span>` +
+      others.map((r) => `<a class="ro-link" href="${link(r)}">${esc(r.topic)}</a>`).join(`<span class="ro-dot">·</span>`) + `</div>` : "");
+  $("#readonly").hidden = false;
+  const cta = document.querySelector('.hero a[href="#start"]');
+  if (cta) cta.textContent = "분석 결과 보기";
+}
+
 async function loadRuns() {
   if (SHARE || !$("#run-cards")) return;   // 공유용에는 목록이 없다
   try {
@@ -129,7 +148,7 @@ loadRuns();
 const M = { steps: [], i: 0, shots: {}, shot: 0, spot: null };
 async function loadMethod() {
   try {
-    const [r, rs] = await Promise.all([fetch("/api/method", { cache: "no-store" }), fetch("/method/shots.json", { cache: "no-store" })]);
+    const [r, rs] = await Promise.all([fetch("/api/method", { cache: "no-store" }), fetch("method/shots.json", { cache: "no-store" })]);
     const j = await r.json();
     if (!r.ok) throw new Error(j.error || r.status);
     M.steps = (j.steps || []).slice().sort((a, b) => a.step - b.step);
@@ -168,9 +187,9 @@ function figureHtml(shots) {
   const spotting = spotMk && !spotMk.nobox;   // 화면에 자리가 없는 번호(nobox)는 그림을 어둡게 하지 않는다
   const boxes = (sh.markers || []).filter((mk) => !mk.nobox).map((mk) => `<div class="m-box ${M.spot === mk.n ? "spot" : ""} ${M.spot && M.spot !== mk.n ? "dim" : ""}" data-n="${mk.n}" ` +
     `style="left:${mk.x * 100}%;top:${mk.y * 100}%;width:${mk.w * 100}%;height:${mk.h * 100}%"><span>${mk.n}</span></div>`).join("");
-  return `<figure class="m-fig">${tabs}<div class="m-shot ${spotting ? "spotting" : ""}"><img src="/method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
+  return `<figure class="m-fig">${tabs}<div class="m-shot ${spotting ? "spotting" : ""}"><img src="method/${esc(sh.src)}" alt="${esc(sh.caption || "")}">${boxes}</div>` +
     `<figcaption>${esc(sh.caption || "")}${sh.link ? ` · <a href="${esc(sh.link)}" target="_blank" rel="noopener">실제 화면에서 보기 ↗</a>` : ""}</figcaption>` +
-    (sh.below ? `<img class="m-below" src="/method/${esc(sh.below.src)}" alt="${esc(sh.below.caption || "")}"><figcaption>${esc(sh.below.caption || "")}</figcaption>` : "") +   // 그림 아래에 붙는 그림 (번호 없음)
+    (sh.below ? `<img class="m-below" src="method/${esc(sh.below.src)}" alt="${esc(sh.below.caption || "")}"><figcaption>${esc(sh.below.caption || "")}</figcaption>` : "") +   // 그림 아래에 붙는 그림 (번호 없음)
     `</figure>`;
 }
 function renderMethod() {
@@ -362,7 +381,7 @@ loadRadar();
       ];
       const page2 = `<p class="intro-kicker">토픽 레이더 프로젝트 소개</p><div class="talk-grid">` +
         TALK.map(([t, img], i) => `<figure class="talk"><figcaption><span class="m-n">${i + 1}</span><span>${esc(t)}</span></figcaption>` +
-          `<div class="talk-img"><img src="/intro/${img}" alt=""></div></figure>`).join("") + `</div>`;
+          `<div class="talk-img"><img src="intro/${img}" alt=""></div></figure>`).join("") + `</div>`;
       const blocks = (d.blocks || []).map((b) => `<section class="intro-block"><h3>${mark(b.heading || "")}</h3>` +
         (b.paragraphs || []).map((p) => `<p>${mark(p)}</p>`).join("") +
         (b.highlight ? `<p class="intro-hl">${mark(b.highlight)}</p>` : "") + `</section>`).join("");
@@ -376,7 +395,8 @@ loadRadar();
       document.getElementById("intro-prev").addEventListener("click", () => showPage(0));
       document.getElementById("intro-next").addEventListener("click", () => showPage(1));
       const go = document.getElementById("intro-go");
-      if (go) go.addEventListener("click", () => { close(); document.getElementById("start").scrollIntoView({ behavior: "smooth" }); setTimeout(() => document.getElementById("topic").focus(), 400); });
+      if (go && READ) go.textContent = "결과 보러 가기";   // 읽기 모드: 새 분석 대신 미리 분석한 결과로
+      if (go) go.addEventListener("click", () => { close(); document.getElementById("start").scrollIntoView({ behavior: "smooth" }); if (!READ) setTimeout(() => document.getElementById("topic").focus(), 400); });
     } catch (e) {
       body.innerHTML = `<p class="err">서비스 소개를 불러오지 못했어요: ${esc(e.message)}</p>`;
     }

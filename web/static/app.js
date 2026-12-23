@@ -88,7 +88,9 @@ function renderCond() {
     const t = tabSrc(r.dataset.srcFor);
     r.querySelectorAll("input[data-src]").forEach((i) => (i.checked = t[i.dataset.src]));
   });
-  $("#md-btn").href = api("/api/report.md", `src=${srcParam()}`);
+  const md = api("/api/report.md", `src=${srcParam()}`);
+  $("#md-btn").href = window.STATIC ? window.staticUrl(md) : md;   // 읽기 모드(R-08): dist/data/의 미리 만든 파일
+  if (window.STATIC) $("#md-btn").setAttribute("download", `topic-radar-${S.R.topic_label}-${srcParam().replace(",", "-")}.md`);
   $("#md-btn").title = both ? "언론+학계 합친 결과로 내려받기" : `${SRC[V().sources[0]].name}만 본 결과로 내려받기`;
 }
 async function toggleQuery() {
