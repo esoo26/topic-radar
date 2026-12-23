@@ -7,3 +7,5 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+# 읽기 모드 빌드 결과 (아티팩트로 공개, R-08)
+dist/
