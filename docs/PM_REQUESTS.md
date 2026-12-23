@@ -170,3 +170,16 @@ GitHub 이슈에 접근하지 못하는 채팅이 있어서, PM의 작업 요청
 8. 끝나면 커밋(`[C] ... closes #28`의 1번 부분) → PM이 `dist/`를 Claude 아티팩트로 올림 → 사용자가 claude.ai에서 공유 설정.
 
 **함께(저장소 정리)**: 커밋 안 된 12/16 실행 기록 10개(13:58 'AI와 노동' live 등)를 커밋. 사용자가 push(현재 올리지 않은 커밋 5개 포함).
+
+## R-09 [C] 읽기 모드를 GitHub Pages(하위 경로)에서도 깨지지 않게 (12/23 21:45, 사용자 결정: 링크로 제출) — 짧게
+
+공개 위치: `dist/`만 담은 **새 공개 저장소**(예: `esoo26/topic-radar-demo`)의 GitHub Pages → 주소가 `https://esoo26.github.io/topic-radar-demo/`처럼 **하위 경로**라서, `/`로 시작하는 절대 경로는 깨진다. (Claude 아티팩트는 PM이 전 파일을 읽을 수 없어 쓰지 않음.)
+
+PM이 dist/를 검사해서 찾은 것:
+1. `dist/method/shots.json`의 '실제 화면에서 보기' 링크가 절대 경로이고, dist에 없는 backup 실행을 가리킴: `"/analysis?run=20261215-201009-pipeline#map"` 등, `"/#start"`.
+   → 내보낼 때 `analysis.html?run=20261215-195958-pipeline#…`(같은 토픽 결과 20261215-200512-topics, dist에 있음)와 `index.html#start`로 바꿈. 일반 규칙: dist에 없는 실행 ID는 같은 topics를 쓰는 dist 실행으로, 없으면 대표(AI와 노동)로.
+2. `analysis.html`의 Markdown 버튼 기본 href `"/api/report.md"`는 JS가 바꾸지만, 기본값도 상대 경로로(혹시 JS 전에 눌려도 안전).
+3. 읽기 모드에서 쓰이는 곳에 `/`로 시작하는 링크·fetch가 남지 않았는지 export 끝 검사에 추가(서버 전용 코드 경로는 그대로 둬도 됨 — 숨겨진 #saved 목록 등).
+4. `dist/.nojekyll` 빈 파일 추가(GitHub Pages가 파일을 가공하지 않게).
+5. **하위 경로 시험**: `mkdir -p /tmp/pages && rm -rf /tmp/pages/topic-radar-demo && cp -R dist /tmp/pages/topic-radar-demo && cd /tmp/pages && python3 -m http.server 8001` → `http://localhost:8001/topic-radar-demo/`에서 첫 화면 → 세 결과 → 분석 방법의 '실제 화면에서 보기' → 서비스 소개 → Markdown·CSV 내려받기까지 확인.
+끝나면 export 다시 실행 → 커밋 → 사용자 push. 그다음 사용자가 dist 내용을 새 저장소에 올림(PM이 안내).
