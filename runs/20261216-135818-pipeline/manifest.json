@@ -1,0 +1,68 @@
+{
+  "run_id": "20261216-135818-pipeline",
+  "topic": "AI와 노동",
+  "created": "2026-12-16T13:58:18",
+  "updated": "2026-12-16T14:03:42",
+  "mode": "live",
+  "status": "done",
+  "current_stage": null,
+  "caps": {
+    "react_rounds": 2,
+    "news": 1500,
+    "papers": 800
+  },
+  "definition": "relevance.AI_LABOUR_DEFINITION",
+  "stages": {
+    "definition": null,
+    "agent_collect": "20261216-135832-agent-collect",
+    "collect": "20261216-135955-collect",
+    "screen": "20261216-140125-screen",
+    "topics": "20261216-140306-topics"
+  },
+  "stage_sec": {
+    "preflight": 14.2,
+    "definition": 0.0,
+    "agent_collect": 81.8,
+    "check": 1.2,
+    "collect": 90.3,
+    "screen": 79.5,
+    "topics": 56.9
+  },
+  "error": null,
+  "approval": "rule",
+  "dry_run": false,
+  "pid": 82505,
+  "dirs": {
+    "agent-collect": "20261216-135832-agent-collect",
+    "collect": "20261216-135955-collect",
+    "screen": "20261216-140125-screen",
+    "topics-embed": "20261216-140245-topics-embed",
+    "topics": "20261216-140306-topics",
+    "topics-name": "20261216-140319-topics-name",
+    "topics-shares": "20261216-140336-topics-shares",
+    "insight": "20261216-140336-insight"
+  },
+  "approved_rounds": {
+    "news": "1",
+    "papers": "2"
+  },
+  "approval_reason": "뉴스 1회차 = 추정 관련 문서 657건으로 최대; 논문 2회차 = 정밀도 0.6 이상인 회차가 없어 정밀도 최대(0.27) (D-034·D-020)",
+  "expected": {
+    "news_est": 255,
+    "paper_est": 216,
+    "est": 471,
+    "hi": 877,
+    "min_docs": 150
+  },
+  "guardian": {
+    "뉴스 예상 건수": 3809,
+    "예상 호출": 20,
+    "오늘 남은 호출": 462,
+    "상한": 120
+  },
+  "corpus_size": {
+    "n_docs": 1012,
+    "n_news": 323,
+    "n_paper": 689
+  }
+}

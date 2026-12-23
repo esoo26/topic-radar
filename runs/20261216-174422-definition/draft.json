@@ -1,0 +1,91 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change (기후변화): causes, impacts, and responses",
+  "core": "Documents whose main subject is long-term change in Earth's climate, its human causes (mainly greenhouse gas emissions), its observed or projected impacts, or society's responses to it (mitigation, adaptation, policy, and governance). The climate change itself or the response to it must be the central object, not a side mention.",
+  "include": [
+    "Climate science on warming trends, greenhouse gas emissions, and attribution of extreme weather to human causes",
+    "Impacts of climate change on ecosystems, sea level, agriculture, water, health, or cities",
+    "Mitigation policies and actors: emissions targets, carbon pricing, renewable energy transition, and international agreements such as the Paris Agreement or UNFCCC COP meetings",
+    "Adaptation measures and climate risk management for communities, infrastructure, or businesses",
+    "Corporate and financial responses to climate change: net-zero pledges, climate disclosure, greenwashing cases, and climate-related lawsuits",
+    "Public opinion, communication, and activism about climate change, including climate strikes and climate misinformation"
+  ],
+  "exclude": [
+    "General weather forecasts or daily weather reports with no link to long-term climate change or its causes",
+    "Pure environmental pollution topics (plastic waste, air pollution from traffic, water contamination) that do not frame the problem as climate change or greenhouse gas emissions",
+    "Energy market or technology news (oil prices, battery specs, EV sales) where climate is mentioned only as background and the document is about the market or technology",
+    "Documents that use climate change only as a passing metaphor or rhetorical example, e.g. 'climate of opinion' in politics or 'climate' as workplace atmosphere",
+    "Biodiversity or conservation documents that do not discuss climate drivers or impacts as a main theme"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "기업의 재생에너지 투자 뉴스처럼 기후 목표가 동기로 언급되지만 기사 주제가 투자 수익이나 사업 확장인 경우(예: '○○사, 태양광 발전소 1GW 건설 발표, 탄소중립 목표 달성 위해')를 어떻게 볼까요?",
+      "why": "기후 목표가 제목이나 요약에 명시된 기업 뉴스는 매우 많아, 이를 포함할지에 따라 코퍼스 규모가 크게 달라집니다.",
+      "recommended": "c",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 기후 대응을 명시한 기업 행동은 기후변화 대응으로 본다",
+          "clause": "INCLUDE business or investment news where the document explicitly states a climate or emissions-reduction goal as the stated purpose of the action in the title or excerpt."
+        },
+        {
+          "id": "b",
+          "label": "제외: 기후 목표가 부차적이고 주제가 사업 자체이면 제외",
+          "clause": "EXCLUDE business or investment news where the climate or emissions goal is mentioned only as background, and the main subject is revenue, market share, or project economics."
+        },
+        {
+          "id": "c",
+          "label": "포함하되 기후 정책·규제와 직접 연결된 경우만",
+          "clause": "INCLUDE business news about climate action only when it is tied to a climate policy, regulation, carbon market, or international target."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "폭염, 홍수, 가뭄 같은 극한 기상 사건 보도에서 기후변화가 원인으로 언급되는 경우(예: '역대 최고 기온 기록, 전문가들은 온난화 영향 지적')를 포함할까요?",
+      "why": "재난 보도는 기후변화를 한 줄로만 언급하는 경우가 많아, 포함 기준에 따라 뉴스 문서 대부분의 라벨이 갈립니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 기후변화가 원인이나 배경으로 명시되면 포함",
+          "clause": "INCLUDE extreme weather or disaster reports when the title or excerpt explicitly attributes the event to, or links it with, climate change or global warming."
+        },
+        {
+          "id": "b",
+          "label": "제외: 사건 보도 자체이고 기후 관련 설명이 없으면 제외",
+          "clause": "EXCLUDE extreme weather or disaster reports unless climate change is the main analytical subject of the document, not just a brief mention."
+        },
+        {
+          "id": "c",
+          "label": "중간: 기후변화가 명시되고 대응이나 영향 분석이 함께 있을 때만 포함",
+          "clause": "INCLUDE extreme weather reports only when they explicitly link the event to climate change AND discuss impacts, risks, or responses; EXCLUDE pure event reports with a single causal mention."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "에너지·환경 정책 문서에서 탄소중립이나 온실가스 감축이 여러 목표 중 하나인 경우(예: 'ESG 평가 기준 개정안', '석탄 발전 폐지 논의', '플라스틱 규제 강화')를 어떻게 다룰까요?",
+      "why": "에너지 전환과 ESG는 기후 목표와 맞닿아 있어 경계 문서가 많고, 기준에 따라 정책 뉴스 묶음 전체가 달라집니다.",
+      "recommended": "a",
+      "options": [
+        {
+          "id": "a",
+          "label": "포함: 온실가스 감축이 문서의 명시적 목표이면 포함",
+          "clause": "INCLUDE energy, ESG, or environmental policy documents whose title or excerpt names greenhouse gas reduction, carbon neutrality, or climate targets as one of the explicit goals of the policy."
+        },
+        {
+          "id": "b",
+          "label": "제외: 기후 목표가 정책의 핵심 목적일 때만 포함",
+          "clause": "INCLUDE energy or ESG policy documents only when climate or greenhouse gas targets are the primary purpose; EXCLUDE those where climate is one of several secondary goals."
+        },
+        {
+          "id": "c",
+          "label": "제외: 에너지·ESG 정책은 기후변화 주제로 보지 않음",
+          "clause": "EXCLUDE energy, ESG, and general environmental policy documents unless they explicitly discuss climate change itself as the subject."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1555 @@
+{
+  "topic": "AI와 노동",
+  "definition": "Topic: AI and labour.\nThe document must be about AI. General digitalisation or technological change without AI is EXCLUDED.\nCount automation or robotics as AI ONLY if the title or text shows AI involvement:\n  (a) it names AI, machine learning, deep learning, neural networks, generative AI, LLMs, chatbots,\n      computer vision or natural language processing; or\n  (b) it says \"intelligent\" or \"cognitive\" automation/systems/agents, or \"AI agents\"; or\n  (c) it describes systems that perceive, learn or decide by themselves (e.g. autonomous vehicles,\n      vision-guided robots, predictive models that make decisions), including algorithmic management of workers\n      (platforms assigning, rating or scheduling workers by algorithm).\nNOT AI: conventional mechanisation, industrial robots on fixed programs, rule-based software (plain RPA),\ngeneral IT systems, IoT sensors alone. \"Smart\" alone is not enough unless AI or machine learning is also mentioned.\nIf the title is ambiguous, decide from the text excerpt; if AI involvement is not shown, EXCLUDE.\nINCLUDE a document if it discusses how AI affects workers or work: jobs, employment or unemployment, tasks,\nwages, skills and skill demand, working conditions, workers' rights and unions, hiring and management of workers,\nlabour-market policy, or the livelihoods of creative workers.\nUses of AI for efficiency or automation ARE included if they could plausibly affect the existing workforce\n(e.g. replacing, reducing, deskilling or reorganising staff).\nReplacing roles previously done by people (e.g. customer-service agents replaced by bots) IS included,\neven when the story is told from the customer's point of view.\nEXCLUDE: AI technology or business news where work or workers are mentioned only in passing; AI in domains\nunrelated to work (e.g. medical diagnosis, teaching tools themselves) unless effects on workers are discussed;\ndocuments that are not about AI.\nEffects on workers or work need not be the main topic: INCLUDE when they are a substantive theme, e.g. a political,\ncultural or business story whose point involves AI threatening, replacing or reorganising workers, or AI used in place\nof artists, writers, presenters or other creative workers.\nFor organisational and management studies, INCLUDE when outcomes concern employees or individual workers (e.g. job\nperformance, individual productivity, job insecurity, wellbeing, skills, exposure of occupations to AI); EXCLUDE when\noutcomes are only at the firm or organisation level (e.g. competitive advantage, organisational agility, firm growth).\nEXCLUDE studies that only use AI or machine learning as a research, forecasting or engineering method on labour topics\n(e.g. forecasting unemployment with neural networks, predicting labour productivity, optimising workforce allocation,\ndetecting fake job postings, assessing students' skills) unless they discuss how AI affects workers or work.",
+  "definition_ref": "relevance.AI_LABOUR_DEFINITION",
+  "tag_candidates": [
+    {
+      "id": "technology/artificialintelligenceai",
+      "name": "AI (artificial intelligence)"
+    },
+    {
+      "id": "sustainable-business/market-intelligence",
+      "name": "Market intelligence"
+    },
+    {
+      "id": "australia-news/australian-intelligence",
+      "name": "Australian intelligence agencies"
+    },
+    {
+      "id": "science/seti-search-extraterrestrial-intelligence",
+      "name": "Seti (Search for Extraterrestrial Intelligence)"
+    },
+    {
+      "id": "world/inter-services-intelligence-isi",
+      "name": "Inter-Services Intelligence (ISI)"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR workforce OR wages OR \"job losses\" OR unions OR \"gig workers\" OR \"algorithmic management\")",
+        "news_tag": "",
+        "news_tag_query": "",
+        "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot) AND (worker* OR employee* OR job* OR employment OR labour OR labor OR workforce OR occupation* OR unemployment OR wage*)",
+        "paper_title_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"algorithmic management\" OR automation OR \"machine learning\") AND (worker* OR employment OR job* OR labour OR labor OR workforce OR work OR employee*)"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 145,
+            "2023": 587,
+            "2024": 561,
+            "2025": 979,
+            "2026": 1537
+          },
+          "sample": [
+            {
+              "id": "uk-news/2026/oct/24/john-healey-pledges-to-use-budget-to-harness-power-of-ai-to-bolster-britains-security",
+              "title": "John Healey pledges to use budget to harness power of AI to bolster Britain’s security",
+              "text": "Chancellor says government to commit hundreds of millions to develop ‘distinctively British’ approach to AI",
+              "date": "2026-10-24"
+            },
+            {
+              "id": "media/2026/oct/23/telegraph-job-cuts-axel-springer-owner-promises-turn-paper-ai-powered-global-business",
+              "title": "Telegraph cuts up to 100 jobs as new owner promises to turn paper into ‘AI-powered’ global business",
+              "text": "Redundancies come after paper was bought in June by European media group Axel Springer",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "games/2026/oct/23/bioware-rpg-games-ea-closure-mass-effect",
+              "title": "A farewell to BioWare, maker of some of the best games of the 21st century | Lucy James",
+              "text": "The closure of the studio responsible for some of the best games of the 21st century leaves the world of RPGs feeling smaller without the hope of another instalment of the much-loved sci-fi series",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "world/2026/oct/24/modern-life-is-stuck-in-a-sea-of-sameness-the-pursuit-of-beauty-is-a-necessary-antidote",
+              "title": "Modern life is stuck in a sea of sameness. The pursuit of beauty is a necessary antidote | Brigid Delaney",
+              "text": "Everything has become so frictionless and optimised that concerted efforts must be made to turn back towards beauty and individuality – even if it has no explicit market value",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "technology/2026/oct/23/anthropic-report-ai-workplace-shifts",
+              "title": "Experts cast doubt on Anthropic report detailing how AI has altered work at the company",
+              "text": "Anthropic claims AI will shift how work gets done and labor demand – but some experts are skeptical of the vision",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "uk-news/2026/oct/23/digested-week-house-arrest-books-about-soil",
+              "title": "Digested week: Finally gen Alpha discovers Nicole Kidman – via Adéla’s corset lyrics",
+              "text": "Plus, King Charles’s unusual gift to Aung San Suu Kyi, Larry David’s provocative essay and Andrew Scott in Elsinore",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "technology/2026/oct/23/job-guarantee-ai-mass-unemployment",
+              "title": "Is a job guarantee the solution to mass AI unemployment?",
+              "text": "An old idea springs anew as a chorus of influential voices predicts that AI may trigger crises of vast magnitude",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "business/2026/oct/23/jim-chalmers-hard-choices-economy-inflation-unemployment",
+              "title": "Jim Chalmers faces a world of hard choices where the solution to one problem makes the other worse",
+              "text": "High inflation, low growth and rising unemployment can be added to the federal treasurer’s wall of worries",
+              "date": "2026-10-23"
+            },
+            {
+              "id": "business/2026/oct/22/barclays-profits-up-as-uk-banks-brace-for-tax-increase-in-budget",
+              "title": "Barclays to cut 5,000 jobs as bank’s bosses hail AI productivity advances",
+              "text": "Equating to the loss of 5% of its 93,000 global staff, job cuts come as bank announces jump in quarterly profits",
+              "date": "2026-10-22"
+            },
+            {
+              "id": "commentisfree/2026/oct/23/three-things-the-albanese-government-could-do-right-now-to-make-people-feel-better-off",
+              "title": "Three things the Albanese government could do right now to make people feel better off",
+              "text": "There are plenty of reasons why Australians feel ‘mad as hell’ at the moment. These three economic policies could restore faith in politics and bring some relief",
+              "date": "2026-10-22"
+            },
+            {
+              "id": "news/2026/aug/03/corrections-and-clarifications",
+              "title": "Corrections and clarifications",
+              "text": "Inflammatory bowel disease | Fifa sales prospectus",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "world/2026/aug/03/guy-scott-obituary",
+              "title": "Guy Scott obituary",
+              "text": "Outspoken Zambian politician with a unique sense of humour who was acting president for 90 days",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "society/2026/aug/03/the-best-way-to-protect-nhs-patients-data",
+              "title": "The best way to protect NHS patients’ data | Letter",
+              "text": "<strong>Letter: </strong>A genuinely competitive market would prevent any single company’s decisions from putting the system at risk, says <strong>Prof</strong> <strong>Erika Denton</strong>",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "us-news/2026/aug/02/michigan-primary-democrats",
+              "title": "Democrats face most contentious – and crucial – test yet with Michigan primary",
+              "text": "Voters are faced with the thorny question of electability: who can win this purple state in November and potentially push Democrats toward a US Senate majority?",
+              "date": "2026-08-02"
+            },
+            {
+              "id": "business/2026/jul/31/bp-north-sea-oil-and-gas-business-up-for-sale",
+              "title": "BP puts North Sea oil and gas business up for sale",
+              "text": "Move will end six decades of production in area, as new CEO tries to simplify company and cut debt",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "commentisfree/2026/jul/31/mccarthyism-trump-surveillance-red-scare",
+              "title": "McCarthyism has returned to the United States – and this time it’s even more dangerous | Judith Levine",
+              "text": "Trump’s campaign of repression echoes the red scare. But now the government has bigger ambitions and more powerful tools",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "world/2026/jul/31/china-ai-jobs-workers-labour-market-technology",
+              "title": "Could AI take your job? Some workers in China already know the answer",
+              "text": "Across the country, workers are fearful about the impact of AI on their livelihoods in an increasingly fragile labour market",
+              "date": "2026-07-31"
+            },
+            {
+              "id": "business/nils-pratley-on-finance/2026/jul/30/the-outlook-gets-better-and-better-at-rolls-royce",
+              "title": "The outlook gets better and better at Rolls-Royce",
+              "text": "With fingers in various highly lucrative pies, maybe the firm becoming LSE’s most valuable isn’t as fanciful as it seems",
+              "date": "2026-07-30"
+            },
+            {
+              "id": "world/2026/jul/30/german-chancellor-friedrich-merz-chooses-pope-leo-encyclical-for-beach-read",
+              "title": "German chancellor chooses pope’s AI encyclical over pacy potboiler as holiday read",
+              "text": "With his popularity at a record low, Friedrich Merz packs the papal guide Magnifica humanitas",
+              "date": "2026-07-30"
+            },
+            {
+              "id": "commentisfree/2024/apr/17/the-media-industry-is-dying-but-i-can-still-get-paid-to-train-ai-to-replace-me",
+              "title": "The media industry is dying – but I can still get paid to train AI to replace me | Arwa Mahdawi",
+              "text": "According to an automated missive, I have the perfect set of skills to help write the first draft of AI history. It’s not a job for life, though",
+              "date": "2024-04-17"
+            },
+            {
+              "id": "technology/2024/apr/16/clustering-of-ai-firms-in-south-and-east-of-england-will-foil-levelling-up-report",
+              "title": "Clustering of AI firms in south and east of England will foil levelling up – report",
+              "text": "Hi-tech ‘golden triangle’ of Oxford, Cambridge and London risks deeper regional inequalities, says thinktank",
+              "date": "2024-04-16"
+            },
+            {
+              "id": "business/2024/apr/16/leisure-centres-scrap-biometric-systems-to-keep-tabs-on-staff-amid-uk-data-watchdog-clampdown",
+              "title": "Leisure centres scrap biometric systems to keep tabs on staff amid UK data watchdog clampdown",
+              "text": "Firms such as Serco and Virgin Active pull facial recognition and fingerprint scan systems used to monitor staff attendance",
+              "date": "2024-04-16"
+            },
+            {
+              "id": "technology/2024/apr/15/ai-burger-joint-flippy-caliexpress",
+              "title": "‘Eat the future, pay with your face’: my dystopian trip to an AI burger joint",
+              "text": "If the experience of robot-served fast-food dining is any indication, the future of sex robots is going to be very unpleasant",
+              "date": "2024-04-15"
+            },
+            {
+              "id": "business/2024/apr/15/britishvolt-gigafactory-site-sold-110m-us-private-equity-firm-blackstone-data-centre-northumberland",
+              "title": "Britishvolt ‘gigafactory’ site to be sold for £110m to US private equity firm",
+              "text": "Blackstone’s plans for data centre unlikely to generate thousands of jobs failed startup promised with Northumberland battery plant",
+              "date": "2024-04-15"
+            },
+            {
+              "id": "australia-news/2024/apr/14/students-choose-arts-degrees-in-droves-despite-huge-rise-in-fees-under-morrison-government",
+              "title": "Students choose arts degrees in droves despite huge rise in fees under Morrison government",
+              "text": "The scheme to incentivise students into other disciplines has failed to stem the ‘massive swell’ of demand for humanities",
+              "date": "2024-04-13"
+            },
+            {
+              "id": "commentisfree/2024/apr/13/we-dont-do-our-best-work-just-before-lunch-and-its-not-much-better-afterwards",
+              "title": "We don’t do our best work just before lunch, and it’s not much better afterwards | Torsten Bell",
+              "text": "Stagnating productivity might be blamed either on distracting hunger pangs or post-prandial doziness",
+              "date": "2024-04-13"
+            },
+            {
+              "id": "business/2024/apr/13/are-the-octogenarian-imf-and-world-bank-sprightly-enough-for-the-job",
+              "title": "Are octogenarian IMF and World Bank sprightly enough for the job? ",
+              "text": "Fragile recovery, low growth, global debt, AI, the climate … The organisations founded in 1944 have lots to talk about this week",
+              "date": "2024-04-13"
+            },
+            {
+              "id": "technology/2024/apr/13/smell-is-really-important-for-social-communication-how-technology-is-ruining-our-senses",
+              "title": "‘Smell is really important for social communication’: how technology is ruining our senses",
+              "text": "Scientists say an overreliance on sight and sound is having a detrimental effect on people’s wellbeing and that our devices should deliver a multisensory experience",
+              "date": "2024-04-13"
+            },
+            {
+              "id": "world/2024/apr/11/a-new-abyss-gaza-and-the-hundred-years-war-on-palestine",
+              "title": "‘A new abyss’: Gaza and the hundred years’ war on Palestine",
+              "text": "<strong>The long read</strong>: While much has changed since 7 October, the horrific events of the past six months are not unique, and do not stand outside history",
+              "date": "2024-04-11"
+            }
+          ],
+          "precision": {
+            "k": 5,
+            "n": 29,
+            "p": 0.17,
+            "ci95": [
+              0.08,
+              0.35
+            ]
+          },
+          "est_relevant_total": 657,
+          "irrelevant_examples": [
+            {
+              "title": "John Healey pledges to use budget to harness power of AI to bolster Britain’s security",
+              "why": "AI investment for national security; no discussion of effects on workers or work."
+            },
+            {
+              "title": "Telegraph cuts up to 100 jobs as new owner promises to turn paper into ‘AI-powered’ global business",
+              "why": "Job cuts alongside an AI-powered business plan, but the excerpt does not clearly tie the cuts to AI."
+            },
+            {
+              "title": "A farewell to BioWare, maker of some of the best games of the 21st century | Lucy James",
+              "why": "Obituary-style piece on a studio closure with no AI involvement shown."
+            },
+            {
+              "title": "Modern life is stuck in a sea of sameness. The pursuit of beauty is a necessary antidote | Brigid Delaney",
+              "why": "Essay on beauty and optimisation with no AI or work focus in the excerpt."
+            },
+            {
+              "title": "Digested week: Finally gen Alpha discovers Nicole Kidman – via Adéla’s corset lyrics",
+              "why": "Weekly digest unrelated to AI or work."
+            },
+            {
+              "title": "Jim Chalmers faces a world of hard choices where the solution to one problem makes the other worse",
+              "why": "Macroeconomic trade-offs with no AI involvement."
+            }
+          ],
+          "judgments": {
+            "uk-news/2026/oct/24/john-healey-pledges-to-use-budget-to-harness-power-of-ai-to-bolster-britains-security": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI investment for national security; no discussion of effects on workers or work."
+            },
+            "media/2026/oct/23/telegraph-job-cuts-axel-springer-owner-promises-turn-paper-ai-powered-global-business": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Job cuts alongside an AI-powered business plan, but the excerpt does not clearly tie the cuts to AI."
+            },
+            "games/2026/oct/23/bioware-rpg-games-ea-closure-mass-effect": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Obituary-style piece on a studio closure with no AI involvement shown."
+            },
+            "world/2026/oct/24/modern-life-is-stuck-in-a-sea-of-sameness-the-pursuit-of-beauty-is-a-necessary-antidote": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Essay on beauty and optimisation with no AI or work focus in the excerpt."
+            },
+            "technology/2026/oct/23/anthropic-report-ai-workplace-shifts": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses how AI has altered work and labour demand, based on an Anthropic report."
+            },
+            "uk-news/2026/oct/23/digested-week-house-arrest-books-about-soil": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Weekly digest unrelated to AI or work."
+            },
+            "technology/2026/oct/23/job-guarantee-ai-mass-unemployment": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Explicitly addresses AI-driven mass unemployment and job guarantee policy responses."
+            },
+            "business/2026/oct/23/jim-chalmers-hard-choices-economy-inflation-unemployment": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Macroeconomic trade-offs with no AI involvement."
+            },
+            "business/2026/oct/22/barclays-profits-up-as-uk-banks-brace-for-tax-increase-in-budget": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Announces 5,000 job cuts linked by bank bosses to AI productivity advances."
+            },
+            "commentisfree/2026/oct/23/three-things-the-albanese-government-could-do-right-now-to-make-people-feel-better-off": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "General economic policy piece with no AI involvement."
+            },
+            "news/2026/aug/03/corrections-and-clarifications": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Corrections column unrelated to AI or work."
+            },
+            "world/2026/aug/03/guy-scott-obituary": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Politician obituary with no AI or work theme."
+            },
+            "society/2026/aug/03/the-best-way-to-protect-nhs-patients-data": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Letter on NHS data market competition without AI or workers."
+            },
+            "us-news/2026/aug/02/michigan-primary-democrats": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Primary election coverage unrelated to AI or work."
+            },
+            "business/2026/jul/31/bp-north-sea-oil-and-gas-business-up-for-sale": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Oil and gas divestment with no AI involvement."
+            },
+            "commentisfree/2026/jul/31/mccarthyism-trump-surveillance-red-scare": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political commentary on surveillance; no AI effects on workers shown."
+            },
+            "world/2026/jul/31/china-ai-jobs-workers-labour-market-technology": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Directly examines how AI threatens Chinese workers' jobs and livelihoods."
+            },
+            "business/nils-pratley-on-finance/2026/jul/30/the-outlook-gets-better-and-better-at-rolls-royce": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Company financial commentary with no AI or workforce theme."
+            },
+            "world/2026/jul/30/german-chancellor-friedrich-merz-chooses-pope-leo-encyclical-for-beach-read": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Papal encyclical on AI is mentioned, but the excerpt does not show effects on work or workers."
+            },
+            "commentisfree/2024/apr/17/the-media-industry-is-dying-but-i-can-still-get-paid-to-train-ai-to-replace-me": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Writer describes being paid to train AI that will replace media workers."
+            },
+            "technology/2024/apr/16/clustering-of-ai-firms-in-south-and-east-of-england-will-foil-levelling-up-report": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Regional geography of AI firms with no discussion of workers."
+            },
+            "business/2024/apr/16/leisure-centres-scrap-biometric-systems-to-keep-tabs-on-staff-amid-uk-data-watchdog-clampdown": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Biometric monitoring of staff is a workplace-management issue, but AI involvement is not shown in the excerpt."
+            },
+            "technology/2024/apr/15/ai-burger-joint-flippy-caliexpress": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Robot-served AI burger restaurant; workforce replacement is only implied, not discussed."
+            },
+            "business/2024/apr/15/britishvolt-gigafactory-site-sold-110m-us-private-equity-firm-blackstone-data-centre-northumberland": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Battery plant site sale and data centre jobs with no AI effect on workers."
+            },
+            "australia-news/2024/apr/14/students-choose-arts-degrees-in-droves-despite-huge-rise-in-fees-under-morrison-government": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "University enrolment story with no AI involvement."
+            },
+            "commentisfree/2024/apr/13/we-dont-do-our-best-work-just-before-lunch-and-its-not-much-better-afterwards": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Productivity and lunch habits with no AI involvement."
+            },
+            "business/2024/apr/13/are-the-octogenarian-imf-and-world-bank-sprightly-enough-for-the-job": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Institutional outlook mentioning AI only in passing, with no worker effects."
+            },
+            "technology/2024/apr/13/smell-is-really-important-for-social-communication-how-technology-is-ruining-our-senses": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Sensory and wellbeing effects of technology with no AI or work focus."
+            },
+            "world/2024/apr/11/a-new-abyss-gaza-and-the-hundred-years-war-on-palestine": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Gaza history long read unrelated to AI or work."
+            }
+          }
+        }
+      },
+      "errors": [
+        "papers failed: OpenAlex 400: {\"error\":\"Invalid query parameters error.\",\"message\":\"Wildcards (* or ?) require the exact (no-stem) field. \\\"title_and_abstract.search\\\" is stemmed, so the literal text before the wildcard is removed when the work is indexed and the search returns wrong results. Use \\\"title_and_abstract.search.exac (요청: https://api.openalex.org/works?filter=publication_year%3A2022-2026%2Clanguage%3Aen%2Ctype%3Aarticle%7Cpreprint%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+%22machine+learning%22+OR+%22large+language+model%22+OR+%22algorithmic+management%22+OR+chatbot%29+AND+%28worker%2A+OR+employee%2A+OR+job%2A+OR+employment+OR+labour+OR+labor+OR+workforce+OR+occupation%2A+OR+unemployment+OR+wage%2A%29%2Ctitle.search%3A%28%22artificial+intelligence%22+OR+%22AI%22+OR+%22generative+AI%22+OR+%22algorithmic+management%22+OR+automation+OR+%22machine+learning%22%29+AND+%28worker%2A+OR+employment+OR+job%2A+OR+labour+OR+labor+OR+workforce+OR+work+OR+employee%2A%29&group_by=publication_year&api_key=***)"
+      ]
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR workforce OR wages OR \"job losses\" OR unions OR \"gig workers\" OR \"algorithmic management\")",
+        "news_tag": "technology/artificialintelligenceai",
+        "news_tag_query": "(jobs OR workers OR employment OR unemployment OR layoffs OR workforce OR wages OR \"job losses\" OR unions OR \"gig workers\" OR \"algorithmic management\" OR \"white-collar\" OR redundancies)",
+        "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot) AND (worker OR workers OR employee OR employees OR job OR jobs OR employment OR labour OR labor OR workforce OR occupation OR occupations OR unemployment OR wage OR wages)",
+        "paper_title_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"algorithmic management\" OR \"machine learning\" OR automation) AND (worker OR workers OR employment OR job OR jobs OR labour OR labor OR workforce OR employee OR employees OR occupation OR occupations)"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 145,
+            "2023": 587,
+            "2024": 561,
+            "2025": 979,
+            "2026": 1537
+          },
+          "sample": [
+            {
+              "id": "film/2026/oct/30/scariest-non-horror-movies",
+              "title": "‘I left shellshocked’: writers on their scariest non-horror movies",
+              "text": "For Halloween, Guardian writers have picked the most efficiently terrifying films outside of the horror genre from How to Have Sex to The Hunchback of Notre Dame",
+              "date": "2026-10-30"
+            },
+            {
+              "id": "global-development/2026/oct/30/electrocutions-disease-and-no-pay-how-workers-risk-exploitation-in-europes-datacentres",
+              "title": "Electrocutions, disease and no pay: how workers risk exploitation in Europe’s datacentres",
+              "text": "As thousands of datacentres are constructed across Europe, the Guardian and Investigate Europe have uncovered disturbing evidence that some workers building them are exposed to dangerous conditions and living in fear of speaking out",
+              "date": "2026-10-30"
+            },
+            {
+              "id": "commentisfree/2026/oct/29/the-guardian-view-on-online-harms-ofcom-is-failing-at-its-job",
+              "title": "The Guardian view on online harms: Ofcom is failing at its job | Editorial",
+              "text": "<strong>Editorial:</strong> Expressions of disappointment are not an adequate response to the concerning lack of safety improvements for children on social media",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "world/2026/oct/29/brazil-victory-planet-democracy-lessons-lula-win",
+              "title": "Brazil’s victory for the planet and democracy: seven lessons from Lula’s win",
+              "text": "The trouncing of the far right provides a playbook for social and environmental movements in other countries facing elections, including the US, Spain and France",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "technology/2026/oct/29/ai-agent-coworker",
+              "title": "What is it like to work when your co-workers are AI agents?",
+              "text": "Using AI for roles from executive assistants to chiefs of staff, companies are boasting about doing more with less, creating tension with their human workers",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "world/2026/oct/29/finland-criminal-investigation-google-clearing-forest-datacentre",
+              "title": "Finland launches criminal investigation into Google’s clearing of forest for datacentre site",
+              "text": "Authorities allege company may have breached Finnish environmental laws by forgoing required impact assessment ",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "business/2026/oct/29/economy-growth-third-quarter",
+              "title": "US economy grows faster than expected but inflation rises to 3.7%",
+              "text": "Commerce department data contrasts with sharp deterioration in consumer sentiment as midterms loom",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "technology/ng-interactive/2026/oct/29/psychics-push-back-ai-readings",
+              "title": "Computerized clairvoyance: psychics push back against AI-generated readings",
+              "text": "Human practitioners warn computer-generated offerings lack the empathy and connection central to divination",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "travel/2026/oct/29/the-secret-life-of-the-scream-park-fear-fainting-clowns-and-code-brown",
+              "title": "Behind the scenes at the scream park: fear, fainting, clowns – and ‘code brown’",
+              "text": "At Norfolk’s ‘premier scare attraction’ there are ghouls, chainsaws, satanic cults and a haunted hospital. But what goes on behind the scenes?",
+              "date": "2026-10-29"
+            },
+            {
+              "id": "technology/2026/oct/02/lobbyist-palantir-martha-dalton-andy-burnham",
+              "title": "Recent lobbyist for Palantir had key role in helping Andy Burnham become PM",
+              "text": "Exclusive: Martha Dalton worked closely with Burnham’s team on byelection that secured his return to parliament",
+              "date": "2026-10-02"
+            },
+            {
+              "id": "politics/2026/oct/02/will-slot-machine-tax-result-in-shop-closures-job-losses",
+              "title": "Would a gambling tax rise in the budget really shut shops and cost jobs?",
+              "text": "Most of the betting industry is urging the chancellor not to double slot machine duty to raise up to £460m more a year",
+              "date": "2026-10-02"
+            },
+            {
+              "id": "commentisfree/2026/oct/02/we-dont-need-to-panic-about-ai-we-need-to-hold-its-creators-accountable",
+              "title": "We don’t need to panic about AI. We need to hold its creators accountable when things go wrong | John Quiggin",
+              "text": "If a chatbot prompt like ‘find Australian medicine statistics’ results in a website breach, the responsibility does not lie with a piece of code",
+              "date": "2026-10-02"
+            },
+            {
+              "id": "commentisfree/2026/oct/01/andy-burnham-sadiq-khan-hope-labour-rejoining-the-eu-brexit-growth-security",
+              "title": "Burnham is right that ‘hope comes from honesty’. That’s why Labour must make the case for rejoining the EU | Sadiq Khan",
+              "text": "Brexit was a disastrous act of national self-harm. Britain needs EU membership to bring growth and security in an increasingly volatile world, says London mayor Sadiq Khan",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "us-news/2026/oct/01/trump-conspiratorial-attacks-repressive-playbook",
+              "title": "‘Page one of repressive playbook’: critics warn of Trump’s conspiratorial attacks",
+              "text": "President’s outlandish and extensive conspiracy theories endanger US freedoms, health and science, experts say",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "commentisfree/2026/oct/01/britain-is-running-out-of-scaffolders",
+              "title": "Britain’s scaffolding should be a source of national pride - instead we’re struggling to recruit workers | Adrian Chiles",
+              "text": "My dad and grandad were scaffolders. I even did it myself for a short time. It’s brutally hard work – but it’s something the tech bros will never take away, writes Adrian Chiles",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "world/2026/oct/01/venezuela-hugo-chavez-supporters-critical-delcy-rodriguez-embrace-of-trump",
+              "title": "‘It’s utter surrealism’: Venezuela’s Chavistas lament government’s embrace of Trump",
+              "text": "Diehard Hugo Chávez supporters struggle to comprehend ideological U-turn being executed by Delcy Rodríguez’s interim administration",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "australia-news/2026/oct/01/australia-at-risk-from-major-global-financial-shock-reserve-bank-warns",
+              "title": "First home buyers with big loans among those most at risk of falling into negative equity, RBA warns ",
+              "text": "Central bank estimates fewer than one in 100 borrowers owe more on their home than its worth",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "tv-and-radio/2026/oct/01/south-park-has-ai-datacentres-sentient-penises-and-a-billionaire-problem-in-more-ways-than-one",
+              "title": " South Park has ​​AI datacentres​, sentient penises ​and a billionaire problem – in more ways than one",
+              "text": "​M​att Parker and Trey Stone t​ake aim at the obscenely wealthy ​in the latest episode – but it feels harder now to forget how wealthy they are",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "news/ng-interactive/2026/oct/01/fixer-financier-spymaster-how-the-uaes-sheikh-tahnoon-is-setting-his-sights-on-ai-dominance",
+              "title": "Fixer, financier, spymaster: how the UAE’s Sheikh Tahnoon is setting his sights on AI dominance",
+              "text": "<strong>The long read: </strong>The Emirati royal is increasingly influential on the world stage. Some see him as a visionary. Others compare him to a Bond villain. Who is he?<strong><br></strong>",
+              "date": "2026-10-01"
+            },
+            {
+              "id": "commentisfree/2026/sep/28/ai-extinction-threats",
+              "title": "AI leaders have known about the extinction threat for decades | Judith Levine",
+              "text": "Scientists and entrepreneurs knew the dangers of AI a quarter-century ago. But animated by curiosity and profit, they went ahead anyway",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "commentisfree/2026/sep/28/job-interviews-are-a-weird-business-but-whats-the-alternative",
+              "title": "Job interviews are a weird business – but what’s the alternative? | Emma Beddington",
+              "text": "Given the biased nature of the interview process, the recent kerfuffle about taking iced coffee in with you may be the least of our worries, writes Emma Beddington",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "australia-news/2026/sep/28/extra-1000-prison-beds-announced-in-nsw-as-union-warns-against-arresting-our-way-out-of-domestic-violence-ntwnfb",
+              "title": "Extra 1,000 prison beds announced in NSW as union warns against arresting ‘our way out of domestic violence’",
+              "text": "Minns government to spend $47.1m to recommission part of Silverwater jail while PSA says prison alone will not end violent behaviour",
+              "date": "2026-09-28"
+            },
+            {
+              "id": "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed",
+              "title": "‘I can’t be the mum I want to be’: why does parenthood feel so impossible for millennial mothers?",
+              "text": "Women today are more educated, more employed and more engaged in childcare than generations before them. Is there any way out of the total overwhelm?",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power",
+              "title": "Democracy blindsides Silicon Valley’s power players looking to transform the world with AI",
+              "text": "‘The push against datacenters speaks to the frustration of people who don’t feel they are making the choices in their lives’",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "uk-news/2026/sep/27/people-are-standing-up-and-fighting-back-north-devon-ai-datacentre",
+              "title": "‘People are standing up and fighting back’: the north Devon revolt against a vast AI datacentre",
+              "text": "Plans for one of Europe’s largest AI campuses in a Unesco-designated reserve have sparked a fierce local backlash",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "news/ng-interactive/2026/sep/27/i-turbocharged-my-career-then-pressed-eject-why-couples-are-getting-divorced-later",
+              "title": "‘I turbocharged my career then pressed eject’: why couples are getting divorced later",
+              "text": "Financial pressures, legal changes and shifting attitudes may help explain why couples are staying married for longer",
+              "date": "2026-09-27"
+            },
+            {
+              "id": "australia-news/2026/sep/27/victoria-was-ruthless-in-its-quest-to-become-the-datacentre-capital-of-australia-why-has-it-hit-the-brakes",
+              "title": "Victoria was ‘ruthless’ in its quest to become the datacentre capital of Australia. Why has it hit the brakes? ",
+              "text": "With community concerns about datacentres becoming impossible to ignore, the state Labor government has changed course ",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "politics/2026/sep/26/burnham-pledges-radical-change-labour-conference-exclusive",
+              "title": "‘I can deliver’: Burnham pledges radical change on eve of Labour conference",
+              "text": "Exclusive: UK prime minister says delivering fiscal stability would be ‘crucial’ to be able to fix bigger problems",
+              "date": "2026-09-26"
+            },
+            {
+              "id": "us-news/2026/sep/26/beth-macy-congress-run-virginia",
+              "title": "‘I’m not JD Vance’: the Appalachia memoir author running for Congress",
+              "text": "Beth Macy, author of Dopesick, is drawing on her reporting experience to win Virginia voters in a longtime Republican district",
+              "date": "2026-09-26"
+            }
+          ],
+          "precision": {
+            "k": 1,
+            "n": 28,
+            "p": 0.04,
+            "ci95": [
+              0.01,
+              0.18
+            ]
+          },
+          "est_relevant_total": 136,
+          "irrelevant_examples": [
+            {
+              "title": "‘I left shellshocked’: writers on their scariest non-horror movies",
+              "why": "Film recommendations with no AI or work theme."
+            },
+            {
+              "title": "Electrocutions, disease and no pay: how workers risk exploitation in Europe’s datacentres",
+              "why": "Concerns datacentre construction workers' conditions, with no AI involvement shown."
+            },
+            {
+              "title": "Brazil’s victory for the planet and democracy: seven lessons from Lula’s win",
+              "why": "Political analysis of Brazil's election with no AI or work theme."
+            },
+            {
+              "title": "Finland launches criminal investigation into Google’s clearing of forest for datacentre site",
+              "why": "Environmental investigation into a datacentre site, not AI effects on workers."
+            },
+            {
+              "title": "US economy grows faster than expected but inflation rises to 3.7%",
+              "why": "General macroeconomic news with no AI or labour theme."
+            },
+            {
+              "title": "Computerized clairvoyance: psychics push back against AI-generated readings",
+              "why": "AI-generated psychic readings; no discussion of workers or work effects beyond practitioners' concerns about business."
+            }
+          ],
+          "judgments": {
+            "film/2026/oct/30/scariest-non-horror-movies": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Film recommendations with no AI or work theme."
+            },
+            "global-development/2026/oct/30/electrocutions-disease-and-no-pay-how-workers-risk-exploitation-in-europes-datacentres": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Concerns datacentre construction workers' conditions, with no AI involvement shown."
+            },
+            "commentisfree/2026/oct/29/the-guardian-view-on-online-harms-ofcom-is-failing-at-its-job": {
+              "label": null,
+              "relevant": null,
+              "reason": "미판정(출력 누락)"
+            },
+            "world/2026/oct/29/brazil-victory-planet-democracy-lessons-lula-win": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political analysis of Brazil's election with no AI or work theme."
+            },
+            "technology/2026/oct/29/ai-agent-coworker": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Directly examines how AI agents replacing human roles affect workers and create tension with human co-workers."
+            },
+            "world/2026/oct/29/finland-criminal-investigation-google-clearing-forest-datacentre": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Environmental investigation into a datacentre site, not AI effects on workers."
+            },
+            "business/2026/oct/29/economy-growth-third-quarter": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "General macroeconomic news with no AI or labour theme."
+            },
+            "technology/ng-interactive/2026/oct/29/psychics-push-back-ai-readings": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI-generated psychic readings; no discussion of workers or work effects beyond practitioners' concerns about business."
+            },
+            "travel/2026/oct/29/the-secret-life-of-the-scream-park-fear-fainting-clowns-and-code-brown": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Scare attraction behind-the-scenes story with no AI content."
+            },
+            "technology/2026/oct/02/lobbyist-palantir-martha-dalton-andy-burnham": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Lobbying story about Palantir and politics, with no discussion of AI effects on workers."
+            },
+            "politics/2026/oct/02/will-slot-machine-tax-result-in-shop-closures-job-losses": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Gambling tax and job losses, with no AI involvement."
+            },
+            "commentisfree/2026/oct/02/we-dont-need-to-panic-about-ai-we-need-to-hold-its-creators-accountable": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI accountability and security breach commentary, with no discussion of workers or work."
+            },
+            "commentisfree/2026/oct/01/andy-burnham-sadiq-khan-hope-labour-rejoining-the-eu-brexit-growth-security": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political commentary on EU membership with no AI content."
+            },
+            "us-news/2026/oct/01/trump-conspiratorial-attacks-repressive-playbook": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political story about conspiracy theories, with no AI or labour theme."
+            },
+            "commentisfree/2026/oct/01/britain-is-running-out-of-scaffolders": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Recruitment of scaffolders; mentions tech bros only in passing with no AI shown."
+            },
+            "world/2026/oct/01/venezuela-hugo-chavez-supporters-critical-delcy-rodriguez-embrace-of-trump": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Venezuelan politics with no AI or labour theme."
+            },
+            "australia-news/2026/oct/01/australia-at-risk-from-major-global-financial-shock-reserve-bank-warns": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Household mortgage risk story with no AI or work theme."
+            },
+            "tv-and-radio/2026/oct/01/south-park-has-ai-datacentres-sentient-penises-and-a-billionaire-problem-in-more-ways-than-one": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "TV satire on AI datacentres and billionaires; no substantive worker or labour theme."
+            },
+            "news/ng-interactive/2026/oct/01/fixer-financier-spymaster-how-the-uaes-sheikh-tahnoon-is-setting-his-sights-on-ai-dominance": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Profile of a UAE figure's AI ambitions with no discussion of workers."
+            },
+            "commentisfree/2026/sep/28/ai-extinction-threats": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "About AI extinction risk with no discussion of workers or work."
+            },
+            "commentisfree/2026/sep/28/job-interviews-are-a-weird-business-but-whats-the-alternative": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Job interview bias commentary with no AI involvement shown."
+            },
+            "australia-news/2026/sep/28/extra-1000-prison-beds-announced-in-nsw-as-union-warns-against-arresting-our-way-out-of-domestic-violence-ntwnfb": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Prison policy story with no AI content."
+            },
+            "lifeandstyle/2026/sep/28/parenthood-millennial-mothers-overwhelmed": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Parenthood and work-family story with no AI content."
+            },
+            "technology/ng-interactive/2026/sep/27/democracy-ai-datacenters-power": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Covers public backlash to AI datacentres, which may touch on jobs but the excerpt does not show worker effects."
+            },
+            "uk-news/2026/sep/27/people-are-standing-up-and-fighting-back-north-devon-ai-datacentre": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Local opposition to an AI datacentre in north Devon, with no worker or labour theme shown."
+            },
+            "news/ng-interactive/2026/sep/27/i-turbocharged-my-career-then-pressed-eject-why-couples-are-getting-divorced-later": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Divorce trends story with no AI content."
+            },
+            "australia-news/2026/sep/27/victoria-was-ruthless-in-its-quest-to-become-the-datacentre-capital-of-australia-why-has-it-hit-the-brakes": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre policy and community concerns, with no AI-labour link shown."
+            },
+            "politics/2026/sep/26/burnham-pledges-radical-change-labour-conference-exclusive": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "UK political story on fiscal policy with no AI or labour theme."
+            },
+            "us-news/2026/sep/26/beth-macy-congress-run-virginia": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Congressional campaign profile with no AI content."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 20,
+            "2023": 229,
+            "2024": 165,
+            "2025": 335,
+            "2026": 611
+          },
+          "sample": [
+            {
+              "id": "lifeandstyle/2026/oct/06/is-this-the-end-of-the-british-school-photo",
+              "title": "Is this the end of the British school photo?",
+              "text": "For generations, professional photographers have captured the country’s pupils in all their awkward glory. But an increasing number of parents are using AI to avoid paying them",
+              "date": "2026-10-06"
+            },
+            {
+              "id": "commentisfree/2026/oct/06/great-replacement-theory-ai",
+              "title": "Rightwing ‘great replacement’ fears mask tech's real great replacement | Jason Stanley",
+              "text": "While adherents to the racist theory condemn a shadowy global elite, Silicon Valley is working toward the replacement of humans with AI",
+              "date": "2026-10-06"
+            },
+            {
+              "id": "technology/2026/oct/06/ai-misuse-brand-reputation",
+              "title": "Misuse of AI is brands’ top reputational threat, new survey says",
+              "text": "The findings come after warnings from tech leaders that AI placed in the wrong hands could trigger larger threats such as nuclear war or bioweaponry destruction",
+              "date": "2026-10-06"
+            },
+            {
+              "id": "uk-news/2026/oct/06/drax-datacentre-yearly-co2-emissions-gatwick-flights-analysis",
+              "title": "Drax datacentre could create nearly twice the yearly emissions of all Gatwick flights",
+              "text": "Exclusive: Campaign group’s analysis of North Yorkshire plans finds datacentre would have to burn 4.9m tonnes of wood a year",
+              "date": "2026-10-06"
+            },
+            {
+              "id": "media/2026/oct/06/openai-australia-parliament-inquiry-jason-kwon",
+              "title": "OpenAI has ‘work to do to rebuild trust’ in Australia, executive tells AI inquiry",
+              "text": "Anthropic tells inquiry it ‘never tried to dictate’ Australian copyright rules as the ABC says copyright laws do not need changing",
+              "date": "2026-10-06"
+            },
+            {
+              "id": "us-news/2026/oct/04/trump-jay-clayton-white-house-ai-czar",
+              "title": "Trump names intelligence chief Jay Clayton as new White House AI czar",
+              "text": "Clayton had said AI was a ‘gamechanger’ but also posed ‘a threat’ during his confirmation hearing",
+              "date": "2026-10-04"
+            },
+            {
+              "id": "australia-news/2026/oct/05/queensland-data-centre-anthropic-western-downs-dalby",
+              "title": "Rural Queenslanders have seen gas projects come and go – but a 725-hectare datacentre poses a whole new level of ‘stupidity’",
+              "text": "Residents of Dalby may soon live beside a $31bn datacentre. The premier sees ‘opportunity’ for the state – but others fear AI’s global creep",
+              "date": "2026-10-04"
+            },
+            {
+              "id": "technology/2026/oct/03/california-ai-laws-worker-protection",
+              "title": "California’s new laws target workers’ biggest fear of AI taking their jobs",
+              "text": "The state, which is home to many AI companies, is one of the first to roll out workplace regulations targeting the technology",
+              "date": "2026-10-03"
+            },
+            {
+              "id": "us-news/2026/oct/02/midterms-ai-ballot-privacy",
+              "title": "Georgia holds emergency meeting on AI exposing voters’ secret ballots",
+              "text": "A Princeton researcher found that publicly available election records could be combined with AI to link voters to their ballots",
+              "date": "2026-10-02"
+            },
+            {
+              "id": "australia-news/2026/oct/03/openais-medicare-attack-has-exposed-australias-tech-debt-fixing-it-could-bring-a-big-bill-for-taxpayers",
+              "title": "OpenAI’s Medicare attack has exposed Australia’s ‘tech debt’. Fixing it could bring a big bill for taxpayers",
+              "text": "Home affairs department orders all federal government agencies to conduct review of ‘legacy technology’ amid fallout from AI agent hacks ",
+              "date": "2026-10-02"
+            },
+            {
+              "id": "business/2026/sep/05/food-delivery-riders-platforms-open-ai-black-box-cut-pay",
+              "title": "Food delivery riders call on platforms to open up AI ‘black box’ they say has cut pay",
+              "text": "Workers who blame algorithms for lowering their earnings are getting help from academics to find out how the system works",
+              "date": "2026-09-05"
+            },
+            {
+              "id": "commentisfree/2026/sep/05/as-ai-madness-encroaches-we-need-human-connection-more-than-ever",
+              "title": "As AI madness encroaches, we need human connection more than ever. But we’ll have to fight for it | Van Badham",
+              "text": "We don’t want the isolating, automated outputs tech lords are selling us. We’re yearning for a shared frame of reference",
+              "date": "2026-09-04"
+            },
+            {
+              "id": "uk-news/2026/sep/03/hundreds-holyrood-pause-scotland-datacentre-boom-ai",
+              "title": "Hundreds gather to urge Scottish government to pause datacentre boom",
+              "text": "Opposition mounts as at least 20 projects proposed, including one in Fife billed as second largest in world",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "sport/2026/sep/03/bill-simmons-ai-ads-podcast-ringer",
+              "title": "Bill Simmons’s embrace of ChatGPT is a breach of his website’s creative spirit",
+              "text": "The founder of The Ringer and Grantland was famous for discovering and developing writers. Now he is promoting a technology eroding the creative industries",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "commentisfree/2026/sep/03/china-demise-predicted-west-ai-revolution",
+              "title": "China’s demise was gleefully predicted by the west – meanwhile, it built an AI revolution | Larry Elliott",
+              "text": "Free AI models that are as good as the investment-hungry US versions will disrupt global markets, and offer Britain a lesson, says Guardian columnist Larry Elliott",
+              "date": "2026-09-03"
+            },
+            {
+              "id": "technology/2026/sep/02/uber-drivers-europe-legal-action-ai-algorithm",
+              "title": "Uber drivers launch European class action over ‘soulless’ and ‘scary’ AI algorithm",
+              "text": "Landmark lawsuit claims tech company’s pay-setting system has breached privacy laws and pushed down earnings",
+              "date": "2026-09-02"
+            },
+            {
+              "id": "technology/2026/sep/02/architect-of-uks-ai-strategy-joins-anthropic",
+              "title": "Architect of UK’s AI strategy joins Anthropic amid conflict of interest warning",
+              "text": "Matt Clifford will stay as chair of government funding body for tech projects alongside his senior role at US firm",
+              "date": "2026-09-02"
+            },
+            {
+              "id": "uk-news/2026/sep/02/uk-datacentres-ai-boom-foi-environment",
+              "title": "UK government does not know what datacentres are being used for, FoI request shows",
+              "text": "Lack of information raises fears over environmental impact of the AI boom",
+              "date": "2026-09-02"
+            },
+            {
+              "id": "technology/2026/sep/02/ai-jobs-freelance-cleanup",
+              "title": "Freelancers are getting buried with ‘soulless’ AI slop cleanup: ‘It’s a shame we need to do it’",
+              "text": "As more companies turn to AI, they’re hiring freelancers to clean up its mistakes rather than create original work",
+              "date": "2026-09-02"
+            },
+            {
+              "id": "australia-news/2026/sep/02/we-have-had-enough-thousands-of-staff-at-the-university-of-sydney-walk-off-the-job-over-ai-job-security",
+              "title": "‘We have had enough’: thousands of University of Sydney staff walk off the job over AI and job security",
+              "text": "Hundreds of university staff were stationed at picket lines, calling for stronger protections around the use of AI",
+              "date": "2026-09-02"
+            },
+            {
+              "id": "business/grogonomics/2026/aug/27/ai-boom-noisy-energy-hungry-datacentres-construction-economy",
+              "title": "What will we get out of the AI boom? The data suggests lots of noisy, energy-hungry datacentres and not much else ",
+              "text": "Booms in investment usually lead to economic growth. But this one looks unlikely to translate into better living standards for Australians",
+              "date": "2026-08-26"
+            },
+            {
+              "id": "us-news/2026/aug/26/ohio-datacenter-reaction",
+              "title": "Hope and concern swirl for Ohioans around ‘world’s largest datacenter’",
+              "text": "Piketon datacenter promises to generate thousands of jobs, but environmental groups voice concern over project",
+              "date": "2026-08-26"
+            },
+            {
+              "id": "technology/2026/aug/26/bill-gates-human-reserved-jobs-ai-takeover",
+              "title": "Bill Gates calls for ‘human-reserved’ jobs in face of AI takeover",
+              "text": "In 6,000-word essay Microsoft co-founder also expresses concern governments not prepared for technology’s impact ",
+              "date": "2026-08-26"
+            },
+            {
+              "id": "world/2026/aug/26/china-ai-companion-relationships-marriage-birth-rate-concern",
+              "title": "In China, talking to AI is normal. Now the government fears it might replace human intimacy",
+              "text": "Companion bots are being regulated over worries they foster ‘emotional dependence’ and young people could stop marrying and having families",
+              "date": "2026-08-26"
+            },
+            {
+              "id": "us-news/2026/aug/25/ken-paxton-datacenters-plan-texas",
+              "title": "Trump-backed Ken Paxton unveils ‘Texas first’ datacenter plan aimed at ‘negative impact’ ",
+              "text": "The Republican Senate candidate announced the plan with a graphic flagged as ‘Made with AI’",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "commentisfree/2026/aug/25/ai-mathematics-careers",
+              "title": "No, AI doesn’t mean the end of mathematics – at least not yet | Bruce Schneier and Kasra Rafi",
+              "text": "Mathematicians are raising concerns that the technology could kill their profession. But they still have abilities AI doesn’t",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "commentisfree/2026/aug/25/war-loudcasting-british-nudging-phones-public",
+              "title": "The war on ‘loudcasting’ phones can be won, but it will take some very British nudging | Dan Hancox",
+              "text": "Although mobiles blared in public are nothing new, this crop of headphone-dodging irritants are truly maddening. It’s time to take them on, says Dan Hancox, a writer and editor covering music, politics and cities",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "uk-news/2026/aug/25/never-seen-this-level-of-objection-scotland-pushes-back-against-datacentre-boom",
+              "title": "‘Never seen this level of objection’: Scotland pushes back against datacentre boom",
+              "text": "Holyrood ‘inching towards moratorium’ amid concerns over massive proposed developments in Auchtertool and beyond",
+              "date": "2026-08-25"
+            },
+            {
+              "id": "technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs",
+              "title": "‘Digging the grave of my profession’: the Hollywood creatives training AI to do their jobs",
+              "text": "Amid a jobs slump, award-winning writers, directors and producers taking on sometimes lucrative temp work teaching AI skills such as screenwriting and production",
+              "date": "2026-08-22"
+            },
+            {
+              "id": "technology/ng-interactive/2026/aug/19/meta-glasses-privacy-surveillance",
+              "title": "Did someone wearing Meta Glasses film you today? Are you sure?",
+              "text": "People say they’ve been secretly filmed in their own homes, at concerts and at work. Are the wildly popular smartglasses the final nail in the coffin of personal privacy?",
+              "date": "2026-08-19"
+            }
+          ],
+          "precision": {
+            "k": 8,
+            "n": 30,
+            "p": 0.27,
+            "ci95": [
+              0.14,
+              0.44
+            ]
+          },
+          "est_relevant_total": 363,
+          "irrelevant_examples": [
+            {
+              "title": "Is this the end of the British school photo?",
+              "why": "AI used by parents to avoid paying school photographers, which touches on livelihoods of photographers but the excerpt is thin on worker impact."
+            },
+            {
+              "title": "Rightwing ‘great replacement’ fears mask tech's real great replacement | Jason Stanley",
+              "why": "Commentary on replacing humans with AI, but the excerpt is broad and does not clearly address labour or jobs."
+            },
+            {
+              "title": "Misuse of AI is brands’ top reputational threat, new survey says",
+              "why": "Brand reputational risk from AI misuse, with no discussion of workers or work."
+            },
+            {
+              "title": "Drax datacentre could create nearly twice the yearly emissions of all Gatwick flights",
+              "why": "Datacentre emissions analysis with no AI labour angle."
+            },
+            {
+              "title": "OpenAI has ‘work to do to rebuild trust’ in Australia, executive tells AI inquiry",
+              "why": "AI company policy and copyright inquiry with no worker-focused theme in the excerpt."
+            },
+            {
+              "title": "Trump names intelligence chief Jay Clayton as new White House AI czar",
+              "why": "Appointment news about an AI czar with no discussion of effects on workers."
+            }
+          ],
+          "judgments": {
+            "lifeandstyle/2026/oct/06/is-this-the-end-of-the-british-school-photo": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI used by parents to avoid paying school photographers, which touches on livelihoods of photographers but the excerpt is thin on worker impact."
+            },
+            "commentisfree/2026/oct/06/great-replacement-theory-ai": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Commentary on replacing humans with AI, but the excerpt is broad and does not clearly address labour or jobs."
+            },
+            "technology/2026/oct/06/ai-misuse-brand-reputation": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Brand reputational risk from AI misuse, with no discussion of workers or work."
+            },
+            "uk-news/2026/oct/06/drax-datacentre-yearly-co2-emissions-gatwick-flights-analysis": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre emissions analysis with no AI labour angle."
+            },
+            "media/2026/oct/06/openai-australia-parliament-inquiry-jason-kwon": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI company policy and copyright inquiry with no worker-focused theme in the excerpt."
+            },
+            "us-news/2026/oct/04/trump-jay-clayton-white-house-ai-czar": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Appointment news about an AI czar with no discussion of effects on workers."
+            },
+            "australia-news/2026/oct/05/queensland-data-centre-anthropic-western-downs-dalby": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre land-use and community story without worker effects."
+            },
+            "technology/2026/oct/03/california-ai-laws-worker-protection": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Covers new California laws regulating AI in the workplace to address workers' fears of job loss."
+            },
+            "us-news/2026/oct/02/midterms-ai-ballot-privacy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Election privacy risk from AI with no labour content."
+            },
+            "australia-news/2026/oct/03/openais-medicare-attack-has-exposed-australias-tech-debt-fixing-it-could-bring-a-big-bill-for-taxpayers": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Government tech debt and AI agent hacks, with no discussion of workers."
+            },
+            "business/2026/sep/05/food-delivery-riders-platforms-open-ai-black-box-cut-pay": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Food delivery riders say algorithmic pay systems cut their earnings and seek transparency."
+            },
+            "commentisfree/2026/sep/05/as-ai-madness-encroaches-we-need-human-connection-more-than-ever": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "General essay on human connection and AI outputs with no worker focus."
+            },
+            "uk-news/2026/sep/03/hundreds-holyrood-pause-scotland-datacentre-boom-ai": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre planning opposition with no discussion of work or workers."
+            },
+            "sport/2026/sep/03/bill-simmons-ai-ads-podcast-ringer": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Criticises AI promotion in a media business that discovered writers, touching creative workers, but the labour effect is not clearly a substantive theme."
+            },
+            "commentisfree/2026/sep/03/china-demise-predicted-west-ai-revolution": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Geopolitics and AI models market story with no labour content."
+            },
+            "technology/2026/sep/02/uber-drivers-europe-legal-action-ai-algorithm": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Uber drivers sue over an algorithmic pay-setting system that reduced their earnings."
+            },
+            "technology/2026/sep/02/architect-of-uks-ai-strategy-joins-anthropic": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Government appointment and conflict-of-interest story with no worker effects."
+            },
+            "uk-news/2026/sep/02/uk-datacentres-ai-boom-foi-environment": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre transparency and environmental concerns with no labour angle."
+            },
+            "technology/2026/sep/02/ai-jobs-freelance-cleanup": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Freelancers doing clean-up of AI errors instead of original creative work, a work and job-type shift caused by AI."
+            },
+            "australia-news/2026/sep/02/we-have-had-enough-thousands-of-staff-at-the-university-of-sydney-walk-off-the-job-over-ai-job-security": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "University staff strike over AI job security and protections, a clear workers' rights and union issue."
+            },
+            "business/grogonomics/2026/aug/27/ai-boom-noisy-energy-hungry-datacentres-construction-economy": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Economic analysis of datacentre investment and living standards without a substantive worker theme."
+            },
+            "us-news/2026/aug/26/ohio-datacenter-reaction": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre jobs promise and environmental concern; job creation is mentioned only in passing and AI is not central."
+            },
+            "technology/2026/aug/26/bill-gates-human-reserved-jobs-ai-takeover": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses AI's impact on jobs and calls for human-reserved work and governments' preparedness."
+            },
+            "world/2026/aug/26/china-ai-companion-relationships-marriage-birth-rate-concern": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Companion chatbots and intimacy regulation with no labour content."
+            },
+            "us-news/2026/aug/25/ken-paxton-datacenters-plan-texas": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political datacentre plan with AI-made graphic but no worker effects."
+            },
+            "commentisfree/2026/aug/25/ai-mathematics-careers": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Addresses mathematicians' concern that AI could kill their profession and what abilities AI lacks."
+            },
+            "commentisfree/2026/aug/25/war-loudcasting-british-nudging-phones-public": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Mobile phone noise in public, not about AI or work."
+            },
+            "uk-news/2026/aug/25/never-seen-this-level-of-objection-scotland-pushes-back-against-datacentre-boom": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Datacentre planning objections with no discussion of workers or AI labour effects."
+            },
+            "technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Hollywood writers and producers train AI to do their own jobs amid a jobs slump, directly about creative workers."
+            },
+            "technology/ng-interactive/2026/aug/19/meta-glasses-privacy-surveillance": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Privacy and surveillance by smartglasses; workplace filming is mentioned only in passing and AI is not central."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 300,
+            "2023": 459,
+            "2024": 1042,
+            "2025": 2309,
+            "2026": 4546
+          },
+          "abstract_rate": 0.845,
+          "sample": [
+            {
+              "id": "W7234717288",
+              "title": "When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks",
+              "text": "**When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks** **Kewei Qiu** School of Labor Economics, Capital University of Economics and Business, Beijing 100070, China **Abstract:** Generative artificial intelligence (GenAI) breaks the labor-augmenting attribute of traditional technologies and evolves into a new production factor capable of substituting labor at all skill levels, thereby overturning the traditional human-machine division of labor and triggering structural shocks to labor markets. Grounded in Marxist political economy and neoclassical endogenous growth theory, this paper adopts a counterfactual comparative analytical framework to systematically interpret the dual shock mechanisms distinguishing GenAI from conventional automation: cross-industry and cross-skill universal task substitution, as well as lagging creation of emerging jobs. It further clarifies the internal logic linking such mechanisms to structural unemployment, wage polarization and insufficient aggregate effective demand. This study identifies three algorithmically irreplaceable human strengths: context-aware adaptive reasoning, authentic emotional value output, and normative ethical judgment, which constitute rigid barriers to full automation and lay the foundation for human–AI symbiosis. To resolve the zero-sum tradeoff between technological innovation and labor welfare, this paper constructs a three-dimensional governance framework consisting of value reconstruction, institutional risk prevention and algorithmic ethical supervision, and proposes operable institutional solutions including mandatory pre-implementation employment impact assessment, human capital system reform, and progressive redistribution of AI productivity rents. This research enriches the theoretical system of technology-labor matching in the intelligent era and provides theoretical support and policy references for mitigating the negative labor externalities of artificial intelligence and fostering inclusive, high-quality development of labor markets. **Keywords:** Generative Artificial Intelligence; Labor Market Restructuring; Human–AI Symbiosis; Task Substitution Mechanism; Employment Impact Assessment; Technological Displacement **Citation:** Qiu, K. (2026). When Artificial Intelligence Becomes a Labor Substitute: Labor Market Restructuring and Institutional Pathways for Human–AI Symbiosis Under Generative AI Shocks. Social Sciences and Humanities Inquiry, 48–57. https://doi.org/10.67728/sshi.2026.015",
+              "date": "2026"
+            },
+            {
+              "id": "W4415518173",
+              "title": "THE MODERATING ROLE OF GENERAL ATTITUDE TOWARD ARTIFICIAL INTELLIGENCE IN THE EFFECT OF JOB STRESS ON PROACTIVE BEHAVIOR",
+              "text": "The aim of this study is to examine the moderating role of general attitude toward artificial intelligence in the effect of job stress on proactive behavior, based on Affective Events Theory. The sample of the study consisted of healthcare professionals. The data were collected at two different times using a convenience sampling method and a longitudinal research design; data from 205 participants were analyzed using simple linear regression and the PROCESS Macro (Model 1). The results of the analysis showed that general attitude toward artificial intelligence had a moderating role in the relationship between job stress and proactive behavior. This study contributes to the development of Affective Events Theory through an AI-based theoretical perspective. Another original aspect of this study is the use of an artificial intelligence-based analysis approach. In this respect, the study further contributes by comparing the results of traditional analysis methods with those of artificial intelligence-based approaches.",
+              "date": "2025"
+            },
+            {
+              "id": "W7228292836",
+              "title": "AI adoption and supply chain resilience in MSMEs: Mediating role of employee adaptive behaviour",
+              "text": "This study examined the relationships between Artificial Intelligence Adoption (AIA), Organizational Culture (OC), and Supply Chain Resilience (SCR), mediated by Employee Adaptive Behaviour (EAB) in Micro, Small, and Medium Enterprises (MSMEs). This study fills a gap by merging technological, organizational, and behavioural aspects to understand the adoption of AI and supply chain resilience. The design was quantitative and cross-sectional, with questionnaires given to 327 respondents from five supply-chain-related organizations. To examine the structural relationships, Partial Least Squares Structural Equation Modeling (PLS-SEM) was used. The findings indicate that AIA is positively associated with SCR (β = 0.412, p < 0.001) and EAB (β = 0.538, p < 0.001). OC is positively associated with EAB (β = 0.538, p < 0.001) and SCR (β = 0.287, p < 0.001), while EAB is positively associated with SCR (β = 0.361, p < 0.001). The model accounts for 57.9% of the variability in EAB and 65.3% of the variability in SCR. The relationships between AIA and SCR and between OC and SCR are partially mediated by EAB, with indirect effects of 0.194 (p < 0.001) for both relationships. The results indicate that the implementation of AI, the adaptability of employees, and the culture of acceptance and cooperation within the supply chain are crucial for enhancing supply chain resilience in MSMEs.",
+              "date": "2026"
+            },
+            {
+              "id": "W7203828246",
+              "title": "Beyond Job Titles: AI and Machine Learning Architectures Enabling Skills-Based Workforce Intelligence in Enterprise Organizations",
+              "text": "Traditional workforce models built on job titles are struggling to keep pace with the speed of technological change. Organizations that define talent through fixed roles risk losing sight of the actual capabilities their people hold and the dynamic skills their business needs. This article reviews advances in AI and ML frameworks that can enable enterprise organizations to capitalize on skills-based workforce intelligence. This article also reviews empirical studies and applies a number of ML-centric metrics to the state of the art. In particular, the Skills Embedding Similarity Score, Skills Gap Index, Weighted Workforce Readiness Score, Talent Recommendation Precision, Internal Mobility Efficiency Rate, and Skills Coverage Index were applied and described. The metrics were run through three simulated enterprise scenarios to represent small, mid-market and large companies. In the simulated cases, internal mobility rates rise by up to 37 percentage points, talent recommendation accuracy increases to 0.79, and workforce readiness scores rise between 18 and 31 percent over 12 months from implementation. The results revealed that research related to NLP, graph neural networks, and LLMs in HR technology has the potential to improve the precision and effectiveness of talent acquisition, internal mobility, and skills gap reduction efforts. The implications of these findings, including ethical considerations and future directions for AI-based workforce intelligence, are also discussed.",
+              "date": "2026"
+            },
+            {
+              "id": "W4391136406",
+              "title": "Applying machine learning algorithms to determine and predict the reasons and models for employee turnover",
+              "text": "In recent years, organisations have struggled with the turnover of employees, which has become one of the biggest issues that not only has inadvertent consequences for an organisation's growth, productivity, and performance but also has negative implications for the intrinsic cost associated with it. To cater to this problem, one such method is the use of machine learning algorithms. But one of the biggest issues in HR information system (HRIS) analysis is the presence of noise in data, leading to inaccurate predictions. This paper tries to examine the efficiency of six such algorithms, to determine the robustness, accuracy in real-time analysis of data, and then use that company's historical data to predict employee turnover for the present year. The dataset was mined from the HRIS database of a global organisation in the USA and Canada in the span of ten years to compare these algorithms to examine voluntary turnover, using Python and RStudio analytical tools.",
+              "date": "2024"
+            },
+            {
+              "id": "W4414151250",
+              "title": "Job Transformation, Specialization, and the Labor Market Effects of AI",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4321787921",
+              "title": "Artificial intelligence: the way ahead for employee engagement in corporate India",
+              "text": "Purpose Employee engagement (EE) can result in multiple positive impacts not only on the individual and his/her team but also on the organisational and financial outcome of the business. If artificial intelligence (AI) can be used as a tool to facilitate EE, organisations will be more than satisfied to adopt it. The paper aims to study the penetration of AI for EE in corporate India. Design/methodology/approach Based on the information gathered through secondary research, a framework of questions was built and sent to some senior people in the area of AI and HR to check for its completeness. Respondents based on inclusion criteria were selected through random purposive sampling to be a part of the study. A total of 23 respondents participated in the study. Qualitative data analysis of the transcripts was conducted using MAXQDA 2022 (Verbi Software, Berlin, Germany), which is a qualitative data analysis software. Multiple readings were undertaken to identify the patterns and relationships in the data. Findings The participants described a variety of issues while using or planning to use AI for EE. Some of the issues mentioned were related to cost, challenges, mindsets and attitudes, demography of employees, comfort in the use of technology, size of the organisation, change management strategies, software vendors and vendor support. The most common responses were grouped into headings such as Organisation, Process, Employee and Software Choice Related aspects. Originality/value Lately, the overall work environment, work and personal life balance, and quality of life have become more desirable than earning a good salary. AI is becoming a part of various aspects of business but its role in HR is yet to be explored. AI’s capabilities to predict may result in more employee work satisfaction. The paper explores the possibility of using AI as a tool in every aspect of employee life cycle, thereby attempting to make HR processes more productive and enhance EE.",
+              "date": "2023"
+            },
+            {
+              "id": "W7223181803",
+              "title": "“AI Is a Story About Labor Automation”: Journalism, Tech, and Perceptions of Precarity",
+              "text": "This study is of metajournalistic discourse produced by journalism trade publications concerning the connection between generative artificial intelligence (AI) and labor issues within the field. The research examines 59 articles to understand how actors within the journalism field perceive the effects of generative AI on journalistic labor. Four themes emerged: increased labor precarity; an overall benefit for the field; the technology is not advanced enough yet to matter; and there will be some nebulous negative effects.",
+              "date": "2026"
+            },
+            {
+              "id": "W7171785231",
+              "title": "Workforce 5.0: Human–AI Collaboration Models for Reskilling and Organizational Agility in the Era of Intelligent Enterprises",
+              "text": "Background: The rapid adoption of Artificial Intelligence (AI) and intelligent automation is reshaping organizational structures, job roles, and workforce requirements. Workforce 5.0 emphasizes a human-centric approach where employees and AI systems collaborate to enhance productivity, innovation, and organizational adaptability. Objective: This study aims to explore Human–AI collaboration models that facilitate workforce reskilling, talent development, and organizational agility in intelligent enterprises. It seeks to identify strategies that enable organizations to prepare employees for emerging digital work environments. Methodology: A qualitative and conceptual research approach was employed through an extensive review of recent literature on AI adoption, workforce transformation, reskilling frameworks, and organizational agility. Relevant academic publications, industry reports, and digital transformation studies were analyzed to develop a Workforce 5.0 collaboration framework. Results: The findings indicate that effective Human–AI collaboration significantly improves operational efficiency, decision-making quality, employee engagement, and innovation capability. AI-supported learning platforms, adaptive reskilling programs, and intelligent talent management systems enable organizations to respond rapidly to changing business demands while enhancing workforce readiness. Conclusion: Workforce 5.0 presents a strategic pathway for organizations seeking sustainable growth in the era of intelligent enterprises. By integrating AI technologies with human creativity, critical thinking, and emotional intelligence, organizations can build agile, resilient, and future-ready workforces. The proposed framework provides practical guidance for implementing human-centered digital transformation and continuous workforce development.",
+              "date": "2026"
+            },
+            {
+              "id": "W7165365385",
+              "title": "How does AI literacy empower decision-making quality? The mediating role of employee-AI collaboration and the moderating role of AI trust",
+              "text": "This study explored the relationship between Artificial Intelligence (AI) literacy and decision-making quality, with employee-AI collaboration serving as the mediating variable, while also examining the moderating role of AI trust in this process. The research is based on the conservation of resources theory. A questionnaire survey was conducted among 435 employees of high-end manufacturing enterprises in the Yangtze River Delta and Pearl River Delta regions of China. Hierarchical regression analysis was employed to test the theoretical model. The research results indicate that AI literacy was positively related to decision-making quality. Employee-AI collaboration played a mediating role in the relationship between AI literacy and decision-making quality. Further analysis of the moderating effects also indicates that different modes of AI trust have different moderating roles. The relationship between employee-AI collaboration and decision-making quality was weaker for employees with high initial trust; however, the relationship between employee-AI collaboration and decision-making quality was stronger for employees with high post-task trust. This study provides a new theoretical perspective for understanding the relationship between AI literacy and decision-making quality, and offers empirical evidence for optimizing the design and management practices in human-AI collaborative systems.",
+              "date": "2026"
+            },
+            {
+              "id": "W7220008266",
+              "title": "Technology Industry Employees’ Consciousness and Readiness for AI and Automation in Taiwan",
+              "text": "This paper explores how employees in Taiwan’s technology industry view the effects of automation and artificial intelligence (AI) on their work and how ready they are for these changes. A mixed-methods design was used, combining a survey of 33 respondents with follow-up interviews with five participants. According to the survey results, only 3% of workers felt ready to adapt, even though the majority acknowledged that AI and automation already affected their jobs and the industry as a whole. Due to limited handson experience with AI tools, a lack of training opportunities, and restricted access to resources, nearly half of the employees felt unprepared. Almost all participants expressed their interest in further training, suggesting strong motivation despite existing barriers. Keywords: technology industry employees, artificial intelligence (AI), automation, Taiwan",
+              "date": "2026"
+            },
+            {
+              "id": "W7147465744",
+              "title": "Integrating artificial intelligence into career and technical education: A scalable framework for innovation, curriculum design, and workforce alignment",
+              "text": "This article examines the transformative role of artificial intelligence (AI) in shaping effective, student-centered curricula for career and technical education (CTE) programs within the California State University (CSU) system. It argues that AI has the potential to sustain and enhance CTE offerings, preventing program closures such as the dissolution of the Professional Studies Department at California State University, Long Beach (CSULB) in 2009. Drawing on secondary data, institutional documents, published research, and the author's case-informed experience, the article develops a conceptual framework for AI-enabled curriculum design that aligns educational programs with labor market demands, supports personalized learning experiences, and strengthens enrollment by addressing the diverse needs of adult learners, particularly in fully online formats. Rather than reporting new statistical findings, this article uses conceptual analysis and illustrative diagrams to organize existing knowledge and propose practical directions for AI integration in CSU-based CTE programs.",
+              "date": "2026"
+            },
+            {
+              "id": "W7225651868",
+              "title": "Industry 5.0 Readiness and Workforce Efficiency in Public Tertiary Institutions: The Mediating Role of Artificial Intelligence Capability and Digital Innovation.",
+              "text": "This study examined the effect of Industry 5.0 readiness on workforce efficiency in public tertiary institutions in South-South Nigeria, focusing on the mediating roles of artificial intelligence (AI) capability and digital innovation. The study adopted a quantitative approach using a cross-sectional explanatory survey design. The population comprised academic and non-academic staff of selected public tertiary institutions across Akwa Ibom, Bayelsa, Cross River, Delta, Edo and Rivers States. Data were collected using a structured questionnaire and analysed using SPSS and SmartPLS through descriptive statistics and partial least squares structural equation modelling (PLS-SEM). The sample size of 350 respondents indicated that Industry 5.0 readiness had a positive and significant direct effect on workforce efficiency (\\beta = 0.280), (p = 0.001). Industry 5.0 readiness also showed positive associations with AI capability (\\beta = 0.690), (p < 0.001) and digital innovation (\\beta = 0.710), (p < 0.001). Furthermore, AI capability (\\beta = 0.250), (p = 0.001) and digital innovation (\\beta = 0.220), (p = 0.004) were positively associated with workforce efficiency. The mediation results indicated significant indirect effects through AI capability (\\beta = 0.173), (p = 0.004) and digital innovation (\\beta = 0.156), (p = 0.008). Together, the predictors explained 62% of the variance in workforce efficiency (R^2 = 0.620). These results suggested that Industry 5.0 readiness may enhance workforce efficiency directly and indirectly through AI capability and digital innovation. The study recommended that Public Tertiary institutions should strengthen digital infrastructure, develop staff competencies, integrate AI into institutional processes and promote digital innovation to improve workforce efficiency in public tertiary institutions.",
+              "date": "2026"
+            },
+            {
+              "id": "W4409401870",
+              "title": "Application of RAG (Retrieval-Augmented Generation) in AI-Driven Resume Analysis and Job Matching",
+              "text": "The research introduces JobMatchr as a web-based artificial intelligence-powered system which automatizes recruitment monitoring by analyzing resumes using job descriptions. The system resolves vital recruitment issues regarding efficient candidate-job matching within the current competitive job market. JobMatchr ensures resume analysis by applying natural language processing technicalities together with vector embeddings and large language models to identify candidate-job requirements alignment through essential qualifications detection. JobMatchr achieves complete resume analysis and job recommendation functionality through its deployment of Flask as backend framework and implementation of LangChain alongside Gemini-2.0-flash model and Google's embedding technology. The experimental outcomes prove this solution improves recruitment performance by cutting man-powered screening time and resulting in superior candidate-job matches",
+              "date": "2025"
+            },
+            {
+              "id": "W4381294777",
+              "title": "The Technology Trap: Capital, Labor, and Power in the Age of Automation",
+              "text": "In 2013, Carl Benedikt Frey and Michael Osborne published a paper claiming that 47 percent of jobs in the United States were in danger of being replaced by artificial intelligence (AI). The paper made quite a splash at the time. Apparently even Barack Obama's Council of Economic Advisors took it quite seriously (322).A decade later, Frey's fears haven't quite come to pass. (A Bureau of Labor Statistics report from July 2022 in fact finds little evidence that AI has made any appreciable difference in the rate or character of job loss in the United States.) Still, out of that 2013 paper came Frey's most recent book, a survey of the history of mechanization in Europe (mainly England) and the United States. In it, he claims that we currently stand on the threshold of a “technology trap.” Until the ascent of the bourgeoisie in the eighteenth century, Frey argues, European authorities generally outlawed the introduction of machines that threatened the livelihood of craftspeople. The result was to delay industrialization and all its benefits. This was the first technology trap: when those with political power blocked mechanization, or what Frey calls, simply, “progress.” Of course, industrialization dispossessed many working people, as Frey acknowledges. It is one of his axioms that workers automatically attack machines that threaten their income—evidently regardless of the influences of culture, politics, law, and so on. As a result, machine wrecking was a “rational response” by Luddite English workers at the turn of the nineteenth century (125). With AI, Frey continues, workers once again find their incomes threatened, but with one important difference: “Unlike the situation in the days of the Industrial Revolution,” he writes, “workers in the developed world today have more political power than the Luddites did” (xiii). That is to say, while Luddites could only attack machines, working people today may attempt to regulate the rate or character of technological change through democratic governance. This, Frey tells us, would be bad, for he is adamantly opposed to “slowing down the pace of progress or restricting automation” (xiii). To oppose the degradation of working conditions wrought by “automation,” in other words, would be to slow down or restrict progress. It therefore falls to society to ameliorate the lives of those who will lose from automation, Frey holds, so that they don't short-circuit “progress” by way of that troublesome institution, democracy.I must be frank. I did not think it was still possible to write a book like The Technology Trap. Perhaps the single most important contribution to come out of the history of technology in the past half century has been its debunking of the fallacy of technological determinism, the idea that technology is a pure force of history that develops itself autonomously. Frey seems unaware of this major (and not particularly recent) insight as he narrates the history of mechanization from European antiquity to modern-day globalization. Technology is, in his words, “a mysterious force” in which “change begat change as a self-reinforcing cascade of progress created the modern world” (144, 7). Frey mentions that “social inventions”—what the rest of us might call politics—played some role in all this, but they are “beyond the scope of this book” (145, 161). This approach leads to a predictable string of outrageous historical claims: that technology itself led to the rise (and demise) of the middle class (145); that women have been liberated from domestic labor, mainly thanks to the mechanization of the home (3, 160–61); that technology created modern democracy (267). To provide just one telling example: according to Frey, the Triangle Shirtwaist Factory fire happened not because management locked workers inside a crowded sweatshop (which Frey does not mention, just as he does not mention workers’ demands for improved safety) but because of a lack of technological development. Electric lighting made the workplace safer, you see, and the Triangle Shirtwaist Factory was, sadly, not electrified. (Apparently Frey is also unaware that the fire was most likely caused not by gas lighting but by an errant cigarette.) To hear Frey tell it, electrification—not unions, or bosses, or the subcontracting system—was the only significant historical actor in this episode (193–94). None of this is new. Frey's arguments are typical of the automation discourse, a story of technological determinism that depicts employers’ control and their degradation of working conditions as synonymous with progress. The discourse hides the politics and the contingencies of history behind a seemingly neutral, technical edifice, where changes to the means of production happen on their own. When capital wins and workers lose, it's the result of a “mysterious” force. It's therefore no surprise that none of Frey's policy recommendations involve regulating (or taxing) the means of production through democratic institutions. His suggestions of wage insurance, subsidized housing, and tax credits presume that the problem ultimately lies with working people themselves rather than the structure of the economy. Frey recommends improved education as a means to help working people join the “cognitive elite” who will be needed in the ostensibly automated future. I actually had to rub my eyes when Frey called on none other than Charles Murray—of The Bell Curve—to substantiate his discussion of cognitive elitism, as when he claimed that poor people are less likely to hold undergraduate or graduate degrees because “children from low-income families often lack the intellectual stimulation from in-home reading and daily conversation that are so common in families where one or both parents have completed college” (252, 350–51). This discussion of course becomes moot when one considers that the automation “revolution” as Frey describes it may not be happening at all. Consider Aaron Benanav's research on early twenty-first-century labor productivity; or Kate Crawford's recent critique of AI as an extractive technology; or Gray and Suri's scholarship on computer “ghost work”; or Jason Smith's account of service work. Even to stay within the literature of economics, as Frey does, the Bureau of Labor Statistics recently reported that labor productivity (which in the midst of an “automation” revolution should be skyrocketing) has actually remained remarkably low for the better part of the last twenty years. Frey anticipates this criticism, explaining that low productivity “can happen when technologies are at an experimental stage” (327). In other words, according to Frey, the absence of evidence of automation is evidence of automation. Although The Technology Trap may offer little as a work of history or economics, it is not worthless. Usefully, it articulates what is usually only subtext in the automation discourse. From it, we learn that the real danger for technocrats isn't the technology trap at all but a threat of an entirely different kind: democracy.",
+              "date": "2023"
+            },
+            {
+              "id": "W7164741781",
+              "title": "The double-edged sword effect of AI awareness on employee radical creativity and procrastination: roles of replacement anxiety and learning anxiety",
+              "text": "Purpose With the rapid penetration of artificial intelligence (AI) across various industries, employees are increasingly facing cognitive and emotional challenges induced by AI, particularly rising anxiety regarding job security and skill adaptability. This study examines how AI awareness exerts mixed effects on employee radical creativity and procrastination, mediated by job replacement anxiety and learning anxiety. Design/methodology/approach Drawing on a five-month field survey of 329 bank employees in China, this study employs a latent moderated structural equation model (LSM) to test the proposed hypotheses. It further uses fuzzy-set qualitative comparative analysis (fsQCA) to explore the complex causal mechanisms by which AI awareness influences employee radical creativity and procrastination. Findings Our results show that job replacement anxiety mediated the positive effect of AI awareness on employee radical creativity, while learning anxiety mediated the negative effect of AI awareness on employee radical creativity and its positive effect on employee procrastination. Furthermore, a sense of power mitigated the effect of AI awareness on learning anxiety; however, it did not moderate the effect of AI awareness on job replacement anxiety. Through fsQCA, this study further identifies multiple combined pathways through which AI awareness, forms of AI anxiety, and sense of power shape employee radical creativity and procrastination, thereby providing a complementary explanation for the hypotheses not supported by the LSM results. Originality/value This study distinguishes job replacement anxiety and learning anxiety as distinct mechanisms through which AI awareness affects employee radical creativity and procrastination, clarifying how AI-induced negative emotions can generate both maladaptive and adaptive outcomes. It also provides managerial guidance for fostering effective coping strategies during AI implementation.",
+              "date": "2026"
+            },
+            {
+              "id": "W4415054342",
+              "title": "The Transformative Impact of Artificial Intelligence on US Labor Markets: Workforce Disruption, Skill Evolution, and the Emergence of Prompt Engineering",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7202385244",
+              "title": "Remote collaboration of employees reframed with the lens of AI efficiency, trust and ethical visions",
+              "text": "Purpose This study aims to examine the impact of artificial intelligence (AI)-driven workflows on efficiency and collaboration, shaping employees’ attitudes and intentions. In addition, it theoretically contributes by linking AI adoption to different levels of collaboration, showing how trust and risk influence engagement. Design/methodology/approach This study conducted a survey with remote work employees in Indian information technology (IT) firms and received 386 respondents. The study further extended the unified theory of acceptance and use of technology (UTAUT2) model, and for a comprehensive analysis, partial least squares structural equation modeling using SmartPLS4 was used. Findings The study findings underline the significant impact of AI adoption on employees’ attitudes and intentions. Results also demonstrate how trust and risk perceptions determine the depth of collaboration in remote AI-enabled work environments. It further provides insights into how traditional job practices adapt to an AI-integrated work environment. Research limitations/implications Finally, this study contributes to understanding organizational adaptation in an AI-enabled environment and gives practical and managerial insights for organizational leaders, practitioners and policymakers while ensuring a trust- and ethics-focused AI system in remote work. The findings contribute to collaboration theory by empirically showing how trust enables, and risk constrains, effective collaborative engagement in remote work. Originality/value The rapid use of AI in remote work scenarios in Indian IT firms influences collaboration and work efficiency. However, this scenario is hindered by certain challenges related to stakeholder and employee trust and ethical concerns. This study provides a novel integration of UTAUT2 with collaboration frameworks, emphasizing the theoretical link between AI adoption, trust, risk and collaboration levels.",
+              "date": "2026"
+            },
+            {
+              "id": "W7168030341",
+              "title": "From Impression Management to Authentic Alignment: Candidate Self-Awareness, Organizational Self-Awareness, and the Job Interview in the Age of AI",
+              "text": "The employment interview has long been criticized as a setting of impression management, in which candidates strategically shape how they are perceived while organizations present idealized versions of themselves. This paper argues that generative artificial intelligence transforms this familiar problem in a specific way: AI strengthens polish while weakening its reliability as a signal of real capability, authenticity, or fit. When candidates can generate refined résumés, cover letters, and rehearsed answers, and organizations can generate equally refined employer branding and job descriptions, the interview risks becoming a competition between artificial presentations rather than a meeting between real capabilities and real needs. Integrating research on selection validity, impression management, structured interviewing, realistic job previews, employer branding, psychological contracts, person–organization fit, authenticity, and AI in recruitment, the paper proposes that hiring quality in the age of AI depends on dual self-awareness: the candidate’s knowledge of their real strengths, limits, motivations, and conditions for performance, and the organization’s knowledge of its real needs, constraints, culture, and support capacity. On this foundation, the paper introduces authentic alignment—the meeting of a candidate’s real strengths with an organization’s real needs—as a reconceptualization of the interview that is more precise and more ethical than conventional notions of fit. A conceptual model is presented, and implications for interview design, recruitment ethics, and future research are developed. The central claim is that when polish becomes cheap, self-awareness and authenticity become the scarce resources on which valid selection depends.",
+              "date": "2026"
+            },
+            {
+              "id": "W7249638474",
+              "title": "The Impact of Generative AI Adoption on Employees' Psychological Well-Being in Vietnam Since the Emergence of ChatGPT",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7116839690",
+              "title": "Artificial Intelligence for Employee Growth: A Unified Model of Factors Influencing AI-Supported Staff Development Through SEM Analysis",
+              "text": "The integration of Artificial Intelligence (AI) into professional development offers transformative opportunities for enhancing employee learning, performance, and competence. However, the determinants driving AI-supported staff development remain underexplored. This study investigates the key factors influencing employees’ behavioral intention to use AI systems for professional growth within organizational contexts. Drawing on a unified conceptual model that integrates the Technology Acceptance Model (TAM) and Social Cognitive Theory (SCT), the research examines how individual, organizational, and contextual enablers facilitate AI adoption in learning and development programs. Data was collected from 312 employees across diverse organizations participating in structured professional development initiatives and analyzed using Structural Equation Modeling (SEM). The results reveal that digital selfefficacy, management support for AI-related training, motivation for self-development, and perceived relevance of AI content are the most significant predictors of employees’ intention to engage in AI-enabled professional learning. The study advances theory by extending traditional technology adoption frameworks with motivational and contextual dimensions, offering a practice-centered understanding of AI adoption in employee development. The findings also underscore the importance of designing relevance-driven, confidence-building, and leadership-supported AI learning strategies to achieve sustainable digital transformation in workforce development.",
+              "date": "2025"
+            },
+            {
+              "id": "W7204948753",
+              "title": "Searching Without Moving: Generative AI and Worker Mobility",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4410518416",
+              "title": "AI in Workforce Upskilling and Reskilling: Strategic Integration of Human-Centered Learning in a Digital Labor Economy (GAWA Series)",
+              "text": "The global labor landscape is undergoing significant structural change, propelled by advancements in artificial intelligence (AI), automation, and digital transformation (World Economic Forum, 2024). As a result, organizations are compelled to redesign workforce learning strategies to maintain adaptability. Upskilling and reskilling, once considered episodic, have become enduring imperatives in talent development (McKinsey & Company, 2024). This study examines AI’s evolving role in workforce development, with attention to adaptive learning ecosystems, algorithmic skill forecasting (Frolov et al., 2023), and competency-based training models (Zawacki-Richter et al., 2022). Empirical insights are drawn from AI-integrated platforms such as LinkedIn Learning, IBM SkillsBuild, and Coursera AI, which use machine learning to personalize learning content and modular delivery (Coursera, 2023; IBM SkillsBuild, 2023; LinkedIn, 2023). These tools are assessed alongside labor mobility data and policy reports from the World Economic Forum (2024) and OECD (2023). Research shows improvements in personalization, retention, and scalability, though concerns around data protection, algorithmic fairness, and digital exclusion persist (Suen, 2023; Mehrabi et al., 2021; UNESCO, 2023). By contextualizing AI-enabled learning in the MENA region, the study identifies disparities in access, infrastructure, and policy alignment (Arab Open University, 2022). Localized implementation frameworks that consider national readiness, linguistic diversity, and digital equity are proposed (Suen, 2023). AI is thus positioned as both an enabler and a disruptor of workforce transformation, necessitating governance grounded in ethical, inclusive, and human-centered design (Tariq, 2024).",
+              "date": "2025"
+            },
+            {
+              "id": "W7149894243",
+              "title": "Home Care Workers Unaware of AI's Role and Potential Benefits",
+              "text": "[Excerpt] Artificial intelligence is increasingly being used in home health care – but home health care workers are generally unaware of that. Nor do they understand how AI works, why it may retain their information and that it could replicate bias and discrimination in their workplace.",
+              "date": "2025"
+            },
+            {
+              "id": "W7202351529",
+              "title": "Shadow Learning and Knowledge Redistribution: How Workers Appropriate Generative AI Outside Formal Organisational Systems",
+              "text": "Organisations are ceding visibility over how their employees develop knowledge. As generative AI tools become widely accessible, workers are steadily building capabilities and co‐producing knowledge through informal AI engagements that operate entirely outside sanctioned training systems. This paper theorises shadow learning, the informal and autonomous appropriation of AI by workers for knowledge expansion beyond managerial design, as a process that fundamentally reconfigures how knowledge authority is distributed in organisations. Integrating critical management learning with sociomaterial and post‐human perspectives, and drawing on current debates in AI ethics and human–AI interaction, the paper conceptualises shadow learning through a recursive model of constraint, appropriation and reconfiguration. This framework shows how AI functions as a sociomaterial catalyst that alters who holds knowledge authority and how learning unfolds in practice. The paper makes three contributions. It introduces shadow learning as a concept that extends beyond informal learning by foregrounding its subversive and sociomaterial dimensions; it bridges critical and sociomaterial perspectives to show how AI‐mediated learning works at once as political resistance and distributed practice and it draws both traditions into contact with current debates in AI ethics. The contribution lies in that integration and its application to a phenomenon neither tradition has theorised alone, not in restating a post‐human case sociomaterial scholarship has already made. The model offers knowledge management scholars and practitioners a conceptual tool for understanding why informal AI‐mediated knowledge practices are not deviations from organisational learning systems but constitutive features of them.",
+              "date": "2026"
+            },
+            {
+              "id": "W3183526564",
+              "title": "Novel artificial intelligence approach for automatic differentiation of fetal occiput anterior and non‐occiput anterior positions during labor",
+              "text": "OBJECTIVES: To describe a newly developed machine-learning (ML) algorithm for the automatic recognition of fetal head position using transperineal ultrasound (TPU) during the second stage of labor and to describe its performance in differentiating between occiput anterior (OA) and non-OA positions. METHODS: This was a prospective cohort study including singleton term (> 37 weeks of gestation) pregnancies in the second stage of labor, with a non-anomalous fetus in cephalic presentation. Transabdominal ultrasound was performed to determine whether the fetal head position was OA or non-OA. For each case, one sonographic image of the fetal head was then acquired in an axial plane using TPU and saved for later offline analysis. Using the transabdominal sonographic diagnosis as the gold standard, a ML algorithm based on a pattern-recognition feed-forward neural network was trained on the TPU images to discriminate between OA and non-OA positions. In the training phase, the model tuned its parameters to approximate the training data (i.e. the training dataset) such that it would identify correctly the fetal head position, by exploiting geometric, morphological and intensity-based features of the images. In the testing phase, the algorithm was blinded to the occiput position as determined by transabdominal ultrasound. Using the test dataset, the ability of the ML algorithm to differentiate OA from non-OA fetal positions was assessed in terms of diagnostic accuracy. The F1 -score and precision-recall area under the curve (PR-AUC) were calculated to assess the algorithm's performance. Cohen's kappa (κ) was calculated to evaluate the agreement between the algorithm and the gold standard. RESULTS: Over a period of 24 months (February 2018 to January 2020), at 15 maternity hospitals affiliated to the International Study group on Labor ANd Delivery Sonography (ISLANDS), we enrolled into the study 1219 women in the second stage of labor. On the basis of transabdominal ultrasound, they were classified as OA (n = 801 (65.7%)) or non-OA (n = 418 (34.3%)). From the entire cohort (OA and non-OA), approximately 70% (n = 824) of the patients were assigned randomly to the training dataset and the rest (n = 395) were used as the test dataset. The ML-based algorithm correctly classified the fetal occiput position in 90.4% (357/395) of the test dataset, including 224/246 with OA (91.1%) and 133/149 with non-OA (89.3%) fetal head position. Evaluation of the algorithm's performance gave an F1 -score of 88.7% and a PR-AUC of 85.4%. The algorithm showed a balanced performance in the recognition of both OA and non-OA positions. The robustness of the algorithm was confirmed by high agreement with the gold standard (κ = 0.81; P < 0.0001). CONCLUSIONS: This newly developed ML-based algorithm for the automatic assessment of fetal head position using TPU can differentiate accurately, in most cases, between OA and non-OA positions in the second stage of labor. This algorithm has the potential to support not only obstetricians but also midwives and accoucheurs in the clinical use of TPU to determine fetal occiput position in the labor ward. © 2021 International Society of Ultrasound in Obstetrics and Gynecology.",
+              "date": "2022"
+            },
+            {
+              "id": "W7154466435",
+              "title": "The Impact of Artificial Intelligence During the Transformation of The Labor Market in Uzbekistan",
+              "text": "This article examines the impact of artificial intelligence (AI) technologies on Uzbekistan's labor market transformation in the context of implementing the national strategy \"Digital Uzbekistan - 2030\" and the Strategy for the Development of AI Technologies until 2030. Based on the analysis of statistical data, industry reviews, and regulatory legal documents, key mechanisms of AI's impact on employment structure were identified: automation of routine processes, formation of new professional profiles, and changes in requirements for employees' competencies. It is shown that in 2024-2025, the labor market of Uzbekistan is characterized by duality: on the one hand, there is an increasing demand for IT specialists and workers with digital skills; on the other hand, there is a structural shortage of qualified personnel and a gap between the education system and the needs of the economy. Recommendations for adapting employment policy to AI transformation conditions have been proposed.",
+              "date": "2026"
+            },
+            {
+              "id": "W4409613718",
+              "title": "Strategies for Improving Labor Dispute Resolution Mechanisms under the Application of Artificial Intelligence",
+              "text": "The construction of harmonious labor relations is of great significance in improving the quality of public services and promoting social harmony and stability. The study uses multi-period DID algorithm to construct a mathematical model of artificial intelligence application and labor dispute resolution, and conducts research on the influence relationship between the two. Aiming at the lack of preventive mechanisms for labor dispute resolution at present, principal component analysis and artificial neural network are used to establish a labor relations early warning model. The results show that artificial intelligence application has a significant positive impact on labor dispute resolution at the 5% level, and there is regional heterogeneity. The prediction accuracy of PCA-ANN model on labor relations in the training set and test set is 81.25% and 85.71%, respectively, which presents a good effect of early warning of labor relations, and it can be used to improve the mechanism of labor dispute resolution. Finally, based on artificial intelligence technology, the online labor dispute resolution mechanism is proposed to prevent the escalation of labor disputes and improve the effectiveness of labor dispute resolution by focusing on prevention, secondary control and subsequent resolution.",
+              "date": "2025"
+            },
+            {
+              "id": "W7167206941",
+              "title": "Strategic Leadership for Hybrid Human–AI Workforce",
+              "text": "The rapid adoption of artificial intelligence (AI) is transforming organizational structures by creating hybrid work environments in which human employees and intelligent systems collaborate to perform strategic and operational tasks. While existing research has extensively examined AI adoption, algorithmic management, human–AI collaboration, and ethical AI governance independently, limited attention has been given to the role of strategic leadership in orchestrating these interconnected dimensions within a unified workforce management framework. Current studies often emphasize technological implementation or workforce automation without providing comprehensive mechanisms for balancing human expertise, AI capabilities, organizational governance, and leadership-driven decision-making. To address this research gap, this paper proposes the Strategic Leadership Framework for Hybrid Human–AI Workforce Management (SL-HAI), an integrated model that combines strategic leadership evaluation, hybrid workforce capability assessment, AI governance, and intelligent task allocation to improve organizational effectiveness. The framework introduces a Hybrid Workforce Capability Index (HWCI) to quantify the combined strengths of human employees and AI systems, while a strategic leadership model guides decision-making using organizational vision, governance effectiveness, change management capability, and decision quality. A simulation-based quantitative methodology utilizing publicly available workforce and AI adoption datasets is employed to evaluate the proposed framework. Experimental results demonstrate that the proposed approach achieves superior organizational performance, workforce productivity, employee engagement, strategic agility, governance compliance, and decision quality compared with conventional workforce management strategies. The findings indicate that effective leadership is a critical enabler of successful human–AI collaboration, ensuring that intelligent automation enhances rather than replaces human capabilities. By integrating leadership strategy, responsible AI governance, and workforce optimization into a single decision framework, this research contributes a scalable and governance-aware model for managing next-generation hybrid organizations and provides practical guidance for enterprises pursuing sustainable AI-enabled digital transformation.",
+              "date": "2025"
+            },
+            {
+              "id": "W7165375904",
+              "title": "Artificial Intelligence Anxiety and Employee Job Insecurity: The Mediating Role of Perceived Organizational Support",
+              "text": "The rapid spread of Artificial Intelligence (AI) technology throughout workplaces has made many employees anxious about losing their jobs due to automation. Using Conservation of Resources (COR) Theory and Organizational Support Theory (OST), this study, which follows a quantitative approach, analyzes the impact of AI Anxiety (AIA) on Employee Job Insecurity (EJI) and the mediation role of Perceived Organizational Support (POS). An online questionnaire was developed and shared with 300 employees of different sectors, and the used items were verified through psychometrics. The analysis was carried out through hierarchical multiple regression and mediation analysis with a sample of n = 5,000 (bootstrap). The results showed that AI Anxiety positively and significantly predicted Employee Job Insecurity (β = .541, p < .001). Perceived Organizational Support was a full mediator of the AIA–EJI relationship, and mediation analysis showed a significant and substantive mediation effect of POS (indirect β = .219; 95% CI [.148, .301]). The direct effect of AIA on EJI was significant and substantially decreased after controlling for POS (β = .302, p < .001; Partial mediation). Findings reflect that organizational support is important for reducing job insecurity and the effects of AI-induced anxiety. The study offers recommendations for organizational stakeholders and HR practitioners and suggests future areas of research.",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 8,
+            "n": 30,
+            "p": 0.27,
+            "ci95": [
+              0.14,
+              0.44
+            ]
+          },
+          "est_relevant_total": 2308,
+          "irrelevant_examples": [
+            {
+              "title": "THE MODERATING ROLE OF GENERAL ATTITUDE TOWARD ARTIFICIAL INTELLIGENCE IN THE EFFECT OF JOB STRESS ON PROACTIVE BEHAVIOR",
+              "why": "Studies AI attitude as moderator of job stress on proactive behaviour in healthcare workers; AI is present but the work-effect link to AI itself is weak."
+            },
+            {
+              "title": "AI adoption and supply chain resilience in MSMEs: Mediating role of employee adaptive behaviour",
+              "why": "AI adoption in MSMEs with employee adaptive behaviour as mediator; employee outcomes are present but framed mainly at organisational resilience level."
+            },
+            {
+              "title": "Beyond Job Titles: AI and Machine Learning Architectures Enabling Skills-Based Workforce Intelligence in Enterprise Organizations",
+              "why": "AI/ML architectures for skills-based workforce intelligence; mainly an HR tool/engineering method with unclear discussion of effects on workers."
+            },
+            {
+              "title": "Applying machine learning algorithms to determine and predict the reasons and models for employee turnover",
+              "why": "Applies machine learning to predict employee turnover; ML used as a prediction method, with limited discussion of AI's effect on workers."
+            },
+            {
+              "title": "Job Transformation, Specialization, and the Labor Market Effects of AI",
+              "why": "Title indicates job transformation and labour market effects of AI, but the excerpt is empty so the substance cannot be confirmed."
+            },
+            {
+              "title": "Artificial intelligence: the way ahead for employee engagement in corporate India",
+              "why": "AI as a tool for employee engagement in Indian firms; touches employee outcomes but mainly as HR tool adoption."
+            }
+          ],
+          "judgments": {
+            "W7234717288": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Generative AI as a labour substitute across skill levels, with labour market restructuring and institutional responses."
+            },
+            "W4415518173": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Studies AI attitude as moderator of job stress on proactive behaviour in healthcare workers; AI is present but the work-effect link to AI itself is weak."
+            },
+            "W7228292836": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI adoption in MSMEs with employee adaptive behaviour as mediator; employee outcomes are present but framed mainly at organisational resilience level."
+            },
+            "W7203828246": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI/ML architectures for skills-based workforce intelligence; mainly an HR tool/engineering method with unclear discussion of effects on workers."
+            },
+            "W4391136406": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Applies machine learning to predict employee turnover; ML used as a prediction method, with limited discussion of AI's effect on workers."
+            },
+            "W4414151250": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title indicates job transformation and labour market effects of AI, but the excerpt is empty so the substance cannot be confirmed."
+            },
+            "W4321787921": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI as a tool for employee engagement in Indian firms; touches employee outcomes but mainly as HR tool adoption."
+            },
+            "W7223181803": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Explores how journalism trade publications perceive generative AI effects on journalistic labour and precarity."
+            },
+            "W7171785231": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Human–AI collaboration for reskilling and workforce adaptation; reskilling is a worker topic but outcome emphasis is organisational agility."
+            },
+            "W7165365385": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI literacy and employee-AI collaboration affecting employee decision-making quality; individual employee outcomes but AI's effect on work is indirect."
+            },
+            "W7220008266": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines how tech employees view automation and AI effects on their jobs and their readiness for change."
+            },
+            "W7147465744": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "AI in career and technical education curriculum design; a teaching tool topic without substantive worker effects."
+            },
+            "W7225651868": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Industry 5.0 readiness and AI capability as mediators of staff workforce efficiency in Nigerian institutions; employee efficiency is involved but AI effect on work is thin."
+            },
+            "W4409401870": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "LLM/NLP-based resume analysis and job matching for recruitment; hiring is a work topic but the focus is a system build rather than effects on workers."
+            },
+            "W4381294777": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Book on automation and AI threats to jobs, labour and power, discussing AI's effects on workers."
+            },
+            "W7164741781": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "AI awareness drives job replacement anxiety and learning anxiety among bank employees, affecting creativity and procrastination."
+            },
+            "W4415054342": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title addresses AI workforce disruption, skill evolution and prompt engineering in US labour markets, but the excerpt is empty."
+            },
+            "W7202385244": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI-driven workflows affecting remote employees' attitudes and collaboration; worker-level outcomes present but AI's labour effect is modest."
+            },
+            "W7168030341": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Generative AI in job interviews and hiring signals; touches hiring of workers but mainly the candidate-organisation signalling problem."
+            },
+            "W7249638474": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Generative AI adoption and employees' psychological well-being; worker outcome is clear but excerpt is empty."
+            },
+            "W7116839690": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI-supported staff development and employee learning/competence through TAM/SCT; employee skill outcomes present but AI effect on work is limited."
+            },
+            "W7204948753": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title links generative AI to worker mobility, a labour-market topic, but the excerpt is empty."
+            },
+            "W4410518416": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI in workforce upskilling and reskilling in digital labour economy; skill demand theme but mostly learning-strategy framing."
+            },
+            "W7149894243": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Home care workers' awareness of AI use in their workplace, including bias and surveillance concerns for workers."
+            },
+            "W7202351529": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Workers appropriating generative AI informally and redistributing knowledge authority; worker-related but organisational knowledge focus."
+            },
+            "W3183526564": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Machine learning for fetal head position in labour; obstetric use with no worker effects."
+            },
+            "W7154466435": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyses AI's impact on employment structure, automation of routine processes and worker competence requirements in Uzbekistan's labour market."
+            },
+            "W4409613718": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "AI with neural networks for labour dispute resolution and early warning; labour relations topic but AI effect on workers is not clearly discussed."
+            },
+            "W7167206941": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Strategic leadership for hybrid human–AI workforce including algorithmic management; worker management is present but framing is organisational."
+            },
+            "W7165375904": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "AI anxiety and employee job insecurity, directly about AI's effect on workers' job security."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 81.8
+}

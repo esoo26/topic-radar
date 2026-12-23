@@ -1,0 +1,1601 @@
+{
+  "topic": "기후변화",
+  "definition": "Topic: Climate change (기후변화): causes, impacts, and responses.\nDocuments whose main subject is long-term change in Earth's climate, its human causes (mainly greenhouse gas emissions), its observed or projected impacts, or society's responses to it (mitigation, adaptation, policy, and governance). The climate change itself or the response to it must be the central object, not a side mention.\nINCLUDE documents about:\n- Climate science on warming trends, greenhouse gas emissions, and attribution of extreme weather to human causes\n- Impacts of climate change on ecosystems, sea level, agriculture, water, health, or cities\n- Mitigation policies and actors: emissions targets, carbon pricing, renewable energy transition, and international agreements such as the Paris Agreement or UNFCCC COP meetings\n- Adaptation measures and climate risk management for communities, infrastructure, or businesses\n- Corporate and financial responses to climate change: net-zero pledges, climate disclosure, greenwashing cases, and climate-related lawsuits\n- Public opinion, communication, and activism about climate change, including climate strikes and climate misinformation\nEXCLUDE documents about:\n- General weather forecasts or daily weather reports with no link to long-term climate change or its causes\n- Pure environmental pollution topics (plastic waste, air pollution from traffic, water contamination) that do not frame the problem as climate change or greenhouse gas emissions\n- Energy market or technology news (oil prices, battery specs, EV sales) where climate is mentioned only as background and the document is about the market or technology\n- Documents that use climate change only as a passing metaphor or rhetorical example, e.g. 'climate of opinion' in politics or 'climate' as workplace atmosphere\n- Biodiversity or conservation documents that do not discuss climate drivers or impacts as a main theme\nBoundary decisions (set by the researcher):\n- INCLUDE business news about climate action only when it is tied to a climate policy, regulation, carbon market, or international target.\n- INCLUDE extreme weather or disaster reports when the title or excerpt explicitly attributes the event to, or links it with, climate change or global warming.\n- INCLUDE energy, ESG, or environmental policy documents whose title or excerpt names greenhouse gas reduction, carbon neutrality, or climate targets as one of the explicit goals of the policy.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "definition_ref": "runs/20261216-174422-definition/definition.json",
+  "tag_candidates": [
+    {
+      "id": "climate-change-and-you/climate-change-and-you",
+      "name": "Climate change and you"
+    },
+    {
+      "id": "sustainable-business/climate-change",
+      "name": "Climate change"
+    },
+    {
+      "id": "environment/climate-change-scepticism",
+      "name": "Climate science scepticism and denial"
+    },
+    {
+      "id": "climate-change-and-you/videos",
+      "name": "Videos"
+    },
+    {
+      "id": "environment/bonn-climate-change-conference",
+      "name": "COP 23: Bonn climate change conference 2017"
+    },
+    {
+      "id": "climate-change-and-you/polls",
+      "name": "Polls"
+    },
+    {
+      "id": "environment/committee-on-climate-change",
+      "name": "Climate Change Committee"
+    },
+    {
+      "id": "climate-change-and-you/articles",
+      "name": "Articles"
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "queries": {
+        "news_query": "(\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate breakdown\" OR \"greenhouse gas emissions\" OR \"net zero\" OR \"Paris Agreement\" OR \"carbon emissions\") AND (policy OR impacts OR emissions OR adaptation OR mitigation OR warming OR COP OR \"climate action\" OR \"climate science\")",
+        "news_tag": "",
+        "news_tag_query": "\"\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"net zero\" OR \"Paris Agreement\" OR \"greenhouse gas\"",
+        "paper_query": "(\"climate change\" OR \"global warming\" OR \"climate mitigation\" OR \"climate adaptation\") AND (emissions OR impacts OR warming OR policy OR adaptation OR mitigation)",
+        "paper_title_query": "(\"climate change\" OR \"global warming\" OR \"climate policy\" OR \"climate adaptation\" OR \"climate mitigation\" OR \"greenhouse gas\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 3566,
+            "2023": 3361,
+            "2024": 2880,
+            "2025": 2573,
+            "2026": 2046
+          },
+          "sample": [
+            {
+              "id": "politics/2026/jun/02/labour-mathew-lawrence-mark-mcvitie-competing-manifestos-join-forces",
+              "title": "Labour figures who wrote competing ‘manifestos’ join forces to warn against tribalism",
+              "text": "Mathew Lawrence and Mark McVitie, previously seen as favouring Burnham and Streeting respectively, say change of direction is needed",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "environment/2026/jun/02/new-ways-remove-co2-from-atmosphere-carbon-dioxide-removal",
+              "title": "New ways to remove CO2 from atmosphere must grow much faster, report says",
+              "text": "Novel forms of CO<sub>2</sub> removal must expand at ‘highly ambitious rates’ if world is to limit global heating to 1.5C, says study",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "uk-news/2026/jun/02/kielder-england-largest-forest-commodity-conservation",
+              "title": "How England’s largest forest went from commodity to conservation haven",
+              "text": "Kielder in Northumberland is balancing commercial production with conserving peatland and rare plants and animals",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "commentisfree/2026/jun/02/british-politics-ideas-for-the-future-labour-policy-tony-blair",
+              "title": "British politics is fractured and chaotic – but at last it’s brimming with ideas for the future | Polly Toynbee",
+              "text": "Finally, Labour is talking policy, thanks to the leadership contest and Tony Blair’s intervention – and the centre-right is making a much-needed fightback too, says Guardian columnist Polly Toynbee",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "environment/2026/jun/02/prepare-for-imminent-return-of-el-nino-un-warns",
+              "title": "Prepare for imminent return of El Niño, UN warns",
+              "text": "UN agency predicts phenomenon that supercharges weather extremes has 80% chance of forming before September",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "australia-news/2026/jun/02/dolphin-census-nsw-australia",
+              "title": "‘Show us some fin’: citizen scientists take to the seas for first of its kind dolphin census ",
+              "text": "From cliff sides, coastal lookouts, kayaks or boats, people counted every dolphin they saw for at least 15 minutes to aid research into NSW’s populations",
+              "date": "2026-06-02"
+            },
+            {
+              "id": "environment/2026/jun/02/uk-green-economy-worth-more-than-100bn-a-year-net-zero",
+              "title": "UK’s growing green economy worth more than £100bn a year, research finds",
+              "text": "Net zero industry accounts for more than a million jobs and benefits whole country, according to CBI Economics",
+              "date": "2026-06-01"
+            },
+            {
+              "id": "uk-news/2026/jun/01/mandelson-files-reveal-labour-party-riddled-with-doubts-infighting",
+              "title": "Mandelson files reveal Labour party is riddled with doubts and infighting",
+              "text": "Documents were published to reveal what ministers knew about his links to Epstein, but instead exposed government rifts",
+              "date": "2026-06-01"
+            },
+            {
+              "id": "politics/2026/jun/01/mandelson-criticised-starmer-lack-of-verve-buckle-under-pressure-files-released",
+              "title": "Mandelson criticised Starmer’s lack of ‘verve’ and tendency to buckle under pressure",
+              "text": "Criticisms revealed in major release of files relating to Mandelson’s appointment as ambassador to US",
+              "date": "2026-06-01"
+            },
+            {
+              "id": "global-development/2026/jun/01/health-cool-roofs-reflective-paint-africa-extreme-heat",
+              "title": "Better sleep, improved health, happier people: how ‘cool roofs’ could help millions avoid deadly heat",
+              "text": "A project to measure how reflective paint reduces indoor temperatures is delivering tangible benefits across Africa",
+              "date": "2026-06-01"
+            },
+            {
+              "id": "us-news/2025/sep/25/young-activists-fossil-fuel-petition-us-government",
+              "title": " US is violating human rights laws by backing fossil fuels, say young activists in new petition",
+              "text": "Petition says that US government’s protection of fossil fuel interests has put people in harm’s way",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "business/2025/sep/25/bp-oil-and-gas-clean-energy-ukraine-middle-east-tariffs",
+              "title": "BP predicts higher oil and gas demand, suggesting world will not hit 2050 net zero target",
+              "text": "Conflict in Ukraine and Middle East as well as trade tariffs are making states focus on energy security",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "politics/2025/sep/25/tory-candidates-must-pledge-support-for-leaving-echr-or-stand-down-says-jenrick",
+              "title": "Tory candidates must pledge support for leaving ECHR or stand down, says Jenrick",
+              "text": "Shadow justice secretary demands prospective MPs sign contract saying they stand for ‘Conservative values’ UK politics – latest updates",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "australia-news/2025/sep/25/burwood-sydney-north-melbourne-among-world-coolest-neighbourhoods-time-out",
+              "title": "Sydney’s Burwood and North Melbourne among world’s coolest neighbourhoods, Time Out says",
+              "text": "A vibrant culture, a dynamic food scene and lively atmosphere in the suburb pushed Burwood into the Top 20, according to ‘local experts’",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "australia-news/2025/sep/25/brisbane-kindergarten-craigslea-proposed-charging-parents-2200-for-their-own-childrens-art-forced-to-back-down",
+              "title": "Brisbane kindergarten forced to back down after proposing to charge parents $2,200 for their own children’s art",
+              "text": "Craigslea kindergarten’s management committee told parents the centre owed over $40,000 and the fee could help pay off the debt",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "australia-news/2025/sep/25/new-ndis-assessments-using-technology-simplify-process-advocacy-groups-hesitant-about-change",
+              "title": "New NDIS needs assessments will use technology to simplify process but advocacy groups cautious about change",
+              "text": "Under the new model participants will be interviewed for up to three hours and will no longer need to provide supporting documents",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "australia-news/2025/sep/25/victoria-crime-rate-increase-up-theft-family-violence",
+              "title": "Less than 1% of population responsible for 40% of all offending in Victoria as crime rate climbs",
+              "text": "Number of criminal incidents in Victoria hit record high in 2024-25 as crime rate rose 13.8%, Crime Statistics Agency data shows",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "global-development/2025/sep/05/malawi-global-health-development-us-aid-cuts-tb-contraception-women",
+              "title": "Unsafe abortions and no antenatal care: aid cuts hit women hardest in one of Africa’s poorest countries",
+              "text": "Mobile clinics in rural Malawi that provided pregnancy checks as well as vaccinations and TB tests have been lost",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "world/2025/sep/25/japan-leadership-next-pm-shinjiro-koizumi-sanae-takaichi-liberal-democratic-party-debate",
+              "title": "Generational change or gender breakthrough, whoever Japan’s next PM is will have a mountain to climb",
+              "text": "Two candidates have emerged as favourites to head Japan’s Liberal Democratic Party, ahead of the party vote next week",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "australia-news/2025/sep/25/bradfield-election-gisele-kapterian-concedes-defeat-electorate-results-mp-nicolette-boele",
+              "title": "Liberal Gisele Kapterian concedes defeat in Bradfield 145 days after federal election",
+              "text": "Candidate abandons her court challenge to election result in blue-ribbon seat, saying she is satisfied independent Nicolette Boele won",
+              "date": "2025-09-25"
+            },
+            {
+              "id": "environment/2022/oct/18/mps-issue-10-point-environmental-wishlist-for-liz-truss",
+              "title": "MPs issue 10-point environmental wishlist for Liz Truss",
+              "text": "PM urged to increase windfarm capacity and expand energy company obligation to make more homes efficient",
+              "date": "2022-10-18"
+            },
+            {
+              "id": "commentisfree/2022/oct/18/if-you-dont-like-climate-activists-staging-art-gallery-protests-organise-something-better",
+              "title": "If you don’t like climate activists staging art gallery protests, organise something better | Jeff Sparrow",
+              "text": "It’s far better to speak too loud than to remain silent. With the environmental catastrophe accelerating day by day, activism has never been more important",
+              "date": "2022-10-18"
+            },
+            {
+              "id": "environment/2022/oct/17/rich-countries-must-urgently-help-poor-nations-hit-by-climate-crisis-says-v20",
+              "title": "Rich countries must urgently help poor nations hit by climate crisis, says V20 ",
+              "text": "Twenty countries facing worst impact of global heating set out proposals for loss and damage payments",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "uk-news/2022/oct/17/independence-will-rid-scotland-of-uk-economic-chaos-says-nicola-sturgeon",
+              "title": "Independence will rid Scotland of UK economic chaos, says Nicola Sturgeon",
+              "text": "First minister says if Scotland won yes vote it would aspire to setting up its own currency and joining EU",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "australia-news/2022/oct/18/science-minister-warns-csiro-against-renting-out-its-brand-to-giant-gas-companies",
+              "title": "Science minister warns CSIRO against ‘renting out’ its brand to giant gas companies",
+              "text": "Ed Husic says science agency should focus efforts elsewhere after ‘very major’ gas company asked it to support bid for net zero emissions",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "australia-news/2022/oct/18/everything-is-saturated-whats-driving-the-latest-floods-in-eastern-australia",
+              "title": "‘Everything is saturated’: what’s driving the latest floods in eastern Australia",
+              "text": "‘Atmospheric river’, La Niña, negative Indian Ocean dipole, climate change – experts say they are all part of the story",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "commentisfree/2022/oct/17/truss-hunt-activists-unions-tory-austerity",
+              "title": "A warning to Truss and Hunt: people see the chaos and unfairness – and they won’t accept it | Jeremy Corbyn",
+              "text": "Activists and unions don’t want Tory austerity, or the opposition’s bland alternative, says former Labour leader Jeremy Corbyn",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "world/2022/oct/17/us-atlantic-coast-hurricanes-fossil-fuels",
+              "title": "US Atlantic coast now a breeding ground for supercharged hurricanes – study",
+              "text": "Rate at which hurricanes gather speed has risen significantly – and researchers say fossil-fuel dependency will only intensify storms",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "environment/2022/oct/17/jeremy-hunt-claims-green-tory-chance-prove-it",
+              "title": "Jeremy Hunt claims to be a green Tory. Now is his chance to prove it",
+              "text": "Roster of clear environmental policies could help new chancellor plug multibillion-pound hole in finances",
+              "date": "2022-10-17"
+            },
+            {
+              "id": "commentisfree/2022/oct/17/four-day-week-british-new-bill-workers-businesses",
+              "title": "A four-day week is already changing British lives: my new bill could make it open to all | Peter Dowd",
+              "text": "A trial is proving just how beneficial a shorter week is – both for workers and for businesses, says Labour MP Peter Dowd",
+              "date": "2022-10-17"
+            }
+          ],
+          "precision": {
+            "k": 7,
+            "n": 30,
+            "p": 0.23,
+            "ci95": [
+              0.12,
+              0.41
+            ]
+          },
+          "est_relevant_total": 3366,
+          "irrelevant_examples": [
+            {
+              "title": "Labour figures who wrote competing ‘manifestos’ join forces to warn against tribalism",
+              "why": "Labour party factional politics with no climate content."
+            },
+            {
+              "title": "How England’s largest forest went from commodity to conservation haven",
+              "why": "Forest management and conservation story without framing around climate change or emissions."
+            },
+            {
+              "title": "British politics is fractured and chaotic – but at last it’s brimming with ideas for the future | Polly Toynbee",
+              "why": "General UK political commentary with no climate focus."
+            },
+            {
+              "title": "Prepare for imminent return of El Niño, UN warns",
+              "why": "El Niño is a climate pattern that worsens extremes, but the excerpt does not explicitly link it to human-caused climate change."
+            },
+            {
+              "title": "‘Show us some fin’: citizen scientists take to the seas for first of its kind dolphin census ",
+              "why": "Citizen science dolphin census with no climate change theme."
+            },
+            {
+              "title": "UK’s growing green economy worth more than £100bn a year, research finds",
+              "why": "Covers the net zero economy and jobs, which relates to climate response, but the focus is economic size rather than climate policy."
+            }
+          ],
+          "judgments": {
+            "politics/2026/jun/02/labour-mathew-lawrence-mark-mcvitie-competing-manifestos-join-forces": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Labour party factional politics with no climate content."
+            },
+            "environment/2026/jun/02/new-ways-remove-co2-from-atmosphere-carbon-dioxide-removal": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies carbon dioxide removal needed to limit global heating to 1.5C, a climate mitigation response."
+            },
+            "uk-news/2026/jun/02/kielder-england-largest-forest-commodity-conservation": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Forest management and conservation story without framing around climate change or emissions."
+            },
+            "commentisfree/2026/jun/02/british-politics-ideas-for-the-future-labour-policy-tony-blair": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "General UK political commentary with no climate focus."
+            },
+            "environment/2026/jun/02/prepare-for-imminent-return-of-el-nino-un-warns": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "El Niño is a climate pattern that worsens extremes, but the excerpt does not explicitly link it to human-caused climate change."
+            },
+            "australia-news/2026/jun/02/dolphin-census-nsw-australia": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Citizen science dolphin census with no climate change theme."
+            },
+            "environment/2026/jun/02/uk-green-economy-worth-more-than-100bn-a-year-net-zero": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Covers the net zero economy and jobs, which relates to climate response, but the focus is economic size rather than climate policy."
+            },
+            "uk-news/2026/jun/01/mandelson-files-reveal-labour-party-riddled-with-doubts-infighting": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political scandal coverage with no climate content."
+            },
+            "politics/2026/jun/01/mandelson-criticised-starmer-lack-of-verve-buckle-under-pressure-files-released": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political story about Mandelson files with no climate content."
+            },
+            "global-development/2026/jun/01/health-cool-roofs-reflective-paint-africa-extreme-heat": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Cool roofs address extreme heat as an adaptation, but the excerpt does not frame it explicitly as climate change."
+            },
+            "us-news/2025/sep/25/young-activists-fossil-fuel-petition-us-government": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Petition about fossil fuel backing and human rights touches climate activism, but the excerpt does not explicitly mention climate change."
+            },
+            "business/2025/sep/25/bp-oil-and-gas-clean-energy-ukraine-middle-east-tariffs": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Discusses oil and gas demand against the 2050 net zero target, a corporate climate response topic."
+            },
+            "politics/2025/sep/25/tory-candidates-must-pledge-support-for-leaving-echr-or-stand-down-says-jenrick": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Party politics on human rights law with no climate content."
+            },
+            "australia-news/2025/sep/25/burwood-sydney-north-melbourne-among-world-coolest-neighbourhoods-time-out": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "'Coolest' refers to trendiness, not climate."
+            },
+            "australia-news/2025/sep/25/brisbane-kindergarten-craigslea-proposed-charging-parents-2200-for-their-own-childrens-art-forced-to-back-down": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Kindergarten fee dispute with no climate content."
+            },
+            "australia-news/2025/sep/25/new-ndis-assessments-using-technology-simplify-process-advocacy-groups-hesitant-about-change": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Disability services assessment reform with no climate content."
+            },
+            "australia-news/2025/sep/25/victoria-crime-rate-increase-up-theft-family-violence": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Crime statistics with no climate content."
+            },
+            "global-development/2025/sep/05/malawi-global-health-development-us-aid-cuts-tb-contraception-women": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Aid cuts and health services in Malawi with no climate content."
+            },
+            "world/2025/sep/25/japan-leadership-next-pm-shinjiro-koizumi-sanae-takaichi-liberal-democratic-party-debate": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Japanese party leadership contest with no climate content."
+            },
+            "australia-news/2025/sep/25/bradfield-election-gisele-kapterian-concedes-defeat-electorate-results-mp-nicolette-boele": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Electoral dispute with no climate content."
+            },
+            "environment/2022/oct/18/mps-issue-10-point-environmental-wishlist-for-liz-truss": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Environmental policy wishlist includes windfarms and home efficiency, but the excerpt does not explicitly name emissions or climate targets."
+            },
+            "commentisfree/2022/oct/18/if-you-dont-like-climate-activists-staging-art-gallery-protests-organise-something-better": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Opinion on climate activism and the environmental catastrophe, a climate activism topic."
+            },
+            "environment/2022/oct/17/rich-countries-must-urgently-help-poor-nations-hit-by-climate-crisis-says-v20": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Climate-vulnerable countries seek loss and damage payments for global heating impacts, a climate policy topic."
+            },
+            "uk-news/2022/oct/17/independence-will-rid-scotland-of-uk-economic-chaos-says-nicola-sturgeon": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Scottish independence and economics with no climate content."
+            },
+            "australia-news/2022/oct/18/science-minister-warns-csiro-against-renting-out-its-brand-to-giant-gas-companies": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Concerns a gas company seeking CSIRO support for a net zero emissions bid, a corporate climate response."
+            },
+            "australia-news/2022/oct/18/everything-is-saturated-whats-driving-the-latest-floods-in-eastern-australia": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Flood report explicitly names climate change as part of the cause."
+            },
+            "commentisfree/2022/oct/17/truss-hunt-activists-unions-tory-austerity": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Political commentary on austerity with no climate content."
+            },
+            "world/2022/oct/17/us-atlantic-coast-hurricanes-fossil-fuels": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Study links stronger hurricanes to fossil-fuel dependency and climate impacts."
+            },
+            "environment/2022/oct/17/jeremy-hunt-claims-green-tory-chance-prove-it": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Asks a chancellor to adopt environmental policies, but the excerpt does not clearly name climate or emissions goals."
+            },
+            "commentisfree/2022/oct/17/four-day-week-british-new-bill-workers-businesses": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Four-day week labour policy with no climate content."
+            }
+          }
+        },
+        "papers": {
+          "by_year": {
+            "2022": 8013,
+            "2023": 9107,
+            "2024": 11637,
+            "2025": 14037,
+            "2026": 12977
+          },
+          "abstract_rate": 0.828,
+          "sample": [
+            {
+              "id": "W4405691956",
+              "title": "Quantifying the Evolution of Extreme Drought Under Climate Change and Its Impacts on Vegetation Productivity Over the Hai River Basin of China",
+              "text": "There has been increasing attention paid to the effects of drought, especially extreme drought, on vegetation productivity under climate change. However, there are still challenges in quantifying the variations and the adverse effect of extreme drought on vegetation productivity at a regional scale within the context of historical climate change. This study quantified changes in the characteristics of extreme droughts and their effects on vegetation productivity in the Hai River Basin (HRB) of China, using factual climate (with climate trends) and counterfactual climate (detrended) data from the ISIMIP3a project. Standardised Precipitation Evapotranspiration Index (SPEI) and Run theory were utilised to determine characteristic factors (drought frequency, duration, severity, intensity and peak) under climate change. By comparing factual and counterfactual forcing simulations, the detected changes in characteristic factors were attributed to climatic trends. The negative effects of extreme droughts on gross primary productivity (GPP) were quantified. Results showed that there were more serious extreme drought events that occurred in HRB from 1901 to 2019 under factual climate than those under counterfactual climate. The difference was exacerbated in the late stages (1980–2019) over most of the basin. A deceleration was found in the rising pattern of GPP over the last four decades, exacerbating the adverse effects of extreme droughts on GPP under climate change. Compared to those during 1982–2000, GPP experienced further losses related to extreme droughts during 2000–2018 at a rate of 2°gC°m−2°day−1. Furthermore, extreme drought‐related GPP losses were most pronounced in summer, indicating that vegetation was more sensitive to extreme droughts during this season. These findings enhance our understanding of historically observed trends of extreme drought and suggest that more strategies should be implemented to protect vegetation from the increasing trends of extreme drought.",
+              "date": "2024"
+            },
+            {
+              "id": "W4378226910",
+              "title": "Climate Change Knowledge and Perception among Farming Households in Nigeria",
+              "text": "Nigeria is committed to achieving a 20% unconditional and 45% conditional reduction of GHG emissions by 2030 through a strong focus on awareness of and preparedness for climate change impacts via the mobilization of local communities for climate change mitigation actions. As land cover changes and forestry contribute 38% and agriculture contributes 13% of the country’s GHGs, farmers are among the stakeholders to be aware of and prepare for climate change mitigations and adaptations. This study assessed the knowledge of agriculturally related practices associated with climate change and its relation to climate change perception. One thousand and eighty (1080) smallholder farmers were interviewed across six agroecological zones (AEZs) of Nigeria using a structured questionnaire. The results revealed that most farmers know that deforestation and land clearance by bush burning contributes to climate change. However, many farmers did not know that methane emissions from livestock (enteric fermentation) can cause climate change. Our results further show that the farmers’ perception of climate change is associated with climate change knowledge. Factors affecting the climate change knowledge of farmers include information received from government extension services, environmental NGOs, and radio, as well as experiencing extreme weather events. Farmers of dry AEZs were more aware and knowledgeable of the agricultural practices contributing to the changing environment. Increased exposure to climate change events thus appears to elevate the knowledge on the topic. Using government services, environmental NGOs, and radio to disseminate climate change information will help further in guiding and shaping farmers’ perceptions towards scientific findings for appropriate actions.",
+              "date": "2023"
+            },
+            {
+              "id": "W7218250024",
+              "title": "Impact of Climate Change on Teachers’ Occupational Stress and Attitude to Teaching Among Teachers in Owerri, Imo State",
+              "text": "Generally, in Nigeria, the incidence of climate change is increasing loss of biodiversity, poor agricultural food production, food and water insecurity, impaired human health, poor standard of living, and quality of life. Nigeria is in the top 25 highest greenhouse gas emitters, contributing 0.8% of the global total emissions. Despite these devastating challenges, there is a dearth of literature in Nigeria projecting scientific discussions that would enable classroom learners, the public, and significant stakeholders to have a good understanding of the effect of climate change and global warming on environmental sustainability and its impact on the wellbeing and behavioral dispositions of teachers towards teaching in Owerri. Based on this context, this study empirically investigated the impact of climate change on teachers’ occupational stress and attitude to teaching within Owerri Metropolis, Imo State, Nigeria. The study used an ex-post facto research design of descriptive nature to determine if relationships exist among the variables under study without manipulating them. The study population consists of 3000 secondary school teachers engaged in public schools within Owerri, Imo state. In order to give teachers an equal chance to participate in the study, a simple random sampling technique using the hat picking method was employed to select 300 teachers. One research question was asked, and two hypotheses were tested at a 0.05 alpha level of significance. Data was collected using three standardized instruments. The collected data were analyzed using Multiple Regression and Pearson Product-Moment Correlation. The results revealed that climate change had a significant relative impact on occupational stress (β = 0.311) and attitude to teaching (β = 0.236). Impact of climate change on teachers’ make them to express high occupational stress, r(298) = 0.486, p < .05 also, the experience with climate change makes teachers to express negative attitude to teaching, r(298) = 0.358, p < .05. The outcome of this study implies that adverse harsh climatic conditions, due to incidence of climate change has negative impact on the general wellbeing and behavioural dispositions of teachers towards teaching. Therefore, the Nigerian government needs to initiate policies that would make the teaching and learning environment conducive, enterprising, and attractive. The remuneration of teachers and their working conditions should be of a global standard. This is necessary to motivate and reinforce the positive commitment of teachers to their job even in adverse global climatic change conditions.",
+              "date": "2026"
+            },
+            {
+              "id": "W4313594247",
+              "title": "Assessment of climate change's impact on energy demand in Mexican buildings: Projection in single-family houses based on Representative Concentration Pathways",
+              "text": "",
+              "date": "2023"
+            },
+            {
+              "id": "W7168148542",
+              "title": "Could Bowdichia virgilioides Be an Important Ally for Forest Restoration Under Climate Change Scenarios?",
+              "text": "Forests play a central role in addressing climate change, yet they are also among the most vulnerable ecosystems to its impacts. In this context, identifying native species with adaptive capacity is critical for the long‐term success of ecological restoration. Here, we assess the current and future distribution of Bowdichia virgilioides Kunth (Fabaceae), a native species widely distributed across Brazil and recommended for reforestation programs, using Species Distribution Models (SDMs). Models were constructed with the MaxEnt algorithm and projected for the present and the year 2070, using two CMIP6 climate models (MRI‐ESM2‐0 and MIROC‐ES2L) under four Shared Socioeconomic Pathways (SSP126, SSP245, SSP370, SSP585). The model showed good performance (AUC = 0.839; Boyce index = 0.972), and the results confirmed the species' current distribution, with high climatic suitability in the Cerrado and Atlantic Forest biomes. Future projections indicated a potential range expansion toward eastern Amazonia and sustained suitability in northern portions of the Cerrado and Atlantic Forest. These results indicate that B. virgilioides is likely to be resilient to climate change and a promising candidate for restoration initiatives. Its ecological relevance and suitability for multi‐use systems further support its inclusion in climate‐resilient reforestation strategies across different biomes in Brazil. This case study underscores the utility of predictive modelling in guiding the selection of native species adapted to both current and future climatic conditions.",
+              "date": "2026"
+            },
+            {
+              "id": "W7160490684",
+              "title": "U.S. climate change policy must include vector-borne disease prevention",
+              "text": "about sustained federal commitment. There is no na onal adapta on policy manda ng climateinformed VBD planning across states and agencies. Limited sustained federal ac on since 2025 has shi ed the burden to state and local jurisdic ons, crea ng capacity gaps and inconsistent surveillance. The CDC's Building Resilience Against Climate Effects (BRACE) framework has been adopted by a number of state and local health departments (18), and it explicitly frames VBDs as a key climate vulnerability (19). Unfortunately, while some state climate adapta on plans men on VBD risk, few have opera onal response plans. For example, in Colorado, the state with the greatest number of reported West Nile virus cases in 2025, the state's Climate Plan outlines efforts to monitor disease trends and explore \"possible links to climate variables,\" but it stops short of recommending any specific preven on or adapta on ac ons (20). Similarly, in Pennsylvania, which has consistently reported large numbers of Lyme disease cases over the past decade, the most recent Climate Ac on Plan men ons Lyme disease only once and recommends surveillance efforts \"to be er understand climate-related health impacts.\" However, the plan fails to provide concrete ac ons for addressing these impacts (21). To explore Americans' risk percep ons and behaviors around climate change and VBDs, we fielded ques ons as part of a Verasight survey (online, November 14-20, 2025; report available online (22)). Respondents (n=3000 across three independent modules, n=1000 per module) were sampled from Verasight's na onally representa ve panel of U.S. adults, and responses were weighted to popula on benchmarks (margin of error= +/-3.2%). We independently analyzed the data; Verasight had no role in analysis or interpreta on. We found that over half of Americans (54%) are concerned that climate change will increase their risk of contrac ng an infec ous disease (Table 1). Black and Hispanic Americans were more likely to express concern compared to White Americans (64% and 61% vs. 49%, p = 0.03 for both), reflec ng both dispropor onate climate impacts (23,24) and structural inequi es that influence differen al exposure and health burden (25,26). We also found that Americans under the age of 50 were more concerned about the risk of climate-related infec ous diseases than older Americans (58% vs. 49%, p < 0.01). This aligns with previous research showing that young people are more worried about climate change and its impacts than older genera ons (27)(28)(29). This concern cuts across geography, with no meaningful regional or urban-rural differences, underscoring that climate-driven health risks are a na onal issue. Americans Are Not Protec ng Themselves Despite their concern, Americans' protec ve behaviors do not necessarily align with their perceived risk. Only about one in three Americans reported using mosquito repellent before going outside in the past year (32%). Older adults were especially unlikely to use mosquito repellent (29% vs. 35%, p = 0.04), as were men (27% vs. 37%, p = 0.02). A similar propor on of Americans reported staying inside when mosquitoes are most ac ve (30%), with men and Republicans being least likely to do so (25% and 25%, respec vely). Only about one in four Americans checked themselves or their children for cks a er a risk exposure (28%); this was especially uncommon in the West (16%). While low protec ve behavior may in part reflect individuals' own assessments of their personal VBD risk right now, the gap between perceived future risk and protec ve behaviors may be lessened through clear state and local government guidance, targeted public health messaging, and mul sectoral plans that integrate VBD risk and climate change. There Is Strong Public Support for Integra ng VBD Preven on into Climate Policy Indeed, four out of five Americans support integra ng VBD preven on measures into na onal climate policies (81%). Despite small differences, support was strong across age, gender, race and ethnicity, region, and urbanicity. Even among the 21% of respondents who said they are not concerned about the health effects of climate change, over half (55%) support including measures to prevent mosquito-and ck-borne diseases in na onal climate change policies. While polls of policy proposals rou nely a ract high agreement, these findings nonetheless suggest public openness to change and readiness for government leaders to take ac on. Some limita ons to these data should be noted. First, the response rate (8.3%)-while similar to other high-quality popula on-base surveys in the U.S. (30,31)-is low. Survey weights correct for differen al response pa erns and reduce the risk of nonresponse bias. Second, perceptual survey data can be biased. For instance, concern may not reflect actual risk, self-reported behaviors are subject to social desirability bias, and ques on framing may have inflated support for integrated VBD/climate policy. Finally, the data are cross-sec onal and do not capture changes in risk percep on or behaviors over me. Based on these findings, we propose five recommenda ons for advancing climate-informed VBD preven on in the U.S. Because climate interacts with land use, vector ecology, and human behavior, effec ve interven ons will integrate climate-informed ac ons with established public health and environmental approaches. First, we recommend that VBD preven on and control should be integrated into state and local climate adapta on plans. There is strong public support for VBD planning, but limited government ac on to date. Recent shi s in federal priori es related to climate change and public health increase the importance of state and local leadership. Wisconsin's Climate and Health Adapta on Plan is a successful example, which priori zes vector-borne diseases through surveillance, awareness messaging, remedia on, and collabora on with health providers (32). Second, we propose that expanded surveillance systems for vectors and VBD pathogens should be integrated with climate-informed early warning systems (CIEWS). Rou ne ac ve surveillance monitors trends in vector abundance, distribu on, and pathogen presence over me, informing mely, targeted interven ons that can mi gate VBD transmission. Surveillance also provides baseline data for evalua ng the impact of control efforts. The Na onal Associa on of County and City Health Officials provides resources for local health departments, including a vector control \"menu,\" a worksheet for es ma ng costs, and guides for conduc ng assessments and evalua ng interven ons (33). By incorpora ng climate and environmental variables, CIEWS can more accurately predict transmission risks and inform outbreak preven on. Although a substan al body of literature has established the conceptual and methodological founda ons for CIEWS globally (34), challenges remain in transla ng predic ve models into opera onal public health tools. These efforts would also benefit from federal coordina on to standardize vector surveillance across states, address local capacity gaps, and harmonize interoperable data systems. Third, we suggest scaling up community-level educa on, par cularly in historically marginalized communi es that face dispropor onate climate-related health risks. Educa onal efforts should emphasize ac onable steps and ensure access to necessary resources, including free or low-cost repellents. The CDC provides free communica on resources as part of their \"Fight the Bite\" campaign, which can be adapted for local contexts (35). Targeted messaging to those least likely to follow recommended protec ve prac ces could be delivered through collabora on with physicians or other trusted messengers. Partnerships with worker protec on and occupa onal safety agencies can help address VBD risks among outdoor workers who face elevated exposures. Posted bulle ns in areas with high ck ac vity can inform the public about the risks of TBDs and how to avoid cks, perform ck checks, and safely remove a ached cks. Fourth, we believe that sustained funding and dedicated resources for local programs are essen al to support surveillance, vector control, and community educa on. In prac ce, this will require mul -year, predictable funding streams that allow local agencies to maintain staffing, training, and supplies rather than relying on short-term emergency alloca ons. States and ci es could establish dedicated line items for cri cal vector control ac vi es, while federal support could be expanded through grant mechanisms modeled on the CDC's Climate-Ready States and Ci es Ini a ve. This would strengthen workforce capacity, enable long-term planning, and support climate-resilient infrastructure with co-benefits for vector control, such as green infrastructure designs that reduce standing water in urban environments (36). Structural investments should priori ze under-resourced neighborhoods that would most benefit from vector control ac vi es and improvements in drainage infrastructure. Finally, we suggest that investment in research and innova on for vector control is essen al to advance safe, effec ve, and environmentally responsible preven on strategies. Vector control interven ons must be rigorously evaluated to ensure they do not pose unintended risks to human health, non-target species, or the environment. Predic ve modeling can be used to assess the effec veness and poten al downstream impacts of preven on and control strategies under changing climate condi ons. Novel approaches, such as sterile insect technique (SIT) programs and Wolbachia mosquito infec on, offer targeted, non-chemical control strategies that should be piloted and scaled up (37). These research efforts should be grounded in a One Health approach that supports cross-sectoral collabora on across human health, veterinary medicine, wildlife and environmental agencies, agricultural sectors, climate sciences, and emergency management partners. Prac cal mechanisms could include joint surveillance pla orms that integrate human, animal, and environmental data; cross-sector advisory groups to guide local and state response planning; and communica on channels to facilitate rou ne coordina on. This cross-sector collabora on will help ensure that vector control strategies are effec ve, ecologically sound, and responsive to emerging climate-related risks. Our survey results show that Americans recognize the threat of climate-driven infec ous diseases and broadly support solu ons. Because preven on and early interven on are substan ally more cost-effec ve than outbreak response, integra ng climate-informed public health strategies represents both a public health and economic impera ve. However, ac on remains limited across levels, from individual behavior change to policy implementa on at the local, state, and na onal levels. To close the gap, two ini al steps are immediately feasible: incorpora ng VBD considera ons into upcoming state climate adapta on plan revisions and strengthening vector surveillance systems to account for climate-sensi ve shi s in risk. These ac ons will guide more mely detec on, targeted control efforts, and consistent planning across jurisdic ons. As climate change accelerates amid shi ing federal priori es, state and local leaders will play an increasingly cri cal role in filling gaps in VBD preparedness and preven on. Table 1. Weighted distribu on of a tudes and protec ve health behaviors between sociodemographic groups among U.S. adults (n=1000 per ques on). % Repor ng (95% Confidence Limits) Concerned that climate change could increase risk of disease 1Used mosquito repellant when going outside 2Stayed inside when mosquitos usually bite 3 Checked for cks a er risk exposure 4 Support integra ng VBD preven on into na onal climate policies 5",
+              "date": "2026"
+            },
+            {
+              "id": "W7167643006",
+              "title": "Beyond climatic risk: envisioning, legitimizing and materializing imaginaries of climate change adaptation in Barbados",
+              "text": "Caribbean critical literature has drawn attention to how climate change and adaptation framings are shaped by colonial legacies and contemporary global dependencies, yet less attention has been paid to how adaptation ideas take shape within national sociopolitical dynamics. Using the analytical lens of imaginaries and Barbados as a case study, this article examines how adaptation meanings are constructed. Drawing on analysis of key policy documents and interviews with policymakers, the study identifies three dominant imaginaries. Together, these imaginaries legitimize a national adaptation approach that prioritizes green–blue economic transformation, hard engineering solutions, and expanded financial access, not simply as responses to climate risk, but as pathways to pursue prosperity, preserve cultural identity and security, and reclaim perceived fairness and justice. These meanings, what is viewed as normal, desirable, and possible, are co-produced through the interaction of local histories and identities with globally circulating narratives of development, vulnerability, and justice. The article argues that greater attention to these ideological foundations is essential to explain why certain practices persist and to identify the assumptions that must be be challenged to enable transformative change. By making these imaginaries visible, it encourages reflexivity and supports more inclusive and transformative climate futures.",
+              "date": "2026"
+            },
+            {
+              "id": "W4384487427",
+              "title": "CIRCULAR ECONOMY - AN INSTRUMENT TO MITIGATE CLIMATE CHANGE",
+              "text": "Abstract This article examines the impact that the COVID-19 pandemic has adversely affected the global economy and highlighted the need to reshape global supply chains that were complex and interdependent but vulnerable to risk. This shows the opportunity and need to accelerate the transition to the circular economy, which offers viable solutions to most of the structural deficiencies exposed by the COVID-19 pandemic and very high opportunities in terms of competitiveness and long-term reduction of greenhouse gas emissions in value chains. Given that reducing climate change is a matter for all mankind, the opportunity to implement and utilize the functioning circular economy must be a priority for the future",
+              "date": "2022"
+            },
+            {
+              "id": "W7221179801",
+              "title": "Social Housing Retrofit in a Climate Change Context: A Case Study in Beira Interior, Portugal",
+              "text": "Global climate change effects on development and sustainability are currently growing. Many of the planet’s climates present temperature increases, with the Iberian Peninsula in Europe considered as a hotspot. Action in public social housing buildings is highly considered, as a large portion was built before the introduction of thermal regulations, presents poor thermal performance and has users with low resources, representing a health-related concern. This study addresses the climatic sensitivity of a representative case study dwelling regarding the impact of constructive retrofit measures in the building envelope on improving thermal performance for heat conditions, conducted for the Beira Interior region, Portugal. Resorting to a calibrated numerical model, dynamic thermal simulations for current, future and extreme climate scenarios were performed. The resulting indoor temperatures were assessed regarding indoor thermal discomfort and overheating. The results show that the combined effect of regulation-compliant envelope measures, reinforced insulation and higher ventilation achieves considerable thermal comfort improvement, while only investing in high thermal insulation thickness achieves no substantial benefits. Controlled ventilation strategies can be highly relevant for retrofitted buildings, also due to constraints related to occupancy influence or possible thermal insulation limited effects. Heat-related discomfort is an issue, although smoother heat conditions require caution due to cool discomfort.",
+              "date": "2026"
+            },
+            {
+              "id": "W4391036850",
+              "title": "Christian eco-theology and urban climate adaptation in the Yorubaland, Nigeria",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4377042105",
+              "title": "You Can Help Fight Climate Change With Your Food Choices",
+              "text": "Human activities are affecting the Earth in ways never seen before, with multiple negative consequences for us. Our daily behaviors can still make a big difference in the fight against climate change. Among different behaviors and daily activities, we discuss here the necessity of adopting healthy diets with low environmental impact, and the characteristics of such a planet-friendly diet. We also emphasize the role of food waste and explain you why and how to become a food waste fighter.",
+              "date": "2023"
+            },
+            {
+              "id": "W4402552247",
+              "title": "Methodological approaches to assessing the risks of water resources depletion in the context of climate change (using plain territories of Ukraine as an example)",
+              "text": "The relevance of the work is determined by the necessity of quantitative assessment of the risks of water resources changes occurring in the early 21st century due to the greenhouse effect and corresponding climate changes. To evaluate climate risks the authors used a probabilistic approach which involves multiplying the indicator of water resource reduction by the probability of such event occurrence. Reduction of water resources caused by warming characterizes their \"depletion\". The study utilized the results of calculations of the average long-term annual \"climate\" runoff, determined through the \"climate-runoff\" model based on meteorological data of the averaged model trajectory of the EURO-CORDEX project for the climate change scenarios RCP4.5 and RCP8.5. The calculation period extends from 2021 to 2050, while the baseline period continues from the beginning of observations until 1989. The comparison of the calculated climatic runoff and the baseline runoff was performed across meteorological stations. The assessment of the changes was carried out by calculating the relative deviation between the baseline and calculated runoff values. The probability of the \"depletion\" stage for water resources was determined as the ratio of the number of meteorological stations (grid nodes) where changes reached certain magnitudes to the total number of stations considered. The threshold indicators for the degree of depletion of water resources included changes exceeding 10% (statistically significant changes in water resources), 50% (water resources destruction), and 70% (irreversible destruction of water resources). The objective of the study consists in developing criteria for calculating climate risks and establishing the risks of formation of a tense, critical, and catastrophic state of water resources, taking Ukraine as an example. A detailed examination of the intervals of changes in water resources showed that the highest risk of their depletion over the period from 2020 to 2050 will be observed in the range from -20 to -40% (tense state) for the RCP4.5 scenario and from -30 to -60% (tense state) for the RCP8.5 scenario. It was established that the climate risks of depletion and irreversible depletion of water resources for the territory of Ukraine from 2020 to 2050 remain quite small, which is confirmed by the low probability of their occurrence. However, the risk values increase by 1.5 to 2.0 times for the RCP8.5 scenario compared to the RCP4.5 scenario. Additionally, for calculating the climate risks, it was proposed to use a relative area subject to depletion as an indirect indicator of losses (a larger area implies higher costs of restoration). This approach allowed for having more differentiated risk assessments. The developed methodology for assessing the climate risks of water resources depletion in the context of global warming can be applied for various models and countries.",
+              "date": "2024"
+            },
+            {
+              "id": "W4412096760",
+              "title": "Impacts of Climate Change in China: Northward Migration of Isohyets and Reduction in Cropland",
+              "text": "Changes in the environment and in land use interconnect and interact. To ascertain the impact of meteorological factors, namely temperature, precipitation, and sunshine, on land use changes, an analysis was conducted using meteorological data and the China land use dataset spanning from 1990 to 2020. Pearson correlation analysis, grey correlation degree, and vector regression model were employed to assess the influence of meteorological factors on land use alterations and to pinpoint the primary driving forces. The findings reveal the following: (1) The spatial distribution of isohyets and isotherms is shifting towards the north, with the most significant northward movement observed in the 1600 mm isohyets and 15 °C isotherm contours. (2) Overall, the areas of croplands, shrubs, grasslands, and wetlands are decreasing, notably, with a reduction of approximately 100,000 km2 in cropland, while forests, water, and impervious surfaces are expanding annually. (3) Temperature and precipitation exhibit notable impacts on various land use types, with temperature exerting the most substantial influence on changes in cropland area, contributing to 8% of the observed variations. This study can provide a scientific basis for the rational optimization and allocation of land resources under changing environmental conditions.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400233223",
+              "title": "Is Workplace Temperature a Valuable Job Amenity? Implications for Climate Change",
+              "text": "",
+              "date": "2024"
+            },
+            {
+              "id": "W4415504301",
+              "title": "Climate Change and Environmental Governance in Nigeria: A Focus on North Central Region",
+              "text": "This study examines the intricate relationship between climate change and environmental governance in developing countries, focusing on Nigeria’s North Central region which has a population of approximately 25.4 million people. Climate change significantly affects key aspects of sustainable development including agricultural productivity, water resource management, health security, and biodiversity conservation which are vital for human and economic well-being. The North Central region was selected due to its ecological vulnerability, recurrent flooding, deforestation, and agricultural dependence, making it a critical zone for assessing governance effectiveness in climate adaptation and mitigation. The research assessed three core themes: (i) the effectiveness of Nigeria’s environmental governance framework; (ii) the institutional, political, and socio-economic constraints affecting governance; and (iii) strategies for strengthening governance and enhancing resilience. Using a quantitative survey design with 400 respondents, data were analysed through descriptive statistics (means, frequencies, and percentages) and inferential statistics, particularly a multiple linear regression model to test the predictive influence of governance strategies (funding, capacity building, awareness, and anti-corruption) on environmental governance effectiveness. Findings revealed that Nigeria’s environmental governance framework is perceived as moderately effective, with significant disparities in assessments across respondent categories. Institutional weaknesses, inadequate funding, and political constraints emerged as the most critical barriers. Although the regression results were statistically non-significant (p > 0.05), they showed that participation (β = 0.37) and accountability (β = 0.29) were significant predictors of governance effectiveness. Strategies such as increased funding, institutional capacity building, and multi-stakeholder collaboration were identified as the most impactful for enhancing resilience. The study concludes that Nigeria must prioritize institutional strengthening, resource mobilization, and community participation to advance effective climate governance. A multi-stakeholder, cross-sectoral approach is recommended to align national climate commitments with local realities. Ultimately, this research contributes to policy reform discourse by providing evidence-based insights that can guide national and regional strategies for achieving climate resilience and sustainable development goals in Nigeria’s North Central region.",
+              "date": "2025"
+            },
+            {
+              "id": "W7212109622",
+              "title": "Does climate change increase premature cardiovascular mortality in WAEMU Countries? the moderating role of education and income inequality",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4206484836",
+              "title": "Cross-border strategies to respond the impact of climate change in the upstream Brantas Watershed, Indonesia",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4409035090",
+              "title": "The Power of Data Journalism: The Effects of Data-Driven News Reports in Correcting Climate Change Misinformation",
+              "text": "The alarming increase of misinformation poses a significant threat to complex issues such as climate change, especially considering the proliferation of new media, which has significantly contributed to the dissemination and reception of misinformation. The present study aimed to examine how a corrective news article featuring data visualisation influences the reduction of misconceptions and the correction of misinformation regarding climate change after readers are exposed to the stimulus. The study investigated how readers’ preexisting beliefs influence the mitigation of misconceptions when exposed to news content. This study adds to ongoing conversations about creating corrective news reports to reduce the negative impacts of misinformation surrounding climate change. A quasi-experimental study was carried out online involving 186 members of the Egyptian community. The results indicate that data journalism can reduce the cognitive dissonance that causes audiences to accept misinformation. The findings indicate that data-driven journalism utilising interactive graphs is effective in altering the public’s existing beliefs and knowledge while also demonstrating its ability to persuade and counter misinformation. The audience with low to moderate prior knowledge of climate change may demonstrate a diminished ability to thoroughly analyse and compare the information presented.",
+              "date": "2025"
+            },
+            {
+              "id": "W7169862035",
+              "title": "The ICJ Climate Change Advisory Opinion: engagement with One Health approaches",
+              "text": "This commentary analyses the 2025 Climate Change Advisory Opinion of the International Court of Justice through the One Health framework. The Advisory Opinion addresses the obligations of States concerning climate change through obligations arising out of the international human rights framework. Significantly, the right to health has been included in the Court’s considerations. The One Health approach has been developed as an integrative framework in which the health impacts of climate change are recognised by holistically drawing on human health, animal health and environmental health. The extent to which the Court’s engagement with the right to health and environmental law is constitutive of a One Health approach is further explored. This paper argues that from a One Health perspective, the Advisory Opinion provides an important step towards continuing climate litigation and developing holistic climate policies.",
+              "date": "2026"
+            },
+            {
+              "id": "W4206637011",
+              "title": "Development and validation of an index to measure progress in adaptation to climate change at the municipal level",
+              "text": "Given the important role that municipalities must play in adapting to climate change, it is more than ever essential to measure their progress in this area. However, measuring municipalities’ adaptation progress presents its share of difficulties especially when it comes to comparing (on similar dimensions and over time) the situation of different municipal entities and to linking adaptation impacts to local actions. Longitudinal studies with recurring indicators could capture changes occurring over time, but the development of such indicators requires great emphasis on methodological and psychometric aspects, such as measurement validity. Therefore, this study aimed to develop and validate an index of adaptation to heatwaves and flooding at the level of municipal urbanists and urban planners. A sample of 139 officers working in urbanism and urban planning for municipal entities in the province of Quebec (Canada) completed an online questionnaire. Developed based on a literature review and consultation of representatives from the municipal sector, the questionnaire measured whether the respondent’s municipal entity did or did not adopt the behaviors that are recommended in the scientific and gray literature to adapt to heatwaves and flooding. Results of the various metrological analyses (indicator reliability analysis, first order confirmatory factor analysis, concurrent validity analysis, and nomological validity assessment analysis) confirmed the validity of the index developed to measure progress in climate change adaptation at the municipal level. The first dimension of the index corresponds to preliminary measures that inform and prepare stakeholders for action (i.e., groundwork adaptation initiatives), whereas the second refers to measures that aim to concretely reduce vulnerability to climate change, to improve the adaptive capacity or the resilience of human and natural systems (i.e., adaptation actions). The results of a series of psychometric analyses showed that the index has good validity and could properly measure the adoption of actions to prepare for adaptation as well as adaptation actions per se. Municipal and government officials can therefore consider using it to monitor and evaluate adaptation efforts at the municipal level.",
+              "date": "2022"
+            },
+            {
+              "id": "W4224262488",
+              "title": "Life cycle energy and greenhouse gas emissions implications of polyamide 12 recycling from selective laser sintering for an injection‐molded automotive component",
+              "text": "The selective laser sintering (SLS) process generates waste polymer powders, which can be recycled as feedstock for producing injection‐molded components. Recycling this powder has implications on the life cycle modeling of the SLS product, as well as the subsequent injection‐molded component. This study investigates the life cycle primary energy demand (PED) and global warming potential (GWP) of an automotive fuel‐line clip produced with recycled polyamide 12 (PA12) from an SLS process in comparison to the conventional polyamide 66 (PA66) counterpart, based on real‐world industry data. In addition, the life cycle PED and GWP of an SLS part are examined, with and without recycling PA12 from the SLS process. The results indicate a strong dependence on the approach to evaluate the environmental burden of waste PA12 from the SLS process (cut‐off, mass‐based allocation, economic allocation, and substitution). Compared with the PA66 fuel‐line clip, the recycled PA12 (rPA12) clip reduces the life cycle GWP by up to 26% (cut‐off) or increases by up to 68% (mass‐based allocation). For the SLS part, recycling PA12 powder provides a 42% reduction to its life cycle GWP (mass‐based allocation). Finally, from an expanded two‐part system perspective, the recycling of PA12 from the SLS process provides an 8% reduction in life cycle GWP. Similar trends are shown for the life cycle PED profiles. This study demonstrates the importance of recycling additive manufacturing (AM) wastes within a broader cascading system to improve the environmental performance of AM and the circular economy across industrial systems.",
+              "date": "2022"
+            },
+            {
+              "id": "W4402233284",
+              "title": "Distribution patterns and potential suitable habitat prediction of Ceracris kiangsu (Orthoptera: Arcypteridae) under climate change- a case study of China and Southeast Asia",
+              "text": "Ceracris kiangsu (Orthoptera: Arcypteridae), is greatly affected by climatic factors and exhibits strong adaptability, posing a serious threat to the ecological environment. Therefore, predicting its potential suitable habitat distribution provides a proactive theoretical basis for pest control. This study using the Biomod2 package of R simulated and predicted the current and future potential distribution, area changes, changes in the center points of suitable habitats, and niche shifts of C. kiangsu under two different greenhouse gas emission scenarios, SSP1-26 and SSP5-85. The results show that: (1) Currently, the high suitability areas for C. kiangsu are mainly distributed in Yunnan, Jiangxi, Hunan provinces in southern China and phongsaly province in northern Laos. In the future, the center of the suitable habitat distribution pattern of C. kiangsu will remain unchanged, primarily expanding outward from medium and high suitability areas. Additionally, significant suitable habitats for C. kiangsu were discovered in Southeast Asian countries without previous pest records. (2) Compared to the present, the overall suitable habitat area for C. kiangsu is expected to expand, particularly under the SSP5-85 climate change scenario. (3) In the SSP1-26 and SSP5-85 climate scenarios, the geometric center of the suitable habitat generally shows a trend of gradually shifting northeast. (4) Under different climate scenarios, the suitable habitat of C. kiangsu has highly overlapping, indicating that the suitable habitat of C. kiangsu in the invaded areas is broader than in its native regions. In conclusion, the research findings represent a breakthrough in identifying the potential distribution areas of C. kiangsu, which is of great practical significance for the monitoring and control of C. kiangsu pest infestation in China and Southeast Asian countries.",
+              "date": "2024"
+            },
+            {
+              "id": "W7204763871",
+              "title": "A Comparative Analysis of Climate Change Education between Developed and Developing Countries: A Comparative Document Analysis",
+              "text": "Climate change education (CCE) is widely recognised as central to sustainability, yet its implementation across national school systems remains deeply uneven. This study uses comparative qualitative document analysis to examine how CCE is positioned, integrated and resourced across six countries, Finland, England and Australia as high-income systems, and Pakistan, Bangladesh and Kenya as climate-vulnerable lower-income systems using a most different-systems design. National policies, curriculum frameworks, and peer-reviewed reports from 2010 to 2025 were analysed through directed thematic analysis across six dimensions: policy commitment, curriculum integration, teacher capacity, pedagogy and assessment, resources, and local contextualisation. Findings are summarised through the Climate Education Readiness Index (CERI), a criterion-referenced rubric with reported reliability and robustness checks. The findings contradict a simple dichotomy between developed and developing countries. High-income systems show gaps from exam-driven curricula, uneven teacher confidence, and thin explicit climate content; lower-income systems show capacity gaps, limited assessment alignment, and outright policy reversal. In all six cases, the coherence of policy, curriculum, teacher development, assessment and local context is more closely related to CCE quality than national income. Drawn from a small purposive sample and with coherence not directly measured, these results are read as hypotheses rather than causal claims. CCE is thus not created by copying high-income models but by aligning what policy says, what teachers can do, and what assessment rewards.",
+              "date": "2026"
+            },
+            {
+              "id": "W7217684010",
+              "title": "An Assessment of the Issues on Climate Change for Education in Nigeria",
+              "text": "Climate change poses a multifaceted challenge to education in Nigeria, requiring a comprehensive understanding of its impacts and the development of adaptive strategies. The study is qualitative research and as such relied on secondary data. A descriptive research design was used, as it enables a thorough analysis of existing data sources related to climate change and education in Nigeria. The Vulnerability, Impact, and Adaptation (VIA) Model provides a conceptual framework, emphasizing the interconnectedness of environmental shifts and educational systems. Vulnerability assessments reveal the exposure of educational infrastructure to climate-related risks, including extreme weather events and changing precipitation patterns. The implications extend beyond physical disruptions, affecting attendance rates, teacher well-being, and community livelihoods. Mitigating these challenges necessitates adaptive measures embedded in climate resilient education policies. Government initiatives are pivotal, focusing on infrastructure development, teacher training, and curriculum integration. International collaborations and partnerships with global organizations contribute to resource mobilization, knowledge exchange, and capacity building. However, the effectiveness of these measures is contingent on community engagement, recognizing the context-specific nature of vulnerability and adaptation. The literature underscores the urgency of addressing climate change in education, emphasizing the collective responsibility of governments, communities, and international stakeholders. As climate change continues to unfold, integrating resilience into education emerges as a critical pathway toward sustainable development in Nigeria.",
+              "date": "2024"
+            },
+            {
+              "id": "W4402315063",
+              "title": "Ingenious Medicinal Herb Practices: Impact of Climate Change on Production and Utilization in Jalalabad Gilgit, Gilgit Baltistan",
+              "text": "Medicinal plants are used by many traditional herbal healers to cure many diseases. This study examines local response towards the environmental change, focusing on how the traditional community of Jalalabad, Gilgit understands this change. It examines the perception of people and the use of medicinal herbs produced in the adjacent areas of Jalalabad. Explanatory and qualitative research designs along with semi-structured interviews were administered for data collection. A sample of 20 elderly grandmothers was selected. The findings suggest that several herbs were still in practice to solve the skin, digestive, respiratory, and skin-related problems in the selected community. Due to climate change, many problems emerged over time but still, respondents wanted to continue the use of herbs because of no side effects. The study also recommended that scientific intervention, training, and preservation of traditional knowledge are needed to preserve the indigenous culture and practices of the far northern people.",
+              "date": "2024"
+            },
+            {
+              "id": "W4410371367",
+              "title": "Assessing climate change impacts on flood inundation patterns: a study of northern Pakistan",
+              "text": "This study employs ArcSWAT for hydrological modeling to project future streamflows for the SSP2-4.5 and SSP5-8.5 scenarios. Subsequently, HEC-RAS is utilized to generate inundation maps for multiple return periods. The study anticipates that climate change, particularly changes in precipitation and temperature patterns, will lead to a significant increase in future flood magnitudes. For a 100-year return period in the near future, the projected flood value is 5,337 m3/s under the SSP2-4.5 scenario and 6,777 m3/s under the SSP5-8.5 scenario. Similarly, flood values for other return periods (5, 50, 500, and 1,000 years) are projected to be 3,628, 4,972, 6,161, and 6,510 m3/s under the SSP2-4.5 scenario, and 4,047, 6,165, 8,208, and 8,835 m3/s under the SSP5-8.5 scenario for near future. Future flood inundation analysis reveals critical flood-prone areas requiring targeted protection and mitigation strategies to ensure safety. The results also show that water depth has increased from 31 m historically to 37 m in 2022, with future projections reaching 40 and 48 m under SSP2-4.5 and SSP5-8.5 scenarios, respectively.",
+              "date": "2025"
+            },
+            {
+              "id": "W4390790018",
+              "title": "Local knowledge matters: understanding the decision-making processes of communities under climate change in Suriname",
+              "text": "Introduction Traditionally, local communities have relied on practical observations accumulated over extended periods to inform their decision-making. This knowledge is now recognized as a viable solution for communities to adapt to climate change effectively. The impact of climate change brings an extra layer of complexity to local communities' detection- and decision-making processes, which needs to be better comprehended. Methodology Our study builds on the foundation of conflict resolution and examines the knowledge systems and corresponding decision-making processes of local communities living in urban, rural, and tropical forest regions of Suriname, South America. Results The mixed-method study showed that the autonomous decision-making processes of these communities are guided by their knowledge systems, intertwined with values and interests. Forest communities in remote locations rely solely on their robust knowledge base for crafting adaptation solutions, while urban and rural communities near the administrative centers develop adaptation strategies primarily considering their access to social networks and relative power. Discussion The study highlights local knowledge as the primary determinant for the direction communities take in adaptation, with tradeoffs becoming evident as communities navigate the broader social context. The recognition and integration of this knowledge emerge as a critical factor in enhancing climate change adaptation at the local level.",
+              "date": "2024"
+            },
+            {
+              "id": "W4406282611",
+              "title": "Effect of practicing water-saving irrigation on greenhouse gas emissions and crop productivity: A global meta-analysis",
+              "text": "Water-saving irrigation (WSI) is extensively utilized worldwide to address the growing disparity between dwindling water supplies and increasing food demand. Moreover, WSI has attracted extensive attention for its potential to mitigate greenhouse gas (GHG) emissions in agriculture systems. In this study, a global meta-analysis of 1230 observations from 62 publications were conducted to investigate the global patterns and underlying drive r s of soil GHG emissions and crop productivity (crop yield and water use efficiency) induced by WSI, and the contributions of key factors to GHG emissions and crop productivity were further quantified. The results showed that WSI significantly alleviated the agricultural greenhouse effect by reducing carbon dioxide (CO 2 ) emission (ln RR = −0.084, 95 %CI: −0.139 to −0.028) and methane (CH 4 ) emissions (ln RR = −0.551, 95 %CI: −0.640 to −0.462). Notably, the global warming potential (GWP) and greenhouse gas intensity (GHGI) significantly decreased by −0.290 (95 %CI: −0.346 to −0.234) and −0.389 (95 %CI: −0.579 to −0.199), respectively, highlighting the effectiveness of WSI in mitigating the impacts of climate change . Furthermore, water use efficiency (WUE) significantly improved by 0.265 (95 %CI: 0.203–0327). However, WSI also led to an increase in nitrous oxide (N 2 O) emissions by 0.126 (95 %CI: 0.057–0.196) while a slight decrease of crop yield by −0.048 (95 %CI: −0.071 to −0.026). Climate factors such as mean annual precipitation (MAP) and temperature (MAT) directly and indirectly influenced GHG emissions and crop productivity by altering soil properties and the efficacy of fertilization practices. MAP, pH, organic carbon (OC) and bulk density (BD) were identified as key factors responsible for the emissions of CO 2 (16.37 %), CH 4 (17.35 %) and N 2 O (20.19 %) as well as crop yield (16.21 %), respectively. Implementing WSI alongside fertilization rates of less than 100 kg/ha can balance mitigating greenhouse effect (GWP and GHGI) and maintaining crop yields. These findings emphasize the critical role of WSI in enhancing agricultural sustainability and reducing GHG emissions, thus providing valuable insights for future management strategies.",
+              "date": "2025"
+            },
+            {
+              "id": "W4403360984",
+              "title": "How Robust the Indian Summer Monsoon Circulation Is Going to Be with Climate Change",
+              "text": "Irrespective of the fact that accurate simulation of South Asian monsoon rainfall still remains a challenge in climate models, it is evident that the adverse impacts of climate change in India would include extreme heatwaves, erratic monsoons, heavy rainfall and cloudbursts, floods, severe droughts, and stronger cyclones bringing miseries to the most populated region of the world. From the drizzle for a week about a decade ago at any location, now we see intense rains for a day and dry weather for rest of the week. The observed warming has already given rise to heavy rainfall events and cloud bursts have tremendously increased over the years in the past two decades. Extreme rainfall events are projected to rise in intensity throughout the 21 st century across the Indian sub-continent, particularly during the summer monsoon. Climate change induced extreme climate events will take a toll on human health, security, livelihoods, and poverty levels, affecting different parts of India in various ways. The growing pace of urbanization will also have unequal effects on citizens and infrastructure. With the increase in extreme rainfall events and several artificial obstructions due to construction and debris dumping, the behavior of Himalayan rivers is becoming unpredictable. With the rapid melting of glaciers in the Himalayas, abrupt floods are becoming common, causing significant harm to life and property. These glacier retreats are also resulting in the creation of glacial lakes due to elevated temperatures, which pose potential dangers of floods and landslides to the downstream population. As floods and droughts become more frequent and intense, poverty will worsen in some areas, especially as it impacts crucial crops like rice, leading to increased food prices and a higher cost of living for vulnerable communities. Compounded by the pressure stemming from rapid urbanization, industrialization, and economic growth in India, the consequences of these combined stresses will significantly impact the sustainable development prospects.",
+              "date": "2024"
+            },
+            {
+              "id": "W7160403658",
+              "title": "Does Climate Change Lead to Corporate Innovation? The Roles of Temporal Framing, Carbon Emissions, and Export Intensity",
+              "text": "",
+              "date": "2026"
+            }
+          ],
+          "non_english_in_sample": 0,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 23,
+            "n": 30,
+            "p": 0.77,
+            "ci95": [
+              0.59,
+              0.88
+            ]
+          },
+          "est_relevant_total": 42758,
+          "irrelevant_examples": [
+            {
+              "title": "Impact of Climate Change on Teachers’ Occupational Stress and Attitude to Teaching Among Teachers in Owerri, Imo State",
+              "why": "기후변화 교육 관련 언급이 있으나 초점은 교사의 직무 스트레스로, 기후변화 자체가 중심인지 확실하지 않다."
+            },
+            {
+              "title": "Assessment of climate change's impact on energy demand in Mexican buildings: Projection in single-family houses based on Representative Concentration Pathways",
+              "why": "기후변화 시나리오(RCP)에 따른 건물 에너지 수요 전망으로, 기후변화 영향이 주제인지 제목만으로는 판단이 애매하다."
+            },
+            {
+              "title": "Social Housing Retrofit in a Climate Change Context: A Case Study in Beira Interior, Portugal",
+              "why": "기후변화 맥락의 사회주택 개보수를 다루나, 열 성능과 건물 개입이 중심이며 기후 대응이 명시적 목표인지 불분명하다."
+            },
+            {
+              "title": "Christian eco-theology and urban climate adaptation in the Yorubaland, Nigeria",
+              "why": "제목은 도시 기후 적응과 종교를 연결하지만 초록이 없어 실제 주제 비중을 확인하기 어렵다."
+            },
+            {
+              "title": "Is Workplace Temperature a Valuable Job Amenity? Implications for Climate Change",
+              "why": "제목은 작업장 온도와 기후변화 함의를 묻지만 초록이 없어 기후변화가 중심 주제인지 판단하기 어렵다."
+            },
+            {
+              "title": "Life cycle energy and greenhouse gas emissions implications of polyamide 12 recycling from selective laser sintering for an injection‐molded automotive component",
+              "why": "온실가스 배출과 지구온난화 잠재력을 평가하나 주제는 재활용 소재의 전과정 에너지 분석으로 기후 정책 중심은 아니다."
+            }
+          ],
+          "judgments": {
+            "W4405691956": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 맥락에서 극한 가뭄의 변화와 식생 생산성 영향을 다뤄 기후변화 영향이 핵심 주제이다."
+            },
+            "W4378226910": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "온실가스 감축과 농가의 기후변화 인식 및 적응 준비를 다뤄 대응과 인식이 핵심이다."
+            },
+            "W7218250024": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후변화 교육 관련 언급이 있으나 초점은 교사의 직무 스트레스로, 기후변화 자체가 중심인지 확실하지 않다."
+            },
+            "W4313594247": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후변화 시나리오(RCP)에 따른 건물 에너지 수요 전망으로, 기후변화 영향이 주제인지 제목만으로는 판단이 애매하다."
+            },
+            "W7168148542": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 시나리오 하에서 산림 복원 종의 미래 분포를 평가해 기후변화 영향과 적응을 다룬다."
+            },
+            "W7160490684": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화에 따른 매개 질병 예방과 기후 적응 정책을 주제로 한다."
+            },
+            "W7167643006": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 적응 정책과 국가 차원의 적응 담론을 분석한다."
+            },
+            "W4384487427": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "순환경제를 기후변화 완화 수단으로 제시하며 온실가스 감축을 명시적 목표로 한다."
+            },
+            "W7221179801": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후변화 맥락의 사회주택 개보수를 다루나, 열 성능과 건물 개입이 중심이며 기후 대응이 명시적 목표인지 불분명하다."
+            },
+            "W4391036850": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "제목은 도시 기후 적응과 종교를 연결하지만 초록이 없어 실제 주제 비중을 확인하기 어렵다."
+            },
+            "W4377042105": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "식습관과 음식물 쓰레기를 기후변화 대응 행동으로 제시하는 기후 완화 문서이다."
+            },
+            "W4402552247": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "온난화에 따른 수자원 감소 위험을 기후변화 맥락에서 정량 평가한다."
+            },
+            "W4412096760": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화(기온, 강수) 영향으로 인한 중국의 토지이용 변화를 다룬다."
+            },
+            "W4400233223": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "제목은 작업장 온도와 기후변화 함의를 묻지만 초록이 없어 기후변화가 중심 주제인지 판단하기 어렵다."
+            },
+            "W4415504301": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화가 나이지리아의 환경 거버넌스와 농업·수자원에 미치는 영향과 대응을 다룬다."
+            },
+            "W7212109622": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화가 심혈관 사망률에 미치는 영향을 분석하는 건강 영향 연구이다."
+            },
+            "W4206484836": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 영향에 대응하는 국경 간 전략을 다루는 적응 정책 문서로 보인다."
+            },
+            "W4409035090": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 관련 허위정보를 바로잡는 뉴스 효과를 다루어 기후 커뮤니케이션이 주제이다."
+            },
+            "W7169862035": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화에 관한 국제사법재판소 권고적 의견과 건강 영향 및 국가 의무를 다룬다."
+            },
+            "W4206637011": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "지자체의 기후변화 적응 진척을 측정하는 지표 개발 연구이다."
+            },
+            "W4224262488": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "온실가스 배출과 지구온난화 잠재력을 평가하나 주제는 재활용 소재의 전과정 에너지 분석으로 기후 정책 중심은 아니다."
+            },
+            "W4402233284": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "온실가스 배출 시나리오(SSP)하에서 메뚜기 분포의 기후변화 영향을 예측한다."
+            },
+            "W7204763871": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 교육의 국가 간 정책과 통합 방식을 비교 분석한다."
+            },
+            "W7217684010": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화가 나이지리아 교육에 미치는 영향과 적응 전략을 다룬다."
+            },
+            "W4402315063": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화가 약용식물 생산과 지역 주민 대응에 미치는 영향을 다룬다."
+            },
+            "W4410371367": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화에 따른 홍수 증가를 SSP 시나리오로 예측하는 영향 연구이다."
+            },
+            "W4390790018": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화 적응을 위한 지역 공동체의 의사결정과 지식 체계를 다룬다."
+            },
+            "W4406282611": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "관개 방식이 온실가스 배출에 미치는 영향을 메타분석하는 완화 관련 연구이다."
+            },
+            "W4403360984": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후변화에 따른 인도 여름 몬순의 변화와 극한 기상 영향을 다룬다."
+            },
+            "W7160403658": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후변화와 기업 혁신의 관계를 다루나 초록이 없어 기후 대응이 중심인지 판단하기 어렵다."
+            }
+          }
+        }
+      },
+      "errors": []
+    },
+    {
+      "round": 2,
+      "queries": {
+        "news_query": "(\"climate change\" OR \"global warming\" OR \"climate crisis\" OR \"climate breakdown\" OR \"net zero\" OR \"Paris Agreement\") AND (emissions OR impacts OR adaptation OR mitigation OR COP OR \"climate action\" OR \"climate science\" OR \"carbon pricing\" OR \"climate policy\" OR \"climate target\")",
+        "news_tag": "sustainable-business/climate-change",
+        "news_tag_query": "\"greenhouse gas\" OR \"net zero\" OR \"Paris Agreement\" OR \"carbon emissions\" OR \"climate policy\" OR \"climate action\" OR \"carbon pricing\"",
+        "paper_query": "(\"climate change\" OR \"global warming\" OR \"climate mitigation\" OR \"climate adaptation\") AND (emissions OR impacts OR warming OR policy OR adaptation OR mitigation)",
+        "paper_title_query": "(\"climate change\" OR \"global warming\" OR \"climate policy\" OR \"climate adaptation\" OR \"climate mitigation\" OR \"greenhouse gas\")"
+      },
+      "sources": {
+        "news_full": {
+          "by_year": {
+            "2022": 2432,
+            "2023": 2261,
+            "2024": 1857,
+            "2025": 1719,
+            "2026": 1290
+          },
+          "sample": [
+            {
+              "id": "commentisfree/2026/aug/05/murderous-heat-climate-disaster-mediterranean-life-radical-right",
+              "title": "Murderous heat, an endangered food supply, decimated landscapes: embrace the Mediterranean life | George Monbiot",
+              "text": "As climate disaster stares us in the face, the radical right says ‘Embrace the Mediterranean life’. Embrace death, more like it, says Guardian columnist George Monbiot",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "lifeandstyle/2026/aug/05/calls-ban-toxic-pet-flea-treatments-harm-uk-wildlife-environment",
+              "title": "Calls to ban ‘toxic’ pet flea treatments that harm UK wildlife and environment",
+              "text": "Over-the-counter treatments for cats and dogs contain chemicals that are banned in pesticides and pollute waterways",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "world/2026/aug/05/kashmir-deadly-cloudbursts-devastate-mountain-communities-erratic-weather-climate-change",
+              "title": "‘I just want to find them’: deadly cloudbursts devastate Kashmir’s mountain communities",
+              "text": "Increasingly erratic weather patterns due to climate change mean people are losing homes, crops and livestock",
+              "date": "2026-08-05"
+            },
+            {
+              "id": "business/nils-pratley-on-finance/2026/aug/04/bp-boss-unsentimental-pruning-portfolio-north-sea-advice-burnham",
+              "title": "BP boss is unsentimental in pruning portfolio and clear on North Sea advice to Burnham | Nils Pratley",
+              "text": "Meg O’Neill is overseeing rapid clearing of the decks at BP after strategic muddle of recent years, with ‘message’ for new PM",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "business/2026/aug/04/bp-profits-iran-war-oil-prices-shell",
+              "title": "BP boss urges Burnham to prioritise UK oil and gas even as firm exits North Sea",
+              "text": "Meg O’Neill says ‘where we generate jobs, we generate tax revenue’, as company’s profits more than double",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "business/ng-interactive/2026/aug/04/revealed-major-oil-firms-make-93bn-profits-amid-war-and-climate-crisis",
+              "title": "Revealed: major oil firms make $93bn profits amid war and climate crisis",
+              "text": "Iran conflict windfall over three months reignites calls for companies ‘cashing in on human misery’ to pay for environmental damage",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "world/2026/aug/04/call-to-ban-disposable-barbecues-in-england-and-wales-over-wildfire-risk",
+              "title": "Calls to ban disposable barbecues in England and Wales over wildfire risk",
+              "text": "Lib Dems and many Labour MPs join farmers, landowners and firefighters in urging temporary prohibition",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "commentisfree/2026/aug/04/summer-heat-climate-war-zone",
+              "title": "We launched a war on nature. Now we are in a climate warzone | Rebecca Solnit",
+              "text": "Summer is not what it once was. We have been robbed of one of life’s great joys",
+              "date": "2026-08-04"
+            },
+            {
+              "id": "environment/2026/aug/03/the-obsession-with-endless-growth-can-only-end-in-tears-your-questions-on-extreme-weather-this-summer-answered",
+              "title": " ‘The obsession with endless growth can only end in tears’: your questions on extreme weather this summer answered ",
+              "text": "From Europe’s deadly heat to floods in Asia, it’s been a terrifying summer. Environment writers Jonathan Watts and Ajit Niranjan answered Reddit users’ questions about their work – and their sources of hope",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "commentisfree/2026/aug/03/the-odyssey-the-right-woke-xenia-threat",
+              "title": "The right hates The Odyssey because of its ‘wokeness’ – but it missed an even bigger threat to its worldview | Peter Swallow",
+              "text": "The new film extols the value of a rules-based world order. That’s far more radical than any casting decision says Labour MP and classicist Peter Swallow",
+              "date": "2026-08-03"
+            },
+            {
+              "id": "environment/2022/may/28/beekeepers-and-communists-how-environmentalists-started-a-global-conversation",
+              "title": "Beekeepers and communists: how environmentalists started a global conversation",
+              "text": "The world’s longest serving environment correspondent explains the origins of a slow and continuing journey",
+              "date": "2022-05-28"
+            },
+            {
+              "id": "australia-news/2022/may/28/queensland-labor-turning-green-at-the-prospect-of-losing-city-stronghold",
+              "title": "Queensland Labor turning green at the prospect of losing city stronghold",
+              "text": "Analysis: Implications of Greens wins could be decades-long - for both Labor and the LNP",
+              "date": "2022-05-28"
+            },
+            {
+              "id": "australia-news/2022/may/27/voters-often-invest-their-hopes-in-a-new-government-but-the-atmosphere-feels-more-like-relief",
+              "title": "Voters often invest their hopes in a new government, but the atmosphere feels more like relief",
+              "text": "With empathy and goodwill Anthony Albanese’s Labor government can end the inane climate wars",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "australia-news/2022/may/28/labors-secret-weapon-defeated-liberal-mp-claims-barnaby-joyce-even-less-popular-than-scott-morrison",
+              "title": "Labor’s secret weapon? Defeated Liberal MP claims Barnaby Joyce even less popular than Scott Morrison",
+              "text": "MP reveals prime minister’s office urged Joyce to stay off national and metro media, but Nationals leader disputes he is unpopular",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "commentisfree/2022/may/27/the-guardian-view-on-australias-election-labor-needs-to-go-bigger-on-climate",
+              "title": "The Guardian view on Australia’s election: Labor needs to go bigger on climate | Editorial",
+              "text": "<strong>Editorial:</strong> Labor won by offering modest environmental policies. It will have to go further in office to deal with the climate emergency",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "australia-news/2022/may/27/penny-wong-urges-pacific-nations-to-weigh-up-consequences-of-china-security-offers",
+              "title": "Penny Wong urges Pacific nations to weigh up ‘consequences’ of China security offers",
+              "text": "Australia wants to show region it is a reliable partner, says foreign minister, and to make up for a ‘lost decade on climate action’",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "environment/2022/may/27/peru-lake-palcacocha-climate-crisis-lawsuit",
+              "title": "German judges visit Peru glacial lake in unprecedented climate crisis lawsuit",
+              "text": "Rising greenhouse gases have caused Lake Palcacocha to swell in size which makes the area at risk for a devastating outburst flood",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "environment/2022/may/27/big-oil-public-relations-defectors-climate-crisis",
+              "title": "They once worked for big oil’s enablers. Now they refuse to be complicit",
+              "text": "Workers within industries that prop up fossil fuels said they could no longer ignore the climate crisis. So they quit",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "australia-news/2022/may/25/pastoralist-company-to-join-forces-with-beetaloo-basin-traditional-owners-to-resist-gas-exploration",
+              "title": "Pastoralist company to join forces with Beetaloo Basin traditional owners to resist gas exploration",
+              "text": "Rallen has steadfastly opposes fracking on its land amid fossil fuel firm’s ‘unprecedented’ legal action to force access",
+              "date": "2022-05-27"
+            },
+            {
+              "id": "environment/2022/may/26/people-in-us-and-uk-face-huge-financial-hit-if-fossil-fuels-lose-value-study-shows",
+              "title": "People in US and UK face huge financial hit if fossil fuels lose value, study shows",
+              "text": "Strong climate action could wipe $756bn from individuals’ pension funds and other investments in rich countries",
+              "date": "2022-05-26"
+            },
+            {
+              "id": "australia-news/2022/may/12/the-nosebleed-seats-barnaby-joyces-return-to-centre-stage-was-always-going-to-be-unpredictable",
+              "title": "The nosebleed seats: Barnaby Joyce’s return to centre stage was always going to be unpredictable",
+              "text": "After keeping a low profile throughout the election campaign, the deputy PM’s return to the spotlight was possibly portentous",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "australia-news/2022/may/12/top-australian-writers-call-for-climate-action-to-be-at-the-centre-of-election",
+              "title": "Top Australian writers call for climate action to be at the centre of election",
+              "text": "Kate Grenville, Helen Garner and Tony Birch join more than 60 authors in new Writers for Climate Action group",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/2022/may/11/australia-gas-project-petroglyphs-woodside-climate-culture-carbon-bomb",
+              "title": " ‘Our ancestors are in the rocks’: Australian gas project threatens ancient carvings – and emissions blowout",
+              "text": "Custodians of petroglyphs in remote north-west say Woodside’s $12bn ‘carbon bomb’ spells disaster for culture and climate",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/2022/may/11/do-not-use-ukraine-war-to-defer-climate-goals-warns-mark-carney-energy-crisis",
+              "title": "Do not use Ukraine war to defer climate goals, warns Mark Carney",
+              "text": "UN climate envoy says world cannot afford to derail progress because of energy crisis linked to invasion",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/2022/may/11/european-parliament-car-emissions-reduction-interim-goal-2025",
+              "title": "MEPs call for 20% reduction in car emissions by 2025",
+              "text": "European parliament’s environment committee proposes interim goal on way to all-electric future",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/2022/may/11/us-fracking-climate-fossil-fuel-gases",
+              "title": "US fracking boom could tip world to edge of climate disaster",
+              "text": "140bn metric tons of planet-heating gases could be unleashed if fossil fuel extraction plans get green light, analysis shows",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "commentisfree/2022/may/11/coldplay-massive-attack-greenwashing-neste",
+              "title": "Dear Coldplay, listen to Massive Attack and save yourselves from greenwashing | Eleanor Salter",
+              "text": "The partnership of Chris Martin’s band with biofuel producer Neste has raised eyebrows about the green credentials of their new tour says culture writer Eleanor Salter",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "business/2022/may/11/lloyds-of-london-attempts-to-shift-agm-online-to-avoid-climate-protesters",
+              "title": " Lloyd’s of London attempts to shift AGM online to avoid climate protesters",
+              "text": "Insurance market chair urges members to attend virtually owing to ‘significant risk’ activists will disrupt meeting",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/ng-interactive/2022/may/11/fossil-fuel-carbon-bombs-climate-breakdown-oil-gas",
+              "title": "Revealed: the ‘carbon bombs’ set to trigger catastrophic climate breakdown",
+              "text": "<strong>Exclusive:</strong> Oil and gas majors are planning scores of vast projects that threaten to shatter the 1.5C climate goal. If governments do not act, these firms will continue to cash in as the world burns",
+              "date": "2022-05-11"
+            },
+            {
+              "id": "environment/2022/may/11/england-fails-to-reach-household-waste-recycling-target",
+              "title": "England fails to reach household waste recycling target",
+              "text": "Wales only UK nation to exceed 50% as households in England recycle less in 2020 than 2019",
+              "date": "2022-05-11"
+            }
+          ],
+          "precision": {
+            "k": 13,
+            "n": 30,
+            "p": 0.43,
+            "ci95": [
+              0.27,
+              0.61
+            ]
+          },
+          "est_relevant_total": 4142,
+          "irrelevant_examples": [
+            {
+              "title": "Murderous heat, an endangered food supply, decimated landscapes: embrace the Mediterranean life | George Monbiot",
+              "why": "기후재난과 극우 담론을 다루지만 발췌만으로는 기후변화 자체가 핵심 주제인지 확신하기 어렵다."
+            },
+            {
+              "title": "Calls to ban ‘toxic’ pet flea treatments that harm UK wildlife and environment",
+              "why": "반려동물 살충제의 야생생물 오염 문제로 기후변화 프레임이 없다."
+            },
+            {
+              "title": "BP boss is unsentimental in pruning portfolio and clear on North Sea advice to Burnham | Nils Pratley",
+              "why": "BP의 포트폴리오 정리와 경영 자문을 다루며 기후 정책이 중심이 아니다."
+            },
+            {
+              "title": "BP boss urges Burnham to prioritise UK oil and gas even as firm exits North Sea",
+              "why": "유가와 기업 이익, 북해 석유가스 정책을 다루며 기후변화가 주제가 아니다."
+            },
+            {
+              "title": "Revealed: major oil firms make $93bn profits amid war and climate crisis",
+              "why": "석유기업 이익과 기후위기를 함께 다루며 환경 손해 배상 요구를 언급하지만 기후 대응이 중심인지 발췌로는 불확실하다."
+            },
+            {
+              "title": "Calls to ban disposable barbecues in England and Wales over wildfire risk",
+              "why": "산불 위험 대응 금지 조치를 다루나 기후변화와의 연결이 발췌에 드러나지 않는다."
+            }
+          ],
+          "judgments": {
+            "commentisfree/2026/aug/05/murderous-heat-climate-disaster-mediterranean-life-radical-right": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후재난과 극우 담론을 다루지만 발췌만으로는 기후변화 자체가 핵심 주제인지 확신하기 어렵다."
+            },
+            "lifeandstyle/2026/aug/05/calls-ban-toxic-pet-flea-treatments-harm-uk-wildlife-environment": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "반려동물 살충제의 야생생물 오염 문제로 기후변화 프레임이 없다."
+            },
+            "world/2026/aug/05/kashmir-deadly-cloudbursts-devastate-mountain-communities-erratic-weather-climate-change": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "구름폭발 재해를 기후변화에 따른 날씨 패턴 변화와 연결해 피해를 다룬다."
+            },
+            "business/nils-pratley-on-finance/2026/aug/04/bp-boss-unsentimental-pruning-portfolio-north-sea-advice-burnham": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "BP의 포트폴리오 정리와 경영 자문을 다루며 기후 정책이 중심이 아니다."
+            },
+            "business/2026/aug/04/bp-profits-iran-war-oil-prices-shell": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "유가와 기업 이익, 북해 석유가스 정책을 다루며 기후변화가 주제가 아니다."
+            },
+            "business/ng-interactive/2026/aug/04/revealed-major-oil-firms-make-93bn-profits-amid-war-and-climate-crisis": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "석유기업 이익과 기후위기를 함께 다루며 환경 손해 배상 요구를 언급하지만 기후 대응이 중심인지 발췌로는 불확실하다."
+            },
+            "world/2026/aug/04/call-to-ban-disposable-barbecues-in-england-and-wales-over-wildfire-risk": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "산불 위험 대응 금지 조치를 다루나 기후변화와의 연결이 발췌에 드러나지 않는다."
+            },
+            "commentisfree/2026/aug/04/summer-heat-climate-war-zone": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "여름 폭염과 기후 위기를 중심 주제로 다루는 칼럼이다."
+            },
+            "environment/2026/aug/03/the-obsession-with-endless-growth-can-only-end-in-tears-your-questions-on-extreme-weather-this-summer-answered": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "극端 기상과 기후 관련 질의응답으로 기후변화 이슈를 주로 다룬다."
+            },
+            "commentisfree/2026/aug/03/the-odyssey-the-right-woke-xenia-threat": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "영화와 정치 담론에 관한 글로 기후변화와 무관하다."
+            },
+            "environment/2022/may/28/beekeepers-and-communists-how-environmentalists-started-a-global-conversation": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "환경운동의 기원을 다루지만 기후변화가 중심 주제인지 발췌로는 불분명하다."
+            },
+            "australia-news/2022/may/28/queensland-labor-turning-green-at-the-prospect-of-losing-city-stronghold": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "호주 주 정치의 녹색당 선거 결과 분석으로 기후 정책이 주제로 드러나지 않는다."
+            },
+            "australia-news/2022/may/27/voters-often-invest-their-hopes-in-a-new-government-but-the-atmosphere-feels-more-like-relief": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "새 정부와 기후 전쟁 종식을 언급하나 주로 정치 분위기에 관한 글이다."
+            },
+            "australia-news/2022/may/28/labors-secret-weapon-defeated-liberal-mp-claims-barnaby-joyce-even-less-popular-than-scott-morrison": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "정치인 인기도 관련 기사로 기후변화와 무관하다."
+            },
+            "commentisfree/2022/may/27/the-guardian-view-on-australias-election-labor-needs-to-go-bigger-on-climate": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후 비상사태 대응을 위한 노동당의 기후 정책 확대를 주장하는 사설이다."
+            },
+            "australia-news/2022/may/27/penny-wong-urges-pacific-nations-to-weigh-up-consequences-of-china-security-offers": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "주로 중국 안보 협력을 다루며 기후 행동 공백은 부차적 언급이다."
+            },
+            "environment/2022/may/27/peru-lake-palcacocha-climate-crisis-lawsuit": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "온실가스로 인한 빙하호 홍수 위험과 기후위기 소송을 다룬다."
+            },
+            "environment/2022/may/27/big-oil-public-relations-defectors-climate-crisis": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "화석연료 산업 종사자들이 기후위기 때문에 이탈하는 내용으로 기후 관련 기업·여론 주제다."
+            },
+            "australia-news/2022/may/25/pastoralist-company-to-join-forces-with-beetaloo-basin-traditional-owners-to-resist-gas-exploration": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "가스 개발 저항을 다루지만 기후변화나 온실가스가 명시적 주제인지 발췌에서 확인되지 않는다."
+            },
+            "environment/2022/may/26/people-in-us-and-uk-face-huge-financial-hit-if-fossil-fuels-lose-value-study-shows": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후 행동이 화석연료 자산 가치와 연금에 미치는 영향을 분석해 기후 대응의 금융적 영향을 다룬다."
+            },
+            "australia-news/2022/may/12/the-nosebleed-seats-barnaby-joyces-return-to-centre-stage-was-always-going-to-be-unpredictable": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "정치인의 정치적 입지에 관한 기사로 기후변화와 무관하다."
+            },
+            "australia-news/2022/may/12/top-australian-writers-call-for-climate-action-to-be-at-the-centre-of-election": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "작가들이 선거의 중심 의제로 기후 행동을 요구하는 기후 운동·여론 관련 기사다."
+            },
+            "environment/2022/may/11/australia-gas-project-petroglyphs-woodside-climate-culture-carbon-bomb": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "가스 프로젝트의 배출량 폭증과 기후 문제를 문화유산 피해와 함께 다룬다."
+            },
+            "environment/2022/may/11/do-not-use-ukraine-war-to-defer-climate-goals-warns-mark-carney-energy-crisis": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "기후 목표 연기에 대한 UN 기후특사의 경고로 기후 정책 대응을 다룬다."
+            },
+            "environment/2022/may/11/european-parliament-car-emissions-reduction-interim-goal-2025": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "자동차 배출 감축 중간 목표를 제안하는 EU 기후·배출 정책 기사다."
+            },
+            "environment/2022/may/11/us-fracking-climate-fossil-fuel-gases": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "프래킹 확대가 지구 온난화 가스를 방출해 기후재앙을 부를 수 있다는 분석을 다룬다."
+            },
+            "commentisfree/2022/may/11/coldplay-massive-attack-greenwashing-neste": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "바이오연료 기업과의 제휴를 통한 그린워싱 논란이지만 기후 목적의 핵심 논의인지 발췌상 불명확하다."
+            },
+            "business/2022/may/11/lloyds-of-london-attempts-to-shift-agm-online-to-avoid-climate-protesters": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "기후 시위자를 피하려는 보험사 총회 기사로 기후 활동이 계기이나 기후 자체가 중심 주제는 아니다."
+            },
+            "environment/ng-interactive/2022/may/11/fossil-fuel-carbon-bombs-climate-breakdown-oil-gas": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "1.5도 목표를 위협하는 화석연료 대형 프로젝트를 다루는 기후 완화 관련 기사다."
+            },
+            "environment/2022/may/11/england-fails-to-reach-household-waste-recycling-target": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "가정 폐기물 재활용 목표에 관한 기사로 기후변화 프레임이 없다."
+            }
+          }
+        },
+        "news_tag": {
+          "by_year": {
+            "2022": 0,
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 0
+          },
+          "sample": [],
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "p": null,
+            "ci95": [
+              0.0,
+              1.0
+            ]
+          },
+          "est_relevant_total": null,
+          "irrelevant_examples": [],
+          "judgments": {}
+        },
+        "papers": {
+          "by_year": {
+            "2022": 8013,
+            "2023": 9107,
+            "2024": 11637,
+            "2025": 14037,
+            "2026": 12977
+          },
+          "abstract_rate": 0.828,
+          "sample": [
+            {
+              "id": "W4387873744",
+              "title": "Legal status of sustainable development principles and climate change responsibilities under the Paris Agreement",
+              "text": "The paper analyses how and to what extent, climate change mitigation and responsibility mean, and should be, influenced by principles of sustainable development law. In trying to understand the issue of climate responsibilities under the Paris Agreement, a doctrinal research methodology, also known as the desktop or no -empirical research method is used. The method relies more on the analysis of ordering and arranging legal instruments, and case laws through rational deduction or legal perception. Accordingly, the paper argues that the normative character of the principles of sustainable development and their recognition as principles and use in binding international treaties form part of international law and policy in the field of sustainable development and these principles have generated obligations and rights for state parties and are able to make state parties liable of internationally wrongful acts. Unlike previous studies that rely on analysing the nationally determined contributions as the basis on which state international climate responsibilities may be asserted, this paper provides a different focus by analysing climate responsibilities through the principle of sustainable development. Particularly, because the Agreement gives promises to hold increases in global temperatures and increase adaptation to climate impacts but did not set binding commitment for state parties. Instead, it welcomes the UNGA Resolution A/RES/70/1 on the global Sustainable Development Goals and acknowledges that when taking action on climate change, states must respect, promote and consider their human rights obligations and recognize the importance of taking national sustainable development priorities into account.",
+              "date": "2023"
+            },
+            {
+              "id": "W4415531115",
+              "title": "Climate Change Leads to Increased Water Storage in Inland Plateau Basins: A Case Study of the Qaidam Basin",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W7136346958",
+              "title": "Integration of Climate Change Adaptation and Mitigation in EIA process in Zambia. A case of Agriculture sector in Mkushi and Serenje Zambia",
+              "text": "Integrating climate change into Environmental Impact Assessments (EIA) for Zambia's commercial agriculture is vital for promoting sustainable climate-resilient farming practices that mitigate risks like droughts and floods while ensuring long-term productivity and investment protection. The objectives of the research were to evaluate the gaps and the degree to which climate adaptation and mitigation are addressed in the Environmental Impact Assessment process and to identify the obstacles that prevent the full integration of climate change strategies. The research adopted a qualitative methodology, utilizing content analysis of 26 Environmental Impact Assessment documents for projects in Mkushi and Serenje Districts obtained from the Zambia Environmental Management Agency (ZEMA) database and 11 expert interviews with key stakeholders, including government officials, environmental consultants, and agricultural practitioners in Zambia. The findings indicate a gradual yet inconsistent incorporation of climate change mitigation and adaptation measures in Environmental Impact Assessment reports over the past decade, with notable shortcomings in key areas such as impact identification, baseline data collection and the effective design of mitigation strategies. Climate change adaptation received even less attention, with minimal integration into project design and long-term planning. Expert interviews further highlighted the challenges faced by Environmental Impact Assessment practitioners, including inadequate regulatory frameworks, limited technical capacity and financial constraints. The study recommends inclusion of provisions for climate change issue in the regulatory framework, provision of incentives by government and regulation of EIA practitioners.",
+              "date": "2026"
+            },
+            {
+              "id": "W7165022114",
+              "title": "Climate change adaptation strategies as a pathway to gender empowerment in East Shewa Zone, Ethiopia",
+              "text": "Climate change threatens agricultural productivity and rural livelihoods, particularly among smallholder farmers in East Africa. In Ethiopia, rural women play critical roles in natural resource management; however, structural social, economic, and institutional barriers limit their adaptive capacity and reinforce gender inequalities. Despite growing attention to climate change adaptation strategies (CCAS), empirical evidence on its role in promoting gender empowerment remains limited. Therefore, this research aims at generating location-specific data on the contribution of CCAS to gender empowerment in the East Shewa Zone of Ethiopia. A multistage sampling procedure was employed to select 446 sample households. Data were collected through household survey, focus group discussion and key informant interviews across four districts and eight kebeles. Gender empowerment outcomes were assessed using a Gender Empowerment Index for Climate Change Adaptation Strategies (GEI-CCAS), covering social, economic, political, and agricultural dimensions, alongside a Gender Parity Index (GPI). Both descriptive and econometric model (binary logit model) were used for data analysis. The findings revealed that farmers implemented 22 climate adaptation strategies, with mixed cropping (91%) and crop calendar adjustment (89%) being the most common. Households adopting climate change adaptation strategies achieved higher empowerment outcomes than non-adopters, with greater involvement in decision-making, livelihoods, and leadership. Binary logistic analysis results indicated that, among male-headed households, gender empowerment increased with education level, livestock ownership, extension contact, annual income, training participation, and involvement in local institutions, while it decreased with greater market distance. For women-headed households, empowerment was positively influenced by education, extension access, income, training, cooperative membership, institutional participation, and irrigation access, whereas crop failure had a negative effect. Strengthening gender-responsive adaptation policies can contribute to achieving SDG 1 (No Poverty), SDG 5 (Gender Equality), SDG 10 (Reduced Inequalities), and SDG 13 (Climate Action). The study recommends gender-responsive climate adaptation policies that enhance women's access to resources, climate-smart technologies, institutional services, and leadership opportunities, thereby promoting gender equality and strengthening resilience to climate change.",
+              "date": "2026"
+            },
+            {
+              "id": "W7117369750",
+              "title": "Socio-economic consequences of climate change in the arctic regions of the Sakha Republic (Yakutia)",
+              "text": "This article analyzes the socioeconomic consequences of climate change for the Arctic regions of the Sakha Republic (Yakutia). The empirical basis of the study is official statistics and reports from the republic’s government agencies for the period 2014–2024. A cluster analysis was used as the central method, allowing for the assessment and classification of municipalities’ fiscal vulnerability to climate-induced disasters. The study focuses on key risks associated with permafrost degradation and increased frequency of extreme weather events, such as infrastructure destruction, threats to the traditional way of life of indigenous peoples, and stress on life support systems. The study results demonstrate significant spatial differentiation in vulnerability. Three clusters of districts with different risk types were identified: from those with uniquely high vulnerability to catastrophic isolated events (Zhigansky District, where emergency response costs in 2018 exceeded annual income) to those with persistent exposure to high-frequency but localized events (Verkhnekolymsky and Srednekolymsky Districts). Based on the analysis, the need for developing and implementing targeted adaptation measures differentiated by the identified types of budget risks for different territories is substantiated.",
+              "date": "2025"
+            },
+            {
+              "id": "W4400598493",
+              "title": "INTEGRATED ASSESSMENT OF CLIMATE CHANGE ADAPTATIONS FOR THE RESILIENT AGRICULTURAL PRODUCTION SYSTEM IN SOUTH PUNJAB, PAKISTAN",
+              "text": "Agricultural production systems are multidimensional, interlinked, complex and diverse, and need special attention to cope with changing climate, technology and changes in input and output market structure. Climate change is an evident phenomenon that drastically affects the agricultural production system. The developing countries mainly rely on farming activities for the needs of food and Fiber. This study aims to find climate change impacts and economic analysis of proposed adaptations and to formulate a climate-resilient agricultural production system. The primary and secondary data were collected by conducting a well-designed South Punjab survey. The secondary data about historical crop yields, socioeconomic profiles, climate data, and crop simulation results are incorporated into the model. The TOA-MD (Tradeoff analysis multidimensional impact assessment) model was used for the economic analysis. The results showed substantial negative impacts of climate change on farm income. The adaptations regarding climatic variations are present and increase the net farm returns adopted by farming communities, which are projected in public policies. The financial inclusion of the farming community is needed in terms of farm insurance and finance.",
+              "date": "2024"
+            },
+            {
+              "id": "W7135237395",
+              "title": "Prediction of greenhouse gas emissions and their influencing factors in global paddy fields under future climate change",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W4410643337",
+              "title": "The Role of Regional Codes in Mitigating Residential Sector Energy Demand Sensitivity to Climate Change Scenarios in Hot–Arid Regions",
+              "text": "Rising temperatures are intensifying residential cooling demands in hot–arid regions, with national building codes playing a pivotal role in mitigating these effects. This study evaluates the energy performance of two high-density residential buildings, Noor City in Cairo and Banan City in Riyadh, using DesignBuilder version 7.0.2.006 simulations for 2023, 2050, and 2080 under RCP 4.5 projections, followed by comparative and code-swapping analysis that assessed the role of envelope design parameters. All parameters were constant, except for those dictated by each country’s code. Results show that under future climate conditions, cooling loads in the uninsulated Noor City rise by 69% by 2080, compared to a 32% increase in Banan City. A code-swapping analysis confirmed the regulatory impact; applying the Saudi envelope to Noor City reduced annual energy use by over 40%, while using the Egyptian code in Banan City increased it by more than 50%. Solar exposure analysis further revealed that Noor City’s unshaded façades contribute to elevated thermal loads. Additionally, a 20.48 kWp rooftop photovoltaic system offsets 32:35% of annual energy consumption in both cases. While operational benefits are evident, no full life cycle cost (LCC) analysis was conducted; future studies should address economic feasibility to guide code adaptation in lower-income contexts.",
+              "date": "2025"
+            },
+            {
+              "id": "W4214723362",
+              "title": "Climate change impacts on crop water productivity and net groundwater use under a double-cropping system with intensive irrigation in the Haihe River Basin, China",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W4412912880",
+              "title": "Assessing the Economic Impact of Climate Change on Agriculture and Food Security in Egypt",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4392512689",
+              "title": "Integrasi Mitigasi Bencana Global Warming pada Materi Pembakaran Hidrokarbon melalui Pendekatan RBL-STEAM",
+              "text": "AbstractThe primary objective of this paper is to address the mitigation of disasters resulting from climate change and global warming. Such disasters are the result of increased greenhouse gas emissions, primarily caused by human activities like deforestation and the use of fossil fuels. To analyze the concept of hydrocarbon combustion from basic competencies (KD) 3.3 and 4.3 of chemistry class XI, we employed a qualitative descriptive method supported by a literature review. The paper investigates the relationship between climate change, the greenhouse effect, the carbon cycle, and their effects on the environment and health. Furthermore, it proposes a learning design that combines the Research-Based Learning (RBL) model with the STEAM approach to enhance students' comprehension of climate change, the consequences of hydrocarbon combustion, and emergency response measures. One of the highlighted learning strategies is the creation of an interactive and engaging mini park mockup to facilitate student understanding. The use of technology, specifically machine learning, is recommended for decision making in global warming disaster mitigation. This paper stresses the significance of integrating chemistry learning for knowledge and skills development in KD 3.3 and 4.3, and for understanding global warming and disaster mitigation efforts. The goal is to provide students with science literacy skills as well as the ability to identify concrete actions in reducing the negative impacts of climate change.",
+              "date": "2023"
+            },
+            {
+              "id": "W4385964029",
+              "title": "Climate change in the EU: Analysis by clustering and regression",
+              "text": "Climate change is often seen as the most global and complex problem the world has been facing during its current development. The emissions of harmful gases, rising temperatures, variable amounts of precipitation, the occurrence of extreme weather conditions affect all countries regardless of their geographical position and level of development. The subject and goal of this paper is to examine the impact of economic, technological and demographic determinants on CO2 emissions in 18 EU countries in the period from 2011 to 2020. In the research are used k-means clustering and panel regression analysis. By the application of k-means clustering, 18 EU countries were grouped into 2 clusters according to the level of emissions of selected greenhouse gases (CO2 , CH4 , HFC, PFC, SF6 ) per capita. In the \"green cluster\", there are the following countries: Czech Republic, Germany, Austria, Poland, Belgium, Ireland, and Netherlands. The \"red cluster\" includes the other analyzed EU countries. The results of the panel regression model in the \"green cluster\" showed that CO2 emissions are statistically significantly and positively influenced by Energy efficiency and Production of electricity by solid fossil fuels. On the other hand, the results of the analysis in the \"red cluster\" suggested that Research and developments costs turn out to be the most important predictor of CO2 emissions.",
+              "date": "2023"
+            },
+            {
+              "id": "W4319058225",
+              "title": "Low precipitation due to climate change consistently reduces multifunctionality of urban grasslands in mesocosms",
+              "text": "Urban grasslands are crucial for biodiversity and ecosystem services in cities, while little is known about their multifunctionality under climate change. Thus, we investigated the effects of simulated climate change, i.e., increased [CO2] and temperature, and reduced precipitation, on individual functions and overall multifunctionality in mesocosm grasslands sown with forbs and grasses in four different proportions aiming at mimicking road verge grassland patches. Climate change scenarios RCP2.6 (control) and RCP8.5 (worst-case) were simulated in walk-in climate chambers of an ecotron facility, and watering was manipulated for normal vs. reduced precipitation. We measured eight indicator variables of ecosystem functions based on below- and aboveground characteristics. The young grassland communities responded to higher [CO2] and warmer conditions with increased vegetation cover, height, flower production, and soil respiration. Lower precipitation affected carbon cycling in the ecosystem by reducing biomass production and soil respiration. In turn, the water regulation capacity of the grasslands depended on precipitation interacting with climate change scenario, given the enhanced water efficiency resulting from increased [CO2] under RCP8.5. Multifunctionality was negatively affected by reduced precipitation, especially under RCP2.6. Trade-offs arose among single functions that performed best in either grass- or forb-dominated grasslands. Grasslands with an even ratio of plant functional types coped better with climate change and thus are good options for increasing the benefits of urban green infrastructure. Overall, the study provides experimental evidence of the effects of climate change on the functionality of urban ecosystems. Designing the composition of urban grasslands based on ecological theory may increase their resilience to global change.",
+              "date": "2023"
+            },
+            {
+              "id": "W7215354259",
+              "title": "Implementation of Energy-Saving Technologies with Low Global Warming Potential and No Ozone-Depletion Potential",
+              "text": "This article addresses the critical issue of ozone depletion and the urgent need to stop the use of ozone-depleting substances. Depletion of the ozone layer poses a serious threat to the environment and human health, leading to consequences such as increased ultraviolet radiation and its adverse effects on living organisms. The article is likely to discuss international efforts, policies and regulations to stop the use of substances known to harm the ozone layer. It can also examine the scientific basis of these measures and their impact on global environmental sustainability. As the international community continues to grapple with environmental issues, understanding the steps taken to end the use of ozone-depleting substances is critical to building a healthier, more sustainable future.",
+              "date": "2024"
+            },
+            {
+              "id": "W4386535845",
+              "title": "Climate change and the livelihoods of food crop farmers in Lesotho: Lessons for the implementation of the national climate change adaptation strategy",
+              "text": "The vast majority of Lesotho's rural population is reliant on agriculture for survival. However, Lesotho, Southern Africa is extremely vulnerable to the effects of climate change, which has a negative impact on rural livelihoods. Furthermore, despite the fiscal challenges posed by the COVID-19 pandemic, Lesotho's National Climate Change Policy Implementation Strategy has been hampered by implementation issues and has yet to be implemented. This sparked the necessity for this research, which aims to inform the government of Lesotho on how farmers are combating climate change in their own tiny way. This study employs a survey to gather data from 200 farmers from farming villages across the country's 10 regions. According to the findings of this study, farmers have experienced climate change in the areas of drying rivers, delayed on-set of rainfall, and excessive frost or cold. As a result of these events, farmers have experienced poorer agricultural yields, increased insect and disease attacks, and lower-than-normal harvests. The adaptation methods the farmers are using include the employment of indigenous technology for pest and disease control, fruit tree planting, conservation agriculture (water and soil conservation), and rainwater harvest storage for use during dry seasons. Some of these adaptation strategies are feared to cause further environmental challenges for Lesotho. Therefore, in order to enhance the lives of Lesotho's farmers, the government of Lesotho should consider implementing the National Climate Change Policy Implementation Strategy.",
+              "date": "2023"
+            },
+            {
+              "id": "W7141551360",
+              "title": "Predicting the Potential Distribution of Amyelois transitella (Walker) in China Under Climate Change Using a Biomod2-Based Ensemble Model",
+              "text": "The Navel Orangeworm (Amyelois transitella Walker, 1863), a primary pest of nut crops native to North America, poses a significant potential threat to China's agricultural biosecurity, yet its potential distribution dynamics under climate change remain unquantified. This study utilized the Biomod2 ensemble model platform to predict habitat suitability under current and future climate scenarios (SSP1-2.6 and SSP5-8.5). We evaluated the prediction accuracy of the ensemble model using calibration data, with TSS = 0.898 and AUC = 0.978, while spatially stratified cross-validation confirmed moderate spatial transferability to novel environments (median validation AUC = 0.60-0.75). The model identified thermal factors-Temperature Seasonality (Bio4) and the Mean Temperature of the Wettest Quarter (Bio8)-as the dominant drivers of distribution. While currently climatically suitable habitats are primarily confined to the tropical and subtropical regions of southern China, projections indicate a complex spatial shift driven by future warming: optimal southern habitats will undergo a net contraction due to heat stress, whereas low and moderately suitable areas will expand northward into key temperate agricultural areas. These results highlight that climate change will substantially alter the spatial topology of the pest's climatic envelope, providing a critical scientific baseline of climatic suitability. These projections do not equate to realized invasion risk, which is further constrained by host availability, land use, irrigation, and human transport, offering a conservative framework for prioritizing early surveillance and optimizing quarantine measures.",
+              "date": "2026"
+            },
+            {
+              "id": "W4409871534",
+              "title": "Naïve Administrative Law: Complexity, Delegation and Climate Policy",
+              "text": "",
+              "date": "2025"
+            },
+            {
+              "id": "W4376613957",
+              "title": "Projection of Climate Change on the Probability of Dengue Hemorrhagic Fever in North Sumatra Province",
+              "text": "Climate change is a major threat to global prosperity. The industrial revolution has occurred since 1750 to 2010 where the increase in global air temperature has reached 0.7°C. Rising temperatures and fluctuating rainfall is the identification of climate change, one of the impacts of climate change is changing the distribution of some types of mosquitoes (Aedes Aegypti). Based on the results of the analysis of the main components, a good model uses an accuracy rate of about 85% and passes the test individually and as a whole. Indonesia has a tropical climate where warm temperatures and high rainfall variability are a comfortable habitat for Aedes Aegypti mosquitoes. The breeding and life cycle of the Aedes Aegypti mosquito is directly influenced by climatic conditions. The purpose of this study is to determine the normal rainfall map, an overview of climate projection patterns, identification of characteristics of climate change in the short term (2011 – 2040), medium term (2041 – 2070) and long term (2071-2100) based on rainfall and temperature projections in North Sumatra province. Statistical methods used to determine the effect of climate on health (dengue) include statistical downscaling, delta bias correction, Principal Component Analysis, and ordinal logistic regression. The results of the ordinal logistic regression analysis show that rainfall that is suitable for dengue fever ranges from 100 - 300 mm. For North Sumatra rainfall ranges from 50 - 600 mm. In March and November is the strongest threat because of the peak with high rainfall intensity where the danger of flooding and dengue. The air temperature ranges from 24.5 - 28.5 oC, this condition is still optimal for the development of the Aedes Aegypti mosquito. The climate change projection index for the short term (2011 - 2040), medium term (2041 - 2070) and long term (2071 - 2100) shows a consistent increase with a range of 0.40C, this value will affect the acceleration of the reproduction of the Aedes aegypti mosquito as the cause of DHF. The projection probability of dengue hemorrhagic fever shows that North Sumatra Province still has a high chance of being categorized as a high risk area for dengue fever with a probability value of 0.82 - 0.99.",
+              "date": "2023"
+            },
+            {
+              "id": "W7225344511",
+              "title": "Projected increase in stress on African potential groundwater resources due to climate change and increased human water use",
+              "text": "Africa’s groundwater systems lie at the nexus of escalating human water demands and the intensifying impacts of climate change. This necessitates an understanding of projected groundwater recharge, evolving human water use, and their spatio-temporal interactions. This study performs high-resolution simulations to assess the response of potential groundwater recharge (PGWR) to human water use (HWU) across Africa and under two climate scenarios: RCP2.6 (low emissions) and RCP8.5 (high emissions), throughout the 21st century. The findings reveal marked geographical variability in simulated PGWR, with countries such as Sierra Leone, Liberia, Ethiopia, and parts of Central Africa exceeding 400 mm/year recharge, while hyper-arid regions like the Sahara, Kalahari Desert, and Mandera tripoint remain consistently low. Under RCP8.5, a continent-wide decline of 30.9 mm/year (25.1 %) in PGWR is projected from the near future (2015–2044) to the far future (2071–2100), alongside a significant increase in interannual variability. In contrast, RCP2.6 presents a milder trajectory, with continental PGWR declining by only 2.9 mm/year (2.3 %), yet demand continues to rise under both scenarios. HWU increases steadily, particularly under RCP8.5 where the average continental consumption reaches 6.6 mm/year. Domestic water use remains dominant under RCP2.6, while irrigation water use expands significantly under RCP8.5, especially in North Africa. Substantially, the fraction of recharge consumed by humans reaches 35.6 % in North Africa and 12.6 % in West Africa by century’s end. Most notably, 7 countries including Morocco, Algeria, Libya, Egypt, Kenya, Uganda and Nigeria are projected to exploit more than 80 % of simulated local PGWR under RCP8.5, suggesting possible hotspots of unsustainable use and potential groundwater depletion for an estimated projected population of 685 million people (52.9 % African population) by 2045 and 1.031 billion people (72.43 %) by 2100. These results underscore the critical need for proactive, region-specific water governance strategies, particularly in highly stressed regions. Without adaptive intervention, the sustainability of groundwater, which is a cornerstone for drinking water, food production, and ecosystem stability, will be at increasing risk in a warming world.",
+              "date": "2026"
+            },
+            {
+              "id": "W4224310079",
+              "title": "Welfare impact of climate change on capture fisheries in Vietnam",
+              "text": "Fisheries are forecasted to shrink in the tropics due to climate change. In Vietnam, fisheries are a pro-poor economic sector and essential nutrition source; however, welfares of producers and consumers in the climate change context are not well understood. While most studies focus on the gains or losses of total products and revenues, this paper pays additional attention to the changes in surpluses of market players in the long run. A combination of the production function, demand and supply functions, and partial equilibrium analysis is employed to measure the production and welfare impacts based on time series data from 1976 to 2018 and a Vietnam household living standards survey in 2018. The results show that relative to the present, catch yield is likely to reduce 35%-45% by mid-century and 45%-80% by the end of the century. Consumers may lose their surplus of 7-9 billion USD (PPP, 2018) by 2035 and 10-18 billion USD by 2065 due to supply reduction, while producers may gain additional profit of 3.5-4.5 billion USD by 2035 and 5-9 billion USD by 2065 owing to a price increase. The research findings suggest that Vietnam could impose measures to limit capture effort, as set out in the Law of Fisheries 2017, without harming fisher welfare. The expansion of aquaculture could reduce the gap between supply and demand of wild fish to mitigate consumer welfare loss; however, this impact is still ambiguous.",
+              "date": "2022"
+            },
+            {
+              "id": "W4322709773",
+              "title": "Habermas Theory of Deliberative Democracy as a Contribution to the Legitimacy of Judge Performance in Climate Change Cases - Urgenda v. The Netherlands",
+              "text": "",
+              "date": "2023"
+            },
+            {
+              "id": "W4294237491",
+              "title": "Climate change in the Catalan Pyrenees intersects with socioeconomic factors to shape crop diversity and management",
+              "text": "Most studies on climate change's impacts on agriculture focus on modeling techniques based on large-scale meteorological data, while few have investigated how farmer's perception of climate change's impacts can affect crop diversity and crop management practices, especially in industrialized contexts. To fill this gap, we conducted 24 semi-structured interviews in a study site located in the Catalan Pyrenees. Our results show for the first time in an industrialized context that farmers perceive multiple interrelated climate change impacts on local agroecosystems. For instance, snowfall and freeze events have decreased, which respondents associated with the increase of pests and diseases affecting both wild flora and cultivated plants. Similarly, changes in precipitation patterns lead to a perceived decrease in useful rain for agriculture. Farmers are also reporting changes in their management practices, such as increased irrigation or use of pesticides, which respond to these climatic factors but also to changes in the crops that are cultivated. Crop diversity is in decline in the area both at the species and landrace levels, especially in rainfed fields. This is mainly driven by socioeconomic factors such as agricultural abandonment or access to commercial seeds, although climate change factors such as increased pests or decreased rainfall can have an impact. Despite the crop diversity losses found, many landraces have been maintained, mainly due to their cultural value, and also new crop species have been introduced, which are now viable due to the increase in temperature. Although we focused on a specific case study, we found several trends that are also present in other contexts. Therefore, the results of this research are relevant at a global scale since they show that climate change is affecting mountain agroecosystems in industrialized contexts and may affect more drastically both agrobiodiversity and crop management practices in agroecosystems worldwide. Supplementary Information: The online version contains supplementary material available at 10.1007/s13593-022-00806-3.",
+              "date": "2022"
+            },
+            {
+              "id": "W7216685434",
+              "title": "Climate Change Adaptation And Performance Of Agriculture Projects In Rwanda A Case Of Kayonza Irrigation And Integrated Watershed Management Project",
+              "text": "The general objective of this study was to assess effect of climate change adaptation strategies on performance of KWIIP. Specifically, the study analyzed the effect of water management strategies on performance of KWIIP, ascertain the effect of climate-resilient agriculture on performance of KWIIP and determined the effect of community-based adoption on performance of KWIIP. The research aimed to enroll 151 participants, including 10 health and environment unit heads at the local level, 85 employees at the sector level, 15 administrators from KWIIP, and 41 project workers at the district level. The Slovin formula was used to determine the sample size. When applied to the provided sample, this formula yielded a sample size of 110. Cluster sampling included selecting respondents from pre-existing demographic categories. The research team employed a combination of a questionnaire, in-depth interviews, and document reviews to compile their findings. The Statistical Package for the Social Sciences (SPSS) was used by the researcher to assess the data that had been obtained. This study's methodology used both descriptive and correlational approaches. The results showed that the variables that might be used to forecast how well the KWIIP would do were community-based adoption, climate-resilient agriculture, and water management practices. The correlation coefficient was at 0.495. An R-squared value of 0.245 indicates that the three independent variables (Community-Based Adoption, Climate Resilient Agriculture, and Water Management Strategies) account for about 24.5% of the variation in the dependent variable. With each unit increase in Water Management Strategies, the projected performance of the KWIIP is expected to climb by 0.323 units (β=0.323, t=3.992, p=0.000). In a similar vein, the Performance of the KWIIP (β = 0.304, t = 3.160, p=0.002) is correlated with an increase of 0.304 units in Community-Based Adoption, as shown by a coefficient of 0.304. There seems to be only a minor correlation between Climate Resilient Agriculture and the success of the KWIIP (β=0.009, t =0.117, p=0.907). The dependent variable is significantly impacted by Water Management Strategies and Community-Based Adoption, as shown by their statistical significance (Sig. <0.05). Nevertheless, there is no substantial contribution from Climate Resilient Agriculture (p>0.05) to the prediction of KWIIP Performance. Wastewater recycling, improving water management with tech-driven solutions, and increasing awareness of flood-resistant crop types are all areas where KWIIP could use some work in terms of developing effective communication methods. Drought-resistant crops and other climate-resilient agricultural techniques should be included into KWIIP. To further assure broad adoption of sustainable practices, KWIIP should build feedback systems, engage leaders, conduct training programs, and include community people in decision-making.",
+              "date": "2024"
+            },
+            {
+              "id": "W4306701963",
+              "title": "Achieving Agricultural Sustainability in the Midst of Climate Change Through Agroforestry: Anecdotal Evidence From Smallholder Farmers and Key Agricultural Stakeholders in Rural Cameroon",
+              "text": "Climate change is having major adverse effects on the agricultural sector with smallholder farming systems and farmers being the most negatively impacted. To attain sustainability in the smallholder farming sector, there is an absolute need for more climate-smart and agroecological practices that can withstand climate change-induced stresses and shocks. This purely qualitative study was carried out to understand the role played by agroforestry—a climate-smart and agroecological practice, toward ensuring agricultural sustainability in smallholder farming systems in rural Cameroon, faced with climate change. Data were collected through focus group discussions (n = 5) and key informant/expert interviews (n = 30). The content-based approach was used for data analysis. Findings highlight the important role played by agroforestry in the provision of different environmental benefits including soil erosion control, soil fertility improvement, windbreaks, water retention in the soil, micro-climate buffering, and shade, as well as socio-economic benefits like fuelwood, building materials, food, local medicines, fodder, and income. These findings show that agroforestry provides social, economic, and environmental benefits to smallholder farmers which play a major role in enhancing agricultural sustainability in the midst of climate change. Thus, mainstreaming agroforestry into the national and international policy agenda could play a great role toward ensuring the sustainability of the agricultural sector in general and smallholder farming systems in particular, faced with the adversities of climate change.",
+              "date": "2023"
+            },
+            {
+              "id": "W4309926037",
+              "title": "Prescribing stratospheric chemistry overestimates southern hemisphere climate change during austral spring in response to quadrupled CO2",
+              "text": "",
+              "date": "2022"
+            },
+            {
+              "id": "W7155513885",
+              "title": "Climate change-driven runoff variations in alpine catchments: Quantitative attribution using three innovative methods coupled with cryospheric processes",
+              "text": "",
+              "date": "2026"
+            },
+            {
+              "id": "W7153828684",
+              "title": "International Election Observation in Africa: Effectiveness, Bias, and Normative Influence: Climate Change Dimensions",
+              "text": "This article examines International Election Observation in Africa: Effectiveness, Bias, and Normative Influence: Climate Change Dimensions with a focused emphasis on Tanzania within the field of Political Science. It is structured as a comparative study that organises the problem, the strongest verified scholarship, and the main analytical implications in a concise publication-ready format. The paper foregrounds the most relevant institutional, policy, or theoretical dynamics for the African context and closes with a practical conclusion linked to the core argument.",
+              "date": "2022"
+            },
+            {
+              "id": "W4311488299",
+              "title": "“Ground Zero” for Climate Crisis: Narratives About Climate Adaptation and Implications for Justice in Coastal Louisiana",
+              "text": "Decisions about climate change adaptation are informed by technical information, but they are also shaped by social and political factors and impacted communities. Given the realities of a changing climate, more research is needed to examine how technically trained practitioners and other actors describe their work in relation to social and political factors. This article contributes to knowledge on this topic by analyzing the narratives of 62 organizational actors in coastal Louisiana. Actors include scientists, engineers, modelers, planners, project administrators, government staff, and non‐profit employees working on climate adaptation and coastal risk reduction projects outlined in Louisiana's Coastal Master Plan. While scholars critique the Master Plan as overly technocratic, I show that people weave morals and values into narratives about science. However, I show how the motivations of acting boldly, morally, and urgently in the face of emergency clash with climate justice. Some individuals within these organizations do advocate for reforming or rethinking Master Plan projects to better serve coastal communities; however, these individuals also face resistance from colleagues who frame this work as secondary or outside of their organizational purview. To conclude, I argue that research connecting technical aspects of climate adaptation planning to power and social justice outcomes has the potential to bridge disciplinary divides.",
+              "date": "2022"
+            },
+            {
+              "id": "W4291275003",
+              "title": "Safe Shelter: A Case for Prioritizing Housing Quality in Climate Adaptation Policy by Remotely Sensing Roof Tarps in the San Francisco Bay Area",
+              "text": "The number and intensity of climate‐related hazards are increasing globally, but some communities are much more heavily impacted than others by the same event. One factor among many is housing quality because an intact house is a household's first line of defense against the wrath of nature. By taking the San Francisco Bay Area as a proof‐of‐concept, we develop a deep‐learning algorithm to show that blue roof tarps, used in the area as semipermanent fixtures to reduce roof leakage, can serve as a proxy for poor‐quality housing. Our cascading structure of Convolutional Neural Networks (CNNs) operates in a coarse‐to‐fine manner by first identifying buildings and then classifying them as containing a blue roof tarp or not, achieving a recall of 89.6% and a precision of 34.3% in our study area. Our work suggests that up to 5% of houses are of poor quality in some low‐to‐intermediate income communities in the San Francisco Bay Area. However, the percentage of poor‐quality houses varies by an order of magnitude even in communities with a comparable median income or social vulnerability index, suggesting that prioritizing climate adaptation investments based on these common indicators could be ineffective. Our work emphasizes the value of a community‐centric approach to improving housing quality and reducing the disproportional impacts of not only one but multiple climate hazards.",
+              "date": "2022"
+            }
+          ],
+          "non_english_in_sample": 1,
+          "sample_drawn": 30,
+          "precision": {
+            "k": 23,
+            "n": 29,
+            "p": 0.79,
+            "ci95": [
+              0.62,
+              0.9
+            ]
+          },
+          "est_relevant_total": 44232,
+          "irrelevant_examples": [
+            {
+              "title": "Climate Change Leads to Increased Water Storage in Inland Plateau Basins: A Case Study of the Qaidam Basin",
+              "why": "Title links water storage change to climate change, but the excerpt is empty so the main subject is unclear."
+            },
+            {
+              "title": "Prediction of greenhouse gas emissions and their influencing factors in global paddy fields under future climate change",
+              "why": "Predicts paddy-field GHG emissions under future climate change, but the empty excerpt leaves the focus uncertain."
+            },
+            {
+              "title": "The Role of Regional Codes in Mitigating Residential Sector Energy Demand Sensitivity to Climate Change Scenarios in Hot–Arid Regions",
+              "why": "Building energy codes evaluated under climate change scenarios; climate adaptation of residential demand is plausible but the focus is building energy."
+            },
+            {
+              "title": "Implementation of Energy-Saving Technologies with Low Global Warming Potential and No Ozone-Depletion Potential",
+              "why": "Focuses on ozone depletion and low-GWP energy-saving technologies; ozone is a related but distinct topic, with climate link only partial."
+            },
+            {
+              "title": "Naïve Administrative Law: Complexity, Delegation and Climate Policy",
+              "why": "Title links administrative law and delegation to climate policy, but the empty excerpt leaves the focus unclear."
+            },
+            {
+              "title": "International Election Observation in Africa: Effectiveness, Bias, and Normative Influence: Climate Change Dimensions",
+              "why": "Election observation in Africa; 'climate change dimensions' in title appears to be a label without climate content."
+            }
+          ],
+          "judgments": {
+            "W4387873744": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Paris Agreement climate responsibilities and mitigation under sustainable development law is a central climate policy topic."
+            },
+            "W4415531115": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title links water storage change to climate change, but the excerpt is empty so the main subject is unclear."
+            },
+            "W7136346958": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Integrates climate change adaptation and mitigation into EIA for agriculture, a climate governance/response topic."
+            },
+            "W7165022114": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines climate change adaptation strategies and their role in gender empowerment among farmers."
+            },
+            "W7117369750": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes socioeconomic consequences of climate change and permafrost degradation in the Arctic."
+            },
+            "W4400598493": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Assesses climate change impacts and adaptations for agricultural production in Pakistan."
+            },
+            "W7135237395": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Predicts paddy-field GHG emissions under future climate change, but the empty excerpt leaves the focus uncertain."
+            },
+            "W4410643337": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Building energy codes evaluated under climate change scenarios; climate adaptation of residential demand is plausible but the focus is building energy."
+            },
+            "W4214723362": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies climate change impacts on crop water productivity and groundwater use in the Haihe basin."
+            },
+            "W4412912880": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Assesses economic impact of climate change on agriculture and food security in Egypt."
+            },
+            "W4392512689": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Addresses mitigating disasters from climate change and global warming via education, explicitly tied to GHG emissions."
+            },
+            "W4385964029": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines determinants of CO2 emissions in EU countries, a climate change causes topic."
+            },
+            "W4319058225": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies effects of simulated climate change (warming, CO2, drought) on urban grassland ecosystem functions."
+            },
+            "W7215354259": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Focuses on ozone depletion and low-GWP energy-saving technologies; ozone is a related but distinct topic, with climate link only partial."
+            },
+            "W4386535845": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines climate change impacts on farmers' livelihoods and adaptation strategy implementation in Lesotho."
+            },
+            "W7141551360": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Predicts pest species distribution under future climate scenarios (SSP), a climate impact study."
+            },
+            "W4409871534": {
+              "label": "borderline",
+              "relevant": false,
+              "reason": "Title links administrative law and delegation to climate policy, but the empty excerpt leaves the focus unclear."
+            },
+            "W4376613957": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Projects climate change effects on dengue hemorrhagic fever probability in Indonesia."
+            },
+            "W7225344511": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Projects climate change impacts on African groundwater recharge under RCP scenarios."
+            },
+            "W4224310079": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Measures welfare impacts of climate change on Vietnamese capture fisheries."
+            },
+            "W4322709773": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes judicial legitimacy in the Urgenda climate change case, a climate lawsuit."
+            },
+            "W4294237491": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Studies farmers' perceptions of climate change impacts and adaptation in crop management."
+            },
+            "W7216685434": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Assesses climate change adaptation strategies and project performance in Rwanda."
+            },
+            "W4306701963": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Examines agroforestry as a climate-smart adaptation to climate change impacts on smallholder farming."
+            },
+            "W4309926037": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Climate model study of southern hemisphere climate change response to quadrupled CO2."
+            },
+            "W7155513885": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Attributes alpine runoff variations to climate change using cryospheric processes."
+            },
+            "W7153828684": {
+              "label": "irrelevant",
+              "relevant": false,
+              "reason": "Election observation in Africa; 'climate change dimensions' in title appears to be a label without climate content."
+            },
+            "W4311488299": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Analyzes narratives about climate adaptation and justice among actors in coastal Louisiana."
+            },
+            "W4291275003": {
+              "label": "relevant",
+              "relevant": true,
+              "reason": "Uses roof tarps to assess housing quality for climate adaptation policy against climate-related hazards."
+            }
+          }
+        }
+      },
+      "errors": []
+    }
+  ],
+  "loop_sec": 100.4
+}

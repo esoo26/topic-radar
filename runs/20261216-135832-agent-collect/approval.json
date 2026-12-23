@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "topic": "AI와 노동",
+  "definition_ref": "relevance.AI_LABOUR_DEFINITION",
+  "news_round": "1",
+  "paper_round": "2",
+  "queries": {
+    "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR workforce OR wages OR \"job losses\" OR unions OR \"gig workers\" OR \"algorithmic management\")",
+    "news_tag": "",
+    "news_tag_query": "",
+    "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot) AND (worker OR workers OR employee OR employees OR job OR jobs OR employment OR labour OR labor OR workforce OR occupation OR occupations OR unemployment OR wage OR wages)",
+    "paper_title_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"algorithmic management\" OR \"machine learning\" OR automation) AND (worker OR workers OR employment OR job OR jobs OR labour OR labor OR workforce OR employee OR employees OR occupation OR occupations)"
+  }
+}

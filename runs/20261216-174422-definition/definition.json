@@ -1,0 +1,50 @@
+{
+  "topic": "기후변화",
+  "topic_en": "Climate change (기후변화): causes, impacts, and responses",
+  "core": "Documents whose main subject is long-term change in Earth's climate, its human causes (mainly greenhouse gas emissions), its observed or projected impacts, or society's responses to it (mitigation, adaptation, policy, and governance). The climate change itself or the response to it must be the central object, not a side mention.",
+  "include": [
+    "Climate science on warming trends, greenhouse gas emissions, and attribution of extreme weather to human causes",
+    "Impacts of climate change on ecosystems, sea level, agriculture, water, health, or cities",
+    "Mitigation policies and actors: emissions targets, carbon pricing, renewable energy transition, and international agreements such as the Paris Agreement or UNFCCC COP meetings",
+    "Adaptation measures and climate risk management for communities, infrastructure, or businesses",
+    "Corporate and financial responses to climate change: net-zero pledges, climate disclosure, greenwashing cases, and climate-related lawsuits",
+    "Public opinion, communication, and activism about climate change, including climate strikes and climate misinformation"
+  ],
+  "exclude": [
+    "General weather forecasts or daily weather reports with no link to long-term climate change or its causes",
+    "Pure environmental pollution topics (plastic waste, air pollution from traffic, water contamination) that do not frame the problem as climate change or greenhouse gas emissions",
+    "Energy market or technology news (oil prices, battery specs, EV sales) where climate is mentioned only as background and the document is about the market or technology",
+    "Documents that use climate change only as a passing metaphor or rhetorical example, e.g. 'climate of opinion' in politics or 'climate' as workplace atmosphere",
+    "Biodiversity or conservation documents that do not discuss climate drivers or impacts as a main theme"
+  ],
+  "boundary": [
+    "INCLUDE business news about climate action only when it is tied to a climate policy, regulation, carbon market, or international target.",
+    "INCLUDE extreme weather or disaster reports when the title or excerpt explicitly attributes the event to, or links it with, climate change or global warming.",
+    "INCLUDE energy, ESG, or environmental policy documents whose title or excerpt names greenhouse gas reduction, carbon neutrality, or climate targets as one of the explicit goals of the policy."
+  ],
+  "clarifications": [],
+  "answers": {
+    "q1": {
+      "question": "기업의 재생에너지 투자 뉴스처럼 기후 목표가 동기로 언급되지만 기사 주제가 투자 수익이나 사업 확장인 경우(예: '○○사, 태양광 발전소 1GW 건설 발표, 탄소중립 목표 달성 위해')를 어떻게 볼까요?",
+      "option": "c",
+      "label": "포함하되 기후 정책·규제와 직접 연결된 경우만",
+      "default": false
+    },
+    "q2": {
+      "question": "폭염, 홍수, 가뭄 같은 극한 기상 사건 보도에서 기후변화가 원인으로 언급되는 경우(예: '역대 최고 기온 기록, 전문가들은 온난화 영향 지적')를 포함할까요?",
+      "option": "a",
+      "label": "포함: 기후변화가 원인이나 배경으로 명시되면 포함",
+      "default": false
+    },
+    "q3": {
+      "question": "에너지·환경 정책 문서에서 탄소중립이나 온실가스 감축이 여러 목표 중 하나인 경우(예: 'ESG 평가 기준 개정안', '석탄 발전 폐지 논의', '플라스틱 규제 강화')를 어떻게 다룰까요?",
+      "option": "a",
+      "label": "포함: 온실가스 감축이 문서의 명시적 목표이면 포함",
+      "default": false
+    }
+  },
+  "revisions": [],
+  "frozen": true,
+  "text": "Topic: Climate change (기후변화): causes, impacts, and responses.\nDocuments whose main subject is long-term change in Earth's climate, its human causes (mainly greenhouse gas emissions), its observed or projected impacts, or society's responses to it (mitigation, adaptation, policy, and governance). The climate change itself or the response to it must be the central object, not a side mention.\nINCLUDE documents about:\n- Climate science on warming trends, greenhouse gas emissions, and attribution of extreme weather to human causes\n- Impacts of climate change on ecosystems, sea level, agriculture, water, health, or cities\n- Mitigation policies and actors: emissions targets, carbon pricing, renewable energy transition, and international agreements such as the Paris Agreement or UNFCCC COP meetings\n- Adaptation measures and climate risk management for communities, infrastructure, or businesses\n- Corporate and financial responses to climate change: net-zero pledges, climate disclosure, greenwashing cases, and climate-related lawsuits\n- Public opinion, communication, and activism about climate change, including climate strikes and climate misinformation\nEXCLUDE documents about:\n- General weather forecasts or daily weather reports with no link to long-term climate change or its causes\n- Pure environmental pollution topics (plastic waste, air pollution from traffic, water contamination) that do not frame the problem as climate change or greenhouse gas emissions\n- Energy market or technology news (oil prices, battery specs, EV sales) where climate is mentioned only as background and the document is about the market or technology\n- Documents that use climate change only as a passing metaphor or rhetorical example, e.g. 'climate of opinion' in politics or 'climate' as workplace atmosphere\n- Biodiversity or conservation documents that do not discuss climate drivers or impacts as a main theme\nBoundary decisions (set by the researcher):\n- INCLUDE business news about climate action only when it is tied to a climate policy, regulation, carbon market, or international target.\n- INCLUDE extreme weather or disaster reports when the title or excerpt explicitly attributes the event to, or links it with, climate change or global warming.\n- INCLUDE energy, ESG, or environmental policy documents whose title or excerpt names greenhouse gas reduction, carbon neutrality, or climate targets as one of the explicit goals of the policy.\nWhen a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).\nIf the title and excerpt do not show that the document is about the topic, EXCLUDE.",
+  "sha256": "09b8aa3a094a"
+}

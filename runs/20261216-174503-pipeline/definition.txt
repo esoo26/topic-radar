@@ -1,0 +1,21 @@
+Topic: Climate change (기후변화): causes, impacts, and responses.
+Documents whose main subject is long-term change in Earth's climate, its human causes (mainly greenhouse gas emissions), its observed or projected impacts, or society's responses to it (mitigation, adaptation, policy, and governance). The climate change itself or the response to it must be the central object, not a side mention.
+INCLUDE documents about:
+- Climate science on warming trends, greenhouse gas emissions, and attribution of extreme weather to human causes
+- Impacts of climate change on ecosystems, sea level, agriculture, water, health, or cities
+- Mitigation policies and actors: emissions targets, carbon pricing, renewable energy transition, and international agreements such as the Paris Agreement or UNFCCC COP meetings
+- Adaptation measures and climate risk management for communities, infrastructure, or businesses
+- Corporate and financial responses to climate change: net-zero pledges, climate disclosure, greenwashing cases, and climate-related lawsuits
+- Public opinion, communication, and activism about climate change, including climate strikes and climate misinformation
+EXCLUDE documents about:
+- General weather forecasts or daily weather reports with no link to long-term climate change or its causes
+- Pure environmental pollution topics (plastic waste, air pollution from traffic, water contamination) that do not frame the problem as climate change or greenhouse gas emissions
+- Energy market or technology news (oil prices, battery specs, EV sales) where climate is mentioned only as background and the document is about the market or technology
+- Documents that use climate change only as a passing metaphor or rhetorical example, e.g. 'climate of opinion' in politics or 'climate' as workplace atmosphere
+- Biodiversity or conservation documents that do not discuss climate drivers or impacts as a main theme
+Boundary decisions (set by the researcher):
+- INCLUDE business news about climate action only when it is tied to a climate policy, regulation, carbon market, or international target.
+- INCLUDE extreme weather or disaster reports when the title or excerpt explicitly attributes the event to, or links it with, climate change or global warming.
+- INCLUDE energy, ESG, or environmental policy documents whose title or excerpt names greenhouse gas reduction, carbon neutrality, or climate targets as one of the explicit goals of the policy.
+When a boundary decision or clarification conflicts with the general lists above, follow the boundary decision or clarification (the researcher set them).
+If the title and excerpt do not show that the document is about the topic, EXCLUDE.

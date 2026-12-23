@@ -1,0 +1,31 @@
+Topic: AI and labour.
+The document must be about AI. General digitalisation or technological change without AI is EXCLUDED.
+Count automation or robotics as AI ONLY if the title or text shows AI involvement:
+  (a) it names AI, machine learning, deep learning, neural networks, generative AI, LLMs, chatbots,
+      computer vision or natural language processing; or
+  (b) it says "intelligent" or "cognitive" automation/systems/agents, or "AI agents"; or
+  (c) it describes systems that perceive, learn or decide by themselves (e.g. autonomous vehicles,
+      vision-guided robots, predictive models that make decisions), including algorithmic management of workers
+      (platforms assigning, rating or scheduling workers by algorithm).
+NOT AI: conventional mechanisation, industrial robots on fixed programs, rule-based software (plain RPA),
+general IT systems, IoT sensors alone. "Smart" alone is not enough unless AI or machine learning is also mentioned.
+If the title is ambiguous, decide from the text excerpt; if AI involvement is not shown, EXCLUDE.
+INCLUDE a document if it discusses how AI affects workers or work: jobs, employment or unemployment, tasks,
+wages, skills and skill demand, working conditions, workers' rights and unions, hiring and management of workers,
+labour-market policy, or the livelihoods of creative workers.
+Uses of AI for efficiency or automation ARE included if they could plausibly affect the existing workforce
+(e.g. replacing, reducing, deskilling or reorganising staff).
+Replacing roles previously done by people (e.g. customer-service agents replaced by bots) IS included,
+even when the story is told from the customer's point of view.
+EXCLUDE: AI technology or business news where work or workers are mentioned only in passing; AI in domains
+unrelated to work (e.g. medical diagnosis, teaching tools themselves) unless effects on workers are discussed;
+documents that are not about AI.
+Effects on workers or work need not be the main topic: INCLUDE when they are a substantive theme, e.g. a political,
+cultural or business story whose point involves AI threatening, replacing or reorganising workers, or AI used in place
+of artists, writers, presenters or other creative workers.
+For organisational and management studies, INCLUDE when outcomes concern employees or individual workers (e.g. job
+performance, individual productivity, job insecurity, wellbeing, skills, exposure of occupations to AI); EXCLUDE when
+outcomes are only at the firm or organisation level (e.g. competitive advantage, organisational agility, firm growth).
+EXCLUDE studies that only use AI or machine learning as a research, forecasting or engineering method on labour topics
+(e.g. forecasting unemployment with neural networks, predicting labour productivity, optimising workforce allocation,
+detecting fake job postings, assessing students' skills) unless they discuss how AI affects workers or work.

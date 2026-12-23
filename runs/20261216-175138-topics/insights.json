@@ -1,0 +1,187 @@
+[
+  {
+    "text": "뉴스에서는 산불 재난이 늘고 화석연료 금융이 줄었어요",
+    "details": [
+      "뉴스에서 '극단적 산불과 허리케인 재난'은 2022년 1.1%에서 2026년 11.1%로 늘었어요.",
+      "'금융권의 화석연료 투자와 기후 리스크'는 2022년 7.8%에서 2026년 2.0%로 줄었어요.",
+      "논문에서는 두 출처 모두 뚜렷하게 늘거나 줄은 주제가 없어요."
+    ],
+    "numbers": [
+      "2022",
+      "1.1%",
+      "2026",
+      "11.1%",
+      "2022",
+      "7.8%",
+      "2026",
+      "2.0%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "늘고 줄어든 주제",
+    "topics": [
+      6,
+      12
+    ],
+    "fact_ids": [
+      "P2"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "supported",
+    "interpretation_reason": "'극단적 산불과 허리케인 재난' 표본은 산불, 허리케인, 기후재난 기사로 주제와 맞고, '금융권의 화석연료 투자와 기후 리스크' 표본도 화석연료 기업 소송, 은행 투자, 탄소 프로젝트 기사로 주제와 맞습니다.",
+    "evidence_doc_ids": [
+      "fe71fdf961bfe1335b40a413e5f293db58333b5c21f78352cdd84d19e623d618",
+      "49d5f64420a12cd676d74673933ef08c79aa0cf3858cb91257f068843a08a786",
+      "a059046d4b514d5b88c48b8375a79e5d743bc47161f2e5d21af5676cfdf33222",
+      "3a434ac511893172cb57c82d2e1daaf9b25f681c77e15f40d87a817efa1b6dae",
+      "a1cdce0ec019a4f39ac099e4733031fc74549f2d850df41b1e3476bd8f0dc8e0",
+      "c511e55ce2291e91e2b6ce8c36bd59eaede415fc3f8e7b5c0dd98d59658a4a18",
+      "3da403e1e7d0a1fe6796ca86450ca29586cafba9fbe663965e7961dc7c691823",
+      "0f65ebf468c8539f8fa24c66a74c5711ee4f808f09359a3c73b017a01b6fc537",
+      "0abc676a2faf7e63703563120b273e6a726b3167fa903febe52c4f4ffc49e8b5",
+      "0c435cace5d14dd8cca2676cae1ad5a77ce293a1d909283ec00b896db1a53c48",
+      "06e7e92d680cae843f6fb348061437fd3d69656f58a56208ca31b58e27f330a0",
+      "48fda858c3ea899d207d4fc1644dcad34672bee9256e4cb7038580e0f2d25cb7",
+      "d385d4888811822d5e209a3d7089f78118a751a387021e2e39d9b3c48e763501",
+      "ca51895880be7f435e539cb8eaccfab5b006bbfb253b1256cc13943f7d5bf148",
+      "W7155160589",
+      "592da7f49cf13f335ccb60d7ba983ffefb9976cae4e618d692ead153822fc1f0"
+    ]
+  },
+  {
+    "text": "한 해만 몰린 주제는 없고 산불 재난은 해마다 커졌어요",
+    "details": [
+      "한 해에 몰렸다가 줄어든 사건형 주제는 찾지 못했어요.",
+      "뉴스 '극단적 산불과 허리케인 재난'은 2022년 1.1%에서 2026년 11.1%까지 해마다 커졌어요."
+    ],
+    "numbers": [
+      "2022",
+      "1.1%",
+      "2026",
+      "11.1%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "반짝 주제와 꾸준한 주제",
+    "topics": [
+      6
+    ],
+    "fact_ids": [
+      "P3"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "supported",
+    "interpretation_reason": "'극단적 산불과 허리케인 재난' 표본 9건 모두 산불, 허리케인, 대기질 등 극단적 재난 관련 기사로 설명과 일치합니다.",
+    "evidence_doc_ids": [
+      "fe71fdf961bfe1335b40a413e5f293db58333b5c21f78352cdd84d19e623d618",
+      "49d5f64420a12cd676d74673933ef08c79aa0cf3858cb91257f068843a08a786",
+      "a059046d4b514d5b88c48b8375a79e5d743bc47161f2e5d21af5676cfdf33222",
+      "3a434ac511893172cb57c82d2e1daaf9b25f681c77e15f40d87a817efa1b6dae",
+      "a1cdce0ec019a4f39ac099e4733031fc74549f2d850df41b1e3476bd8f0dc8e0",
+      "c511e55ce2291e91e2b6ce8c36bd59eaede415fc3f8e7b5c0dd98d59658a4a18",
+      "3da403e1e7d0a1fe6796ca86450ca29586cafba9fbe663965e7961dc7c691823",
+      "0f65ebf468c8539f8fa24c66a74c5711ee4f808f09359a3c73b017a01b6fc537"
+    ]
+  },
+  {
+    "text": "뉴스는 폭염과 금융, 논문은 강수와 교육을 더 많이 다뤄요",
+    "details": [
+      "'극한 폭염과 건강 피해'는 뉴스 6.2%, 논문 2.4%로 뉴스에서 더 많이 다뤘어요.",
+      "'강수·하천 등 수문 기후변화 영향'은 논문 11.8%, 뉴스 4.2%로 논문에서 더 많이 다뤘어요."
+    ],
+    "numbers": [
+      "6.2%",
+      "2.4%",
+      "11.8%",
+      "4.2%"
+    ],
+    "verified": true,
+    "written_by": "llm",
+    "kind": "뉴스와 논문의 관심 차이",
+    "topics": [
+      0,
+      1,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "fact_ids": [
+      "P1"
+    ],
+    "unmatched": [],
+    "problems": [],
+    "interpretation": "partial",
+    "interpretation_reason": "'호주 기후·에너지 정책 논쟁'은 호주 정치·석탄·연료정책 기사로 맞고, '강수·하천' 표본은 강수·홍수·가뭄 논문으로 맞지만, '극한 폭염' 표본 중 태양광 기부, 학교 등 무관한 기사가 일부 있고, '기후변화 교육'과 '산림' 표본에는 교육·커뮤니케이션과 무관한 연구도 섞여 있어 일부만 맞습니다.",
+    "evidence_doc_ids": [
+      "0ba1f44d5d481cd6f9d30ef679a920e3319c3af7c858b8ec6dd8481115ed606f",
+      "82a0cc5f4fb433de05bc446274b8bca243c61b10c8ea5055cd2fa4a38cb19d2a",
+      "0f30e4b9801c8851c8e81a81b3c3e4b4fe4c6463eab3a85c8630d53c47a89c97",
+      "f95da67643e2c02432fda5f0eb3a110ee9d3b5f8a69c79cfb5849026b8917e07",
+      "78f8ded6f3b94cd07741e7a8ccf2e288338ad9057337ac9b1a3e27c06e594733",
+      "9cde29ae432cf25b4eefb38fd124c1104b68f79b983a0c3e2855175511561901",
+      "8ee30cad615e4cb5e8b8d983b463a7c8b52116059b99206ad70c4940016cbcf8",
+      "efb315f4e7dffdf7fc70e02942f2d17ec34a222aa95aa6e1cdab1f4b7a3e8b1c",
+      "W7132400759",
+      "W4380486201",
+      "W7118700504",
+      "W7214065898",
+      "W7225294908",
+      "W7118422219",
+      "W7126266041",
+      "W4414269841",
+      "51c69553175a4362d003fbf36aa6556ce94dae1ed4895dd5ac180e4126bf054e",
+      "e599f1528cdc6ea7c5f7a34b0c3e73a5664a565a96e0ce2dcdd0756c7a846b78",
+      "fb9fd9d6a14f889923f2729d3f8d59c07af5793dc7707e65f0b7bffccabc9cbe",
+      "eaea056cb5347fef8645449c27ff245ced6edca6a2d25412382eef0cb27aa72c",
+      "07327e39c459a41a401a9483f53b71fd96a303ecc2422660822f6583960353bc",
+      "55ecc2536983294985d6c2ccc3898ad32bb5c9c819fa08e7a0fafc922f113257",
+      "3268faae6454c7bc946ae94a37d6f644b978ac2a654046f6e42c80f38da82274",
+      "050f2b6d2d60529b24f75f5212eae39b7989cf7738f3b8f1b84367f8fb8b558b",
+      "W4383099095",
+      "0220535530c9f5300a5f2e65b56d88254753d988c22d5981a8e3cd0f6bbcc0cd",
+      "W4403354433",
+      "W4407402839",
+      "750ac06d03b294bb78c3bd738052b8b01b49b6e538091222bf69fbe79d0cb53b",
+      "W4411975089",
+      "8415a0054f5de8f52d95c4ffa8e562014ef8cd281de1eeba01fdc4220ac133e7",
+      "W4412593162",
+      "32e1bec7ea6f5fe68bef4eafe206bd6e8d5f63bbe71a62af026f4afc8f296140",
+      "c2e9493849666cf76898f58c478bab28b5b6d392d976b9d855e9b663f56fdddb",
+      "W4415373810",
+      "W4405623363",
+      "0b9bbb5b331cf1e9e2e22a5ac1d247317f9de87d8e93c7b12ee1b3472d4b6a00",
+      "W4283269051",
+      "W7225004407",
+      "9bdb5b25a174b205eda85ac19d244ae788314032871c320a535c2580ca5c3350",
+      "W7203622720",
+      "81fa882a2264541a3912a7039febc36a726b867851143a04f05d60ed75b0f678",
+      "W7122402702",
+      "68f644a25e19ed2a783100d842f179a02ff1fb9d17de537c311abe2326477f9f",
+      "c61fe7587117257066416e76a9b2e912bb1297af7f114cbca4b78a2b85080cc0",
+      "W4313473517",
+      "W7160191118",
+      "acce1d9708f11eed0e52a5c0e623ddd25d367e7e767ed1161d5b475a54ec52f1",
+      "450f8e381104a09d8efe42c3f301c2315bb550e9defa3946aafffab4e50af8d4",
+      "fa6cf3804b5be437c546b19b011a6f9cc24211b1b680548d255d4fcd57200635",
+      "c0218ad74cf1934fe2db8345198435e8cef6e4767f8d05e8d4869e10907e8d46",
+      "f9ba9f40e046a21901f91ed7583d8cf48056b8ba2a71424198256f72418bdd9c",
+      "W4376638748",
+      "99b9d8ef64e3690b7c9bb1983858fed2f6b16d387311a8ba2d8632ed4fa5241d",
+      "edea85cb2a8d47d7db153afbdf88af3109672651992bbbf449f9d7862a370d20",
+      "W4205398048",
+      "0abc676a2faf7e63703563120b273e6a726b3167fa903febe52c4f4ffc49e8b5",
+      "0c435cace5d14dd8cca2676cae1ad5a77ce293a1d909283ec00b896db1a53c48",
+      "06e7e92d680cae843f6fb348061437fd3d69656f58a56208ca31b58e27f330a0",
+      "48fda858c3ea899d207d4fc1644dcad34672bee9256e4cb7038580e0f2d25cb7",
+      "d385d4888811822d5e209a3d7089f78118a751a387021e2e39d9b3c48e763501",
+      "ca51895880be7f435e539cb8eaccfab5b006bbfb253b1256cc13943f7d5bf148",
+      "W7155160589",
+      "592da7f49cf13f335ccb60d7ba983ffefb9976cae4e618d692ead153822fc1f0"
+    ]
+  }
+]

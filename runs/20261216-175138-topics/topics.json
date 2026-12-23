@@ -1,0 +1,613 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 467,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.274,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "호주 기후·에너지 정책 논쟁",
+    "keywords": [
+      "australia",
+      "albanese",
+      "coal",
+      "australias",
+      "electric",
+      "labor",
+      "australian",
+      "gas",
+      "nuclear",
+      "coalition"
+    ],
+    "size": 153,
+    "representative_doc_ids": [
+      "cff1269d778ee35782c2e2cd2b72c0cf469ed460ef5f65a60c48d48cd9df0497",
+      "4eba77e29eb791445056d250648196b86d5331e869028557a09ea8168ab38182",
+      "4ab998dc57116bf9003692d788790ae7a1ab4532338231a492d7637f7a6e9a63",
+      "93a2af23f1ce7235dd0a2a2f7549967270a027edef129277ef28fd628f1cc788",
+      "959e3ba5c048ff58fa3cf5d70a9f868f7d70a98c865198932b10a5acce30ff42",
+      "ac320476402ea3bf97841d0cf1dc64588f4770b6b55fdb0a27223efa66cfc513"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.503,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "강수·하천 등 수문 기후변화 영향",
+    "keywords": [
+      "precipitation",
+      "river",
+      "water",
+      "rainfall",
+      "el",
+      "model",
+      "basin",
+      "nio",
+      "el nio",
+      "temperature"
+    ],
+    "size": 141,
+    "representative_doc_ids": [
+      "51c194408485d7cea5d2e8913d81338aace100dbb30736bf88d186a9b6cea745",
+      "4e0a2991623ce2c6ea53e1d2ec6f917a952e08594432cdf61acaa2e86bb76630",
+      "W4404065989",
+      "W4386843059",
+      "W4282566793",
+      "W7168340578"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.191,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "기후 국제협상과 미국 정책 변화",
+    "keywords": [
+      "trump",
+      "summit",
+      "president",
+      "cop28",
+      "talks",
+      "fossil",
+      "countries",
+      "oil",
+      "fossil fuels",
+      "fuels"
+    ],
+    "size": 141,
+    "representative_doc_ids": [
+      "593b640a7ab2f6ad201ce6d845dacc89fb11e8f083a1ec5b6ab69d8080ff7cbb",
+      "64575e0e5f4aaf79a82fe1fe64d0ebd2c8871458840cd11aaf873320515138fa",
+      "4cdfe317b6e67fbf7ba409cf249398238e0fc68909707f564454676b0b1354b5",
+      "49090c06f0cc2f264572a44608f37b02b28ec5ec4631b61cea0a03ea965b0679",
+      "b59a85bb4190b67facd847dae9e58a42a006c59a3a9904fa3c1eed0b3ce02ede",
+      "cc141a18c6d5970b7f6cb1e9b6ea4c31335425e9e4e22c4ddaf920fa7a5f4010"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.177,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "영국 넷제로 정책 논쟁",
+    "keywords": [
+      "net zero",
+      "zero",
+      "net",
+      "sunak",
+      "labour",
+      "uk",
+      "rishi",
+      "green",
+      "starmer",
+      "rishi sunak"
+    ],
+    "size": 105,
+    "representative_doc_ids": [
+      "1f68b1653b98fa8cba4c8806d35280d9b0933005bb6dc532691d84d6f54425ed",
+      "8231937af2de6ef0553636b9029b8a20d97b15735cfd14452bfb8aec21c1e0a3",
+      "96abbd620de663bb79645d169fcf9cbbcdeabe4c5ebee2b0067899c659a1ffc4",
+      "4f7349cb51285363715a427e4289b6f041ec70904e24cce2c23757a3d00a7bec",
+      "eb0068bcb119ed850c53b337cf7197e686888797d14271feef54029d70b330c5",
+      "80ab44dc5107b5dc7217b888ceb816b69542d1440beb0847d0dae3b0c1aacd8a"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.352,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "극한 폭염과 건강 피해",
+    "keywords": [
+      "heat",
+      "extreme heat",
+      "temperatures",
+      "deaths",
+      "extreme",
+      "heatwave",
+      "people",
+      "health",
+      "heatwaves",
+      "heatrelated"
+    ],
+    "size": 90,
+    "representative_doc_ids": [
+      "7e9c02a04eb23ea0df160d6f703cdc265364b3c6ca0f10d1adcbb9d5e7a19cbd",
+      "9d0231176917be498a50987d019c8ee035c21a39f36fb64948165eb8674449bf",
+      "04cca779d83a97e40a2827640b8ed34be3f016a3bd81d242d86a4556564c9b1c",
+      "0d7230c348f2c2fe19878bc276c50f762c7fc4d400a6420196c4f582f8a3be25",
+      "58b912118a62b8b05d210a1957b80a0a4697afcef48b410aa685a1563eb459ad",
+      "W4404376448"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.322,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "기후변화 교육과 커뮤니케이션",
+    "keywords": [
+      "students",
+      "education",
+      "learning",
+      "nurses",
+      "anxiety",
+      "health",
+      "mental",
+      "mental health",
+      "communication",
+      "knowledge"
+    ],
+    "size": 89,
+    "representative_doc_ids": [
+      "a1fddadcc2bca60c49fed574e4d5887f79448214f493e0f6bb59d115554f0c82",
+      "a1159330cc8464d410f3998774a5102e6ca6475b40a7f12fbb1d043fa53ae13d",
+      "W4323853798",
+      "W4389900299",
+      "W4309782708",
+      "W4414841262"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.281,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "극단적 산불과 허리케인 재난",
+    "keywords": [
+      "wildfires",
+      "smoke",
+      "fires",
+      "wildfire",
+      "hurricane",
+      "canada",
+      "air quality",
+      "florida",
+      "wildfire smoke",
+      "milton"
+    ],
+    "size": 83,
+    "representative_doc_ids": [
+      "004209ad1f4b13f8cd9609a12ddf7ef8dbf82bdc5c14262619bf3f0993c8451b",
+      "9105dc18b2b7c664a14c7f270c0c295174e2bd6b61ee2dd268a05315692fc7c3",
+      "322d6eef75a8478bd33494e159ced250a8c6a1db1a447b48577cf8f948558075",
+      "4bd3ddff0a8d3d8de76aace542d6153f0a99867fe3d2b0b173974aff234fe4b1",
+      "cd4e27574b00e09e95dd6690e157927be23a753fd65f94747bac91eb368de6d5",
+      "W4416925570"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.47,
+    "borderline_heavy": false,
+    "name_source": "llm-retry"
+  },
+  {
+    "topic": 7,
+    "name": "농업 기후 적응 전략",
+    "keywords": [
+      "farmers",
+      "adaptation",
+      "agricultural",
+      "crop",
+      "adaptation strategies",
+      "farming",
+      "practices",
+      "agriculture",
+      "livestock",
+      "strategies"
+    ],
+    "size": 83,
+    "representative_doc_ids": [
+      "W4412395267",
+      "W4405696961",
+      "W4414594242",
+      "W4392790477",
+      "W4293282316",
+      "W4313583361"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.048,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "기후변화에 따른 종 분포와 생물다양성",
+    "keywords": [
+      "species",
+      "distribution",
+      "habitat",
+      "suitable",
+      "conservation",
+      "biodiversity",
+      "populations",
+      "future",
+      "threatened",
+      "population"
+    ],
+    "size": 75,
+    "representative_doc_ids": [
+      "64cfa964ffa10f7ec3d8098a531e2ed68243f28132efb9bed23684950513e45e",
+      "W7215372097",
+      "W4389489783",
+      "W7123832922",
+      "W4401915421",
+      "W4410615353"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.347,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "산림·토양 탄소 흡수와 농림 완화",
+    "keywords": [
+      "forest",
+      "soil",
+      "trees",
+      "carbon",
+      "sequestration",
+      "carbon sequestration",
+      "forests",
+      "biochar",
+      "treatments",
+      "yield"
+    ],
+    "size": 70,
+    "representative_doc_ids": [
+      "37bdcce3bdc52602ed949b1080ad4325deddf7ea966c2d20322f35e47d5367df",
+      "436366c7b9addf39c0e582070fcaafb2227a489297f41e1dd2cd7ce44c77a2e1",
+      "W7207649632",
+      "W7216234057",
+      "W7162554046",
+      "W4411514853"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.286,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "기후변화와 식량 안보·축산",
+    "keywords": [
+      "food",
+      "dairy",
+      "production",
+      "meat",
+      "heat stress",
+      "obesity",
+      "supply",
+      "food security",
+      "agricultural",
+      "productivity"
+    ],
+    "size": 66,
+    "representative_doc_ids": [
+      "10dfff4e60f2c2dd6b19a0d6f50f78fb75d8ecc71264725295b3e4ade517f0b6",
+      "8e3f7835db8cdaef357f0720ef07fa5e3b77d96e5121f95013a0ed02cf367503",
+      "W4410768249",
+      "W4408087578",
+      "W7225717254",
+      "W4405866901"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.273,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "해안 침식과 해수면 상승",
+    "keywords": [
+      "coastal",
+      "sea",
+      "sea level",
+      "marine",
+      "erosion",
+      "whales",
+      "glaciers",
+      "offshore",
+      "arctic",
+      "island"
+    ],
+    "size": 64,
+    "representative_doc_ids": [
+      "480e2c8b70928b5043027047b1c22292c834ded5cb57531c8146a0228d45f115",
+      "a0a5b03d8aba27c412202d2c170e6439eae3ea48b74efe14b89d54a3345737eb",
+      "81500210f24c2e71b23a915b144e010ec1e3b75286121c1e1104ee4ddd22df40",
+      "W4393068076",
+      "W4396575573",
+      "W4401185972"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.359,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "금융권의 화석연료 투자와 기후 리스크",
+    "keywords": [
+      "banks",
+      "financial",
+      "bank",
+      "companies",
+      "banking",
+      "ukraine",
+      "oil",
+      "firms",
+      "asset",
+      "war"
+    ],
+    "size": 62,
+    "representative_doc_ids": [
+      "9a934b94c61e4efc664e7e24223eec267b68c0c3bc464c82cbec5a37d7dd43b5",
+      "ceb326ee9ebeeb6969ef6a95677ec3f6d216cf7dde7db3a9ec08eca5e39f0b06",
+      "db8eb924674cb60f6a63460df1e630ae325f905471cfc7414e3f35bc34f2a16a",
+      "1592a2eb631a67f475aaa0ec1701f088f76b2c0689446f49684a956f0321ccd0",
+      "W4406403142",
+      "W4403733282"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.339,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "기후소송과 법적 책임",
+    "keywords": [
+      "court",
+      "rights",
+      "law",
+      "legal",
+      "human rights",
+      "case",
+      "litigation",
+      "supreme court",
+      "protection",
+      "supreme"
+    ],
+    "size": 44,
+    "representative_doc_ids": [
+      "5203bfd8d94264de8e651c0d318e5f86d155302ed6f7c5b1962641fb30ab06b9",
+      "b381f6f32335298ab7304c890b64f9d102a3e1460d5056694f5b1af6f508cd42",
+      "aec73c4fd23b4b6fdc23255f587301fb03eef49262e518f872b219f6eeb4bdf9",
+      "9acb595c8b204d8ac2279d0b182aac038784e91a8fe1fc2b483d89d99d81cdc2",
+      "W4402545066",
+      "W4414350989"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.091,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "온실가스 배출과 탄소 제거",
+    "keywords": [
+      "methane",
+      "atmosphere",
+      "carbon dioxide",
+      "dioxide",
+      "co2",
+      "emissions",
+      "carbon",
+      "methane emissions",
+      "greenhouse",
+      "gases"
+    ],
+    "size": 39,
+    "representative_doc_ids": [
+      "d0d8f849e7ecc6da32cb337a7a66e249c82db7c671c4f83a04392699c178a6d6",
+      "1678dca31f4e84614c553df07592360c3c06452c5cebfca1e1b45a11ca8e8d32",
+      "d99b6f69a9abed43fb9a3508066d2a5d95418890c258c2476f90eee203603caa",
+      "47a3131fe00efc2f5a0028c7f9483003f0ab2462a7ee9ca9bb88d531dab48b1a",
+      "W4310347473",
+      "W4414955895"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.051,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 15,
+    "name": "EU 기후 거버넌스와 정책 적응",
+    "keywords": [
+      "eu",
+      "european",
+      "policy",
+      "institutional",
+      "cooperation",
+      "governance",
+      "adaptation",
+      "indicators",
+      "implementation",
+      "change adaptation"
+    ],
+    "size": 37,
+    "representative_doc_ids": [
+      "54e9966d2e48220b0468be929fe34d59e73a043070c3b7b4e2cd3d324c22e7ef",
+      "W7171954417",
+      "W7160327640",
+      "W4391644568",
+      "W7213297770",
+      "W4411566437"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.081,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 16,
+    "name": "홍수 보험과 침수 피해 대응",
+    "keywords": [
+      "insurance",
+      "flood",
+      "flooding",
+      "premiums",
+      "floods",
+      "lismore",
+      "lake",
+      "disaster",
+      "homes",
+      "lid"
+    ],
+    "size": 35,
+    "representative_doc_ids": [
+      "96a68270c64367bae25728ed384a59b3bff201238d2da10e8bb0e2283910e144",
+      "0433bdbaa9eff57d33471f0791aafd10bb6f9001d5bdede61c36e22932f34925",
+      "e2750a96acdfa9d28c01117bed7051c8bb9e2a2bc24f5a66d74a457beb4cf8bf",
+      "3dcac7947ad23952bfd1476aaca48b180763510dd29c3656849a74038e3e4025",
+      "745992c36f4412732a7f9b9f2c31bbb9db6880438f73311be328306fdd0d16ad",
+      "96934f5b7d144d10dcc400c803fe51460c28dd754f2b1877ac3203c0209e978e"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.686,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 17,
+    "name": "기후위기의 사회철학과 정의 담론",
+    "keywords": [
+      "discourse",
+      "responsibility",
+      "justice",
+      "discourse analysis",
+      "media",
+      "peace",
+      "collective",
+      "growth",
+      "ecological",
+      "capitalism"
+    ],
+    "size": 34,
+    "representative_doc_ids": [
+      "b108e1f94ef9554d59d35b3aec952f30f3279d50ddad0cdecd1438338f4ba6b8",
+      "1f8c201b4e6b3dbd2dae1a465a26538ac9313ded5eadd8e9aa5b7b8cdaa7e883",
+      "W4417050727",
+      "W4411917324",
+      "W4391257651",
+      "W4392057846"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.176,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 18,
+    "name": "IPCC 보고서와 기후 티핑포인트",
+    "keywords": [
+      "ipcc",
+      "report",
+      "intergovernmental panel",
+      "panel climate",
+      "intergovernmental",
+      "tipping",
+      "humanity",
+      "tipping points",
+      "scientists",
+      "panel"
+    ],
+    "size": 29,
+    "representative_doc_ids": [
+      "5ba772f8d12df3af3bcdab328212be487cdaaba07fccc533ea8b5678bbc9c8ac",
+      "2ef3c21efc429cf40fecc72b127ed7e35a2b157b537a3893e6ea151932255413",
+      "ab3efe118338ec79a05a47f37332b8fdd7c59369c23aa6fb51729d3276748a52",
+      "4573eb8cb687ca8b6d20dc7644d1a6f16905fc54085e8088e724f278519050be",
+      "93678be0bd6f72e0ab92a8d5ddd63f4f8b32d74adb1099eac2dcb1492225dcc9",
+      "W7154983991"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.138,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 19,
+    "name": "바이오매스 발전과 폐기물 배출",
+    "keywords": [
+      "waste",
+      "drax",
+      "biomass",
+      "greenhouse",
+      "pollutants",
+      "emissions",
+      "wood",
+      "greenhouse gas",
+      "subsidies",
+      "waste management"
+    ],
+    "size": 29,
+    "representative_doc_ids": [
+      "a16fbc0ecefd79502b40beb02e38940e7d84c450d814c8f01bbc5afd1c4e9222",
+      "5d259584253bd9d8ecafaa4765fb187aab0ebbe9ecc10b14a869d2f6d3fcf448",
+      "ac02b8a22c76f199418c41d25fba1597fdfbe1778ac27f2361e181c1755ac0e0",
+      "W7131137846",
+      "W4280493214",
+      "W4390816230"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.31,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]

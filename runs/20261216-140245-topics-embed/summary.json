@@ -1,0 +1,8 @@
+{
+  "run_id": "20261216-140245-topics-embed",
+  "total_sec": 21.0,
+  "api_calls": {
+    "sentence-transformers": 0
+  },
+  "cost_usd": 0.0
+}

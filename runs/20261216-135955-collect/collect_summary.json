@@ -1,0 +1,135 @@
+{
+  "approval_run": "20261216-135832-agent-collect",
+  "queries": {
+    "news_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"machine learning\" OR chatbot OR \"large language model\") AND (jobs OR workers OR employment OR unemployment OR layoffs OR workforce OR wages OR \"job losses\" OR unions OR \"gig workers\" OR \"algorithmic management\")",
+    "news_tag": "",
+    "news_tag_query": "",
+    "paper_query": "(\"artificial intelligence\" OR \"generative AI\" OR \"machine learning\" OR \"large language model\" OR \"algorithmic management\" OR chatbot) AND (worker OR workers OR employee OR employees OR job OR jobs OR employment OR labour OR labor OR workforce OR occupation OR occupations OR unemployment OR wage OR wages)",
+    "paper_title_query": "(\"artificial intelligence\" OR \"AI\" OR \"generative AI\" OR \"algorithmic management\" OR \"machine learning\" OR automation) AND (worker OR workers OR employment OR job OR jobs OR labour OR labor OR workforce OR employee OR employees OR occupation OR occupations)"
+  },
+  "news": {
+    "raw": 1483,
+    "roundup": 49,
+    "dedup": 1434,
+    "by_year": {
+      "2022": 56,
+      "2023": 223,
+      "2024": 207,
+      "2025": 367,
+      "2026": 581
+    },
+    "matched_by": {
+      "news_full": 1434,
+      "news_tag": 0,
+      "both": 0
+    }
+  },
+  "papers": {
+    "sampled": 800,
+    "non_english": 5,
+    "kept": 795,
+    "seed": 42,
+    "by_year": {
+      "2022": 25,
+      "2023": 45,
+      "2024": 98,
+      "2025": 200,
+      "2026": 427
+    }
+  },
+  "news_sampling": {
+    "mode": "random_pages",
+    "target": 1500,
+    "page_size": 50,
+    "seed": 42,
+    "note": "연도별 비례 배분 + 연도 안 무작위 쪽(군집) + 무작위 자르기. 두 검색에 모두 걸린 기사는 뽑힐 확률이 조금 더 높다(전체 검색만 쓰면 자기 가중).",
+    "jobs": {
+      "news_full": {
+        "target": 1500,
+        "total": 3809,
+        "drawn": 1483,
+        "calls": 35,
+        "by_year": {
+          "2022": {
+            "total": 145,
+            "allocated": 57,
+            "pages": 3,
+            "pages_drawn": [
+              1,
+              3
+            ],
+            "kept": 57,
+            "rate": 0.3931
+          },
+          "2023": {
+            "total": 587,
+            "allocated": 231,
+            "pages": 12,
+            "pages_drawn": [
+              1,
+              2,
+              4,
+              5,
+              12
+            ],
+            "kept": 231,
+            "rate": 0.3935
+          },
+          "2024": {
+            "total": 561,
+            "allocated": 221,
+            "pages": 12,
+            "pages_drawn": [
+              1,
+              3,
+              7,
+              11,
+              12
+            ],
+            "kept": 211,
+            "rate": 0.3761
+          },
+          "2025": {
+            "total": 979,
+            "allocated": 386,
+            "pages": 20,
+            "pages_drawn": [
+              9,
+              10,
+              12,
+              13,
+              14,
+              15,
+              18,
+              20
+            ],
+            "kept": 379,
+            "rate": 0.3871
+          },
+          "2026": {
+            "total": 1537,
+            "allocated": 605,
+            "pages": 31,
+            "pages_drawn": [
+              2,
+              5,
+              7,
+              10,
+              11,
+              16,
+              18,
+              19,
+              22,
+              23,
+              26,
+              29,
+              31
+            ],
+            "kept": 605,
+            "rate": 0.3936
+          }
+        }
+      }
+    }
+  }
+}

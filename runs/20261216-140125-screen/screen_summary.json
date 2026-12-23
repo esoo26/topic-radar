@@ -1,0 +1,100 @@
+{
+  "collect_id": "20261216-135955-collect",
+  "limit": null,
+  "resume": null,
+  "seed": 42,
+  "batch": 40,
+  "workers": 6,
+  "judge_input": "뉴스 제목+요약문, 논문 제목+초록 (D-A01)",
+  "definition": "AI_LABOUR_DEFINITION 2판 (D-A05), 3단계 판정, 관련+경계 포함 (D-A06·D-A07)",
+  "definition_sha256": "4a4613bb7cc9",
+  "judge_sec": 79.3,
+  "inclusion": {
+    "news": [
+      "borderline",
+      "relevant"
+    ],
+    "paper": [
+      "borderline",
+      "relevant"
+    ]
+  },
+  "judgment_counts": {
+    "news": {
+      "relevant": 161,
+      "borderline": 162,
+      "irrelevant": 1111
+    },
+    "paper": {
+      "relevant": 444,
+      "borderline": 245,
+      "irrelevant": 106
+    }
+  },
+  "missing": 0,
+  "failed_batches": [],
+  "news": {
+    "2022": {
+      "relevant": 6,
+      "judged": 56,
+      "share": 0.107
+    },
+    "2023": {
+      "relevant": 69,
+      "judged": 223,
+      "share": 0.309
+    },
+    "2024": {
+      "relevant": 37,
+      "judged": 207,
+      "share": 0.179
+    },
+    "2025": {
+      "relevant": 92,
+      "judged": 367,
+      "share": 0.251
+    },
+    "2026": {
+      "relevant": 119,
+      "judged": 581,
+      "share": 0.205
+    }
+  },
+  "papers": {
+    "2022": {
+      "relevant": 21,
+      "judged": 25,
+      "share": 0.84
+    },
+    "2023": {
+      "relevant": 33,
+      "judged": 45,
+      "share": 0.733
+    },
+    "2024": {
+      "relevant": 88,
+      "judged": 98,
+      "share": 0.898
+    },
+    "2025": {
+      "relevant": 176,
+      "judged": 200,
+      "share": 0.88
+    },
+    "2026": {
+      "relevant": 371,
+      "judged": 427,
+      "share": 0.869
+    }
+  },
+  "news_total": {
+    "relevant": 323,
+    "judged": 1434,
+    "share": 0.225
+  },
+  "papers_total": {
+    "relevant": 689,
+    "judged": 795,
+    "share": 0.867
+  }
+}

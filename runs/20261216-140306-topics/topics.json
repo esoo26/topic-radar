@@ -1,0 +1,463 @@
+[
+  {
+    "topic": -1,
+    "name": "미분류",
+    "keywords": [],
+    "size": 114,
+    "representative_doc_ids": [],
+    "name_verified": false,
+    "parent": null,
+    "borderline_share": 0.465,
+    "borderline_heavy": false
+  },
+  {
+    "topic": 0,
+    "name": "AI 도입과 직원 몰입·신뢰",
+    "keywords": [
+      "employee",
+      "employees",
+      "performance",
+      "organizational",
+      "management",
+      "perceived",
+      "engagement",
+      "organizations",
+      "hr",
+      "adoption"
+    ],
+    "size": 316,
+    "representative_doc_ids": [
+      "W7163919658",
+      "W4404961748",
+      "W7242275955",
+      "W4416319672",
+      "W7154844375",
+      "W7164677173"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.323,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 1,
+    "name": "AI가 고용과 노동시장에 미치는 영향",
+    "keywords": [
+      "labor",
+      "employment",
+      "labor market",
+      "market",
+      "economic",
+      "exposure",
+      "impact",
+      "productivity",
+      "demand",
+      "labour"
+    ],
+    "size": 88,
+    "representative_doc_ids": [
+      "W7134951171",
+      "W7128161287",
+      "W7220070600",
+      "W7250775433",
+      "W4229445630",
+      "W7167367201"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.136,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 2,
+    "name": "알고리즘 관리와 노동자 권리 규제",
+    "keywords": [
+      "legal",
+      "law",
+      "labor",
+      "rights",
+      "relations",
+      "algorithmic",
+      "algorithmic management",
+      "gig",
+      "protection",
+      "regulation"
+    ],
+    "size": 72,
+    "representative_doc_ids": [
+      "ac72ebbc284efab629ad84f7d48481a6bdf3bb423fbc9f0dced732e7a071bdd3",
+      "W7217197521",
+      "W7242469375",
+      "W4394852501",
+      "W4415295565",
+      "W7143635652"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.264,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 3,
+    "name": "빅테크 AI 기반 대규모 감원",
+    "keywords": [
+      "company",
+      "google",
+      "cuts",
+      "staff",
+      "cut",
+      "jobs",
+      "layoffs",
+      "tech",
+      "business",
+      "amazon"
+    ],
+    "size": 62,
+    "representative_doc_ids": [
+      "59f4d3a681e9803c7845e78b1d81e2f8d7895081752f3449f1b8d6e9c44650c9",
+      "eceead2a4ccf79bd5bc1daa850b955e162a21caf8cea997fd553b3ddcea6e040",
+      "0153cb5f3ddfa671e6a09f0d73a4bc5ed72a48c4ce3869078d988c04a02779b1",
+      "c4ecbfc27a2bdf13c46bf199341b06d2688f11d8fc2e8a7e858c43d9a87eb5c8",
+      "205e57d24e23ea852e19005122c7c341a4a8a36f6e58002fc5db06f4dc79cf74",
+      "6c8040fd4500b8887b33f66e73beee99440ebeb65e238a9ec19e0852170c5458"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.403,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 4,
+    "name": "AI 시대 청년·졸업생 취업난",
+    "keywords": [
+      "jobs",
+      "uk",
+      "graduates",
+      "people",
+      "young",
+      "young people",
+      "according",
+      "number",
+      "graduate",
+      "half"
+    ],
+    "size": 54,
+    "representative_doc_ids": [
+      "3e6e3b56ba723e185cf386956a3c207758b15fe935f1634182be2310f1fc25f3",
+      "12f9d5114c3a15ab835b8900ba12194871ebb5620e4b3080bc7f95bb185c4728",
+      "5e9da69f3ef7b9c642ac7d68dc2df4d51c05ecdbe596ffc63f940476b4a77b2c",
+      "b3f0a489c8e7c21c3a2de7235f946fc8bb8b6f8578af3219dd1af5684cfc28f2",
+      "4ff2ab5bbb018535b3535b72dcdb6cc448503079e9c97eb1d7cd77fbc2a05cc3",
+      "2131a49f420c8850d6a5556c97df26191692115fb267fca620f377ab96f55b19"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.296,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 5,
+    "name": "AI 대응 교육과 재교육",
+    "keywords": [
+      "students",
+      "learning",
+      "skills",
+      "education",
+      "workforce",
+      "educational",
+      "upskilling",
+      "educators",
+      "development",
+      "reskilling"
+    ],
+    "size": 54,
+    "representative_doc_ids": [
+      "00d7310a087177657fbfe95b69a6a611389c984679a75bda4635dfbfa6180bde",
+      "W4414395564",
+      "W7165370393",
+      "W4401439760",
+      "W7160399309",
+      "W7163010066"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.463,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 6,
+    "name": "머신러닝 기반 인사 예측 모델",
+    "keywords": [
+      "machine",
+      "machine learning",
+      "attrition",
+      "learning",
+      "random forest",
+      "forest",
+      "prediction",
+      "classification",
+      "accuracy",
+      "random"
+    ],
+    "size": 43,
+    "representative_doc_ids": [
+      "W4394825040",
+      "W7157775700",
+      "W4400362025",
+      "W4410175173",
+      "W7171983777",
+      "W4312623279"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.884,
+    "borderline_heavy": true,
+    "name_source": "llm"
+  },
+  {
+    "topic": 7,
+    "name": "할리우드 AI 배우·제작 논란",
+    "keywords": [
+      "film",
+      "hollywood",
+      "actors",
+      "writers",
+      "studios",
+      "strike",
+      "actor",
+      "netflix",
+      "images",
+      "tv"
+    ],
+    "size": 41,
+    "representative_doc_ids": [
+      "30866badeb8508107d5a441a1c44094f911f8ab161af828f0872e39af31f60b4",
+      "bd2cbc7fe8a5d8fa25d567835bff1af6090be192c308db0a0b074f6e70530e8c",
+      "c82305f4e655a16b0e23d62fbf77baad1ad4a6c4c97ca4db0232b3d1b3aba693",
+      "cd88a2ea75188f42c73c42ab37feef1bba7ef27329e09dcb4511319a4b3cdd99",
+      "22408fa57874701687efb93d698dd7ef69ddda4c17aceecefd12fd56cabb6591",
+      "6c05bfe8a0052bd82d52d545d3a246ea16614104bad4e335dbd7163fd9c82c58"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.488,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 8,
+    "name": "AI 채용 스크리닝과 인재 매칭",
+    "keywords": [
+      "recruitment",
+      "semantic",
+      "matching",
+      "resumes",
+      "candidates",
+      "marketing",
+      "job",
+      "recommendation",
+      "screening",
+      "similarity"
+    ],
+    "size": 40,
+    "representative_doc_ids": [
+      "a6638ce1612331816dcf7c55fae56e39851831c7b06e12d60163b18dbb3f1807",
+      "W7160559878",
+      "W7154997809",
+      "W7217080144",
+      "W7217880992",
+      "W7220672694"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.7,
+    "borderline_heavy": true,
+    "name_source": "llm"
+  },
+  {
+    "topic": 9,
+    "name": "의료·보건 인력과 AI",
+    "keywords": [
+      "healthcare",
+      "health",
+      "clinical",
+      "care",
+      "healthcare workers",
+      "nurses",
+      "patients",
+      "medical",
+      "patient",
+      "public health"
+    ],
+    "size": 39,
+    "representative_doc_ids": [
+      "bd84eb07981888e67f71264b1787385af5214495e402f38cad18227b5e00f81a",
+      "a2f4d4c1d49f989e4274d5a121aa63082a2f76baee043f221690cb215039211e",
+      "W7214070337",
+      "W4414379925",
+      "W4415169567",
+      "W7166761632"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.718,
+    "borderline_heavy": true,
+    "name_source": "llm"
+  },
+  {
+    "topic": 10,
+    "name": "직장 감시와 AI 노동 통제",
+    "keywords": [
+      "surveillance",
+      "workers",
+      "drivers",
+      "monitoring",
+      "monitored",
+      "unions",
+      "eat",
+      "just",
+      "disabled",
+      "labor unions"
+    ],
+    "size": 22,
+    "representative_doc_ids": [
+      "91121a70a7eb7f952bb4a5eabf38c64a74922b7ebc759ebc2db5a07cf5d7469b",
+      "5dd239d0fda831d0defed66d418b9fe82f10421c8206b988b37536664c2f2861",
+      "539881cf1e8dd52292da9253f60ed82bee1996419e5f08a8b3f3611d029e141d",
+      "c1f58a86cffb6d2854af84a94131b848bb4a3ed34eb534562ea4a85d435da299",
+      "2e82e64cd7bbce13712f7ae6283929f7599faed62eec8bbc1cb8b470dc5c6bfd",
+      "9ed5b932ceb940eba2515d770d80672c262366b8769a19cea52dc30c7a31534b"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.591,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 11,
+    "name": "언론·출판 업계의 AI 도입",
+    "keywords": [
+      "publisher",
+      "translation",
+      "book",
+      "literary",
+      "publishing",
+      "media",
+      "publishers",
+      "journalists",
+      "books",
+      "journalism"
+    ],
+    "size": 18,
+    "representative_doc_ids": [
+      "4276cedb6867cd6b1e099be4098b0e04c453dc7c1e1cba956a3b51eda2f2d793",
+      "2b98efaeb55c319aeeb70504d6c07526ded3a135596254a4d5211eb782f62067",
+      "409ac4f1cfbb7a5c0691a6b6f893b5799e9e2d410f31a0b4f99cf9b87c50fc6a",
+      "6c70e2eea96265ed8f251a79249a0a26f82ff3f78e7a51d9ef0ee713a7a47e50",
+      "28b98d7dd301606415f1e0b4d7f0f8d86b2b736433f4f99f43514a2d3e1e089a",
+      "e78bbe23eb688fa060032b8bdaa76f77bab85555234a0eb92f16c7efa0fc18bc"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.5,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 12,
+    "name": "창작자 저작권과 음악 산업 AI",
+    "keywords": [
+      "music",
+      "copyright",
+      "artists",
+      "creative",
+      "song",
+      "tech",
+      "creatives",
+      "accenture",
+      "australian",
+      "albanese"
+    ],
+    "size": 17,
+    "representative_doc_ids": [
+      "1ad97d29605e3d5720312cf452cad0cdfbfd6a8a75327b7039f18f002a40a2e7",
+      "d1af05f7d6cbfc32867426039d506f01da6148edffdc3b99b0dd8b289f1006ae",
+      "82089179e14daa4139cef03348f111241a47cefecdc007438d3029beb7072e22",
+      "62023d043d60057c674a0c356011e14f6539d686d115004d5be0f3303ba163d6",
+      "dee98138bb448f6264e386fc27c16eac1aef5eb0239fd2c61b4f0713a6052367",
+      "W4417314361"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.353,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 13,
+    "name": "ChatGPT 등 생성형 AI와 직업 불안",
+    "keywords": [
+      "chatgpt",
+      "openai",
+      "writing",
+      "chatbot",
+      "microsoft",
+      "write",
+      "text",
+      "called",
+      "step",
+      "like"
+    ],
+    "size": 16,
+    "representative_doc_ids": [
+      "789e5ef1f3cbd07278790fcc459a38dcd858aeb6314298155529b24308c1c095",
+      "f9779b6d3a9b47741efa7fedccdd0974c1317206cdb3ac91fd81f7399f6efb44",
+      "259ad78cac676a4092c2cd5940b1950f39ce6acd1f245ab93e138e553dcbb2a1",
+      "2ba8c521b750212bfb65650abc8e9e1749f11df343d6f6a7ab7f98497aaf3fbc",
+      "2fe4a21b4b968de07962a913a93e2a5c28f837e5cadc74105d82909cdcb7359b",
+      "a8c4a1b689622da56d38aec191a1f3897bef8228515efed8ce8aa1ba62825d2f"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.688,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  },
+  {
+    "topic": 14,
+    "name": "인도 AI와 고용·여성 노동",
+    "keywords": [
+      "indias",
+      "india",
+      "infrastructure",
+      "occupations",
+      "trusted",
+      "women",
+      "centre",
+      "womens",
+      "sovereignty",
+      "industry"
+    ],
+    "size": 16,
+    "representative_doc_ids": [
+      "W7242478927",
+      "W7148676008",
+      "W4404884013",
+      "W7108502695",
+      "W7131832915",
+      "W7155616498"
+    ],
+    "name_verified": true,
+    "parent": null,
+    "borderline_share": 0.125,
+    "borderline_heavy": false,
+    "name_source": "llm"
+  }
+]
